@@ -1,4 +1,0 @@
-interface:
-  display_name: "CHENXI Game Hack"
-  short_description: "Game cheat research — SDK dump, entity memory, ESP, aimbot, and trainer architecture"
-  default_prompt: "Use $chenxi-game-hack to dump SDK, locate target structures, and implement the requested cheat feature."

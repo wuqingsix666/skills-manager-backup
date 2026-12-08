@@ -1,6 +1,0 @@
-interface:
-  display_name: "Xiaotao Windows RE Flow"
-  short_description: "Windows reverse-engineering triage and tooling"
-  default_prompt: "Use $xiaotao-win-flow to triage and analyze a Windows executable or DLL at an absolute path."
-policy:
-  allow_implicit_invocation: true

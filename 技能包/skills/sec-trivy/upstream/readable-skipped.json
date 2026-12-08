@@ -1,6 +1,0 @@
-[
-  {
-    "path": "pkg/dependency/parser/java/jar/testdata/license-from-jenkins-plugin.jar",
-    "reason": "Binary content retained in complete archive"
-  }
-]

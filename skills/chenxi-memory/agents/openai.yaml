@@ -1,4 +1,0 @@
-interface:
-  display_name: "CHENXI Memory"
-  short_description: "Cross-platform memory, dump, runtime, and structure analysis"
-  default_prompt: "Use $chenxi-memory to analyze this process, dump, pointer chain, or runtime structure."
