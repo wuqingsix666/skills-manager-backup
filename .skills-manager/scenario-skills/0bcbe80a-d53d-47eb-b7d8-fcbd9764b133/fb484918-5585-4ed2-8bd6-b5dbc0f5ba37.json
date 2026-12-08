@@ -7,6 +7,6 @@
     "codex": true,
     "deepseek_harness": true,
     "workbuddy": false,
-    "workbuddy_overseas": true
+    "workbuddy_overseas": false
   }
 }
