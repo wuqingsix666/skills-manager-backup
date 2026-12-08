@@ -3,5 +3,10 @@
   "scenario_id": "0bcbe80a-d53d-47eb-b7d8-fcbd9764b133",
   "skill_id": "e6ce5ea6-e949-47f5-876c-f4d5c3b0b104",
   "sort_order": 13,
-  "tools": {}
+  "tools": {
+    "codex": true,
+    "deepseek_harness": true,
+    "workbuddy": true,
+    "workbuddy_overseas": true
+  }
 }
