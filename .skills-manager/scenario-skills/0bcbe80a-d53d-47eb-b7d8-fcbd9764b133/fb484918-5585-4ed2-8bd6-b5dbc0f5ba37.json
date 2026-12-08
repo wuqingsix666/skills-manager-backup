@@ -6,7 +6,7 @@
   "tools": {
     "codex": true,
     "deepseek_harness": true,
-    "workbuddy": true,
-    "workbuddy_overseas": true
+    "workbuddy": false,
+    "workbuddy_overseas": false
   }
 }
