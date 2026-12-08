@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "scenario_id": "0bcbe80a-d53d-47eb-b7d8-fcbd9764b133",
+  "skill_id": "70d0f5f7-42a5-45d8-9261-71c2bd94196f",
+  "sort_order": 0,
+  "tools": {
+    "claude_code": true,
+    "codebuddy": true,
+    "codex": true,
+    "deepseek_harness": true,
+    "openclaw": true,
+    "trae_cn": true,
+    "workbuddy": true,
+    "workbuddy_overseas": true,
+    "zcode": true
+  }
+}

@@ -1,0 +1,3974 @@
+[
+  {
+    "source": ".github/CODE_OF_CONDUCT.md",
+    "local": "references/upstream/.github/CODE_OF_CONDUCT.md",
+    "bytes": 92,
+    "sha256": "9ee077d7af3f4985ed3cd5be8e8ca154e56ee57a37073bc2c5196f5e382c6bcb"
+  },
+  {
+    "source": ".github/CONTRIBUTING.md",
+    "local": "references/upstream/.github/CONTRIBUTING.md",
+    "bytes": 8472,
+    "sha256": "fbcd3bab1d8bc9cd762cc06a36d3e9402ffab9bfb9ef5c5dc8183cb1e3e54a69"
+  },
+  {
+    "source": ".github/SECURITY.md",
+    "local": "references/upstream/.github/SECURITY.md",
+    "bytes": 259,
+    "sha256": "8b4e1e08c3cfca00d29a4bf252765d806407e2dd5aa7f7676112ce1341d891a0"
+  },
+  {
+    "source": ".github/format/README.md",
+    "local": "references/upstream/.github/format/README.md",
+    "bytes": 1388,
+    "sha256": "babeb54747310650706fe47b7e673a69efa4ebde677cbdb4639300db3171fe1f"
+  },
+  {
+    "source": ".gitmodules",
+    "local": "references/upstream/.gitmodules",
+    "bytes": 372,
+    "sha256": "0db60c71e224a1a88a81bc9e595f5ad364874e575bd4d531b4f96bbb79d0502f"
+  },
+  {
+    "source": "CMakeLists.txt",
+    "local": "references/upstream/CMakeLists.txt",
+    "bytes": 34110,
+    "sha256": "259a095d48120d8c1fbe1021387305cb1f2519c5c07dc88496a0312bf832aeae"
+  },
+  {
+    "source": "CMakeSettings.json",
+    "local": "references/upstream/CMakeSettings.json",
+    "bytes": 1580,
+    "sha256": "5caa731b07df883fb868a4c010be9c1870d1fe1bef78df91588a84a86f42ea63"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 36298,
+    "sha256": "1791b618e0aab8312274d6d229e692a680cc633676cd7f87e189f79097951f92"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 8920,
+    "sha256": "66607f0df8c2e5f30bcfa00de99e4b1df059215e89ac43ac28bc0cc6fb166f47"
+  },
+  {
+    "source": "README_zh.md",
+    "local": "references/upstream/README_zh.md",
+    "bytes": 2524,
+    "sha256": "06aa016e19e3904ab42cfdbdb89c8c7e42bbd247a3eccf9b0169958395360343"
+  },
+  {
+    "source": "cmake.toml",
+    "local": "references/upstream/cmake.toml",
+    "bytes": 6794,
+    "sha256": "bd52e023cd2f57cb7d75ba26840360289e7d35d02ced14a41968b36e48b491ab"
+  },
+  {
+    "source": "docs/COMPILE-linux.md",
+    "local": "references/upstream/docs/COMPILE-linux.md",
+    "bytes": 936,
+    "sha256": "5e5a795e0ecfcbe6bc39015bc45b996085514de9d04f25747f361ced0ec0344a"
+  },
+  {
+    "source": "docs/README.md",
+    "local": "references/upstream/docs/README.md",
+    "bytes": 878,
+    "sha256": "fe4d7a93f62ad4373fc59561137542e212ddebeefc247926fc650bff5d313ccd"
+  },
+  {
+    "source": "docs/commands/analysis/GetRelocSize.md",
+    "local": "references/upstream/docs/commands/analysis/GetRelocSize.md",
+    "bytes": 295,
+    "sha256": "614e5553edf66a9de47b7636a91e0c3958c66888d3ea070f8d2053daf05f5dc0"
+  },
+  {
+    "source": "docs/commands/analysis/analadv.md",
+    "local": "references/upstream/docs/commands/analysis/analadv.md",
+    "bytes": 193,
+    "sha256": "44c4ab09f14ab76f2e11c2aefb9c050882c0f89c61a9e9a5025903dd64cd60f6"
+  },
+  {
+    "source": "docs/commands/analysis/analrecur.md",
+    "local": "references/upstream/docs/commands/analysis/analrecur.md",
+    "bytes": 185,
+    "sha256": "babd3de61db8485d88af4123978e9789ebd9fcccfdce6e30ce6b0d8f51d8fc2e"
+  },
+  {
+    "source": "docs/commands/analysis/analxrefs.md",
+    "local": "references/upstream/docs/commands/analysis/analxrefs.md",
+    "bytes": 201,
+    "sha256": "4e438b6058055e6d75f27e6da57b7e4ca45a9a8a2911483d5f72f70973e70969"
+  },
+  {
+    "source": "docs/commands/analysis/analyse.md",
+    "local": "references/upstream/docs/commands/analysis/analyse.md",
+    "bytes": 163,
+    "sha256": "ae8a92d2d90b5cca45f22ed3e77dd0836c7765edf39cb3bae1f3123762af27ab"
+  },
+  {
+    "source": "docs/commands/analysis/analyse_nukem.md",
+    "local": "references/upstream/docs/commands/analysis/analyse_nukem.md",
+    "bytes": 205,
+    "sha256": "cd9dd6c0a5cd6addc295e366f710de2f718bd2f7675fa924d56408158e9340e7"
+  },
+  {
+    "source": "docs/commands/analysis/cfanalyze.md",
+    "local": "references/upstream/docs/commands/analysis/cfanalyze.md",
+    "bytes": 219,
+    "sha256": "05fc37491cc4dbd5ebf67dfe269a33a57f0a383beb6351fb0d35bf15858c697e"
+  },
+  {
+    "source": "docs/commands/analysis/exanalyse.md",
+    "local": "references/upstream/docs/commands/analysis/exanalyse.md",
+    "bytes": 237,
+    "sha256": "1ff418ff08433bfde858e39cde2f8649ab6a34c54c9ca0241d8720d401e806d4"
+  },
+  {
+    "source": "docs/commands/analysis/exhandlers.md",
+    "local": "references/upstream/docs/commands/analysis/exhandlers.md",
+    "bytes": 315,
+    "sha256": "99805e95cbfec6e4ad91b224958ac5277a6b5bd6d90d704d476b49d8a5077dfe"
+  },
+  {
+    "source": "docs/commands/analysis/exinfo.md",
+    "local": "references/upstream/docs/commands/analysis/exinfo.md",
+    "bytes": 565,
+    "sha256": "6e64fd6052baef834933e75f1666af178d6209149807b404fb18552eedc0eade"
+  },
+  {
+    "source": "docs/commands/analysis/imageinfo.md",
+    "local": "references/upstream/docs/commands/analysis/imageinfo.md",
+    "bytes": 330,
+    "sha256": "1bc4d710c2ad45d9e47de222c16134c67bb9f6157182046153a4fcefeaf436f8"
+  },
+  {
+    "source": "docs/commands/analysis/index.rst",
+    "local": "references/upstream/docs/commands/analysis/index.rst",
+    "bytes": 362,
+    "sha256": "b4bb65a2c6c475f9a0448b0c95f1b1ee129fc27a0f95ac2af6a8856f2274df7a"
+  },
+  {
+    "source": "docs/commands/analysis/symdownload.md",
+    "local": "references/upstream/docs/commands/analysis/symdownload.md",
+    "bytes": 419,
+    "sha256": "69dd943de4c5645111949c843f68a5fe0a98a36375774b97c11a392541dffde2"
+  },
+  {
+    "source": "docs/commands/analysis/symload.md",
+    "local": "references/upstream/docs/commands/analysis/symload.md",
+    "bytes": 317,
+    "sha256": "7c25f62de0517d8a9d47dc6bda8e236846d7fdb630f422c961e1dc511394771a"
+  },
+  {
+    "source": "docs/commands/analysis/symunload.md",
+    "local": "references/upstream/docs/commands/analysis/symunload.md",
+    "bytes": 197,
+    "sha256": "bbf659101d3cce00b13e4ab3a42cac942f3b0fb2e74cb0d3bfd2c43a1d734a27"
+  },
+  {
+    "source": "docs/commands/analysis/traceexecute.md",
+    "local": "references/upstream/docs/commands/analysis/traceexecute.md",
+    "bytes": 173,
+    "sha256": "ad8a0c621d3f14251d06cac28658f0303f4eeb3b1a491a41f19c86074907a8a8"
+  },
+  {
+    "source": "docs/commands/analysis/virtualmod.md",
+    "local": "references/upstream/docs/commands/analysis/virtualmod.md",
+    "bytes": 283,
+    "sha256": "f1a01260f2c03f3282d3fe22c3b90ef676e9e38e85d3f932de17732976020476"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DeleteBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DeleteBPX.md",
+    "bytes": 279,
+    "sha256": "87a721d504772be0f59647f1ed5efa00455c3b8a3b6ca2fe93b2a3bd6a30e56a"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DeleteExceptionBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DeleteExceptionBPX.md",
+    "bytes": 336,
+    "sha256": "f151ade6e76d4e71c51307779c19d1ba8fc1b59d1f799858b8083de24020cc00"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DeleteHardwareBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DeleteHardwareBreakpoint.md",
+    "bytes": 340,
+    "sha256": "2b890c17fdfdd1b95106de4beb66b67e95b01aff950b358c3b35740af0ad2b0c"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DeleteMemoryBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DeleteMemoryBPX.md",
+    "bytes": 324,
+    "sha256": "b6cf36f95f4350f0e7cc6d651381807fa2a1fb133335ef15a1c4080156b7f5bc"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DisableBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DisableBPX.md",
+    "bytes": 283,
+    "sha256": "8a4e490e0d270054bebc29281c2c51bd286e13ecb8a3c6fe1ca37f2d9f28fb83"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DisableExceptionBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DisableExceptionBPX.md",
+    "bytes": 339,
+    "sha256": "48dd99d5a90847d0b254cb9b5db38467254384394b3cf334aa3deeb4d0e57114"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DisableHardwareBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DisableHardwareBreakpoint.md",
+    "bytes": 291,
+    "sha256": "db5e905a93d75119160d59c09fccd7d2fd69bed05001bb1bc591525d6efc22b9"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/DisableMemoryBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/DisableMemoryBreakpoint.md",
+    "bytes": 284,
+    "sha256": "414b3bbdfb7706a851334dc0381586dc27913232af93d3981535b0cfb7ecf388"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/EnableBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/EnableBPX.md",
+    "bytes": 278,
+    "sha256": "4c9b8b8990f5cc161706334e4601a98500e670652911088dea42c3ec1b9182b3"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/EnableExceptionBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/EnableExceptionBPX.md",
+    "bytes": 333,
+    "sha256": "54bd6a077fbf25a38261f6725bc49d818f4378ad30ea8e64487d9c0140c954ab"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/EnableHardwareBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/EnableHardwareBreakpoint.md",
+    "bytes": 323,
+    "sha256": "058016012565815b32cf9a132d694b20aa2a1e111699c6acbf716e7807d7924e"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/EnableMemoryBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/EnableMemoryBreakpoint.md",
+    "bytes": 300,
+    "sha256": "483a0d1a27e80c4d3a4032357e6702b1e8b5207d69e56bee2649e2c0a71fa214"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/LibrarianDisableBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/LibrarianDisableBreakpoint.md",
+    "bytes": 321,
+    "sha256": "628eeada0bea6afafe570aab26c1b8a1df8c25de17c333670a94ef4d06bbd724"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/LibrarianEnableBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/LibrarianEnableBreakpoint.md",
+    "bytes": 315,
+    "sha256": "27b24d8b62df6e315753fd18b132f4d5f09700bbfe0209e82f258d40fa0126fe"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/LibrarianRemoveBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/LibrarianRemoveBreakpoint.md",
+    "bytes": 193,
+    "sha256": "ffadac55d7234854d0d8f6ade4832f4cbaed44d5319468b9623caaefb9be3826"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/LibrarianSetBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/LibrarianSetBreakpoint.md",
+    "bytes": 482,
+    "sha256": "0185ee47b914ea093dc60e089a42cef200f231c7f9984e133e2d20ef854167af"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/SetBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/SetBPX.md",
+    "bytes": 1136,
+    "sha256": "ad7979b99290b3bb99aef94dc0e5ea714f979c63919fbfab8ada9ed2fd76df49"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/SetBPXOptions.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/SetBPXOptions.md",
+    "bytes": 301,
+    "sha256": "601fbfa66fedace839d5f2beb2035f7f76f1c25c3f9d922a950603a264f874b7"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/SetExceptionBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/SetExceptionBPX.md",
+    "bytes": 575,
+    "sha256": "8618cdc6fd2adefbcedfa33ba466f83189257231fa45abb1300c1e3c9c24ef33"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/SetHardwareBreakpoint.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/SetHardwareBreakpoint.md",
+    "bytes": 559,
+    "sha256": "796116d2469414befc8f3bc689b00fe19ad7498e4deab582ab57c04505221a71"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/SetMemoryBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/SetMemoryBPX.md",
+    "bytes": 619,
+    "sha256": "345f51d56178e7d7ec1f1b58f5be9374addf77d7cb71e6d5037d4d0c1da138b8"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/SetMemoryRangeBPX.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/SetMemoryRangeBPX.md",
+    "bytes": 587,
+    "sha256": "f5d4f5b75c6191f0f59b81af5bcbb4718990ea2c6d95ecf47b8ef9d362201299"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/bpgoto.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/bpgoto.md",
+    "bytes": 512,
+    "sha256": "c4f679d9c89cc5a57e3a9f33f19da1ed34fe5960b063ec897ef581af11de823f"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/bplist.md",
+    "local": "references/upstream/docs/commands/breakpoint-control/bplist.md",
+    "bytes": 844,
+    "sha256": "f3d49a75660dd04f499bbd20d2b44dbf5c194aa59465cc102f38e94c1c641cf3"
+  },
+  {
+    "source": "docs/commands/breakpoint-control/index.rst",
+    "local": "references/upstream/docs/commands/breakpoint-control/index.rst",
+    "bytes": 701,
+    "sha256": "695aab4b843ef9eb684adf928600e5a645ff919aa0db303185bc064004adcc11"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/GetBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/GetBreakpointHitCount.md",
+    "bytes": 211,
+    "sha256": "6bedffe12247c7fa684b86397c08e010e9a414124f747ee13c1551b60713780a"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/GetExceptionBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/GetExceptionBreakpointHitCount.md",
+    "bytes": 253,
+    "sha256": "bcd847c7c77e53086dfad960d6088d9826debfc8143259873832044510c2de52"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/GetHardwareBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/GetHardwareBreakpointHitCount.md",
+    "bytes": 219,
+    "sha256": "6e55740972e4c00eb88dd288fa32260087c1808b38bc80585f91193fbd012636"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/GetLibrarianBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/GetLibrarianBreakpointHitCount.md",
+    "bytes": 204,
+    "sha256": "c7980f4b8b1895940e219894ad5ab89e9617fc95b77738cf33abf541df96b8b9"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/GetMemoryBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/GetMemoryBreakpointHitCount.md",
+    "bytes": 215,
+    "sha256": "84004077702817d251147501380d38523990130009595a971cb664b14fe8acbf"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/ResetBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/ResetBreakpointHitCount.md",
+    "bytes": 257,
+    "sha256": "a43645c8a7962ec6c6089114dda7c06c8dc74206283e50414e9c9740b94ba806"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/ResetExceptionBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/ResetExceptionBreakpointHitCount.md",
+    "bytes": 299,
+    "sha256": "c0c4220337eabc92514989e43ec10dc2d009a8906776fdd2c046ee68d3ff9559"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/ResetHardwareBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/ResetHardwareBreakpointHitCount.md",
+    "bytes": 265,
+    "sha256": "04bc60a90528e456b12aff2cdd87724639885431ebc4eb07ea01720c2dcf1e2a"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/ResetLibrarianBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/ResetLibrarianBreakpointHitCount.md",
+    "bytes": 250,
+    "sha256": "edd25598185e60ec545ef67f19b012bfcd9b2e789ba9fbd5b5ab3f764cde55b8"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/ResetMemoryBreakpointHitCount.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/ResetMemoryBreakpointHitCount.md",
+    "bytes": 261,
+    "sha256": "91ae3757eac7dbd7cec9a91d317bddc31ed40422582c8d63db7fb716bc6efdde"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointCommand.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointCommand.md",
+    "bytes": 415,
+    "sha256": "1d07efef054b28a03e53ffb676dec30675c1a9819c05f30b3f611613f7895bcf"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointCommandCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointCommandCondition.md",
+    "bytes": 448,
+    "sha256": "e62544221e108f4232b7ef93edcb24ca880cdd33b28fa9d71e404c9315ed3fb0"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointCondition.md",
+    "bytes": 633,
+    "sha256": "3fda38ec8e92d7e3a018251f76cb6ec5c96f32a9a9a3cee677ec974ccde4a4a3"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointFastResume.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointFastResume.md",
+    "bytes": 483,
+    "sha256": "c451754a51b9b0ef22fc5b2dc49dac9b6dcfd75138e27abd974e6785e89d8a94"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointLog.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointLog.md",
+    "bytes": 434,
+    "sha256": "808d35db2cb42b501c1399e015c0058653eebee3a80ba6bf8b780cd33713d60a"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointLogCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointLogCondition.md",
+    "bytes": 462,
+    "sha256": "a822367f4877f615618fe72234dc8c56b56a9342f783e0abc310ca5cbb8095b9"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointName.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointName.md",
+    "bytes": 364,
+    "sha256": "7e2a7269759ee971f93434511704429e88c49d21baaeaf79ee59e00e5610dea1"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointSilent.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointSilent.md",
+    "bytes": 385,
+    "sha256": "e8ebc8a46a23a107c551432adcc1fa8b8f9e9f04e78a68144bcddd3a18d5a56c"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetBreakpointSingleshoot.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetBreakpointSingleshoot.md",
+    "bytes": 378,
+    "sha256": "bbdf4d0e482934a0a092b97e1906b3d3179f896d457e94ed1a1a42c3a4bf0314"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointCommand.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointCommand.md",
+    "bytes": 457,
+    "sha256": "996a2db411d217e49ece75735c0e38d8b5f61ab6f825a1688442c183c0366b5b"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointCommandCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointCommandCondition.md",
+    "bytes": 490,
+    "sha256": "a73628a2975554f86c87e0e5cfe93519da73dc3652cc5d29ac4ba3e917949a29"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointCondition.md",
+    "bytes": 421,
+    "sha256": "07cbb1409ed38943116498113029ce844de5244a91898d42c1207831bcd42b0b"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointFastResume.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointFastResume.md",
+    "bytes": 525,
+    "sha256": "07e12e162c6235fc9c0e4eb2ac687c7906a2fe2a79c16c2829d552ef07a747e9"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointLog.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointLog.md",
+    "bytes": 466,
+    "sha256": "3830fa3a74140091c93d9e832cbab89356c3b4a7bbc7c04d3751f2ce0639f109"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointLogCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointLogCondition.md",
+    "bytes": 489,
+    "sha256": "5fdd2fe34a23c347ca9c726ebe2b560dc73a7f6912d8e8b0c4a6d79aff482b49"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointName.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointName.md",
+    "bytes": 382,
+    "sha256": "d47d91529c02be4b1c3336af194da793cc40ccbbc653829010f2be5bb214d808"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointSilent.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointSilent.md",
+    "bytes": 427,
+    "sha256": "36e2c10b423046811b5df4c557d13e7e3daf5de5baafb1e0883a4a70deb42562"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetExceptionBreakpointSingleshoot.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetExceptionBreakpointSingleshoot.md",
+    "bytes": 430,
+    "sha256": "4f733449d52a528d439eab4da2c4d9a69aed6fe48418e1318956db11a89d958c"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointCommand.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointCommand.md",
+    "bytes": 423,
+    "sha256": "741c45cbacbff4791d13c551ca930422600bc65972a006a7cd49e0aa2b17562f"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointCommandCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointCommandCondition.md",
+    "bytes": 456,
+    "sha256": "f6ed5c77c36711564ce37f18110810f35b6e41e6c8a4cb72c3b9977983809758"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointCondition.md",
+    "bytes": 376,
+    "sha256": "a587c8b977f88a36f0bb2032b997dcca0fe8246c95f9c684b11b9ceb97237100"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointFastResume.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointFastResume.md",
+    "bytes": 491,
+    "sha256": "4d1d6554030078600e57a659759027f2c69d2050c46f88bf5bb27fe4ea4e94e8"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointLog.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointLog.md",
+    "bytes": 440,
+    "sha256": "1450fde4ff0223b808a39c5691a14af6df75569069b7d8f6160dcbd52d9dbe23"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointLogCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointLogCondition.md",
+    "bytes": 472,
+    "sha256": "64a580033544317ffffeb7c2eedb192501cabbdd426703da131174f6d94146e9"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointName.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointName.md",
+    "bytes": 374,
+    "sha256": "46e2cc04177c48625a50d3580b0600827d6283959836da4b883079616bec790a"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointSilent.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointSilent.md",
+    "bytes": 393,
+    "sha256": "e9ac950857c34180ca5458aeb8e304d6e06eeff5732df66fe85a57e8be343943"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetHardwareBreakpointSingleshoot.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetHardwareBreakpointSingleshoot.md",
+    "bytes": 386,
+    "sha256": "46b1d8c8d6ee05834de3c433f62f3ede96a07ef3b0579f1a8701c30395d1b2e0"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointCommand.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointCommand.md",
+    "bytes": 408,
+    "sha256": "14760e9f7a0be14aa0e50f6655258e2ff2905c1cebfdff36d0894be8f634f3a6"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointCommandCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointCommandCondition.md",
+    "bytes": 441,
+    "sha256": "74bad31a280abf8aaf91a85f01f0acd462a08afbff9224cf722e9587e854e849"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointCondition.md",
+    "bytes": 354,
+    "sha256": "96fc99a060a24174322ffbda705e49c937421eb5607eb9a5349f9b038f9c6fbd"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointFastResume.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointFastResume.md",
+    "bytes": 476,
+    "sha256": "4541228fd39a925edaca41c6c50b7cee3bd0d33a1a18f9ab19e234a6728c6125"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointLog.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointLog.md",
+    "bytes": 417,
+    "sha256": "ed286dac5b95792ae40d2bc958e5058466c2c94d97e17f3f1ff89512d37fdc09"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointLogCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointLogCondition.md",
+    "bytes": 440,
+    "sha256": "2113cf4ce1851bfe14cd840ba633aedc6ec0a9526f54e40a11cb6c1402165156"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointName.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointName.md",
+    "bytes": 333,
+    "sha256": "915e3a6e4caad898c620f3afe38399952ccc72083a8f5ddf6b9e0a20ea932b1c"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointSilent.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointSilent.md",
+    "bytes": 378,
+    "sha256": "dd1dde6caf40eb999ab3d46444be74995d434373796ee6843650a4d5351f9d4a"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointSingleshoot.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetLibrarianBreakpointSingleshoot.md",
+    "bytes": 381,
+    "sha256": "d7181b1aa5cd8c40d64bd6dde059b493c71fe72433fdaf6983d91981986c441d"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointCommand.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointCommand.md",
+    "bytes": 419,
+    "sha256": "62512d98d384476074e7176425ef930749e7682558c502ded82ae4387f75902b"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointCommandCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointCommandCondition.md",
+    "bytes": 452,
+    "sha256": "a779fe75bf5bc92fe67ec665484a55257123425817b9efc72e35ab1c3b43826c"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointCondition.md",
+    "bytes": 371,
+    "sha256": "344dd9e295983d9e4f1732989669c23eefe8d5f2aa96617c5a603ad0cafef734"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointFastResume.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointFastResume.md",
+    "bytes": 487,
+    "sha256": "88029d283e5676119dba65ecbed8677dc7263e106ddf489efa64b1849ba2f159"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointLog.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointLog.md",
+    "bytes": 435,
+    "sha256": "b4a1113e3dc7226a36f3a3e66274e19919ef60a12cea8eb066e1e814144b55bd"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointLogCondition.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointLogCondition.md",
+    "bytes": 467,
+    "sha256": "f9c2523e55448dc7ce366bce788d56d58cf25d98e12d88199e6de49a9b91ebb6"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointName.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointName.md",
+    "bytes": 367,
+    "sha256": "dde3ca3e300e408f3b4d62a5def399eb73c56c1815166e00b2429a45c66bc99f"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointSilent.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointSilent.md",
+    "bytes": 389,
+    "sha256": "875851ce64af323744cda9626c23f7cb25241593cf9ab93c031b5afcf6ea8147"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/SetMemoryBreakpointSingleshoot.md",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/SetMemoryBreakpointSingleshoot.md",
+    "bytes": 382,
+    "sha256": "a201f57650a141f08d9f35f307e828656303e40bd1a849d65e7a1eae7303a224"
+  },
+  {
+    "source": "docs/commands/conditional-breakpoint-control/index.rst",
+    "local": "references/upstream/docs/commands/conditional-breakpoint-control/index.rst",
+    "bytes": 2112,
+    "sha256": "21f644674ff5787c6dab3a47589c0eefc0d581a8ba7b7e86918af3a5220143cf"
+  },
+  {
+    "source": "docs/commands/debug-control/AttachDebugger.md",
+    "local": "references/upstream/docs/commands/debug-control/AttachDebugger.md",
+    "bytes": 491,
+    "sha256": "cb1e868352c3d2df5db269cc4b9fd30e9291ebfa765f34288ec4d7b4e567ed7c"
+  },
+  {
+    "source": "docs/commands/debug-control/DebugContinue.md",
+    "local": "references/upstream/docs/commands/debug-control/DebugContinue.md",
+    "bytes": 259,
+    "sha256": "2db7a8aacf599340cde1a7dda6b7441d39cea161630bac5e7724c494d991ac67"
+  },
+  {
+    "source": "docs/commands/debug-control/DetachDebugger.md",
+    "local": "references/upstream/docs/commands/debug-control/DetachDebugger.md",
+    "bytes": 200,
+    "sha256": "b3eaa19c8add518a849005f1cfa9fbec9fdd2bf4d5923bc5f28f5a8ca66c86b7"
+  },
+  {
+    "source": "docs/commands/debug-control/InitDebug.md",
+    "local": "references/upstream/docs/commands/debug-control/InitDebug.md",
+    "bytes": 841,
+    "sha256": "3b936a3b5ced82213aa53584b3ef8dfdd57e000afd65902fe5fd891baca3a976"
+  },
+  {
+    "source": "docs/commands/debug-control/InstrUndo.md",
+    "local": "references/upstream/docs/commands/debug-control/InstrUndo.md",
+    "bytes": 290,
+    "sha256": "9eea413fcf1c442ca195c884608be348de774398c174c6ee2cbc124522419c2e"
+  },
+  {
+    "source": "docs/commands/debug-control/StepInto.md",
+    "local": "references/upstream/docs/commands/debug-control/StepInto.md",
+    "bytes": 201,
+    "sha256": "1ea477b7ed8a0c847ff23ef63a26449f734dd4e36017b58984172310b1fc5f5c"
+  },
+  {
+    "source": "docs/commands/debug-control/StepOut.md",
+    "local": "references/upstream/docs/commands/debug-control/StepOut.md",
+    "bytes": 254,
+    "sha256": "eb84ccbfb62d7e99335527dc6121ad68faaaa8f586ca9dc7acfc04bed798dbbd"
+  },
+  {
+    "source": "docs/commands/debug-control/StepOver.md",
+    "local": "references/upstream/docs/commands/debug-control/StepOver.md",
+    "bytes": 230,
+    "sha256": "7252822fa3633e83f5a343a380ed393623ff4be904f401c6630bcc7c8b9901f0"
+  },
+  {
+    "source": "docs/commands/debug-control/StepSystem.md",
+    "local": "references/upstream/docs/commands/debug-control/StepSystem.md",
+    "bytes": 189,
+    "sha256": "a9c7c824a3f2857d6e8219fb3f33ce21892821dd5504a801b440852ebbc5fe57"
+  },
+  {
+    "source": "docs/commands/debug-control/StepUser.md",
+    "local": "references/upstream/docs/commands/debug-control/StepUser.md",
+    "bytes": 183,
+    "sha256": "fbd99ebdde9afbaae8db66222502855b94049669d892f935de37cfb84c8912e5"
+  },
+  {
+    "source": "docs/commands/debug-control/StopDebug.md",
+    "local": "references/upstream/docs/commands/debug-control/StopDebug.md",
+    "bytes": 197,
+    "sha256": "2e11313ef2b4a992deb11be67ae8e7a1b820871f38f0edbaa12619eac81cf5d5"
+  },
+  {
+    "source": "docs/commands/debug-control/eStepInto.md",
+    "local": "references/upstream/docs/commands/debug-control/eStepInto.md",
+    "bytes": 260,
+    "sha256": "0413a058176c37aa9a9e7bcd413d0be0293747857a9ea9cbe03c9f4986979aa2"
+  },
+  {
+    "source": "docs/commands/debug-control/eStepOut.md",
+    "local": "references/upstream/docs/commands/debug-control/eStepOut.md",
+    "bytes": 326,
+    "sha256": "8ab3c4c14a4e85d4f6a646410992ab0e7506ccd9a342de44af8bb06aa96b8e6d"
+  },
+  {
+    "source": "docs/commands/debug-control/eStepOver.md",
+    "local": "references/upstream/docs/commands/debug-control/eStepOver.md",
+    "bytes": 330,
+    "sha256": "ef72d74412472ba8418fdc0e3b5461fac9df779c725090afc87e7a5d3fcb9f40"
+  },
+  {
+    "source": "docs/commands/debug-control/erun.md",
+    "local": "references/upstream/docs/commands/debug-control/erun.md",
+    "bytes": 295,
+    "sha256": "d617d08daa57ea3ff91d07a5c8d7a652495157d136c920550f74cebed0ed1f03"
+  },
+  {
+    "source": "docs/commands/debug-control/index.rst",
+    "local": "references/upstream/docs/commands/debug-control/index.rst",
+    "bytes": 364,
+    "sha256": "b1711bd4ac446974853ed25195c09cce959c7ec84e635e920f8609a2182d7a79"
+  },
+  {
+    "source": "docs/commands/debug-control/pause.md",
+    "local": "references/upstream/docs/commands/debug-control/pause.md",
+    "bytes": 192,
+    "sha256": "7ed8979b8f57744483d5eb8e3d1240e611818ea34af0d0902ce71fd983bc9dbb"
+  },
+  {
+    "source": "docs/commands/debug-control/run.md",
+    "local": "references/upstream/docs/commands/debug-control/run.md",
+    "bytes": 234,
+    "sha256": "6b6510689b62e6c91f7df9f744c587c9fb516905d23a8ffb87b2a0eaa8412d90"
+  },
+  {
+    "source": "docs/commands/debug-control/seStepInto.md",
+    "local": "references/upstream/docs/commands/debug-control/seStepInto.md",
+    "bytes": 291,
+    "sha256": "0e3d38454edbdbbe989b2541f6f983fb2eab0a6ba9e1afd1e31a7931a0203d58"
+  },
+  {
+    "source": "docs/commands/debug-control/seStepOver.md",
+    "local": "references/upstream/docs/commands/debug-control/seStepOver.md",
+    "bytes": 363,
+    "sha256": "2a67313d5c0213415b329738a3c61f05bb647be53dcce3215040c958b5b2d95c"
+  },
+  {
+    "source": "docs/commands/debug-control/serun.md",
+    "local": "references/upstream/docs/commands/debug-control/serun.md",
+    "bytes": 320,
+    "sha256": "438491a36d407d5cced66adb0c22560f549acef938d83ac13322b9d5beaff0f7"
+  },
+  {
+    "source": "docs/commands/debug-control/skip.md",
+    "local": "references/upstream/docs/commands/debug-control/skip.md",
+    "bytes": 309,
+    "sha256": "53ab1e6ca85bcb03d07a289030fbe74374ce677bf7dccc8a4d4886aebf6df150"
+  },
+  {
+    "source": "docs/commands/general-purpose/add.md",
+    "local": "references/upstream/docs/commands/general-purpose/add.md",
+    "bytes": 148,
+    "sha256": "63f2fade7afe32abbc5e221b2f9f49ed9f43cf6185bd0d969aedcec7d0904cf8"
+  },
+  {
+    "source": "docs/commands/general-purpose/and.md",
+    "local": "references/upstream/docs/commands/general-purpose/and.md",
+    "bytes": 155,
+    "sha256": "55a0686f71636c9a92dcaa0ff3cd5f369cdea8617b02da5380e066585e5418e9"
+  },
+  {
+    "source": "docs/commands/general-purpose/bswap.md",
+    "local": "references/upstream/docs/commands/general-purpose/bswap.md",
+    "bytes": 228,
+    "sha256": "85f6d73a4b8204ea30ae6043e8c803830807f35a2da9c2adab855e48e55d4686"
+  },
+  {
+    "source": "docs/commands/general-purpose/cmp.md",
+    "local": "references/upstream/docs/commands/general-purpose/cmp.md",
+    "bytes": 508,
+    "sha256": "21ca4f6fa13904334e73fa79f5aa02a32fdb4b667db4b1b486b2dfbcc68cb1c7"
+  },
+  {
+    "source": "docs/commands/general-purpose/dec.md",
+    "local": "references/upstream/docs/commands/general-purpose/dec.md",
+    "bytes": 134,
+    "sha256": "e1d35f5ecb5d22df00d7eaee5449ca07340c31c20b9f941ec61f2652f802e8a7"
+  },
+  {
+    "source": "docs/commands/general-purpose/div.md",
+    "local": "references/upstream/docs/commands/general-purpose/div.md",
+    "bytes": 152,
+    "sha256": "c22c921a9becb302b553a18529245585679da6287ac87a834134a6e42fa222cb"
+  },
+  {
+    "source": "docs/commands/general-purpose/inc.md",
+    "local": "references/upstream/docs/commands/general-purpose/inc.md",
+    "bytes": 132,
+    "sha256": "2b01e7319e9318a56427dfe40854f48e6937e2b970b1a446a181a819c90326db"
+  },
+  {
+    "source": "docs/commands/general-purpose/index.rst",
+    "local": "references/upstream/docs/commands/general-purpose/index.rst",
+    "bytes": 370,
+    "sha256": "04303f3d8a3bdeb8742e6d2ecb7a66d8a1d3143f1d6d4c30308f327a29c50862"
+  },
+  {
+    "source": "docs/commands/general-purpose/kmovd.md",
+    "local": "references/upstream/docs/commands/general-purpose/kmovd.md",
+    "bytes": 1117,
+    "sha256": "604527ed20e1243691cb4d98b9478c4b817bc5654c200bb40ee65c04371a05d1"
+  },
+  {
+    "source": "docs/commands/general-purpose/lzcnt.md",
+    "local": "references/upstream/docs/commands/general-purpose/lzcnt.md",
+    "bytes": 386,
+    "sha256": "4143fcfc869d7959e085918cca184a42db874a32ecd5d02307f19902c0b09c22"
+  },
+  {
+    "source": "docs/commands/general-purpose/mov.md",
+    "local": "references/upstream/docs/commands/general-purpose/mov.md",
+    "bytes": 456,
+    "sha256": "d92c05be68205e96dee7aa27227280dc67d1b10c45cc0b57d54ac47f3b4f7c6d"
+  },
+  {
+    "source": "docs/commands/general-purpose/movdqu.md",
+    "local": "references/upstream/docs/commands/general-purpose/movdqu.md",
+    "bytes": 653,
+    "sha256": "da4dce513df7040f48b563f1aed07a790598cebb118ac86b65c436d5dae10727"
+  },
+  {
+    "source": "docs/commands/general-purpose/mul.md",
+    "local": "references/upstream/docs/commands/general-purpose/mul.md",
+    "bytes": 200,
+    "sha256": "5265f5fb1759a4c59c5f658256c591dd93ec582f7259e174a638b6dd2b228c7c"
+  },
+  {
+    "source": "docs/commands/general-purpose/mulhi.md",
+    "local": "references/upstream/docs/commands/general-purpose/mulhi.md",
+    "bytes": 211,
+    "sha256": "dc29d7a8669ff52498b5b1ca7666356595822395e6374cc39ca39428c479974e"
+  },
+  {
+    "source": "docs/commands/general-purpose/neg.md",
+    "local": "references/upstream/docs/commands/general-purpose/neg.md",
+    "bytes": 130,
+    "sha256": "4de04976e16a6ceb0357ec250373573cc9c4e14b89f720194e56f547bf2fc0f0"
+  },
+  {
+    "source": "docs/commands/general-purpose/not.md",
+    "local": "references/upstream/docs/commands/general-purpose/not.md",
+    "bytes": 134,
+    "sha256": "9de789a4606f20a09eb40c2bc2b37f84f85a9b9a91ad6daf0eca4864ee926a9a"
+  },
+  {
+    "source": "docs/commands/general-purpose/or.md",
+    "local": "references/upstream/docs/commands/general-purpose/or.md",
+    "bytes": 154,
+    "sha256": "9b64f3e4ee79b2bd5764df1ba2743c049b3b8f25b9ec2335242ed7da06ad4343"
+  },
+  {
+    "source": "docs/commands/general-purpose/pop.md",
+    "local": "references/upstream/docs/commands/general-purpose/pop.md",
+    "bytes": 194,
+    "sha256": "a910f80531c1c851773ed5beff3480233bc1402d1edf1084af7f5209cbfb28fd"
+  },
+  {
+    "source": "docs/commands/general-purpose/popcnt.md",
+    "local": "references/upstream/docs/commands/general-purpose/popcnt.md",
+    "bytes": 323,
+    "sha256": "48ed591e4a5993f5dcf381034b297a55bd1e9482c1144a743ac0a3c117b4aa67"
+  },
+  {
+    "source": "docs/commands/general-purpose/push.md",
+    "local": "references/upstream/docs/commands/general-purpose/push.md",
+    "bytes": 161,
+    "sha256": "5709eb5e41b7258dc36b9888549a9e7102cee73fbe47ce8549e5fef193b1fb50"
+  },
+  {
+    "source": "docs/commands/general-purpose/rol.md",
+    "local": "references/upstream/docs/commands/general-purpose/rol.md",
+    "bytes": 166,
+    "sha256": "c1e977493ae11458dc43febeb685828e89c82967a3108499a4e44bc4b14ce5a7"
+  },
+  {
+    "source": "docs/commands/general-purpose/ror.md",
+    "local": "references/upstream/docs/commands/general-purpose/ror.md",
+    "bytes": 167,
+    "sha256": "d2e05e9b38dfb54f06fd291adc2442288750125ed07b4e0f6df1d49acc604586"
+  },
+  {
+    "source": "docs/commands/general-purpose/sar.md",
+    "local": "references/upstream/docs/commands/general-purpose/sar.md",
+    "bytes": 173,
+    "sha256": "d067765b43b0cbb16c3725b00330a66d936ad8f540e30d4f212f2e0dcb7fa6ce"
+  },
+  {
+    "source": "docs/commands/general-purpose/shl.md",
+    "local": "references/upstream/docs/commands/general-purpose/shl.md",
+    "bytes": 189,
+    "sha256": "4a68c1ee5d14e06e1f158027aafd8cbaf25a7c092c2f54ca2711e9f797b76acf"
+  },
+  {
+    "source": "docs/commands/general-purpose/shr.md",
+    "local": "references/upstream/docs/commands/general-purpose/shr.md",
+    "bytes": 175,
+    "sha256": "d92ea991f722a0c704490ead883df5648ee140a615de376a23e1f1fe74d74799"
+  },
+  {
+    "source": "docs/commands/general-purpose/sub.md",
+    "local": "references/upstream/docs/commands/general-purpose/sub.md",
+    "bytes": 153,
+    "sha256": "43c4cf22ffcf5a9bea133803b9f36a7e74dba49ffe78fec2b78f5d0e22d41075"
+  },
+  {
+    "source": "docs/commands/general-purpose/test.md",
+    "local": "references/upstream/docs/commands/general-purpose/test.md",
+    "bytes": 249,
+    "sha256": "07ad443fc8d7dcf28970c8497c79f64d75811764bc9cc2fdbdd56eb1071b3196"
+  },
+  {
+    "source": "docs/commands/general-purpose/vmovdqu.md",
+    "local": "references/upstream/docs/commands/general-purpose/vmovdqu.md",
+    "bytes": 729,
+    "sha256": "f90b464170cdc84e6862732621518306be624b52f73946e2d05a3b5293285445"
+  },
+  {
+    "source": "docs/commands/general-purpose/xor.md",
+    "local": "references/upstream/docs/commands/general-purpose/xor.md",
+    "bytes": 156,
+    "sha256": "f73e6c46bb90114aab2cd07980a30b349daf1f8bd6416f3c66280d830619d793"
+  },
+  {
+    "source": "docs/commands/gui/AddFavouriteCommand.md",
+    "local": "references/upstream/docs/commands/gui/AddFavouriteCommand.md",
+    "bytes": 228,
+    "sha256": "54e34d5ecb1e5b929f7b552c983deaffa6ef99e518ec6d39289b5f7c91eea211"
+  },
+  {
+    "source": "docs/commands/gui/AddFavouriteTool.md",
+    "local": "references/upstream/docs/commands/gui/AddFavouriteTool.md",
+    "bytes": 431,
+    "sha256": "8fb33aa09450293e4d54e61121ef7541c3246c988adf2d3efb09c923f598240a"
+  },
+  {
+    "source": "docs/commands/gui/AddFavouriteToolShortcut.md",
+    "local": "references/upstream/docs/commands/gui/AddFavouriteToolShortcut.md",
+    "bytes": 280,
+    "sha256": "134f16e578e77f16692186c7eff80da3aee611f2e7ead8f7a251b76f137418c7"
+  },
+  {
+    "source": "docs/commands/gui/ClearLog.md",
+    "local": "references/upstream/docs/commands/gui/ClearLog.md",
+    "bytes": 163,
+    "sha256": "c719e1f3d4877c693233f31d1f8f4d1bac8306aea05ab5a61ee12b5b69209dcf"
+  },
+  {
+    "source": "docs/commands/gui/DisableLog.md",
+    "local": "references/upstream/docs/commands/gui/DisableLog.md",
+    "bytes": 312,
+    "sha256": "d5d96b5751cc3b729ab0563a99ff813e60f355b95c9ba82f2c481f47bd3161ff"
+  },
+  {
+    "source": "docs/commands/gui/EnableLog.md",
+    "local": "references/upstream/docs/commands/gui/EnableLog.md",
+    "bytes": 162,
+    "sha256": "c371ea8627b3f9edac5d99b9a3d2896fc90051ea27ca5684e3c78a76ac7cf8c3"
+  },
+  {
+    "source": "docs/commands/gui/FoldDisassembly.md",
+    "local": "references/upstream/docs/commands/gui/FoldDisassembly.md",
+    "bytes": 227,
+    "sha256": "51968bc58a39990c5fef18d0c4c9a3fd1bdff51cd361059295053881fc8d4765"
+  },
+  {
+    "source": "docs/commands/gui/disasm.md",
+    "local": "references/upstream/docs/commands/gui/disasm.md",
+    "bytes": 232,
+    "sha256": "380ea454db0dcc35315f4af8be9bd9c8cea93216e99eb80c1b4fc196d2ab27ca"
+  },
+  {
+    "source": "docs/commands/gui/dump.md",
+    "local": "references/upstream/docs/commands/gui/dump.md",
+    "bytes": 153,
+    "sha256": "c3820917448640966bceebd05a3c43aac6d3330794917725783f79415655c840"
+  },
+  {
+    "source": "docs/commands/gui/graph.md",
+    "local": "references/upstream/docs/commands/gui/graph.md",
+    "bytes": 359,
+    "sha256": "4084ccd50bd3224706a4270323af7a727968efaafe33f43401c59ba11177f6af"
+  },
+  {
+    "source": "docs/commands/gui/guiupdatedisable.md",
+    "local": "references/upstream/docs/commands/gui/guiupdatedisable.md",
+    "bytes": 193,
+    "sha256": "6a106770943bef153d8cf091b603630ff9a270a3598d1410d91d0eea17e196ec"
+  },
+  {
+    "source": "docs/commands/gui/guiupdateenable.md",
+    "local": "references/upstream/docs/commands/gui/guiupdateenable.md",
+    "bytes": 231,
+    "sha256": "eaa4cfe8e1464ad7f64e42cc7979902fcc3e8cec167a94553e52933b38829b12"
+  },
+  {
+    "source": "docs/commands/gui/index.rst",
+    "local": "references/upstream/docs/commands/gui/index.rst",
+    "bytes": 429,
+    "sha256": "eb6151e1ec81fd92ba95508dc0563bc58cfd6b2670b480d6629e55a0154ed16f"
+  },
+  {
+    "source": "docs/commands/gui/memmapdump.md",
+    "local": "references/upstream/docs/commands/gui/memmapdump.md",
+    "bytes": 167,
+    "sha256": "27b37a5fa134fb31d1c8f0346d552c1b70e801912bbffd88d455a1bf4eeab932"
+  },
+  {
+    "source": "docs/commands/gui/refadd.md",
+    "local": "references/upstream/docs/commands/gui/refadd.md",
+    "bytes": 338,
+    "sha256": "3bdce3b028ea8dffadb45319622968904a92d38fe80bd23c50e36fd06bac54a4"
+  },
+  {
+    "source": "docs/commands/gui/refget.md",
+    "local": "references/upstream/docs/commands/gui/refget.md",
+    "bytes": 243,
+    "sha256": "0b5f2230f5555296ae52743a152e24e4b1a3320ad448122864e5be22535ee652"
+  },
+  {
+    "source": "docs/commands/gui/refinit.md",
+    "local": "references/upstream/docs/commands/gui/refinit.md",
+    "bytes": 260,
+    "sha256": "154ebb213ed128f58fd7c0b4ca250136392c89faff70480125d7575b608784b6"
+  },
+  {
+    "source": "docs/commands/gui/sdump.md",
+    "local": "references/upstream/docs/commands/gui/sdump.md",
+    "bytes": 244,
+    "sha256": "9994f21c23cf834463edb8c3cf63ea399975f9a99c2a0c7bacd405e9684715d4"
+  },
+  {
+    "source": "docs/commands/gui/setfreezestack.md",
+    "local": "references/upstream/docs/commands/gui/setfreezestack.md",
+    "bytes": 180,
+    "sha256": "202aaf5c35d5fdb29ade296043958910a54d90857b4ba7efb017f746f9f5ac99"
+  },
+  {
+    "source": "docs/commands/index.rst",
+    "local": "references/upstream/docs/commands/index.rst",
+    "bytes": 3943,
+    "sha256": "c4328aa5069c8a19e301b2930c9ca0595a25e4b3338321a0b85115fba35c855e"
+  },
+  {
+    "source": "docs/commands/memory-operations/Fill.md",
+    "local": "references/upstream/docs/commands/memory-operations/Fill.md",
+    "bytes": 312,
+    "sha256": "c7be50830bb4571fecb00ee96962eff9e478beed9198ecd22fcaeab46c311e05"
+  },
+  {
+    "source": "docs/commands/memory-operations/alloc.md",
+    "local": "references/upstream/docs/commands/memory-operations/alloc.md",
+    "bytes": 512,
+    "sha256": "38123f861f0895c424cdf715111bcfdc43138d3738d3a0f958a6fec3f1232000"
+  },
+  {
+    "source": "docs/commands/memory-operations/free.md",
+    "local": "references/upstream/docs/commands/memory-operations/free.md",
+    "bytes": 352,
+    "sha256": "4a50d57e7ccf59c967cc8fb60d05b0720057c7f039d4e87c2e4c3dc6802b6277"
+  },
+  {
+    "source": "docs/commands/memory-operations/getpagerights.md",
+    "local": "references/upstream/docs/commands/memory-operations/getpagerights.md",
+    "bytes": 266,
+    "sha256": "abc5f1c4fc0600d977281960ce12a11f06b089da0f89a93a1fd32cc1febdc3bc"
+  },
+  {
+    "source": "docs/commands/memory-operations/index.rst",
+    "local": "references/upstream/docs/commands/memory-operations/index.rst",
+    "bytes": 250,
+    "sha256": "5f24f9c1b3b040bf110fa448f6df168aa517fdb066a998817d84482b6b88b119"
+  },
+  {
+    "source": "docs/commands/memory-operations/memcpy.md",
+    "local": "references/upstream/docs/commands/memory-operations/memcpy.md",
+    "bytes": 347,
+    "sha256": "3200f1cf9c71fb72ff60c08179b90681469872914a83d1d66236eaded23feb67"
+  },
+  {
+    "source": "docs/commands/memory-operations/minidump.md",
+    "local": "references/upstream/docs/commands/memory-operations/minidump.md",
+    "bytes": 281,
+    "sha256": "f442004bfa15126ea33715f595855c9ba6110eb2c12713413fde69f489e0fcfe"
+  },
+  {
+    "source": "docs/commands/memory-operations/savedata.md",
+    "local": "references/upstream/docs/commands/memory-operations/savedata.md",
+    "bytes": 412,
+    "sha256": "39f02704f7de6b265d79c946cea8ba2f2bc58e569d9cc2788be04165d537287c"
+  },
+  {
+    "source": "docs/commands/memory-operations/setpagerights.md",
+    "local": "references/upstream/docs/commands/memory-operations/setpagerights.md",
+    "bytes": 543,
+    "sha256": "560e88cf41c212a627b038e640e58bae3d173fc257a6a80e46817e77baa753e2"
+  },
+  {
+    "source": "docs/commands/misc/HideDebugger.md",
+    "local": "references/upstream/docs/commands/misc/HideDebugger.md",
+    "bytes": 272,
+    "sha256": "632e8f53d640c5f272570eb72f1ce50d319e7b0fe00a7f0b4607731ca0683a58"
+  },
+  {
+    "source": "docs/commands/misc/asm.md",
+    "local": "references/upstream/docs/commands/misc/asm.md",
+    "bytes": 388,
+    "sha256": "656d60a71e0c638a26dbbdb4a1887f176c423ecb575dd5b40caa5e335928adb8"
+  },
+  {
+    "source": "docs/commands/misc/chd.md",
+    "local": "references/upstream/docs/commands/misc/chd.md",
+    "bytes": 182,
+    "sha256": "a0425f4795d812d8a8afbe1160fb530ef99c6c272877b50cd8293f16fbc0d3e2"
+  },
+  {
+    "source": "docs/commands/misc/config.md",
+    "local": "references/upstream/docs/commands/misc/config.md",
+    "bytes": 610,
+    "sha256": "481e0ec30465f4ebccd676f3884139f5301e28ff1f9da423eed576c4586ec93f"
+  },
+  {
+    "source": "docs/commands/misc/getcommandline.md",
+    "local": "references/upstream/docs/commands/misc/getcommandline.md",
+    "bytes": 180,
+    "sha256": "1c528699f1ce33d1df5f47beba3745927247ae76b8accafaebe523fe942af1c1"
+  },
+  {
+    "source": "docs/commands/misc/getjit.md",
+    "local": "references/upstream/docs/commands/misc/getjit.md",
+    "bytes": 769,
+    "sha256": "fe2d05c96a53426a12ebb56b6be9fbc93af888abc3939b52e4744a12e0318bc7"
+  },
+  {
+    "source": "docs/commands/misc/getjitauto.md",
+    "local": "references/upstream/docs/commands/misc/getjitauto.md",
+    "bytes": 924,
+    "sha256": "2b4802037aace450a4ab425b2239171f72ddd82c40444f7e24b8758504cff8c9"
+  },
+  {
+    "source": "docs/commands/misc/gpa.md",
+    "local": "references/upstream/docs/commands/misc/gpa.md",
+    "bytes": 237,
+    "sha256": "3004da6624315f5857aed7c311ec8473847b797a3a859903206402ddbad7eec0"
+  },
+  {
+    "source": "docs/commands/misc/index.rst",
+    "local": "references/upstream/docs/commands/misc/index.rst",
+    "bytes": 363,
+    "sha256": "aa2e2fbb6af7e571eee2e62300950ecd4b8819333df61e239bb4f51b914f32a9"
+  },
+  {
+    "source": "docs/commands/misc/loadlib.md",
+    "local": "references/upstream/docs/commands/misc/loadlib.md",
+    "bytes": 208,
+    "sha256": "6c4fb8e78f0a65ca8b1fb6c060dbb1bc9b3fdb3a992769fe329dc2ff002a8a4a"
+  },
+  {
+    "source": "docs/commands/misc/mnemonicbrief.md",
+    "local": "references/upstream/docs/commands/misc/mnemonicbrief.md",
+    "bytes": 201,
+    "sha256": "be792bf872b0aa19c05c33e6fc2665ffa18cecafb2f51bab2745e9bcd613dcb1"
+  },
+  {
+    "source": "docs/commands/misc/mnemonichelp.md",
+    "local": "references/upstream/docs/commands/misc/mnemonichelp.md",
+    "bytes": 203,
+    "sha256": "e5c75f35dd6bc621ec7e68555aca8548eb0e8f9bee947f0325dfa0b3af68ba34"
+  },
+  {
+    "source": "docs/commands/misc/setcommandline.md",
+    "local": "references/upstream/docs/commands/misc/setcommandline.md",
+    "bytes": 174,
+    "sha256": "a25366fc0d7b616dcb63c6f35f621e068ca544e9998afe4d2b01643cc1a8af9d"
+  },
+  {
+    "source": "docs/commands/misc/setjit.md",
+    "local": "references/upstream/docs/commands/misc/setjit.md",
+    "bytes": 1065,
+    "sha256": "f47c46b55f530f8076a0c7be89a1d9a69f4fe26d32ecaf0e58a1e5e0d70c2fa5"
+  },
+  {
+    "source": "docs/commands/misc/setjitauto.md",
+    "local": "references/upstream/docs/commands/misc/setjitauto.md",
+    "bytes": 1086,
+    "sha256": "133c0f6e47e1b291f84b9f5dd4dd87785ff07e32baaf643b36656e4d0447c598"
+  },
+  {
+    "source": "docs/commands/misc/zzz.md",
+    "local": "references/upstream/docs/commands/misc/zzz.md",
+    "bytes": 390,
+    "sha256": "2fa4aab81089afa0b1db5363ad36de4055f20b8568827eab63a14b24f0c6f5e0"
+  },
+  {
+    "source": "docs/commands/operating-system-control/DisablePrivilege.md",
+    "local": "references/upstream/docs/commands/operating-system-control/DisablePrivilege.md",
+    "bytes": 189,
+    "sha256": "91a1df7d21f64c9c2de312055df47bf93c673a55979b1ada7bfc54edfcc9e692"
+  },
+  {
+    "source": "docs/commands/operating-system-control/EnablePrivilege.md",
+    "local": "references/upstream/docs/commands/operating-system-control/EnablePrivilege.md",
+    "bytes": 188,
+    "sha256": "8a12728f2410f84e20ef9abb3c5fa85a0a2a71cdb462352b26ff1a36c1f2e926"
+  },
+  {
+    "source": "docs/commands/operating-system-control/GetPrivilegeState.md",
+    "local": "references/upstream/docs/commands/operating-system-control/GetPrivilegeState.md",
+    "bytes": 443,
+    "sha256": "a51774c3c38566e38062a75dd851be8f159cfffe3a0e55c1d0f9d88d09e9ff44"
+  },
+  {
+    "source": "docs/commands/operating-system-control/handleclose.md",
+    "local": "references/upstream/docs/commands/operating-system-control/handleclose.md",
+    "bytes": 251,
+    "sha256": "e0550ae2f17cbb5526c26a8bdbe2a2e7a8e560418f7cb295dec00d7b1da1e9e7"
+  },
+  {
+    "source": "docs/commands/operating-system-control/index.rst",
+    "local": "references/upstream/docs/commands/operating-system-control/index.rst",
+    "bytes": 288,
+    "sha256": "83ab5bc556bf2723118ad3f3b58311dee80adc0487ef0cacf43c96f640a8b827"
+  },
+  {
+    "source": "docs/commands/plugins/StartScylla.md",
+    "local": "references/upstream/docs/commands/plugins/StartScylla.md",
+    "bytes": 233,
+    "sha256": "27b94f811733ec4ef6ae364f6e0c234950d6d3714e447dbdd0665520d7284eee"
+  },
+  {
+    "source": "docs/commands/plugins/index.rst",
+    "local": "references/upstream/docs/commands/plugins/index.rst",
+    "bytes": 163,
+    "sha256": "8162366984ef9e68407c28d9b6a974fdc1c8c0d9beb60196d0eb7f24b3c35925"
+  },
+  {
+    "source": "docs/commands/plugins/plugload.md",
+    "local": "references/upstream/docs/commands/plugins/plugload.md",
+    "bytes": 404,
+    "sha256": "db771dff8060f4327c016a8e813e93d188dd1f44d5e686f75f0b9d4ac827ac90"
+  },
+  {
+    "source": "docs/commands/plugins/plugunload.md",
+    "local": "references/upstream/docs/commands/plugins/plugunload.md",
+    "bytes": 170,
+    "sha256": "9d2991bccb57d0f291b229b1e6887f5c19d26bb632370280f11d3326bb2ae8f5"
+  },
+  {
+    "source": "docs/commands/script/Jxx.md",
+    "local": "references/upstream/docs/commands/script/Jxx.md",
+    "bytes": 602,
+    "sha256": "2f0f7474796eabe15028e06cb35f5490f9d77bcd5fe51d441b23168fc59dd59d"
+  },
+  {
+    "source": "docs/commands/script/call.md",
+    "local": "references/upstream/docs/commands/script/call.md",
+    "bytes": 230,
+    "sha256": "6cb06264023044d2db776c0219e5ea6df0654469b8d23f73ceb7e4486471a0f2"
+  },
+  {
+    "source": "docs/commands/script/error.md",
+    "local": "references/upstream/docs/commands/script/error.md",
+    "bytes": 177,
+    "sha256": "e041b46813d0a2c129bff9051ce5d64beab7d94b557f3025fec8ad1a0a1cf436"
+  },
+  {
+    "source": "docs/commands/script/index.rst",
+    "local": "references/upstream/docs/commands/script/index.rst",
+    "bytes": 420,
+    "sha256": "14e11c54629bdb8a66ecd829f48c51a24f1977b0c61d52633b4199626b4c37a6"
+  },
+  {
+    "source": "docs/commands/script/invalid.md",
+    "local": "references/upstream/docs/commands/script/invalid.md",
+    "bytes": 216,
+    "sha256": "feb1685fc5fc6e96691da0ea9e3c5eeeb0c765c7de24b6ef206e3120b5e7aad9"
+  },
+  {
+    "source": "docs/commands/script/log.rst",
+    "local": "references/upstream/docs/commands/script/log.rst",
+    "bytes": 389,
+    "sha256": "e5150fbdd715776479bbb385d2aade2ceff4ffa231ee2af8dcdefb38c7b4a12c"
+  },
+  {
+    "source": "docs/commands/script/msg.md",
+    "local": "references/upstream/docs/commands/script/msg.md",
+    "bytes": 213,
+    "sha256": "8d45358332b00cfd123e362f44175859856ea728d1499d72e7e7705c235e1272"
+  },
+  {
+    "source": "docs/commands/script/msgyn.md",
+    "local": "references/upstream/docs/commands/script/msgyn.md",
+    "bytes": 297,
+    "sha256": "09fa53bc9f4f25e65ffe23467a9b7cc541e92a83843e44b1f933d15eaa2c5919"
+  },
+  {
+    "source": "docs/commands/script/pause.md",
+    "local": "references/upstream/docs/commands/script/pause.md",
+    "bytes": 204,
+    "sha256": "1c7cb7126dbe872ca8259776a71432378243d92ed5a20b04545831c9bbb5026d"
+  },
+  {
+    "source": "docs/commands/script/printstack.md",
+    "local": "references/upstream/docs/commands/script/printstack.md",
+    "bytes": 174,
+    "sha256": "5e4ba417c6b422528738ed52502965a5f64e93c9a66a4fed7639d117da0cd800"
+  },
+  {
+    "source": "docs/commands/script/ret.md",
+    "local": "references/upstream/docs/commands/script/ret.md",
+    "bytes": 306,
+    "sha256": "e6d501ab44292b7a3740b999c9143afc3b8b9578d3f16020faf3e3fdec4ff19f"
+  },
+  {
+    "source": "docs/commands/script/scriptcmd.md",
+    "local": "references/upstream/docs/commands/script/scriptcmd.md",
+    "bytes": 1051,
+    "sha256": "6affaae096984f449234dbbd0ac95463dbdeee4a66d69f32002894d8607486f8"
+  },
+  {
+    "source": "docs/commands/script/scriptdll.md",
+    "local": "references/upstream/docs/commands/script/scriptdll.md",
+    "bytes": 955,
+    "sha256": "e7251aa52b09b04865274628d63a9f1707725874c6ae65e417bc87528e394c10"
+  },
+  {
+    "source": "docs/commands/script/scriptexec.md",
+    "local": "references/upstream/docs/commands/script/scriptexec.md",
+    "bytes": 918,
+    "sha256": "abc2769635044bb9e7b5946e7e39a271c4ff9c446225f843ecd265628254e847"
+  },
+  {
+    "source": "docs/commands/script/scriptload.md",
+    "local": "references/upstream/docs/commands/script/scriptload.md",
+    "bytes": 148,
+    "sha256": "9305b8372832debf7a1ff01ae36cc7e7792f3382a6743e7c0f82f90c7c656e3a"
+  },
+  {
+    "source": "docs/commands/script/scriptrun.md",
+    "local": "references/upstream/docs/commands/script/scriptrun.md",
+    "bytes": 890,
+    "sha256": "f048de0f48f09b79566de659fd11bdd3dda5f30169d60df7d9f9fae9a2ca8f8a"
+  },
+  {
+    "source": "docs/commands/searching/find.md",
+    "local": "references/upstream/docs/commands/searching/find.md",
+    "bytes": 970,
+    "sha256": "e6794b09700085295d2ccc18b6584c8a4962ba0fc468dc1faf7b44ecaa1191ad"
+  },
+  {
+    "source": "docs/commands/searching/findall.md",
+    "local": "references/upstream/docs/commands/searching/findall.md",
+    "bytes": 1328,
+    "sha256": "209597d518e59c0fc210d456f1cc64172ed57622d29ee9b11024872b7ea95fa9"
+  },
+  {
+    "source": "docs/commands/searching/findallmem.md",
+    "local": "references/upstream/docs/commands/searching/findallmem.md",
+    "bytes": 874,
+    "sha256": "0b0c7508444bc3aed9d8199409534b83abb780f165b5841a29240faa7862735c"
+  },
+  {
+    "source": "docs/commands/searching/findasm.md",
+    "local": "references/upstream/docs/commands/searching/findasm.md",
+    "bytes": 819,
+    "sha256": "fa0e3ef1d3cac22a70a51e1d8b4cc5badd1b086367d7f72274093eac60edb4b8"
+  },
+  {
+    "source": "docs/commands/searching/findguid.md",
+    "local": "references/upstream/docs/commands/searching/findguid.md",
+    "bytes": 811,
+    "sha256": "8fd48a7e396c7d17ce0955ad3a05d9f275459286d336df5dc1b28786ca9b8a9b"
+  },
+  {
+    "source": "docs/commands/searching/index.rst",
+    "local": "references/upstream/docs/commands/searching/index.rst",
+    "bytes": 277,
+    "sha256": "ab1c823b6f378e0d2a4789d733ecc230f13a7a5022b06640b30a20c4a37b371e"
+  },
+  {
+    "source": "docs/commands/searching/modcallfind.md",
+    "local": "references/upstream/docs/commands/searching/modcallfind.md",
+    "bytes": 609,
+    "sha256": "c2a1dcb9b60fd8cb357a331a3e095696be3fddabdf3098d66579b198e9881f31"
+  },
+  {
+    "source": "docs/commands/searching/reffind.md",
+    "local": "references/upstream/docs/commands/searching/reffind.md",
+    "bytes": 623,
+    "sha256": "4b9a0e088b2e440cfe3155ec98bd9d54d4fd466f18f834a52b11a9890d4b11a2"
+  },
+  {
+    "source": "docs/commands/searching/reffindrange.md",
+    "local": "references/upstream/docs/commands/searching/reffindrange.md",
+    "bytes": 815,
+    "sha256": "2839f9a228888f3e4261652dfd3a8ef2e254e6aa76d36cb4f8f36380f365519e"
+  },
+  {
+    "source": "docs/commands/searching/refstr.md",
+    "local": "references/upstream/docs/commands/searching/refstr.md",
+    "bytes": 610,
+    "sha256": "a3b0ec7351153d1c6dd8d40b91a7cedaaede88ca2c016d0df084cdfc4a1e0fff"
+  },
+  {
+    "source": "docs/commands/searching/setmaxfindresult.md",
+    "local": "references/upstream/docs/commands/searching/setmaxfindresult.md",
+    "bytes": 234,
+    "sha256": "1cebd7189650f00988f5b007fe37a2f69c90d1b27857f15da3af86952eca15eb"
+  },
+  {
+    "source": "docs/commands/thread-control/createthread.md",
+    "local": "references/upstream/docs/commands/thread-control/createthread.md",
+    "bytes": 333,
+    "sha256": "59c66b7d4bb8c54e028e299544bca08a004f63f10e606ced63e1c6e49dfc620f"
+  },
+  {
+    "source": "docs/commands/thread-control/index.rst",
+    "local": "references/upstream/docs/commands/thread-control/index.rst",
+    "bytes": 251,
+    "sha256": "66b7ba67c07dfc88c3ea6736826c6711e131e4db7d8070df14b2606390216f71"
+  },
+  {
+    "source": "docs/commands/thread-control/killthread.md",
+    "local": "references/upstream/docs/commands/thread-control/killthread.md",
+    "bytes": 316,
+    "sha256": "22a330355c9453712a4c7bc7fd7c1218eb2a9954b282dc0c31a714609f273fca"
+  },
+  {
+    "source": "docs/commands/thread-control/resumeallthreads.md",
+    "local": "references/upstream/docs/commands/thread-control/resumeallthreads.md",
+    "bytes": 189,
+    "sha256": "03855866f3f525013363c9d02c3f477bb4676e536a1fac05ef91fa0158706094"
+  },
+  {
+    "source": "docs/commands/thread-control/resumethread.md",
+    "local": "references/upstream/docs/commands/thread-control/resumethread.md",
+    "bytes": 258,
+    "sha256": "3ff03ff98d363e3c96e649397b7fcdcec0f4c8b9a3afc5219de14fcd3122ab14"
+  },
+  {
+    "source": "docs/commands/thread-control/setthreadname.md",
+    "local": "references/upstream/docs/commands/thread-control/setthreadname.md",
+    "bytes": 326,
+    "sha256": "77e0f031320afeae15a578ce64420d330c3d4f5c2749df72527c5f1b1f950ab3"
+  },
+  {
+    "source": "docs/commands/thread-control/setthreadpriority.md",
+    "local": "references/upstream/docs/commands/thread-control/setthreadpriority.md",
+    "bytes": 468,
+    "sha256": "f21d076135169ea35843d6ba29badc58ffa315d28c0e1ac356b7003ef439cc98"
+  },
+  {
+    "source": "docs/commands/thread-control/suspendallthreads.md",
+    "local": "references/upstream/docs/commands/thread-control/suspendallthreads.md",
+    "bytes": 192,
+    "sha256": "3eaeca4e88d2c5709358c6094bff30075139dd7ed7aa016700fee5ca1c855da1"
+  },
+  {
+    "source": "docs/commands/thread-control/suspendthread.md",
+    "local": "references/upstream/docs/commands/thread-control/suspendthread.md",
+    "bytes": 262,
+    "sha256": "3e710eae68bfea488df2fa5936667a1835fe1c6344a43298656588a84472a379"
+  },
+  {
+    "source": "docs/commands/thread-control/switchthread.md",
+    "local": "references/upstream/docs/commands/thread-control/switchthread.md",
+    "bytes": 651,
+    "sha256": "469811971dbc983530f4edc03d0c3de8def35cd1efc8263399d526fc95367184"
+  },
+  {
+    "source": "docs/commands/tracing/RunToParty.md",
+    "local": "references/upstream/docs/commands/tracing/RunToParty.md",
+    "bytes": 442,
+    "sha256": "286739367322ba5db93de53a58c7954c17cbf52551cd0325286799ab6b9b6dee"
+  },
+  {
+    "source": "docs/commands/tracing/RunToUserCode.md",
+    "local": "references/upstream/docs/commands/tracing/RunToUserCode.md",
+    "bytes": 435,
+    "sha256": "e0391bd0dc8df679fc43b331d005969ca992fe35a57ffa39682222e4417aa165"
+  },
+  {
+    "source": "docs/commands/tracing/StartRunTrace.md",
+    "local": "references/upstream/docs/commands/tracing/StartRunTrace.md",
+    "bytes": 467,
+    "sha256": "e7071864b045a2c50cf34ee8619907dbb00eb8a231bde07920ee332bd2d3c494"
+  },
+  {
+    "source": "docs/commands/tracing/StopRunTrace.md",
+    "local": "references/upstream/docs/commands/tracing/StopRunTrace.md",
+    "bytes": 198,
+    "sha256": "210fdaddf5cefd260a4377a3239f1e56356ee09ea9bb43006db80da743451c21"
+  },
+  {
+    "source": "docs/commands/tracing/TraceIntoBeyondTraceRecord.md",
+    "local": "references/upstream/docs/commands/tracing/TraceIntoBeyondTraceRecord.md",
+    "bytes": 1101,
+    "sha256": "d9d0e34d42927d7eb4d21ce2b7a5dbe1d09bc59d1ed7af2bac9360076749d066"
+  },
+  {
+    "source": "docs/commands/tracing/TraceIntoConditional.md",
+    "local": "references/upstream/docs/commands/tracing/TraceIntoConditional.md",
+    "bytes": 401,
+    "sha256": "1c7f5530f6876b1fe0dd28b2960ca11112b470f12cee429377eefc617a8014cf"
+  },
+  {
+    "source": "docs/commands/tracing/TraceIntoIntoTraceRecord.md",
+    "local": "references/upstream/docs/commands/tracing/TraceIntoIntoTraceRecord.md",
+    "bytes": 553,
+    "sha256": "dfd30f15244ee84788182ac6cdf4c63c42b53ed9e071213cf25f6755bcbc955b"
+  },
+  {
+    "source": "docs/commands/tracing/TraceOverBeyondTraceRecord.md",
+    "local": "references/upstream/docs/commands/tracing/TraceOverBeyondTraceRecord.md",
+    "bytes": 558,
+    "sha256": "8280ff03e654b91961f4c17a324b3eb40cf8906ab148e0001a1b9ff3f67834f1"
+  },
+  {
+    "source": "docs/commands/tracing/TraceOverConditional.md",
+    "local": "references/upstream/docs/commands/tracing/TraceOverConditional.md",
+    "bytes": 401,
+    "sha256": "eca6e7201368dcc6e119d42231739d9e30f49c571952ed167420a00a6c5662ff"
+  },
+  {
+    "source": "docs/commands/tracing/TraceOverIntoTraceRecord.md",
+    "local": "references/upstream/docs/commands/tracing/TraceOverIntoTraceRecord.md",
+    "bytes": 553,
+    "sha256": "b91646dbd4ad6448e7ff28fff2b2d956c76845081e2cb3b622a3b56f30a210d3"
+  },
+  {
+    "source": "docs/commands/tracing/TraceSetCommand.md",
+    "local": "references/upstream/docs/commands/tracing/TraceSetCommand.md",
+    "bytes": 430,
+    "sha256": "b1e70f18ba4c3ee95662f55574a8ee801fd6c51ab47a4718b071a70e8cfa7af7"
+  },
+  {
+    "source": "docs/commands/tracing/TraceSetLog.md",
+    "local": "references/upstream/docs/commands/tracing/TraceSetLog.md",
+    "bytes": 410,
+    "sha256": "1b3ed2cd935bf5c77f0073d629f7b08bf6a9b1c2a4fa8099f6b9a66df83c0dcf"
+  },
+  {
+    "source": "docs/commands/tracing/TraceSetLogFile.md",
+    "local": "references/upstream/docs/commands/tracing/TraceSetLogFile.md",
+    "bytes": 321,
+    "sha256": "e608343a4f353e8bfde7a29ab49fde3bad8243046f66a7678f492e58d8787682"
+  },
+  {
+    "source": "docs/commands/tracing/index.rst",
+    "local": "references/upstream/docs/commands/tracing/index.rst",
+    "bytes": 365,
+    "sha256": "ed61eed9e388fdf2670d576bcf72328ec45b98e97f2a263cf81fd4a51fe95203"
+  },
+  {
+    "source": "docs/commands/types/AddArg.md",
+    "local": "references/upstream/docs/commands/types/AddArg.md",
+    "bytes": 268,
+    "sha256": "38da6166a0d38df443aedcc19cb01104b64b2aa777e22807e0cca817fa48cb11"
+  },
+  {
+    "source": "docs/commands/types/AddFunction.md",
+    "local": "references/upstream/docs/commands/types/AddFunction.md",
+    "bytes": 342,
+    "sha256": "150c0e7223995aa85cba4979aadf43bb1f2b4027162bc7a3ff21f4ead8cbbd6e"
+  },
+  {
+    "source": "docs/commands/types/AddMember.md",
+    "local": "references/upstream/docs/commands/types/AddMember.md",
+    "bytes": 510,
+    "sha256": "5f01c9e5d0a44b758ec41ec0bce2aa6eeab69dc28b2f8f70df696b3dc9f7e8a2"
+  },
+  {
+    "source": "docs/commands/types/AddStruct.md",
+    "local": "references/upstream/docs/commands/types/AddStruct.md",
+    "bytes": 153,
+    "sha256": "787e5b02e37222a18678ee8cffd5882b52d7105331e2a3d9fd4e78be48c41ded"
+  },
+  {
+    "source": "docs/commands/types/AddType.md",
+    "local": "references/upstream/docs/commands/types/AddType.md",
+    "bytes": 170,
+    "sha256": "56498ff47c5ed9c3864d6b1e0dd04736853bb30a4c1f3d04d4f342ee59bf2da8"
+  },
+  {
+    "source": "docs/commands/types/AddUnion.md",
+    "local": "references/upstream/docs/commands/types/AddUnion.md",
+    "bytes": 150,
+    "sha256": "24ba36b8cbd3311179cad081d54f9ccda4cb361869e40282f09ee17065042602"
+  },
+  {
+    "source": "docs/commands/types/AppendArg.md",
+    "local": "references/upstream/docs/commands/types/AppendArg.md",
+    "bytes": 240,
+    "sha256": "cbe1a4cb738c0f68dcac059191d9dcae51e5627fb55818e3499ecd01551149cd"
+  },
+  {
+    "source": "docs/commands/types/AppendMember.md",
+    "local": "references/upstream/docs/commands/types/AppendMember.md",
+    "bytes": 478,
+    "sha256": "5d6e2107450c74308097bc67b89c44f612e2ea31ef515aafd78219e99bc18e88"
+  },
+  {
+    "source": "docs/commands/types/ClearTypes.md",
+    "local": "references/upstream/docs/commands/types/ClearTypes.md",
+    "bytes": 198,
+    "sha256": "a8fbcdaa000742d6a8b2dd6f71815374c4ce9aac799a2a581b04afa719b14026"
+  },
+  {
+    "source": "docs/commands/types/DataAscii.md",
+    "local": "references/upstream/docs/commands/types/DataAscii.md",
+    "bytes": 240,
+    "sha256": "3a286b18218e9fed64650f637cc2481f129352d831b5e2afdf240f7cc943e8ec"
+  },
+  {
+    "source": "docs/commands/types/DataByte.md",
+    "local": "references/upstream/docs/commands/types/DataByte.md",
+    "bytes": 238,
+    "sha256": "229f1ba8db953a2961995735b9e0170957fab470d8d0cc51543beae49bc6ace0"
+  },
+  {
+    "source": "docs/commands/types/DataCode.md",
+    "local": "references/upstream/docs/commands/types/DataCode.md",
+    "bytes": 238,
+    "sha256": "81cf9fd69471afc3271624a9c0caba075daef320167cbc728aba8f935031b7b2"
+  },
+  {
+    "source": "docs/commands/types/DataDouble.md",
+    "local": "references/upstream/docs/commands/types/DataDouble.md",
+    "bytes": 249,
+    "sha256": "6464d4054001d67a1180675d8d94bc3101a8f8366f9cb472d2a015b7ebbc2e48"
+  },
+  {
+    "source": "docs/commands/types/DataDword.md",
+    "local": "references/upstream/docs/commands/types/DataDword.md",
+    "bytes": 240,
+    "sha256": "4288a1e69e49141bf19bc228af0fc6b923c26900cd68dd621f6ce60af432a6aa"
+  },
+  {
+    "source": "docs/commands/types/DataFloat.md",
+    "local": "references/upstream/docs/commands/types/DataFloat.md",
+    "bytes": 250,
+    "sha256": "a12199fb96226dada274887de74ab8c0546a36292881fbd40b0a4ad20fa64f50"
+  },
+  {
+    "source": "docs/commands/types/DataFword.md",
+    "local": "references/upstream/docs/commands/types/DataFword.md",
+    "bytes": 237,
+    "sha256": "1346d036da930a4955f89ba9a4203c4474bd5b05185b925b4340ebcd10af337b"
+  },
+  {
+    "source": "docs/commands/types/DataJunk.md",
+    "local": "references/upstream/docs/commands/types/DataJunk.md",
+    "bytes": 235,
+    "sha256": "082f56bda54c965ecd6a56e6d8485f3f8cc7d56b3579c2f84813b45ee064235d"
+  },
+  {
+    "source": "docs/commands/types/DataLongdouble.md",
+    "local": "references/upstream/docs/commands/types/DataLongdouble.md",
+    "bytes": 259,
+    "sha256": "c0b38f20f4a32cb908ab386ef30784c0e3a2e0e0979f0b0b3b0f323cd40c5f0a"
+  },
+  {
+    "source": "docs/commands/types/DataMiddle.md",
+    "local": "references/upstream/docs/commands/types/DataMiddle.md",
+    "bytes": 239,
+    "sha256": "03ad0efa3d75476812b337c6084042db927fbc76ccd936e0774afe0af3a99009"
+  },
+  {
+    "source": "docs/commands/types/DataMmword.md",
+    "local": "references/upstream/docs/commands/types/DataMmword.md",
+    "bytes": 239,
+    "sha256": "9ac34ad1065fabf6df0cd910028d4aa98e2fa6c0c61c1debd60f759041c69e49"
+  },
+  {
+    "source": "docs/commands/types/DataOword.md",
+    "local": "references/upstream/docs/commands/types/DataOword.md",
+    "bytes": 237,
+    "sha256": "2dbbea64c0aef76ed926dd18c3aa0f6a92a64551de2f2b8c4efd26caf7bd5453"
+  },
+  {
+    "source": "docs/commands/types/DataQword.md",
+    "local": "references/upstream/docs/commands/types/DataQword.md",
+    "bytes": 240,
+    "sha256": "220c6242729330b17356f2225705f4f7940e8ecf86227f8e8b0fdf53a91e703a"
+  },
+  {
+    "source": "docs/commands/types/DataTbyte.md",
+    "local": "references/upstream/docs/commands/types/DataTbyte.md",
+    "bytes": 237,
+    "sha256": "ff17566e968598c2729e3dded7ba86e4e48891a8fc84bb142c08561b93d03521"
+  },
+  {
+    "source": "docs/commands/types/DataUnicode.md",
+    "local": "references/upstream/docs/commands/types/DataUnicode.md",
+    "bytes": 244,
+    "sha256": "477653074de24673ebfc8b232c5959659f4a8e9a6464ac84b4da82364a9ae12f"
+  },
+  {
+    "source": "docs/commands/types/DataUnknown.md",
+    "local": "references/upstream/docs/commands/types/DataUnknown.md",
+    "bytes": 241,
+    "sha256": "d014fdb2ccc7a894b835190c94ea78ae0bddac17025dd62f90d76b6ef7f63323"
+  },
+  {
+    "source": "docs/commands/types/DataWord.md",
+    "local": "references/upstream/docs/commands/types/DataWord.md",
+    "bytes": 238,
+    "sha256": "23bec0d9bcb21180129ac998dc6c9bb22ac1c0f9f6b45517085aaad8c22e8a4d"
+  },
+  {
+    "source": "docs/commands/types/DataXmmword.md",
+    "local": "references/upstream/docs/commands/types/DataXmmword.md",
+    "bytes": 241,
+    "sha256": "375ea538c6a212d3214be062513b4c5524f6724ead5784a335c263ebffbd6796"
+  },
+  {
+    "source": "docs/commands/types/DataYmmword.md",
+    "local": "references/upstream/docs/commands/types/DataYmmword.md",
+    "bytes": 241,
+    "sha256": "46cc538a88b4df2a654464f146ca8938afed833732f1258970960a33ac3131fe"
+  },
+  {
+    "source": "docs/commands/types/EnumTypes.md",
+    "local": "references/upstream/docs/commands/types/EnumTypes.md",
+    "bytes": 151,
+    "sha256": "13dc2c3445ced4665cb43f48f8dc20284f6b48b360ee2c60793a9a7233cf3441"
+  },
+  {
+    "source": "docs/commands/types/LoadTypes.md",
+    "local": "references/upstream/docs/commands/types/LoadTypes.md",
+    "bytes": 293,
+    "sha256": "ce567db011ca7c391d2e6bc7cf790d730cbc8c14500920a6810148aba5cc9b4b"
+  },
+  {
+    "source": "docs/commands/types/ParseTypes.md",
+    "local": "references/upstream/docs/commands/types/ParseTypes.md",
+    "bytes": 310,
+    "sha256": "1bf30280f793e762506b2a43a153dc3f63e6f18d96d4db7b317304682ee2bc2d"
+  },
+  {
+    "source": "docs/commands/types/RemoveType.md",
+    "local": "references/upstream/docs/commands/types/RemoveType.md",
+    "bytes": 142,
+    "sha256": "c3b9ac8c872c427683966a1f1b8c081391daa3c52d1afb9478b798a3dc3b7393"
+  },
+  {
+    "source": "docs/commands/types/SizeofType.md",
+    "local": "references/upstream/docs/commands/types/SizeofType.md",
+    "bytes": 158,
+    "sha256": "93691ab5d9a391a07afe9700da4d897b9f8df8426d9022df7999eb9aedbd17b8"
+  },
+  {
+    "source": "docs/commands/types/VisitType.md",
+    "local": "references/upstream/docs/commands/types/VisitType.md",
+    "bytes": 647,
+    "sha256": "86b577a8b2fc444c4314fd93db10a6632f91fd566aa596ccf9b37cbdecfcd80e"
+  },
+  {
+    "source": "docs/commands/types/index.rst",
+    "local": "references/upstream/docs/commands/types/index.rst",
+    "bytes": 632,
+    "sha256": "6ba0e3c637e16c62c0161ee334a5dfb8c8ee1531f28e09a16ccc868f9877f3d6"
+  },
+  {
+    "source": "docs/commands/user-database/addresscolor.md",
+    "local": "references/upstream/docs/commands/user-database/addresscolor.md",
+    "bytes": 365,
+    "sha256": "c147b4eb2008817a64d71467a3d413cc7fd76aab0a2b6dc029af77d230ddfbdc"
+  },
+  {
+    "source": "docs/commands/user-database/addresscolorclear.md",
+    "local": "references/upstream/docs/commands/user-database/addresscolorclear.md",
+    "bytes": 159,
+    "sha256": "5e99c1dfc8ecc00bf0b1b520b821151c21db9d313c2e64d9230819710c7e9824"
+  },
+  {
+    "source": "docs/commands/user-database/addresscolordel.md",
+    "local": "references/upstream/docs/commands/user-database/addresscolordel.md",
+    "bytes": 323,
+    "sha256": "51faa5f762cb6f941192aa1b42dbfadcf940e1da88357a9e733748af5e4c0f19"
+  },
+  {
+    "source": "docs/commands/user-database/addresscolorrange.md",
+    "local": "references/upstream/docs/commands/user-database/addresscolorrange.md",
+    "bytes": 425,
+    "sha256": "674bdfc278d53bc70ad8b7af79007bfcd5f0b76b0f3ed0b61673a1599b20322f"
+  },
+  {
+    "source": "docs/commands/user-database/argumentadd.md",
+    "local": "references/upstream/docs/commands/user-database/argumentadd.md",
+    "bytes": 176,
+    "sha256": "fc045c1bd5716a4adffcb633f0f44162ade57d325754254393215b230417659a"
+  },
+  {
+    "source": "docs/commands/user-database/argumentclear.md",
+    "local": "references/upstream/docs/commands/user-database/argumentclear.md",
+    "bytes": 171,
+    "sha256": "d52ca8a0150140826ffd9bf80de388b09e0f38523e0fb51203333b3abed38397"
+  },
+  {
+    "source": "docs/commands/user-database/argumentdel.md",
+    "local": "references/upstream/docs/commands/user-database/argumentdel.md",
+    "bytes": 173,
+    "sha256": "8219c36a2fc7b91929542ea46fd7c5b158f3672cfc09b2d6d07e33d3952352ce"
+  },
+  {
+    "source": "docs/commands/user-database/argumentlist.md",
+    "local": "references/upstream/docs/commands/user-database/argumentlist.md",
+    "bytes": 485,
+    "sha256": "a139320f28406948df4581dbce07f06558c083d006f35bbf6cc9b06b5bed532b"
+  },
+  {
+    "source": "docs/commands/user-database/bookmarkclear.md",
+    "local": "references/upstream/docs/commands/user-database/bookmarkclear.md",
+    "bytes": 171,
+    "sha256": "035807abb89fceac8cf712e0ddc5a196127a9be25718dd666f8f2929d174fb77"
+  },
+  {
+    "source": "docs/commands/user-database/bookmarkdel.md",
+    "local": "references/upstream/docs/commands/user-database/bookmarkdel.md",
+    "bytes": 172,
+    "sha256": "d18369b153972b800c4dd68b4bd264f797e39b9d2ab557eebd04898d8a985e83"
+  },
+  {
+    "source": "docs/commands/user-database/bookmarklist.md",
+    "local": "references/upstream/docs/commands/user-database/bookmarklist.md",
+    "bytes": 485,
+    "sha256": "4abac2f6efe582ad47de984fb7d3e3f30fd00209dedb1a8ea9fe41004a56c3b4"
+  },
+  {
+    "source": "docs/commands/user-database/bookmarkset.md",
+    "local": "references/upstream/docs/commands/user-database/bookmarkset.md",
+    "bytes": 194,
+    "sha256": "a8975422f39405635d4f0659728310ae910d87b612fee3d600e6461ed63b7017"
+  },
+  {
+    "source": "docs/commands/user-database/commentclear.md",
+    "local": "references/upstream/docs/commands/user-database/commentclear.md",
+    "bytes": 169,
+    "sha256": "ce68e2427fa8a2d04b7c5d8a597febb79dca3724a5ef3127d1464cbc10a6fc29"
+  },
+  {
+    "source": "docs/commands/user-database/commentdel.md",
+    "local": "references/upstream/docs/commands/user-database/commentdel.md",
+    "bytes": 171,
+    "sha256": "395cf64611384eb473e6fc5010389f3cd2f04b63ef64c0ff300b33f84cec2322"
+  },
+  {
+    "source": "docs/commands/user-database/commentlist.md",
+    "local": "references/upstream/docs/commands/user-database/commentlist.md",
+    "bytes": 482,
+    "sha256": "834ae68a8102ab95b8f258426e31d60298b6f8b68b3093dc6f85a8c29f9e1032"
+  },
+  {
+    "source": "docs/commands/user-database/commentset.md",
+    "local": "references/upstream/docs/commands/user-database/commentset.md",
+    "bytes": 217,
+    "sha256": "f1cd9520b6ac269b59db26f10eb12068cacfba840a0fd6bbf647dd5ed5c176aa"
+  },
+  {
+    "source": "docs/commands/user-database/dbclear.md",
+    "local": "references/upstream/docs/commands/user-database/dbclear.md",
+    "bytes": 192,
+    "sha256": "adcdb43a4f0e927ef51baf99893b6aec7bd6adc1988cabecbcfc2f27ff7e95e3"
+  },
+  {
+    "source": "docs/commands/user-database/dbload.md",
+    "local": "references/upstream/docs/commands/user-database/dbload.md",
+    "bytes": 367,
+    "sha256": "296b339612c7882a9958e6afc78ba9906ebfcbe83dbfef735c1b03bb0733fb19"
+  },
+  {
+    "source": "docs/commands/user-database/dbsave.md",
+    "local": "references/upstream/docs/commands/user-database/dbsave.md",
+    "bytes": 243,
+    "sha256": "61c10875f06314324af2fe7938fccbe8773664a45f803a75f4685211bdd7b47b"
+  },
+  {
+    "source": "docs/commands/user-database/functionadd.md",
+    "local": "references/upstream/docs/commands/user-database/functionadd.md",
+    "bytes": 181,
+    "sha256": "85845c66bf1c13ba562d672404681d48d27aa184859188ffcd7390806c09f7a7"
+  },
+  {
+    "source": "docs/commands/user-database/functionclear.md",
+    "local": "references/upstream/docs/commands/user-database/functionclear.md",
+    "bytes": 171,
+    "sha256": "776c8f200294f2b7c6d4a0ea3b9146838ad7308d34aea963c8d8d8a368222562"
+  },
+  {
+    "source": "docs/commands/user-database/functiondel.md",
+    "local": "references/upstream/docs/commands/user-database/functiondel.md",
+    "bytes": 179,
+    "sha256": "6cc7003d9c494548449ce62a4498369b6fb67132d8e4f7d93ceb3044949bada8"
+  },
+  {
+    "source": "docs/commands/user-database/functionlist.md",
+    "local": "references/upstream/docs/commands/user-database/functionlist.md",
+    "bytes": 485,
+    "sha256": "42e8cabcd23133b7abe19a5cdb788256861846ea14d0697d8d62802661c1bd17"
+  },
+  {
+    "source": "docs/commands/user-database/index.rst",
+    "local": "references/upstream/docs/commands/user-database/index.rst",
+    "bytes": 587,
+    "sha256": "e7d4ed8ef02e30b413f5eddb893dc2807951b63b8b192771f4644fbc70a50443"
+  },
+  {
+    "source": "docs/commands/user-database/labelclear.md",
+    "local": "references/upstream/docs/commands/user-database/labelclear.md",
+    "bytes": 165,
+    "sha256": "7ebb652a231607e5e250f761e93904656300f2181be77a2440e4d280823724a4"
+  },
+  {
+    "source": "docs/commands/user-database/labeldel.md",
+    "local": "references/upstream/docs/commands/user-database/labeldel.md",
+    "bytes": 165,
+    "sha256": "7b7f5efc6b7d6ae7440176d8b23571ce77116a06c772d693f33985660566fb18"
+  },
+  {
+    "source": "docs/commands/user-database/labellist.md",
+    "local": "references/upstream/docs/commands/user-database/labellist.md",
+    "bytes": 476,
+    "sha256": "736821e06a3438a5011d413c68ddd2252b70919433d69e19a1cc14d7c4e7692c"
+  },
+  {
+    "source": "docs/commands/user-database/labelset.md",
+    "local": "references/upstream/docs/commands/user-database/labelset.md",
+    "bytes": 281,
+    "sha256": "ed4985e84d8da6bd6df6889ffa980ecc2f3c1dedd6f733ca416145e739ab34ef"
+  },
+  {
+    "source": "docs/commands/variables/index.rst",
+    "local": "references/upstream/docs/commands/variables/index.rst",
+    "bytes": 159,
+    "sha256": "66f609d2cd5a615533f958d6c5c91a53d133336e62151bb457b15ed06467a6f6"
+  },
+  {
+    "source": "docs/commands/variables/var.md",
+    "local": "references/upstream/docs/commands/variables/var.md",
+    "bytes": 393,
+    "sha256": "b85d1202541d37d1d18bae942518e5f16fe4b42c96903493391fc4f6713973dd"
+  },
+  {
+    "source": "docs/commands/variables/vardel.md",
+    "local": "references/upstream/docs/commands/variables/vardel.md",
+    "bytes": 206,
+    "sha256": "4006c6961dc7c5048d85604f62725a47cdcd1efd87105bed2071c507cde7f3fd"
+  },
+  {
+    "source": "docs/commands/variables/varlist.md",
+    "local": "references/upstream/docs/commands/variables/varlist.md",
+    "bytes": 185,
+    "sha256": "7272805e42a25266bf3ddebf47628450c9f29fe4f22d26ec3d9a6e094303d7ae"
+  },
+  {
+    "source": "docs/commands/watch-control/AddWatch.md",
+    "local": "references/upstream/docs/commands/watch-control/AddWatch.md",
+    "bytes": 423,
+    "sha256": "2d75ceee1867a406ce256664093e72e33d4b72408b2a8e16d4a07b3df0840323"
+  },
+  {
+    "source": "docs/commands/watch-control/CheckWatchdog.md",
+    "local": "references/upstream/docs/commands/watch-control/CheckWatchdog.md",
+    "bytes": 233,
+    "sha256": "7f12c96632603375dda9c1d7784ec03f3022f20c2b58228b74ec36a52a26128b"
+  },
+  {
+    "source": "docs/commands/watch-control/DelWatch.md",
+    "local": "references/upstream/docs/commands/watch-control/DelWatch.md",
+    "bytes": 160,
+    "sha256": "08b8cdd8c72c7f3f3ef63f99c37d3de5f7eacabdd79c93b50e5ac622637677d4"
+  },
+  {
+    "source": "docs/commands/watch-control/SetWatchExpression.md",
+    "local": "references/upstream/docs/commands/watch-control/SetWatchExpression.md",
+    "bytes": 275,
+    "sha256": "ac4cf5e70757694c6532816671dcca6456c9f5e3cb2f3f2a6e90057a1610b4be"
+  },
+  {
+    "source": "docs/commands/watch-control/SetWatchName.md",
+    "local": "references/upstream/docs/commands/watch-control/SetWatchName.md",
+    "bytes": 189,
+    "sha256": "9f9b78fc0264fcfa707b944dc0fb47fef5854bb9206274db7dbe2479293410f5"
+  },
+  {
+    "source": "docs/commands/watch-control/SetWatchdog.md",
+    "local": "references/upstream/docs/commands/watch-control/SetWatchdog.md",
+    "bytes": 660,
+    "sha256": "343f1fd30e184543bc95e6be26eb873d9d5a35b12512303fcd7537aa7b18def0"
+  },
+  {
+    "source": "docs/commands/watch-control/index.rst",
+    "local": "references/upstream/docs/commands/watch-control/index.rst",
+    "bytes": 253,
+    "sha256": "ad2dff41d215ef59d63b749a7032a6d2f537be246ef5f986eeadfd8dbddbd8eb"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeAlloc.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeAlloc.md",
+    "bytes": 541,
+    "sha256": "fe13077620b526faf8c0d91489315ea8117c20403af94a417d015b99e7b9b9ac"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeFree.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeFree.md",
+    "bytes": 445,
+    "sha256": "1536f8bbed9a0c2a04936abb2d810240c180f620ebab8cd9063c3369c9783ac8"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeGetDbgVersion.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeGetDbgVersion.md",
+    "bytes": 338,
+    "sha256": "99a1e8a5dd95cc58812e42a2ec775bb8691b4f3a1a4bce3206b7457aac1dab0a"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeInit.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeInit.md",
+    "bytes": 429,
+    "sha256": "6e41a0ea9e24bc794b1c3fb63bcc873b036bd78869bad7b0560eb1194c798c42"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeSettingFlush.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeSettingFlush.md",
+    "bytes": 532,
+    "sha256": "585daec71aff6000c543468e5298bce60cf71bd8f46923ab5acddaa5d8c729bd"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeSettingGet.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeSettingGet.md",
+    "bytes": 570,
+    "sha256": "46b2a890d9b32bea1fe2c358c82d338ae625c8e40ac439e5ddcd8aa8aeffc191"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeSettingGetUint.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeSettingGetUint.md",
+    "bytes": 560,
+    "sha256": "9dc79b22289920dbf0096f70fc6c1227cddbac3a0c816a6228444e586cccf5f6"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeSettingRead.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeSettingRead.md",
+    "bytes": 378,
+    "sha256": "37a1648b4d4660394622287a47ff80deb2e828872e9ce13d4c163ba8e9a00960"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeSettingSet.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeSettingSet.md",
+    "bytes": 538,
+    "sha256": "31042d0e090e57706a627592b43419cdad5b15a4360855bcc329b3a97ec780ab"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeSettingSetUint.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeSettingSetUint.md",
+    "bytes": 537,
+    "sha256": "037b62ebbf95a00ec914a360c1f8c245dfc4aec84822d969c3faad8fa4dfb8b1"
+  },
+  {
+    "source": "docs/developers/functions/bridge/BridgeStart.md",
+    "local": "references/upstream/docs/developers/functions/bridge/BridgeStart.md",
+    "bytes": 250,
+    "sha256": "4ab21463069cb747d4f1deee1946035741b88d1defa93caa57b86989b92e7381"
+  },
+  {
+    "source": "docs/developers/functions/bridge/index.rst",
+    "local": "references/upstream/docs/developers/functions/bridge/index.rst",
+    "bytes": 541,
+    "sha256": "1e43730ae0ff58e2cd6b26a46b83e7dc4cb810e7bb8a914146b743728b79a5e7"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgArgumentAdd.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgArgumentAdd.md",
+    "bytes": 603,
+    "sha256": "b31ed37a7e1901f261cf6bb773e0b850c8607b9f2c612f9b41f7fd5d9650db60"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgArgumentDel.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgArgumentDel.md",
+    "bytes": 547,
+    "sha256": "d49cb11f6b885109a89606cd4152d03f959b3e88e8d685bb4158abbff16fa059"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgArgumentGet.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgArgumentGet.md",
+    "bytes": 981,
+    "sha256": "c7db03e4843016c97261975e1225bed87428b08dc0a4b01a6eae620ba6acadd8"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgArgumentOverlaps.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgArgumentOverlaps.md",
+    "bytes": 258,
+    "sha256": "f57131dc895b1a7d1d15f3bd4d39a2a30aa9ebae2b05c93a419250382436ef01"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgAssembleAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgAssembleAt.md",
+    "bytes": 252,
+    "sha256": "4f7686b44e48b6a1d3e8859c7ba4b22eb4ea027098234e7dda7dbc3aab9dfbfc"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgClearAutoBookmarkRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgClearAutoBookmarkRange.md",
+    "bytes": 264,
+    "sha256": "ac66b5bb9ab80a8acb3fd00c78746d1efe57ff00ebab69cc38825bcd8abe18fe"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgClearAutoCommentRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgClearAutoCommentRange.md",
+    "bytes": 263,
+    "sha256": "d6d6c9c854c0ba55a9f33a660c2f304f19c54f4e120349e72cbdc2c65b71e9e4"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgClearAutoFunctionRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgClearAutoFunctionRange.md",
+    "bytes": 264,
+    "sha256": "4a44e3d64d60e70182a872b60a6ae893f8c025829bcc4d8fe37fc01c04382595"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgClearAutoLabelRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgClearAutoLabelRange.md",
+    "bytes": 261,
+    "sha256": "fe26ab079d9d5a461b0c821a2d4cfbd9a38e72798941ff02a19bcdebcced2388"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgClearBookmarkRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgClearBookmarkRange.md",
+    "bytes": 260,
+    "sha256": "3cd0c5884f239a3d0adab4208d39372b23dc5d7b34669f71f4fc2427532d58c9"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgClearCommentRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgClearCommentRange.md",
+    "bytes": 259,
+    "sha256": "83678e3bbef0df5abf4ed0d1db006495a8c198ac6cc5085c03c20ce268247507"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgClearLabelRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgClearLabelRange.md",
+    "bytes": 257,
+    "sha256": "2c69b87c7b654959a0869d09a4b23d15ca17cd84fcddeb82cfd533ff6ed2652a"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgCmdExec.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgCmdExec.md",
+    "bytes": 410,
+    "sha256": "d8cbcd655ac544b3983e98591999fddd5b7c14150c29ae36078cb905784ddd7f"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgCmdExecDirect.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgCmdExecDirect.md",
+    "bytes": 361,
+    "sha256": "eb6c338f1407ae7098f599ec0f01a25a92b91c2829b20738628e097ced535bdb"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgDelEncodeTypeRange.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgDelEncodeTypeRange.md",
+    "bytes": 260,
+    "sha256": "7cafe91052c9a3fed8e2b74dd6ab3a0e8ac403459448d1384d464741bb2391d4"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgDelEncodeTypeSegment.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgDelEncodeTypeSegment.md",
+    "bytes": 262,
+    "sha256": "51990272a1fbe8523f055ead5a5e72455fbe6af85387eb39c24ead1acef83642"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgDisasmAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgDisasmAt.md",
+    "bytes": 250,
+    "sha256": "4eb0f0a701eef6c2f16b4c5dad80204fbd5d7c8d8214ad8749c413e678ad1214"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgDisasmFastAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgDisasmFastAt.md",
+    "bytes": 254,
+    "sha256": "6eaf11b9d78fed86f638f813f70dcf0e3b3939196ae4e408b93d46d1a031cd77"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgExit.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgExit.md",
+    "bytes": 266,
+    "sha256": "0738b9242252dee5cf0b7b3077ef04c0caccbcf8fa6202045631867f57a804f5"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgFunctionAdd.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgFunctionAdd.md",
+    "bytes": 253,
+    "sha256": "c620b76a0357ddc7d7634e0b21774ab234623599b77e7a072e37b24ed6a22f5d"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgFunctionDel.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgFunctionDel.md",
+    "bytes": 253,
+    "sha256": "560aaa94074704de0895c1ae419413024ffca55015daf98a09dee0f57718af44"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgFunctionGet.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgFunctionGet.md",
+    "bytes": 253,
+    "sha256": "b95d987f7c523fbded874a7ac10673f472cbac6989cb1aae590912740b9f6c81"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgFunctionOverlaps.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgFunctionOverlaps.md",
+    "bytes": 258,
+    "sha256": "6500f908edf4bf3f63bc5960c365d8a5cefe9d814ef200dd71ab78245b0fac9a"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgFunctions.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgFunctions.md",
+    "bytes": 251,
+    "sha256": "16848876772193fc208db0b302fd3173c3c4accbf6bb1e7d4e3c86d0d9703c7a"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetArgTypeAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetArgTypeAt.md",
+    "bytes": 254,
+    "sha256": "63069c75d91fd31306c4d41d0dc2aec04ec5b4119ab561e95a9763864c3f5d3e"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetBookmarkAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetBookmarkAt.md",
+    "bytes": 255,
+    "sha256": "f86db5ea6e611e6a716329dad03cfde29599b42008d54878ebe60b14c396bb59"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetBpList.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetBpList.md",
+    "bytes": 251,
+    "sha256": "990ea2826a7bbd02766314789d9d368e22745517b953371e517ccce6ed9598dd"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetBpxTypeAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetBpxTypeAt.md",
+    "bytes": 254,
+    "sha256": "eaee0c529aef21fde6e15187d2a7e7788dd19e27a3bc2d4576cd949cee0c0802"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetBranchDestination.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetBranchDestination.md",
+    "bytes": 262,
+    "sha256": "db09f470ed8b65d4427f558a599f439d9ec819937a84197f94d7ee8c5c30c15e"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetCommentAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetCommentAt.md",
+    "bytes": 254,
+    "sha256": "bcc873de4adb54877114c15495fffd481f299ba2371fd095fdf17590a0da9fd3"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetEncodeSizeAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetEncodeSizeAt.md",
+    "bytes": 257,
+    "sha256": "41f996a1a00ba93e9d490d0e9b17c7eee38b162c1d1f23072aca84e83c1e847c"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetEncodeTypeAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetEncodeTypeAt.md",
+    "bytes": 257,
+    "sha256": "fdf0b3e0a4ede66c116efec05d29b4f6878e5c1e9f499202bf2e9f38095c5c24"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetEncodeTypeBuffer.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetEncodeTypeBuffer.md",
+    "bytes": 261,
+    "sha256": "579f4e98d8f3a3b414596e8093b101bb5982e9b878a4a013efa79fce2d1c40aa"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetFunctionTypeAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetFunctionTypeAt.md",
+    "bytes": 259,
+    "sha256": "fc388801209078e24d1c6ad0e352ab4ba0fcc9d6432fb6f7eb2002cbd1ea22bb"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetLabelAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetLabelAt.md",
+    "bytes": 252,
+    "sha256": "4a907fea2643b60356aa529d5af15dbb54c9677d3c0d52fdfd0e1894a9e3fd2e"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetLoopTypeAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetLoopTypeAt.md",
+    "bytes": 255,
+    "sha256": "47e93320cf3981ad356e970eb31f829eb85ebcb30f752b74faf4fca5b1af300f"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetModuleAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetModuleAt.md",
+    "bytes": 253,
+    "sha256": "5daf2532d9ee460f1b5769007cd8428da0500a360a10bad571806e5bab186312"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetRegDump.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetRegDump.md",
+    "bytes": 252,
+    "sha256": "067e91e24df6edeab27da8a02639d19c08d71421b28c6e8bd7bf0ad0f79841a0"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetStringAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetStringAt.md",
+    "bytes": 253,
+    "sha256": "75089a4d41458b4ef7ba50b4a90d312163e0c5c2c83f82950cc280ef56b6cf64"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetThreadList.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetThreadList.md",
+    "bytes": 255,
+    "sha256": "5b1bf1fd6b46ee7c5f9a124ed797e7f96f771cd0c59379dca7d9972fa012eca9"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetTimeWastedCounter.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetTimeWastedCounter.md",
+    "bytes": 262,
+    "sha256": "7861a4a4df9a792d1885b5212b5b3b60c923d14a151b1eaf0b5103b176e2d650"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetWatchList.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetWatchList.md",
+    "bytes": 254,
+    "sha256": "4cdbfcf386964b28ce9ec5e41f47d009242f912e955b6cbe95b1d8fdf7f84e07"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetXrefCountAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetXrefCountAt.md",
+    "bytes": 256,
+    "sha256": "5f9bdec98129aa1d2b22c1129fb6d8c6f725052c76603a50911e1eddfe35d7e7"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgGetXrefTypeAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgGetXrefTypeAt.md",
+    "bytes": 255,
+    "sha256": "301e03a6e95fe0da82eb0a8256b4e872c37bfbe6d6dec4d13454d54b80700caa"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgInit.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgInit.md",
+    "bytes": 246,
+    "sha256": "a76980a9c28ee5e986fc1b3714afe6208b019ad5fba756e1e7e83633851bfada"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgIsBpDisabled.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgIsBpDisabled.md",
+    "bytes": 254,
+    "sha256": "24065c7e4544a4fce544869c9c1326c5ebda8ff32bba3efe4a5ddffcdf7fd29a"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgIsDebugging.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgIsDebugging.md",
+    "bytes": 672,
+    "sha256": "7e0f65349e9d689b29df7f964e397ebd6ea3680c4e21b91bcee892cef972fdfb"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgIsJumpGoingToExecute.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgIsJumpGoingToExecute.md",
+    "bytes": 262,
+    "sha256": "2e6f0eb9fb1eab922f8e95a93ac2cbfbdb4631b513ddadae655f9213d8daab28"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgIsRunLocked.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgIsRunLocked.md",
+    "bytes": 253,
+    "sha256": "f27bb809c4ddbc48165195ae957ce82a01ffdf97fb11aad0d48a13b2ef46c712"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgIsRunning.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgIsRunning.md",
+    "bytes": 251,
+    "sha256": "c83f999c508b092f41c14d8537b981b62219c54cb5706df919d4e33ccadd7f8e"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgIsValidExpression.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgIsValidExpression.md",
+    "bytes": 259,
+    "sha256": "9af2474f1c654d8342b459621d231a39fab220e056734d48dd7869be3777a388"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgLoopAdd.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgLoopAdd.md",
+    "bytes": 249,
+    "sha256": "8ca72f5f454c80ef89571eae843f4a17b5ee5c898d0a617f268ec4f59b974459"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgLoopDel.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgLoopDel.md",
+    "bytes": 249,
+    "sha256": "b0f5b52dceb4c4eec30274b4de436dd840805b70de5d247dae77f8dd79814887"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgLoopGet.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgLoopGet.md",
+    "bytes": 249,
+    "sha256": "4d1d9c228eb5d89f408157c4fae0a8bdf97303a7a50cf8a67d54122459383b81"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgLoopOverlaps.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgLoopOverlaps.md",
+    "bytes": 254,
+    "sha256": "e95a820d4dab4660d642bc2d3cdb9c9982314cd7747efb8afec2c2456b2c9fe8"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgMemFindBaseAddr.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgMemFindBaseAddr.md",
+    "bytes": 506,
+    "sha256": "92be4492cdd4ac5126a864808d71e4d8f5b2869c0603a178c02de7530bbbd499"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgMemGetPageSize.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgMemGetPageSize.md",
+    "bytes": 834,
+    "sha256": "041f589d1cc057e66b28b2a58f7fb0d0c35e51ebd7ee07beccbf3348ddbc37ef"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgMemIsValidReadPtr.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgMemIsValidReadPtr.md",
+    "bytes": 259,
+    "sha256": "68dec070f56fbadabf3a1dfa6de39c887d0e778b0d10899831a619f8f8847a62"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgMemMap.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgMemMap.md",
+    "bytes": 248,
+    "sha256": "13f4a2cd06953b5d73adf15188d41ad33b5276d1f32bd85aa99b8fc3900751b7"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgMemRead.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgMemRead.md",
+    "bytes": 666,
+    "sha256": "8a66ab4b9a54c46a28aec01b58c6929acb152cd41cbe187fb312ec3c7edc1fa6"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgMemWrite.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgMemWrite.md",
+    "bytes": 250,
+    "sha256": "591e5b1b1b15cc4ab633459957db0beb330e2f9c969f5caa93d2f8f4d60f1da5"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgMenuEntryClicked.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgMenuEntryClicked.md",
+    "bytes": 258,
+    "sha256": "e45b7e06e005bc900c86c814f6103fd4860a780236eac18165611accdf4000f3"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgModBaseFromName.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgModBaseFromName.md",
+    "bytes": 257,
+    "sha256": "6baa8f9b1aa81d596adbf8bc1a196c0264c93236d57b142364d906c6a076d091"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgReleaseEncodeTypeBuffer.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgReleaseEncodeTypeBuffer.md",
+    "bytes": 265,
+    "sha256": "d599991b1ba31ff5aafb36e69dee1e38f8b09d9270c3928694e78cb5e7bbac9b"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptAbort.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptAbort.md",
+    "bytes": 253,
+    "sha256": "83cc103415106b7913754a0c84a06c1620d1687f18adb94d9df05474f54c3ace"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptBpGet.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptBpGet.md",
+    "bytes": 253,
+    "sha256": "c65f807670c0bb29cabc6fbcf30d0a92851b69cbdcdca62e14f6ce5e291b838d"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptBpToggle.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptBpToggle.md",
+    "bytes": 256,
+    "sha256": "2c8150326c071cd3f1edb9527f91d3847d87829d14359fdcf2cb684935da92df"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptCmdExec.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptCmdExec.md",
+    "bytes": 255,
+    "sha256": "c3317471aa863cdd844d2a4dfe0823d951e550d820d8c9c8a216c0c4f01f84a9"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptGetBranchInfo.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptGetBranchInfo.md",
+    "bytes": 261,
+    "sha256": "a59d1c8a19ffce12a4db6bbe5e9962aa36135a4268a0cb8e8884db7993bde982"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptGetLineType.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptGetLineType.md",
+    "bytes": 259,
+    "sha256": "09e6929e13575b6e75380adbd73ec272b6d75360fbde9c5bd9c18397b924cf44"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptLoad.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptLoad.md",
+    "bytes": 252,
+    "sha256": "e959281e525cd0ee6d0be470724a9c0c37c5c7aabc4caf1d5fd54a1c71651635"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptRun.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptRun.md",
+    "bytes": 251,
+    "sha256": "c5b4e4df1a035c2ad0b60a7402f574d266803c7ea3efd0b559452776e5cce02b"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptSetIp.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptSetIp.md",
+    "bytes": 253,
+    "sha256": "475019231de5c596f020764c5ae13b9311cca6decbe0377a248cff1cbc9b2f2f"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptStep.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptStep.md",
+    "bytes": 252,
+    "sha256": "241cc5288e109e0a5c68b16726b6b94dcd81745bffd79028b83f61c4324b3d57"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgScriptUnload.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgScriptUnload.md",
+    "bytes": 254,
+    "sha256": "31155bc74030c71e52e11883933f4744a12a30987d2e4fa6855768fb6943f97b"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetAutoBookmarkAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetAutoBookmarkAt.md",
+    "bytes": 259,
+    "sha256": "afd8161534af0158ec421fca1aeece854480775165020116a04a8bc92a8f7ca8"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetAutoCommentAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetAutoCommentAt.md",
+    "bytes": 664,
+    "sha256": "443c92fa19eea917d79b06f6f35219785f6338d5983804e673f96570fa903477"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetAutoFunctionAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetAutoFunctionAt.md",
+    "bytes": 259,
+    "sha256": "0cfef523d5be7017bcc6f63eb73b6d469e91ebd482777b9634ebda74ae2f89f5"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetAutoLabelAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetAutoLabelAt.md",
+    "bytes": 256,
+    "sha256": "5311d91b9fa1891d6468f666d33a0e0a40da54f921b3d03a065b2e6de7ebf17b"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetBookmarkAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetBookmarkAt.md",
+    "bytes": 255,
+    "sha256": "94afa38fe1489042a9005113e683c07a6c74d7a7abb7b98e295ad6a387f651cf"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetCommentAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetCommentAt.md",
+    "bytes": 649,
+    "sha256": "5cd00408e451c0a855ebf070b916cc6fcdc0956a2c683ffdea19fdace71f17af"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetEncodeType.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetEncodeType.md",
+    "bytes": 255,
+    "sha256": "9dee0ec4a6a10986ee9743b2fe7902b8a204b2438214868dd6aaa7eb7382a7b6"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSetLabelAt.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSetLabelAt.md",
+    "bytes": 252,
+    "sha256": "2fab30b732ae3cb7146debdbfd5ccd4f559e404c6771fc767a7a8b7501691fda"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSettingsUpdated.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSettingsUpdated.md",
+    "bytes": 257,
+    "sha256": "9a12fb093179b0719b08c0da296a8f62ec11438c868b4f60e8e987491da8788b"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgStackCommentGet.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgStackCommentGet.md",
+    "bytes": 257,
+    "sha256": "51a54b7f1dda54c954df03b12033b9d7a341676e65360a7cbccc56dd501cdf3b"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSymbolEnum.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSymbolEnum.md",
+    "bytes": 252,
+    "sha256": "18db7781f722837d53a3ef7951951bd83d5312369c36381cfeb8b7e49f65aa1d"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgSymbolEnumFromCache.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgSymbolEnumFromCache.md",
+    "bytes": 261,
+    "sha256": "9f5cba218c07a7073f3d012d4e39041bf1728a8e24f996155a0bdac77f22d88c"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgValFromString.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgValFromString.md",
+    "bytes": 420,
+    "sha256": "a593ff32a2b06e460a88e0061c783e0caca2e036138eb4e30d1f6dd6aa1d62fe"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgValSetBuffer.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgValSetBuffer.md",
+    "bytes": 576,
+    "sha256": "c3aba2dc1e6fadbacb307b00bbefed992e6d62ea593553a1669f2082c78c6eb9"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgValSetScalar.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgValSetScalar.md",
+    "bytes": 507,
+    "sha256": "3700e75ba9476d085ea1c2286f4db34f82c8221cedb38a6ad6b28c1f77d349e2"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgValToString.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgValToString.md",
+    "bytes": 604,
+    "sha256": "0a82cdce08244b7dcb3957aecf9861a6d36831a41cfe684ae4c500abe388bb2d"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgWinEvent.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgWinEvent.md",
+    "bytes": 250,
+    "sha256": "810a8c74701ef814be8d77ca69d2873e06a00e9faf2024b21bcc5f42a3810cec"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgWinEventGlobal.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgWinEventGlobal.md",
+    "bytes": 256,
+    "sha256": "c092c685062f9650366262e1eb92b77f712d6c33a015175253e766b78406dbde"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgXrefAdd.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgXrefAdd.md",
+    "bytes": 249,
+    "sha256": "107b94064ad22ec21c60cd921f2e49fdc7cf6a7887d68c85300d7c5b21407319"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgXrefDelAll.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgXrefDelAll.md",
+    "bytes": 252,
+    "sha256": "ad0f04997624c3f04ab082c6ecb080cc17d8bb9b7a7df516984b64da0a7b5762"
+  },
+  {
+    "source": "docs/developers/functions/debug/DbgXrefGet.md",
+    "local": "references/upstream/docs/developers/functions/debug/DbgXrefGet.md",
+    "bytes": 249,
+    "sha256": "ba26c253cd08c8c43ba543f6aca5eaf92d0c667f3a5912f95ac95fae3cc584c8"
+  },
+  {
+    "source": "docs/developers/functions/debug/index.rst",
+    "local": "references/upstream/docs/developers/functions/debug/index.rst",
+    "bytes": 2044,
+    "sha256": "e5bd4f45a341f2822626f9d1dbd19b9fb5760c16953b120607ab3bbb6401d748"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAddLogMessage.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAddLogMessage.md",
+    "bytes": 1002,
+    "sha256": "8cd34fdf189d296d56d6a22859b12a6ba4ede08a1548613bf196647f2ac68022"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAddLogMessageHtml.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAddLogMessageHtml.md",
+    "bytes": 1165,
+    "sha256": "c0a4e7889f918f4282da2c0ed6d030037be37d6c7c390398ca9d61ba3c338a8a"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAddQWidgetTab.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAddQWidgetTab.md",
+    "bytes": 336,
+    "sha256": "80088843e01bb0ee03daff7f92fe880f79e8da9aa968c1244a571caa08354d53"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAddRecentFile.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAddRecentFile.md",
+    "bytes": 255,
+    "sha256": "bcfd961aa21a4149c2497c39747eb510065846bcfc2662980e8c6354fd9c37bd"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAddStatusBarMessage.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAddStatusBarMessage.md",
+    "bytes": 449,
+    "sha256": "680d4bf6e18c87443a51e04ebbf4c04e9e74bff11839c0b1510ddb73896d8127"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAutoCompleteAddCmd.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAutoCompleteAddCmd.md",
+    "bytes": 572,
+    "sha256": "b93c7e95cabdaa4bbe4fdddc559c8a6f5ded9782937964ad5a3af0015691b9d9"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAutoCompleteClearAll.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAutoCompleteClearAll.md",
+    "bytes": 262,
+    "sha256": "f76891785e9f2c9a78868f28793f8b5900b1548c9f0c8e451c8d41e92c8d7bce"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiAutoCompleteDelCmd.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiAutoCompleteDelCmd.md",
+    "bytes": 260,
+    "sha256": "bf19068d7eb9d31402fb9a38a8bec872f04f690b05df73e9d6f7478da6a36f81"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiCloseQWidgetTab.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiCloseQWidgetTab.md",
+    "bytes": 349,
+    "sha256": "863571cf06cb61cdcc0bc03048373adf0bfccbde8f314a718bb37c291fb3c696"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiDisasmAt.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiDisasmAt.md",
+    "bytes": 250,
+    "sha256": "390a38c3d812511bb8e0c83c43fa91f2c1f8f72a3fe4bf93be0622f6389c486c"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiDisplayWarning.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiDisplayWarning.md",
+    "bytes": 517,
+    "sha256": "4f66e7b93f47a8d45c8042d0aeab9629756413c4221e8c94cb34747ae5f65a6b"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiDumpAt.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiDumpAt.md",
+    "bytes": 363,
+    "sha256": "e98467b986175bc6dcd3f60148c6a292b5d0c3096e59f0bef4bb5d8bd64b135f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiDumpAtN.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiDumpAtN.md",
+    "bytes": 441,
+    "sha256": "65ec4f374cfc8c270d5cb235f4a605146de9712a24e477b4513780b9d6e49d5e"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiExecuteOnGuiThread.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiExecuteOnGuiThread.md",
+    "bytes": 419,
+    "sha256": "7dab7e7f402c08e0f29aeffd6fa24f3f2066d8bf787f73b30dca2ff6eeb2c06f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiExecuteOnGuiThreadEx.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiExecuteOnGuiThreadEx.md",
+    "bytes": 579,
+    "sha256": "39116e115c9bcee854d42b9d65320f8d01725cacf512dff37346d0b5b32b7d1c"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiFocusView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiFocusView.md",
+    "bytes": 438,
+    "sha256": "56921a3c1c90eb92dd65004f488de852d8965b2379b44e0687f912f2385a0903"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiGetDebuggeeNotes.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiGetDebuggeeNotes.md",
+    "bytes": 973,
+    "sha256": "931e4a91e131ef12e4070c9fcd601bfc91b15d6d785786ca539c03083b9f0360"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiGetDisassembly.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiGetDisassembly.md",
+    "bytes": 256,
+    "sha256": "5a368025ce91a3a7fc2e761d1305bc7f1e797c7dfde3de6a49cda611dd2cc4a7"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiGetGlobalNotes.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiGetGlobalNotes.md",
+    "bytes": 960,
+    "sha256": "b035be58ca45fe397f66cfd9bcc5b7ece248688af817b22844c56a34595db2d1"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiGetLineWindow.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiGetLineWindow.md",
+    "bytes": 255,
+    "sha256": "9c4f0a736dddbc44ac3a9526f39bee8f21ec3f944677508d46a71fe4d783312b"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiGetWindowHandle.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiGetWindowHandle.md",
+    "bytes": 311,
+    "sha256": "daebfc57ca402b4f8c2d7b49b70f72b29d80b060b76f03f3c78648450c406234"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiGraphAt.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiGraphAt.md",
+    "bytes": 249,
+    "sha256": "2998791f7a0bc273861bca96a441bb60ce9fb72ffa2b4f4ef5283986ca0c77e7"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiIsUpdateDisabled.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiIsUpdateDisabled.md",
+    "bytes": 1443,
+    "sha256": "b2961294eab69f17a7dc0202bd090c29a8b891f535ee8ce3cc070570feb33548"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiLoadGraph.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiLoadGraph.md",
+    "bytes": 251,
+    "sha256": "4f5606815e6bce7c1ba157331058ffbec5336005fe43d3ad5c7f8905969f4b34"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiLoadSourceFile.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiLoadSourceFile.md",
+    "bytes": 256,
+    "sha256": "d519dfedf477ed469afedd407fc1cdd8da8622f704dfaabc9ef71e74e2e99711"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiLogClear.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiLogClear.md",
+    "bytes": 290,
+    "sha256": "f2dd3164acec19c91236ed3c90a39be3b0d2db14fa6635b6d1e7e941e8e4cfbc"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiMenuAdd.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiMenuAdd.md",
+    "bytes": 1115,
+    "sha256": "a6d2abae782679bb2238d6fae3f9f7c31564042185595cbd417241cbfd834a9d"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiMenuAddEntry.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiMenuAddEntry.md",
+    "bytes": 1125,
+    "sha256": "1bcbe6474bf3794c26d561f4208ee44dd434badcfb5df338f7e399329f73c9b3"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiMenuAddSeparator.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiMenuAddSeparator.md",
+    "bytes": 1207,
+    "sha256": "7ce59d9533b21b2ce26ac279d11ac21ca3c4457c487f12c4c11147a01f9e7234"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiMenuClear.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiMenuClear.md",
+    "bytes": 1081,
+    "sha256": "548ebe74a7edf16812f7f90a7bc989cb0cf0edde90615298e5674a7e8e8245cd"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiMenuSetEntryIcon.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiMenuSetEntryIcon.md",
+    "bytes": 1128,
+    "sha256": "db91d7ff9e194ae0e0e297793c9e644985732c7887d04ec80d4ed61eeebfa043"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiMenuSetIcon.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiMenuSetIcon.md",
+    "bytes": 1160,
+    "sha256": "ddb0189323a92c5f76ce36e56ea41ee448add174370789cc29c7a5231f35e51b"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiOpenTraceFile.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiOpenTraceFile.md",
+    "bytes": 261,
+    "sha256": "7fdf78b28d07907f871d17aba3f2bcdea087943d3bdb7593952c6cf74df984bf"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceAddColumn.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceAddColumn.md",
+    "bytes": 1136,
+    "sha256": "70a297c937e6665035926339335317be473599c2d82ff2650bff24d83f5ceb12"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceDeleteAllColumns.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceDeleteAllColumns.md",
+    "bytes": 1017,
+    "sha256": "408cfda6945a41e10118c22177dff6d892b996ac5bbcd57576ca5d9d43e00bb3"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceGetCellContent.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceGetCellContent.md",
+    "bytes": 1446,
+    "sha256": "6ef5b2e4744c6353060b6ae2172f6192ccd22e7fddb2ad1228bc088a9528cf8f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceGetRowCount.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceGetRowCount.md",
+    "bytes": 1085,
+    "sha256": "54c8a60eba81cde762cafea952aa06bfbf733e1686a79af844003b3e8c6dde3f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceInitialize.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceInitialize.md",
+    "bytes": 1460,
+    "sha256": "98eb5c8e693b572ac836b0e6394ac8d9eeec703e728c8d66a9a3cef4d91b2552"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceReloadData.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceReloadData.md",
+    "bytes": 1018,
+    "sha256": "97f21491b011651c47b1dd9dbb0f321b068c936bf16a9bea99bc19b5570c8ef0"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceSetCellContent.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceSetCellContent.md",
+    "bytes": 2740,
+    "sha256": "5eece0f0081eddc81e9b7555332154f920975eccb4774847cb61a97542db9c61"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceSetCurrentTaskProgress.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceSetCurrentTaskProgress.md",
+    "bytes": 1517,
+    "sha256": "b5204b97bc7cf064b984787a17c696be39baa884821f0cb0ef17574a6bdbb3d3"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceSetProgress.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceSetProgress.md",
+    "bytes": 1325,
+    "sha256": "7b56a61622b1216b757bc3dd5820a1918c4f3719c48d63291b0e845164b779ea"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceSetRowCount.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceSetRowCount.md",
+    "bytes": 1095,
+    "sha256": "a7816d25f53e3c146ced633e967f69b2e6650f58b5b0584d2ceea16b59267c3f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceSetSearchStartCol.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceSetSearchStartCol.md",
+    "bytes": 1074,
+    "sha256": "6b017754668c1c71a9b363ef8607c3af60779b99809d6a4dd08016bf7c69ba6f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiReferenceSetSingleSelection.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiReferenceSetSingleSelection.md",
+    "bytes": 1206,
+    "sha256": "8d8aa0ebdadfd43d6b86185f40df5f6627c5a59ba28a532fd63327e886261a47"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiRegisterScriptLanguage.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiRegisterScriptLanguage.md",
+    "bytes": 264,
+    "sha256": "cdd56b192a3dfed5e872bf01cee80c3e026402e8211f953dbb356d9a82c8d626"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiRepaintTableView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiRepaintTableView.md",
+    "bytes": 258,
+    "sha256": "b22cdf2f4c7eb74842d9272b94e826d21aaa9926738070f7cc44304852db01e5"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptAdd.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptAdd.md",
+    "bytes": 477,
+    "sha256": "cd6e7a3c52159d261d2b30b3379f6686bbe340441e6906827f267e68e16ada1b"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptClear.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptClear.md",
+    "bytes": 133,
+    "sha256": "7b65fff12373fddb20af6b9178d5ef225504c87fd1ae9eac0ae7a2e021685273"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptEnableHighlighting.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptEnableHighlighting.md",
+    "bytes": 420,
+    "sha256": "a09ae1dfcb66ba3d1ba13754f82f470d2eae5c77246ac9458be437ae0c73f4fb"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptError.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptError.md",
+    "bytes": 384,
+    "sha256": "962f49be25edca8906c6001c9d8e272c8ef07cb0205e162fa0c1cc7e72c6e2a7"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptMessage.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptMessage.md",
+    "bytes": 291,
+    "sha256": "897aa756a51cc82b339ce9288f0103a6a90b8f76abf3a2f66d0e4529119d8840"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptMsgyn.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptMsgyn.md",
+    "bytes": 347,
+    "sha256": "1161072a0dbbba324f2b73c5128c4b319e4d16f79711092155b6e36497440398"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptSetInfoLine.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptSetInfoLine.md",
+    "bytes": 304,
+    "sha256": "caa863505c00e66bf1b96b5c37afda986d8dacd5b53b625f4a33ba3c4db34ee1"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptSetIp.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptSetIp.md",
+    "bytes": 316,
+    "sha256": "e425a7c7e9d31c6f7c2627e3d0c1359aa48660ac533141210054f835529965bb"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiScriptSetTitle.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiScriptSetTitle.md",
+    "bytes": 340,
+    "sha256": "7b30f116e206044a49a8c4a60bcc3548d7f32bfac820563a1a1efb4c5ae66af7"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSelectionGet.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSelectionGet.md",
+    "bytes": 744,
+    "sha256": "e760d3368a4b061da4353e7622539ec848b98060968bb45e5ad6b32e55bc0f01"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSelectionSet.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSelectionSet.md",
+    "bytes": 764,
+    "sha256": "2a9286315019f2b693b574aa684146cbb1bbe37a08f5c97ba38b7c94a7424223"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSetDebugState.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSetDebugState.md",
+    "bytes": 255,
+    "sha256": "41af1bb1c2f028806041cc85d7781d21d8ae41ba171cc05040036b12b7e0555f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSetDebuggeeNotes.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSetDebuggeeNotes.md",
+    "bytes": 751,
+    "sha256": "a339ccc7e979c26f45c3f36a9d9a753602dfa1befff13a8b111929fc3ea3ebf2"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSetGlobalNotes.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSetGlobalNotes.md",
+    "bytes": 823,
+    "sha256": "b08ddf5637827efb1e2dfa2e9619c9e7c124f62b950899667ad4a9bdd03516d6"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSetLastException.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSetLastException.md",
+    "bytes": 258,
+    "sha256": "3aaa1884ea01706d8e8af63ab45a6ff85a85a5896063a6c3820f3a637658094b"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiShowCpu.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiShowCpu.md",
+    "bytes": 291,
+    "sha256": "aa0ad05f73f19af6f98282333ff2feffb5bb0e4b22dfb7caea01b879e5b1010a"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiShowQWidgetTab.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiShowQWidgetTab.md",
+    "bytes": 256,
+    "sha256": "3369848d864d13ba7ee0baf9340edc7ff47e5f0e902a8ed699d6c07e6c1a077c"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiStackDumpAt.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiStackDumpAt.md",
+    "bytes": 253,
+    "sha256": "6b02a38ef09aedfca5acb98a7d086709e864814408ca0e2d6630f554da18564f"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSymbolLogAdd.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSymbolLogAdd.md",
+    "bytes": 647,
+    "sha256": "e6789f0a25e5700886767fbdd7016b48460f86eda8779c05eca148a87adbfe9e"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSymbolLogClear.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSymbolLogClear.md",
+    "bytes": 468,
+    "sha256": "3909cc335f5cfc88026fc6a03e885679a3f2b72848681e905be6f31526f08822"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSymbolRefreshCurrent.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSymbolRefreshCurrent.md",
+    "bytes": 507,
+    "sha256": "2a310847a36539e3e6ca179f04160499ecb62e0cfaf17f6573e7b8035e962009"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSymbolSetProgress.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSymbolSetProgress.md",
+    "bytes": 699,
+    "sha256": "8ab1a3ae8e828543a98b56c8b3ee7260c405c795cdd093348849c9dba9639383"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiSymbolUpdateModuleList.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiSymbolUpdateModuleList.md",
+    "bytes": 1229,
+    "sha256": "ac43e156544be0122723d9f2f6dcb4c32362335254490a6e1f817bb084e01c36"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUnregisterScriptLanguage.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUnregisterScriptLanguage.md",
+    "bytes": 266,
+    "sha256": "6ed015d4305fee63851345c493cf346fd269f7f31a885912843693ff8550e219"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateAllViews.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateAllViews.md",
+    "bytes": 1191,
+    "sha256": "9a6216758699d6402d3e1d2e4ced6653df6576e840f6450a8e259fa41723048d"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateArgumentWidget.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateArgumentWidget.md",
+    "bytes": 1202,
+    "sha256": "f5fbad4f25d79baccdf6cd09b69592d94f2b01b5db64548cfe3eb9da973801fe"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateBreakpointsView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateBreakpointsView.md",
+    "bytes": 1205,
+    "sha256": "66d41a9ed1ddf372f468cc03685b21de0208f8d318680e43f969e9267091ed18"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateCallStack.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateCallStack.md",
+    "bytes": 1188,
+    "sha256": "ee85f7ce3b5ffa23b1834b72e6c4cebfaa95305e3bebb1cfacd001e7880935bb"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateDisable.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateDisable.md",
+    "bytes": 1345,
+    "sha256": "13f6270e8e7e6216e660d7027632f58734ce17a9188b25aeaade0e73d80c95c6"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateDisassemblyView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateDisassemblyView.md",
+    "bytes": 1215,
+    "sha256": "edfadffbb9dd90fee206855c9968b14649eaccc3d22dee484eb61d4d425c6405"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateDumpView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateDumpView.md",
+    "bytes": 1178,
+    "sha256": "bd63841b9440204d2737dc62703a88e3be9448ec9a8b29a374bc83a09ed2cf83"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateEnable.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateEnable.md",
+    "bytes": 1597,
+    "sha256": "1732c8c06608e1e2e3e167a5cdb17a2c4be851d7c4680e7156a13d2757089ee8"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateGraphView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateGraphView.md",
+    "bytes": 1181,
+    "sha256": "79a3ca7847a61d4594097c64c11163667349b0eb1f40a0a8e72d17a967e1712b"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateMemoryView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateMemoryView.md",
+    "bytes": 1185,
+    "sha256": "8e9a0f30644f35a6ae26811a7ee2a3965e68810f165a194f7a27c7b69a9f173a"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdatePatches.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdatePatches.md",
+    "bytes": 1172,
+    "sha256": "e69991889e539300cde6c952b14006797e203811ff200360031ad3ce69d7c6ab"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateRegisterView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateRegisterView.md",
+    "bytes": 1194,
+    "sha256": "df83c3938691369daa54adc973df3076362837bff7360e8da78e569d453492ee"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateSEHChain.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateSEHChain.md",
+    "bytes": 1177,
+    "sha256": "154d82f622f9a3f40298271014c4bd16b947ffed260e24766f64f629ae4fc344"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateSideBar.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateSideBar.md",
+    "bytes": 1172,
+    "sha256": "af1e4c8123d219ff42d811a9f34febc9bd4e304d0f2e49f0ce7c7f95de37fef4"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateThreadView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateThreadView.md",
+    "bytes": 1186,
+    "sha256": "a45a51ea97782de9a2f0e5b45bc59b1f26a703cbe1e2fffb58f53c82f1e5afba"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateTimeWastedCounter.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateTimeWastedCounter.md",
+    "bytes": 1198,
+    "sha256": "0549a164f149ac5236c4ee8b1216a050965d0a439f4433eac92508b5c3528ab5"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateWatchView.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateWatchView.md",
+    "bytes": 1184,
+    "sha256": "8e3007a5b3d0359a4e4832a134aa3fa1546a2ded5a3c11242fb00208cd666cdb"
+  },
+  {
+    "source": "docs/developers/functions/gui/GuiUpdateWindowTitle.md",
+    "local": "references/upstream/docs/developers/functions/gui/GuiUpdateWindowTitle.md",
+    "bytes": 1356,
+    "sha256": "244cb340a4f20bbc35d429f31b0ec9b5fa2eae3fcb151933e3ef85643af5525a"
+  },
+  {
+    "source": "docs/developers/functions/gui/index.rst",
+    "local": "references/upstream/docs/developers/functions/gui/index.rst",
+    "bytes": 2174,
+    "sha256": "b2fe08269feacba7e1a7eee45712bcfe1b1abac85553ea00a892c11161cdea87"
+  },
+  {
+    "source": "docs/developers/functions/index.rst",
+    "local": "references/upstream/docs/developers/functions/index.rst",
+    "bytes": 212,
+    "sha256": "5b2dcca10a45d6dfb009736e6ff03f8dcd2e84de00208202ec976da9ef4cb4c9"
+  },
+  {
+    "source": "docs/developers/index.rst",
+    "local": "references/upstream/docs/developers/index.rst",
+    "bytes": 838,
+    "sha256": "1dfa851759b285768854d542adba1195bcad2ff3189caa5da1fc18ebc623dd27"
+  },
+  {
+    "source": "docs/developers/plugins/API/debugpause.rst",
+    "local": "references/upstream/docs/developers/plugins/API/debugpause.rst",
+    "bytes": 572,
+    "sha256": "5368162e43acc2c34bf83649e38dafd5c4c2eb052392ce5359980696ac9d553f"
+  },
+  {
+    "source": "docs/developers/plugins/API/debugskipexceptions.rst",
+    "local": "references/upstream/docs/developers/plugins/API/debugskipexceptions.rst",
+    "bytes": 521,
+    "sha256": "018a0f84dc24b10b2a4c15dbb1f94624ee56d9368722a1625b00209213fd0bbf"
+  },
+  {
+    "source": "docs/developers/plugins/API/hash.rst",
+    "local": "references/upstream/docs/developers/plugins/API/hash.rst",
+    "bytes": 440,
+    "sha256": "2525e0d5e80fffa82e7f18aa5b056fc50910ea32df0865c047209a50bb1dae8a"
+  },
+  {
+    "source": "docs/developers/plugins/API/index.rst",
+    "local": "references/upstream/docs/developers/plugins/API/index.rst",
+    "bytes": 626,
+    "sha256": "b657719f924e466aedaa523cb9417ff3225cc1e32070daafe019eab03a2dd5cf"
+  },
+  {
+    "source": "docs/developers/plugins/API/logprintf.rst",
+    "local": "references/upstream/docs/developers/plugins/API/logprintf.rst",
+    "bytes": 499,
+    "sha256": "42a19a7062d2f11c8ec30fd1b60b6d7cbafd45a2fbd5b10f23ae8b8f14248dc8"
+  },
+  {
+    "source": "docs/developers/plugins/API/logputs.rst",
+    "local": "references/upstream/docs/developers/plugins/API/logputs.rst",
+    "bytes": 403,
+    "sha256": "ecc7214aff19b06b97a444208dcc85338ddf31285b45a379f3073c9c136abe6a"
+  },
+  {
+    "source": "docs/developers/plugins/API/menuadd.rst",
+    "local": "references/upstream/docs/developers/plugins/API/menuadd.rst",
+    "bytes": 500,
+    "sha256": "8cd19b61d69b3ec5ae2a20e6d1551afaa4b9e523d056fa49b8bc35d73281bff1"
+  },
+  {
+    "source": "docs/developers/plugins/API/menuaddentry.rst",
+    "local": "references/upstream/docs/developers/plugins/API/menuaddentry.rst",
+    "bytes": 718,
+    "sha256": "b5c3f1ee9a96228181d7256cefbcb2d0607de92ff0e898436b2a5339c51600c1"
+  },
+  {
+    "source": "docs/developers/plugins/API/menuaddseparator.rst",
+    "local": "references/upstream/docs/developers/plugins/API/menuaddseparator.rst",
+    "bytes": 410,
+    "sha256": "7f0ce0be871e0850cc5a76dd1df3fce4e3c9ddc6d88a2dd0a73f5d19aaeca54d"
+  },
+  {
+    "source": "docs/developers/plugins/API/menuclear.rst",
+    "local": "references/upstream/docs/developers/plugins/API/menuclear.rst",
+    "bytes": 413,
+    "sha256": "c03bdfd95944bef3a6b0c1a9d4bf831e36e9800a78838d1aea55a7b6c5ce01ae"
+  },
+  {
+    "source": "docs/developers/plugins/API/menuentrysetchecked.rst",
+    "local": "references/upstream/docs/developers/plugins/API/menuentrysetchecked.rst",
+    "bytes": 769,
+    "sha256": "9fa2b9932b2d085b43ce3f30ece6066586d69becddaa0107e4815325b76aa6d8"
+  },
+  {
+    "source": "docs/developers/plugins/API/menuentryseticon.rst",
+    "local": "references/upstream/docs/developers/plugins/API/menuentryseticon.rst",
+    "bytes": 570,
+    "sha256": "02edf48191449e239169b74cd58e58dc7322e67906cd0feb0f3d843a873315fe"
+  },
+  {
+    "source": "docs/developers/plugins/API/menuseticon.rst",
+    "local": "references/upstream/docs/developers/plugins/API/menuseticon.rst",
+    "bytes": 450,
+    "sha256": "49dff39b8863dc0d540e3c88d34c122f9519f3750c7468dda5b3f41b243ddbcd"
+  },
+  {
+    "source": "docs/developers/plugins/API/registercallback.rst",
+    "local": "references/upstream/docs/developers/plugins/API/registercallback.rst",
+    "bytes": 2472,
+    "sha256": "4bfc498c2e0c59ef973e4420c1bbca38b312d3d38e41705e4c7d70ee72f52a37"
+  },
+  {
+    "source": "docs/developers/plugins/API/registercommand.rst",
+    "local": "references/upstream/docs/developers/plugins/API/registercommand.rst",
+    "bytes": 1122,
+    "sha256": "24a528b5569146212bba2f5e79c9ae5e1bd5542f3df489118206d7398775fe19"
+  },
+  {
+    "source": "docs/developers/plugins/API/registerexprfunction.rst",
+    "local": "references/upstream/docs/developers/plugins/API/registerexprfunction.rst",
+    "bytes": 1150,
+    "sha256": "6cd40a8cd1b961832bf83f898e4e7b710247e79bc10c901125e89240db9338cb"
+  },
+  {
+    "source": "docs/developers/plugins/API/registerexprfunctionex.rst",
+    "local": "references/upstream/docs/developers/plugins/API/registerexprfunctionex.rst",
+    "bytes": 2157,
+    "sha256": "50c5d2c2f1da2f79583363098606579f5ff93d3ef0b6a67df5d85c63d754cf69"
+  },
+  {
+    "source": "docs/developers/plugins/API/registerformatfunction.rst",
+    "local": "references/upstream/docs/developers/plugins/API/registerformatfunction.rst",
+    "bytes": 1234,
+    "sha256": "f1c02e8342a83ea0196827fd4b0781bfe63e62e203fa2051e8c0d09d423139b8"
+  },
+  {
+    "source": "docs/developers/plugins/API/startscript.rst",
+    "local": "references/upstream/docs/developers/plugins/API/startscript.rst",
+    "bytes": 445,
+    "sha256": "3a07501b776fa04f2b3f0e4466ac90cffafa89760a877528d31b3d2bf2597aa4"
+  },
+  {
+    "source": "docs/developers/plugins/API/unregistercallback.rst",
+    "local": "references/upstream/docs/developers/plugins/API/unregistercallback.rst",
+    "bytes": 1082,
+    "sha256": "b6027dee60d95a0ded20481c27a5a1176d9e89da38979b19733bb6188275b686"
+  },
+  {
+    "source": "docs/developers/plugins/API/unregistercommand.rst",
+    "local": "references/upstream/docs/developers/plugins/API/unregistercommand.rst",
+    "bytes": 614,
+    "sha256": "360fd1d1e576b8127690dfd758c75acfe91bb12cba07310115c67f7f1275a0d7"
+  },
+  {
+    "source": "docs/developers/plugins/API/unregisterexprfunction.rst",
+    "local": "references/upstream/docs/developers/plugins/API/unregisterexprfunction.rst",
+    "bytes": 712,
+    "sha256": "6c27001ec013772a98c509d13f515456fe2babda0a0d4c93c160cfe3227f0467"
+  },
+  {
+    "source": "docs/developers/plugins/API/unregisterformatfunction.rst",
+    "local": "references/upstream/docs/developers/plugins/API/unregisterformatfunction.rst",
+    "bytes": 711,
+    "sha256": "b24e6b7916c1acfd2212b9bb74a02df06e67d47b0cee7ea3a4eb3fec066a62d1"
+  },
+  {
+    "source": "docs/developers/plugins/API/waituntilpaused.rst",
+    "local": "references/upstream/docs/developers/plugins/API/waituntilpaused.rst",
+    "bytes": 326,
+    "sha256": "efe7a7f4454efb64c575828c249d03c2a5b9d398b55c83585cc48e2afa36c5bd"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/index.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/index.rst",
+    "bytes": 1412,
+    "sha256": "7134374cc310f5ece39d75306eb137709bbb2de3e18e14d3c937eab2c52884fe"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbattach.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbattach.rst",
+    "bytes": 139,
+    "sha256": "3e2289800282a37688308d3790dfb121b5969ae797c52b1c653f387b49255369"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbbreakpoint.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbbreakpoint.rst",
+    "bytes": 220,
+    "sha256": "72f963b892d1df05c4e792c6c4ffc4ea88f7230767cb41ce66e18cb8b8605c04"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbcreateprocess.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbcreateprocess.rst",
+    "bytes": 447,
+    "sha256": "6c6ad4c3851031278987dfe016bf67fe2c867d89974d2f550ca82dff0c367982"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbcreatethread.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbcreatethread.rst",
+    "bytes": 369,
+    "sha256": "fc97eab9808e3f6f6c3d8d0dfd519bb8681a13e8b55436137b5696850a3dc68f"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbdebugevent.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbdebugevent.rst",
+    "bytes": 272,
+    "sha256": "6fbb1994fe9acd700bb790b6840dc5f5b67fa9ecc64a4a1a2fce2f28a993818d"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbdetach.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbdetach.rst",
+    "bytes": 160,
+    "sha256": "1e5de7ad6cec614c7c35113058169320e4fc6a32bf8dcb4ac341df1d88306e16"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbexception.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbexception.rst",
+    "bytes": 269,
+    "sha256": "cb3ba210f7678472c06dacc08b928c9f039ec62f98940446cdc071fcc57a9c41"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbexitprocess.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbexitprocess.rst",
+    "bytes": 229,
+    "sha256": "025429e02c4819159d54a0f1df7972e1d104570a85ceb24ed16b43aa07673a9c"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbexitthread.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbexitthread.rst",
+    "bytes": 309,
+    "sha256": "c7fd0af5129cc83917e13e37d512caf138f354d7591f232848058d7aea37e884"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbfiltersymbol.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbfiltersymbol.rst",
+    "bytes": 258,
+    "sha256": "0def58a10cba2c2b72e61ada2930171cad64502b8bcccd5e07eb9b53abda5bbf"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbinitdebug.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbinitdebug.rst",
+    "bytes": 185,
+    "sha256": "f8d7acc641253b9927819ae56aa827ead08c486899c23323dd6b515d0ecc01de"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbloaddll.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbloaddll.rst",
+    "bytes": 323,
+    "sha256": "e9c6bb6d4351745e5c3284a76f9c66800059d4ffc51a6e911a757821ddf1bd24"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbloadsavedb.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbloadsavedb.rst",
+    "bytes": 340,
+    "sha256": "35e96459b3799458b1c5cba5f67533e99cd5d03698d6babff3855f0803ab7fc6"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbmenuentry.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbmenuentry.rst",
+    "bytes": 216,
+    "sha256": "0eafd71fe42a97ac67d7f2cc8e92eae007967e8eefb20fe9737b0d6fb1d401ea"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcboutputdebugstring.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcboutputdebugstring.rst",
+    "bytes": 279,
+    "sha256": "7793ad4f78fdafca5193c633ae88400474826ede4f940d2dda448cd7a537eb7e"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbpausedebug.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbpausedebug.rst",
+    "bytes": 244,
+    "sha256": "8b11a3db8f86e32a8092f023a689385c7037c9b3d14e878d54edec6e65f39040"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbresumedebug.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbresumedebug.rst",
+    "bytes": 195,
+    "sha256": "880314f855bf5addda405acbf8bb1c2e05a99c6f101efc3227f2aa4761201c04"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbstepped.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbstepped.rst",
+    "bytes": 193,
+    "sha256": "0fe7d023a068cd4a5f9ff64eab43514dd71522b30860b036caa2817d00ec4b64"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbstopdebug.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbstopdebug.rst",
+    "bytes": 184,
+    "sha256": "5421365387b73f1e312575bcd1beff754b48710766b7d68d8649f7bf4a805f81"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbsystembreakpoint.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbsystembreakpoint.rst",
+    "bytes": 278,
+    "sha256": "7f1ff36fc885f7a5f22752a63a2897388be89d8ad56ade77152be2ef7345e087"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbtraceexecute.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbtraceexecute.rst",
+    "bytes": 214,
+    "sha256": "26b6d880d014ea13f713d6349979096fc5bba5ef77398b4a46065c164e0b1f77"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbunloaddll.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbunloaddll.rst",
+    "bytes": 261,
+    "sha256": "bb3f8c1197aa4ec3dc0ccdb2d3f2f5ab832828082d61c63a4b720c5dad08b92c"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbwinevent.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbwinevent.rst",
+    "bytes": 424,
+    "sha256": "3104f44b06d2fd676e71b70841709963485c0ba41ac956f546858239b8cb1a08"
+  },
+  {
+    "source": "docs/developers/plugins/Callbacks/plugcbwineventglobal.rst",
+    "local": "references/upstream/docs/developers/plugins/Callbacks/plugcbwineventglobal.rst",
+    "bytes": 579,
+    "sha256": "dc1b001d3597cf9b7a5b04c22b1ae344119726487346d164b369624b67dfc29e"
+  },
+  {
+    "source": "docs/developers/plugins/Structures/index.rst",
+    "local": "references/upstream/docs/developers/plugins/Structures/index.rst",
+    "bytes": 167,
+    "sha256": "1715b1d28f82455442befa5eedf8ca8c81d5b76603bb7aeac6369640d6890d9d"
+  },
+  {
+    "source": "docs/developers/plugins/Structures/pluginit.rst",
+    "local": "references/upstream/docs/developers/plugins/Structures/pluginit.rst",
+    "bytes": 602,
+    "sha256": "c2f5f3a1e11f60605a6cf80b350189758d5a680e4dc8aa175de93effcc371469"
+  },
+  {
+    "source": "docs/developers/plugins/Structures/setupstruct.rst",
+    "local": "references/upstream/docs/developers/plugins/Structures/setupstruct.rst",
+    "bytes": 518,
+    "sha256": "83182442c125a5a0bd6afcdd9a49442c6e3d708fd90618f24328b08d56cf5bdf"
+  },
+  {
+    "source": "docs/developers/plugins/basics.md",
+    "local": "references/upstream/docs/developers/plugins/basics.md",
+    "bytes": 1937,
+    "sha256": "3129a2a211739f246f76d9472f6c97c8b284330edd7a5fdcb75afbf3d83ebd9f"
+  },
+  {
+    "source": "docs/developers/plugins/index.rst",
+    "local": "references/upstream/docs/developers/plugins/index.rst",
+    "bytes": 327,
+    "sha256": "d97cbd8bc47e8e4b6fe3738dae9169576f3c1ef2d699ae578ee1e3babf87caa5"
+  },
+  {
+    "source": "docs/developers/plugins/notes.md",
+    "local": "references/upstream/docs/developers/plugins/notes.md",
+    "bytes": 300,
+    "sha256": "d12958157e61377fbce0125f56c7dbef5e425120e2b5b5e5067d49c7811e7649"
+  },
+  {
+    "source": "docs/developers/tracefile.md",
+    "local": "references/upstream/docs/developers/tracefile.md",
+    "bytes": 5737,
+    "sha256": "6b56e79214985ccdfc6d2c48d25b47b314c67897616f8459c56cb8240824e427"
+  },
+  {
+    "source": "docs/gui/dialogs/Entropy.md",
+    "local": "references/upstream/docs/gui/dialogs/Entropy.md",
+    "bytes": 659,
+    "sha256": "3807702eacc56b51bc532f64ed1d0fa4425aa25fc54980c37d6dc268cf3b0025"
+  },
+  {
+    "source": "docs/gui/dialogs/index.rst",
+    "local": "references/upstream/docs/gui/dialogs/index.rst",
+    "bytes": 160,
+    "sha256": "ac2c4a0663f8ff6892a08a5d330710f8a1a67522b225dcda2ac6c94f40165ac6"
+  },
+  {
+    "source": "docs/gui/index.rst",
+    "local": "references/upstream/docs/gui/index.rst",
+    "bytes": 262,
+    "sha256": "8770593686efcb6088ecc82c678f8c22e6d43d05466905f95641b084abc382c8"
+  },
+  {
+    "source": "docs/gui/menus/Debug.rst",
+    "local": "references/upstream/docs/gui/menus/Debug.rst",
+    "bytes": 5298,
+    "sha256": "1fc039ed51fc1e02d60b2b57c7abf1f2a8146e4d00d1896e74f96d4d93b1adb4"
+  },
+  {
+    "source": "docs/gui/menus/Favourites.rst",
+    "local": "references/upstream/docs/gui/menus/Favourites.rst",
+    "bytes": 1207,
+    "sha256": "d1712eb8f1015928539eba9a2e239960dfca997aaa86b1fc18d9821054e94f72"
+  },
+  {
+    "source": "docs/gui/menus/File.rst",
+    "local": "references/upstream/docs/gui/menus/File.rst",
+    "bytes": 2214,
+    "sha256": "9c99e73e13d1b28be846970ab788fd9339ded45d426c2f21949b254350051071"
+  },
+  {
+    "source": "docs/gui/menus/Help.rst",
+    "local": "references/upstream/docs/gui/menus/Help.rst",
+    "bytes": 958,
+    "sha256": "ff65fb0e5577cfcfc084b493e9d6b76210d559f433753b5c5966f001f8c3ddee"
+  },
+  {
+    "source": "docs/gui/menus/Options.rst",
+    "local": "references/upstream/docs/gui/menus/Options.rst",
+    "bytes": 2009,
+    "sha256": "86b2d66a6995fff56397813640e24095261546dba7a0a0058cce52d9882aec89"
+  },
+  {
+    "source": "docs/gui/menus/Plugins.rst",
+    "local": "references/upstream/docs/gui/menus/Plugins.rst",
+    "bytes": 233,
+    "sha256": "5c1d2c36536baec942a677b5c8159459e441381f52b204d1d1b1cfb7c50c0652"
+  },
+  {
+    "source": "docs/gui/menus/index.rst",
+    "local": "references/upstream/docs/gui/menus/index.rst",
+    "bytes": 186,
+    "sha256": "079d3e849574038ca44c28b478931a9d042000e7bc6f3bc0df0d8818e7c892c0"
+  },
+  {
+    "source": "docs/gui/settings/Events.md",
+    "local": "references/upstream/docs/gui/settings/Events.md",
+    "bytes": 1148,
+    "sha256": "7e2dc75226cbfc4f6b9b849a885ac8e299dd4d0c5313efc00263438724aef2b6"
+  },
+  {
+    "source": "docs/gui/settings/Exceptions.md",
+    "local": "references/upstream/docs/gui/settings/Exceptions.md",
+    "bytes": 419,
+    "sha256": "c14c71daa99347cb45503774971202e961ac6c84c2f7137bcdd6e7127e2830b5"
+  },
+  {
+    "source": "docs/gui/settings/GUI.md",
+    "local": "references/upstream/docs/gui/settings/GUI.md",
+    "bytes": 3195,
+    "sha256": "1adc99480bd26597f6d7a0219c56cf3b88fb0a1657b4784cb6df17d89aff15ba"
+  },
+  {
+    "source": "docs/gui/settings/index.rst",
+    "local": "references/upstream/docs/gui/settings/index.rst",
+    "bytes": 275,
+    "sha256": "3ee56bd0430d36f5d2d7c942f20cd66748693c1717dee358cc953bd311125ce5"
+  },
+  {
+    "source": "docs/gui/settings/others.md",
+    "local": "references/upstream/docs/gui/settings/others.md",
+    "bytes": 1338,
+    "sha256": "9ee6be011e8d509d144925809c6bdf5751f60dd10fd65040b9c796eddc084b40"
+  },
+  {
+    "source": "docs/gui/tips.rst",
+    "local": "references/upstream/docs/gui/tips.rst",
+    "bytes": 2852,
+    "sha256": "8e70409282818d76b07e71223cf1968b85507dd93e85083ac045622b79014981"
+  },
+  {
+    "source": "docs/gui/translations.rst",
+    "local": "references/upstream/docs/gui/translations.rst",
+    "bytes": 303,
+    "sha256": "f88423021d3c3afe0f96d95d1ec95ac59032d2632c98e963a22791b9c62c7017"
+  },
+  {
+    "source": "docs/gui/unusualinst.rst",
+    "local": "references/upstream/docs/gui/unusualinst.rst",
+    "bytes": 538,
+    "sha256": "4996fb272d6ebace0fe77a8f429722cf0b1a8840d0ca2a739ade8a575409101a"
+  },
+  {
+    "source": "docs/gui/views/CPU.rst",
+    "local": "references/upstream/docs/gui/views/CPU.rst",
+    "bytes": 161,
+    "sha256": "c8a6ef4ebbdfbbce69e72b90b1d3655d2cbe837d4177d275b0b7970424be5efd"
+  },
+  {
+    "source": "docs/gui/views/CallStack.rst",
+    "local": "references/upstream/docs/gui/views/CallStack.rst",
+    "bytes": 944,
+    "sha256": "44a7561bdec3518d1ed4e5e8ac5fcea4e84506dddee68f9765dacbf6e99772a6"
+  },
+  {
+    "source": "docs/gui/views/Graph.rst",
+    "local": "references/upstream/docs/gui/views/Graph.rst",
+    "bytes": 641,
+    "sha256": "85bd6bafde09a431308925c29d257baf96beccc8afb02f7a507ff9ddd84105a1"
+  },
+  {
+    "source": "docs/gui/views/Log.rst",
+    "local": "references/upstream/docs/gui/views/Log.rst",
+    "bytes": 1173,
+    "sha256": "126fed2bf61dcad95423b363e975a2e3f52f3107d4c69c6e5d738640e12a43ba"
+  },
+  {
+    "source": "docs/gui/views/Notes.rst",
+    "local": "references/upstream/docs/gui/views/Notes.rst",
+    "bytes": 405,
+    "sha256": "a3a88e33ede96875c0cce1248fdd9064c2f4f66778f00bca16f78ca7f7f72d56"
+  },
+  {
+    "source": "docs/gui/views/Source.md",
+    "local": "references/upstream/docs/gui/views/Source.md",
+    "bytes": 463,
+    "sha256": "29335fec78fe8460710d021358623232b516f300138a0b3609cb46d289eff226"
+  },
+  {
+    "source": "docs/gui/views/Trace.md",
+    "local": "references/upstream/docs/gui/views/Trace.md",
+    "bytes": 2291,
+    "sha256": "f359cb216fb6769f3ba713501c459460fa2fba4b0c8d6ccb07d66b3275d3aaa8"
+  },
+  {
+    "source": "docs/gui/views/index.rst",
+    "local": "references/upstream/docs/gui/views/index.rst",
+    "bytes": 211,
+    "sha256": "223b924451eaebfe4b041a0d559f533237d0414a81dc6144f9039d8f4b38a9c9"
+  },
+  {
+    "source": "docs/index.rst",
+    "local": "references/upstream/docs/index.rst",
+    "bytes": 659,
+    "sha256": "d4a9e6eae65578d7dce4f1f33af3dc6b3458987c3de1360b46ab39a094915014"
+  },
+  {
+    "source": "docs/introduction/Commandline.md",
+    "local": "references/upstream/docs/introduction/Commandline.md",
+    "bytes": 453,
+    "sha256": "96de173d616c1e534545ad309a78c0662417e77739a05f3af52223ef159912bf"
+  },
+  {
+    "source": "docs/introduction/ConditionalBreakpoint.md",
+    "local": "references/upstream/docs/introduction/ConditionalBreakpoint.md",
+    "bytes": 4808,
+    "sha256": "4c6c3e2b48127a978a8310655b1ae6110a5126e3436ee00da2942cbe96ce674a"
+  },
+  {
+    "source": "docs/introduction/ConditionalTracing.md",
+    "local": "references/upstream/docs/introduction/ConditionalTracing.md",
+    "bytes": 3699,
+    "sha256": "8e032d9c721d1329eb2410f7d162079f5dd042d3acaeac0d466e14e6174c9977"
+  },
+  {
+    "source": "docs/introduction/Expression-functions.md",
+    "local": "references/upstream/docs/introduction/Expression-functions.md",
+    "bytes": 9135,
+    "sha256": "6d7181f1cf769c3ea8eff82e9100d9e83e16c557bbc77bd5c79a56e584dc2653"
+  },
+  {
+    "source": "docs/introduction/Expressions.md",
+    "local": "references/upstream/docs/introduction/Expressions.md",
+    "bytes": 2325,
+    "sha256": "c69a658116195ee139b8f09db64ab22e141618fc7295a4aa307c6609c96470f0"
+  },
+  {
+    "source": "docs/introduction/Feature-set.md",
+    "local": "references/upstream/docs/introduction/Feature-set.md",
+    "bytes": 1776,
+    "sha256": "99dd5a2fde25d25374456e4633fceb666bbc4517abbd6264b0c9c383301956f4"
+  },
+  {
+    "source": "docs/introduction/Formatting.md",
+    "local": "references/upstream/docs/introduction/Formatting.md",
+    "bytes": 4122,
+    "sha256": "2be9c236aa7b40725c837b9b638c22e0f288f5f07dde9ba593128cb1cb483310"
+  },
+  {
+    "source": "docs/introduction/Glossary.md",
+    "local": "references/upstream/docs/introduction/Glossary.md",
+    "bytes": 1385,
+    "sha256": "9e078780a55c8743f264abb3a27604286144aaece963535a29c5c752ccf46e4f"
+  },
+  {
+    "source": "docs/introduction/Inability.md",
+    "local": "references/upstream/docs/introduction/Inability.md",
+    "bytes": 641,
+    "sha256": "004a74def3a5f8ea56decec0ba4c7afb192db72a3d44f8362317820fecafc9cd"
+  },
+  {
+    "source": "docs/introduction/Input.md",
+    "local": "references/upstream/docs/introduction/Input.md",
+    "bytes": 53,
+    "sha256": "6a582c63b616ca033c84e69c466c0ee80ac9dc46322fb772315b78228dd347ad"
+  },
+  {
+    "source": "docs/introduction/Values.md",
+    "local": "references/upstream/docs/introduction/Values.md",
+    "bytes": 5061,
+    "sha256": "35d65512e49a2451e6e6271fc30e1a4b495c25c701869c38c3843f40079f25ff"
+  },
+  {
+    "source": "docs/introduction/Variables.md",
+    "local": "references/upstream/docs/introduction/Variables.md",
+    "bytes": 1547,
+    "sha256": "47b4a09ebd18dec72286b236a98f3e54dc07db2bf46b02862d11bbaebf156c74"
+  },
+  {
+    "source": "docs/introduction/index.rst",
+    "local": "references/upstream/docs/introduction/index.rst",
+    "bytes": 351,
+    "sha256": "8e8bdf482fa8759847a1b9979132e88f8bfbe73d6970fd0cfbd5cb67fda98427"
+  },
+  {
+    "source": "docs/licenses.md",
+    "local": "references/upstream/docs/licenses.md",
+    "bytes": 1149,
+    "sha256": "fee8060e66c2b814e7fac90facb46158894a7e79f8b7e30dd61043ff74fbdf56"
+  },
+  {
+    "source": "docs/requirements.txt",
+    "local": "references/upstream/docs/requirements.txt",
+    "bytes": 63,
+    "sha256": "bea23e2e9b6a5d3139783b7c1c4f36b3464c2f0905e324a6926b2124aeaed288"
+  },
+  {
+    "source": "script-plan.md",
+    "local": "references/upstream/script-plan.md",
+    "bytes": 7412,
+    "sha256": "d85d8511153ea24c3891e892f76b7594bd50fbdc554b6abb8d7cdf0a66f7fc7b"
+  },
+  {
+    "source": "src/cross/debugger/Dockerfile",
+    "local": "references/upstream/src/cross/debugger/Dockerfile",
+    "bytes": 1608,
+    "sha256": "f414177b938012645ed50257eb3e4171021c2b0abe2dad1c99a41ebfa2bdeb07"
+  },
+  {
+    "source": "src/cross/debugger/README.md",
+    "local": "references/upstream/src/cross/debugger/README.md",
+    "bytes": 157,
+    "sha256": "bbf4164ac18ec567d45a792a6c0eb9b0e88ce3dfa74151312b35d706655afd52"
+  },
+  {
+    "source": "src/cross/remote_server/README.md",
+    "local": "references/upstream/src/cross/remote_server/README.md",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "src/cross/remote_server/pyproject.toml",
+    "local": "references/upstream/src/cross/remote_server/pyproject.toml",
+    "bytes": 326,
+    "sha256": "f2ccf65b8669c5fd5eb91fc4877302b8db4680e5ddced8b8106a6706bebd0da2"
+  },
+  {
+    "source": "src/cross/tests/accessibility/README.md",
+    "local": "references/upstream/src/cross/tests/accessibility/README.md",
+    "bytes": 5566,
+    "sha256": "85b5bd6189277dd762bf091e05945266fefc158dff28847147515e72bd52140e"
+  },
+  {
+    "source": "src/cross/tests/accessibility/pyproject.toml",
+    "local": "references/upstream/src/cross/tests/accessibility/pyproject.toml",
+    "bytes": 375,
+    "sha256": "a88aa845b0eeacd4c465650ebcc6389f253249ce20bd0314f916252071a303b7"
+  },
+  {
+    "source": "src/test/screenreader/README.md",
+    "local": "references/upstream/src/test/screenreader/README.md",
+    "bytes": 3885,
+    "sha256": "586d2ebb05126a489582e9c113fb98a0b2899750c83d21d8ecb85909747eba10"
+  },
+  {
+    "source": "src/test/screenreader/pyproject.toml",
+    "local": "references/upstream/src/test/screenreader/pyproject.toml",
+    "bytes": 542,
+    "sha256": "568e797c88a2d293e7d8456acb61d693ae9d250869ebcc67d671a98ed88cf917"
+  },
+  {
+    "source": "src/tests/README.md",
+    "local": "references/upstream/src/tests/README.md",
+    "bytes": 5811,
+    "sha256": "eb98719de72b9b9e4f43e92d0c45f0c70b58e8e270f9ab591a425f6dff8e3599"
+  },
+  {
+    "source": "src/tests/attach_pause/README.md",
+    "local": "references/upstream/src/tests/attach_pause/README.md",
+    "bytes": 987,
+    "sha256": "e994a7126ae83a7e208524d54f28c6206851467b43965f30bc6b265f1bdaf43f"
+  },
+  {
+    "source": "src/tests/cmdline_attach/README.md",
+    "local": "references/upstream/src/tests/cmdline_attach/README.md",
+    "bytes": 472,
+    "sha256": "c680d88b8525bd5d53275d77350433a5b24127a2f75451e4ff126292d751c25d"
+  },
+  {
+    "source": "src/tests/cmdline_init/README.md",
+    "local": "references/upstream/src/tests/cmdline_init/README.md",
+    "bytes": 306,
+    "sha256": "07e5d2e587c8fddbb550eca60e124db260f2a4b624b1f81081cbc8f55ee7afe1"
+  },
+  {
+    "source": "src/tests/cmdline_setcommandline/README.md",
+    "local": "references/upstream/src/tests/cmdline_setcommandline/README.md",
+    "bytes": 307,
+    "sha256": "ae7af226a412cf633dc6fdd37a0ca4ab3e11b18a3532b033c3a9088a67559acd"
+  },
+  {
+    "source": "src/tests/database_callbacks/README.md",
+    "local": "references/upstream/src/tests/database_callbacks/README.md",
+    "bytes": 3633,
+    "sha256": "44efbbaf399f150b60d869de6ac6d608edea5a4cc5b146d49345bd2945f54518"
+  },
+  {
+    "source": "src/tests/guard_page/README.md",
+    "local": "references/upstream/src/tests/guard_page/README.md",
+    "bytes": 275,
+    "sha256": "8f2b42333d7f232981db9af64565e2f15acc3cc1ab9f458fe9e61b8419024c4e"
+  },
+  {
+    "source": "src/tests/issue2725/README.md",
+    "local": "references/upstream/src/tests/issue2725/README.md",
+    "bytes": 343,
+    "sha256": "9e9e866d62b7d172e1628a640ce1a6b472cc6deb87c4a1c8ad1a801a2d61cc7c"
+  },
+  {
+    "source": "src/tests/issue3803/README.md",
+    "local": "references/upstream/src/tests/issue3803/README.md",
+    "bytes": 767,
+    "sha256": "9c1c77e0b0fc221c39c0818655eb65964a78b9add77e290c481b5f643e872ab9"
+  },
+  {
+    "source": "src/tests/issue3808/README.md",
+    "local": "references/upstream/src/tests/issue3808/README.md",
+    "bytes": 444,
+    "sha256": "d663545d95e622ee8f03ab541d71700b9346bb9599387b3a89d9f32cc58e6639"
+  },
+  {
+    "source": "src/tests/membp/README.md",
+    "local": "references/upstream/src/tests/membp/README.md",
+    "bytes": 4479,
+    "sha256": "4320bddf14587de2ff62ad5edcf19bd2114907023fd1c821ee8b40d884f4b891"
+  },
+  {
+    "source": "src/tests/random_dll/README.md",
+    "local": "references/upstream/src/tests/random_dll/README.md",
+    "bytes": 736,
+    "sha256": "dfa686073acb5db3d48615553451559e3c6641abe2020ad972b7962a3b69238e"
+  },
+  {
+    "source": "src/tests/swbp_stale/README.md",
+    "local": "references/upstream/src/tests/swbp_stale/README.md",
+    "bytes": 591,
+    "sha256": "ef9af6221003c6406d87dae40746fa0342fb9e0530b5e9780de01aaa72d9f730"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 4873,
+    "sha256": "3fde26b4bc4d6da76124853ea29d6d81cc864b57e580439beae60eb3beacda18"
+  },
+  {
+    "source": "bridge_mcp_ghidra.py",
+    "local": "references/upstream/bridge_mcp_ghidra.py",
+    "bytes": 10886,
+    "sha256": "88a9b20b67f4399e8bd6a7d769923b61c9d9d7160eb887db4f53187807cd2707"
+  },
+  {
+    "source": "pom.xml",
+    "local": "references/upstream/pom.xml",
+    "bytes": 5009,
+    "sha256": "29874c71475bce0e64a007d2ebece208d157c89fc0d3ff15397a170a3f5fbc6b"
+  },
+  {
+    "source": "requirements.txt",
+    "local": "references/upstream/requirements.txt",
+    "bytes": 28,
+    "sha256": "79e299fd2460ca3c29f1f697a52e66946baa28c44f30e7814962160176d45f86"
+  },
+  {
+    "source": "src/main/java/com/lauriewired/GhidraMCPPlugin.java",
+    "local": "references/upstream/src/main/java/com/lauriewired/GhidraMCPPlugin.java",
+    "bytes": 67370,
+    "sha256": "9f5d8722ee6070ce081f0464f34e47f5e16a959f24711b533a89a724d3cc66d5"
+  }
+]

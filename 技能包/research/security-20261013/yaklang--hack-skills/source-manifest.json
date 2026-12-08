@@ -1,0 +1,87 @@
+{
+  "repo": "yaklang/hack-skills",
+  "ref": "main",
+  "commit": "6fbf0bc8d5c71830d62543a308d8744606c43d7c",
+  "fetchedAtUTC": "2026-10-13T06:38:39.903170+00:00",
+  "selectionOnly": true,
+  "fileCount": 9,
+  "totalBytes": 89147,
+  "requestedPathsAbsentAtCommit": [
+    "skills/api-authorization-and-bola/SCENARIOS.md"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/README.md",
+      "bytes": 41492,
+      "gitBlobSha": "786f67e5da8bee5fd88ecc4c8d613f735627d302",
+      "sha256": "3102fa528964657658f26e6b837597d327366d98dfad674819899e06eaf831b9"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/LICENSE",
+      "bytes": 1065,
+      "gitBlobSha": "b7e3dbbbce7914e27807a127493cfb1deb02131a",
+      "sha256": "92b640638bf4ca37756dee0284c84c3600e8d17a7fa61ac8c179d79bdb3ef735"
+    },
+    {
+      "path": "skills/hack/SKILL.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/skills/hack/SKILL.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/skills/hack/SKILL.md",
+      "bytes": 18804,
+      "gitBlobSha": "1de4d781b357d9c9ac73b31b4fa3e03341528f50",
+      "sha256": "1c8f84aa236ee3e6e8cc45e9cd37f2473a0248cdf28f6c52561372c5ae6a1796"
+    },
+    {
+      "path": "skills/hack/EVIDENCE_REPORT.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/skills/hack/EVIDENCE_REPORT.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/skills/hack/EVIDENCE_REPORT.md",
+      "bytes": 9332,
+      "gitBlobSha": "e6fb47f561a4eecc37f66c2cd7c1aa505cd2c9fc",
+      "sha256": "8b44b143c51d3feb70f12da5be43c17d13fb25cbd2a1f26378ace5594d2b0882"
+    },
+    {
+      "path": "skills/api-sec/SKILL.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/skills/api-sec/SKILL.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/skills/api-sec/SKILL.md",
+      "bytes": 2390,
+      "gitBlobSha": "fce21fdd90007c1a2a6fe56107768819e673e754",
+      "sha256": "d3da8c0ed9b11b621cda769310d9dea451e635909fc4a8911fc298243d0a4bca"
+    },
+    {
+      "path": "skills/auth-sec/SKILL.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/skills/auth-sec/SKILL.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/skills/auth-sec/SKILL.md",
+      "bytes": 2362,
+      "gitBlobSha": "ae926914a140d41b542a2ef2a76e636fc3c7c48d",
+      "sha256": "f960753f76bfcb0dc7014a0214588308d7799c1ed34d9c17f98d594a3e2447ab"
+    },
+    {
+      "path": "skills/api-authorization-and-bola/SKILL.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/skills/api-authorization-and-bola/SKILL.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/skills/api-authorization-and-bola/SKILL.md",
+      "bytes": 1795,
+      "gitBlobSha": "60bd2b0f889c6585582ec3eebbfe601b90ac9296",
+      "sha256": "449db8e0e1fdb64f7045d7f44773814ce0947ef382236b740051f2d8d16ef8ba"
+    },
+    {
+      "path": "skills/idor-broken-object-authorization/SKILL.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/skills/idor-broken-object-authorization/SKILL.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/skills/idor-broken-object-authorization/SKILL.md",
+      "bytes": 10671,
+      "gitBlobSha": "31a6b821f65eb8b46b3743f226698dd985d93ce8",
+      "sha256": "8e9370bf70d064ab2dc275a84ed56770422ccb740c932a81855390ed0dfbc7b0"
+    },
+    {
+      "path": "skills/business-logic-vuln/SKILL.md",
+      "localPath": "research/security-20261013/yaklang--hack-skills/upstream/skills/business-logic-vuln/SKILL.md",
+      "url": "https://raw.githubusercontent.com/yaklang/hack-skills/6fbf0bc8d5c71830d62543a308d8744606c43d7c/skills/business-logic-vuln/SKILL.md",
+      "bytes": 1236,
+      "gitBlobSha": "d9b0f96ae8da4d40ff1dc9a1e12df3611d8c4723",
+      "sha256": "f03a613f2d373d4f959e57f1448b1f03fa8904e452346f3cfdd5047d1fc93ce2"
+    }
+  ],
+  "upstreamCodeExecuted": false
+}

@@ -1,0 +1,69 @@
+{
+  "repo": "OthmanAdi/planning-with-files",
+  "ref": "master",
+  "commit": "ff349ebe322b4f86c3416a6fbcde515f1de32e8b",
+  "fetchedAtUTC": "2026-10-13T07:20:18.506116+00:00",
+  "selectionOnly": true,
+  "upstreamCodeExecuted": false,
+  "requestedPathsAbsentAtCommit": [],
+  "fileCount": 7,
+  "totalBytes": 148126,
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/general-skills-20261013/OthmanAdi--planning-with-files/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/ff349ebe322b4f86c3416a6fbcde515f1de32e8b/README.md",
+      "bytes": 102307,
+      "gitBlobSha": "be68eca8f63949bcda5991cd7dbc3a4966826cc7",
+      "sha256": "6f330773c87b469a03f5ed3985c6880433f4effb72638c3e5fa21592442606e5"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/general-skills-20261013/OthmanAdi--planning-with-files/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/ff349ebe322b4f86c3416a6fbcde515f1de32e8b/LICENSE",
+      "bytes": 1066,
+      "gitBlobSha": "a00edac2c06c65f72f6fa7dc75512541213aa771",
+      "sha256": "4f2e5ecfaa4e0833621cfe54c0bdc2f60f086c0925540d7bdc713517eafb3c84"
+    },
+    {
+      "path": ".codex/skills/planning-with-files/SKILL.md",
+      "localPath": "research/general-skills-20261013/OthmanAdi--planning-with-files/upstream/.codex/skills/planning-with-files/SKILL.md",
+      "url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/ff349ebe322b4f86c3416a6fbcde515f1de32e8b/.codex/skills/planning-with-files/SKILL.md",
+      "bytes": 11561,
+      "gitBlobSha": "728d5f8824402eed14a4c46043a4b24e62151a28",
+      "sha256": "25164f8e79311de7ba5367105edd60f520e19eb31c9e60fc4c3cb7bdcade88eb"
+    },
+    {
+      "path": ".codex/skills/planning-with-files/references/reference.md",
+      "localPath": "research/general-skills-20261013/OthmanAdi--planning-with-files/upstream/.codex/skills/planning-with-files/references/reference.md",
+      "url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/ff349ebe322b4f86c3416a6fbcde515f1de32e8b/.codex/skills/planning-with-files/references/reference.md",
+      "bytes": 8455,
+      "gitBlobSha": "9a742ab0c2037a46ea4e7ec9c89ceddc5b18fc91",
+      "sha256": "8f7d9cfe1971c5a32f3e5edb63ddfad73a11cc7de19d5065a6ec75fd118c0fdb"
+    },
+    {
+      "path": ".codex/skills/planning-with-files/references/examples.md",
+      "localPath": "research/general-skills-20261013/OthmanAdi--planning-with-files/upstream/.codex/skills/planning-with-files/references/examples.md",
+      "url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/ff349ebe322b4f86c3416a6fbcde515f1de32e8b/.codex/skills/planning-with-files/references/examples.md",
+      "bytes": 4518,
+      "gitBlobSha": "f228f8edc277f4a360a4ffe7b919be3d8591f1b9",
+      "sha256": "450355fac69e0fac93453b6c7383c8fb9ba3470662f6c8291080028f73ce00dc"
+    },
+    {
+      "path": "docs/codex.md",
+      "localPath": "research/general-skills-20261013/OthmanAdi--planning-with-files/upstream/docs/codex.md",
+      "url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/ff349ebe322b4f86c3416a6fbcde515f1de32e8b/docs/codex.md",
+      "bytes": 10982,
+      "gitBlobSha": "65361eccffd630b8475b20e03c33700d8323834c",
+      "sha256": "cb4185085ef359022211a7a7fd5acc7de633080d9870b9ebee81b12c459f3eae"
+    },
+    {
+      "path": "docs/quickstart.md",
+      "localPath": "research/general-skills-20261013/OthmanAdi--planning-with-files/upstream/docs/quickstart.md",
+      "url": "https://raw.githubusercontent.com/OthmanAdi/planning-with-files/ff349ebe322b4f86c3416a6fbcde515f1de32e8b/docs/quickstart.md",
+      "bytes": 9237,
+      "gitBlobSha": "0e7521a6d572e52cc4623c43c27b230b7bdbcd61",
+      "sha256": "e823a6bc37148cf8057976df4993f5821cf9d53a0c1531d05f04b451e7ec8a20"
+    }
+  ]
+}

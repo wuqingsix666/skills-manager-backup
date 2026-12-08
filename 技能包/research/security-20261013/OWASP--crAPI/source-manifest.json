@@ -1,0 +1,37 @@
+{
+  "repo": "OWASP/crAPI",
+  "ref": "develop",
+  "commit": "b5fc307f3e5f875809b095b771108ef342a33724",
+  "fetchedAtUTC": "2026-10-13T06:38:41.955426+00:00",
+  "selectionOnly": true,
+  "fileCount": 3,
+  "totalBytes": 22025,
+  "requestedPathsAbsentAtCommit": [],
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/security-20261013/OWASP--crAPI/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/OWASP/crAPI/b5fc307f3e5f875809b095b771108ef342a33724/README.md",
+      "bytes": 5777,
+      "gitBlobSha": "1f4237562fff7e79cba5cdca4faa1f5968eea0ff",
+      "sha256": "343aa66ae6ec5ac12367e2f4239445f4afedaf51790950f561dda728bbb3402a"
+    },
+    {
+      "path": "LICENSE.md",
+      "localPath": "research/security-20261013/OWASP--crAPI/upstream/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/OWASP/crAPI/b5fc307f3e5f875809b095b771108ef342a33724/LICENSE.md",
+      "bytes": 11311,
+      "gitBlobSha": "56f671bc59bfbd94d209b17c0960430680ce35c9",
+      "sha256": "c98881e3c37ee7331ff667bc0ae59415e5405ea18974c50fa44cd0308623415c"
+    },
+    {
+      "path": "docs/challenges.md",
+      "localPath": "research/security-20261013/OWASP--crAPI/upstream/docs/challenges.md",
+      "url": "https://raw.githubusercontent.com/OWASP/crAPI/b5fc307f3e5f875809b095b771108ef342a33724/docs/challenges.md",
+      "bytes": 4937,
+      "gitBlobSha": "8574528988a12272fdf887a63506214aaa17312c",
+      "sha256": "1f526b425369d0858c21c20ee9c903ac61e4dcbf55687b7647035ac706be4ae5"
+    }
+  ],
+  "upstreamCodeExecuted": false
+}

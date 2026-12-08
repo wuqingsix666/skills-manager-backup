@@ -1,0 +1,164 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 740,
+    "sha256": "33a81f5c9c6dcdb341d637296f65e5b8b5e07647a4651559dc93beb2d3f727e7"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 566,
+    "sha256": "8dc01d4504431a0fba0731c5cfea1503f252cbcc851410d22b028bd9a6517b82"
+  },
+  {
+    "source": ".readthedocs.yml",
+    "local": "references/upstream/.readthedocs.yml",
+    "bytes": 573,
+    "sha256": "e641ed54fa534915860239bbba083aba4ca682001237a20499a1d9d0d8dd6c2b"
+  },
+  {
+    "source": "API_CHANGES.md",
+    "local": "references/upstream/API_CHANGES.md",
+    "bytes": 3593,
+    "sha256": "d924b9ba9fdb96d99f520327642b75587670147cb37eeb44076e5e5b47b17574"
+  },
+  {
+    "source": "CODING_STYLE.md",
+    "local": "references/upstream/CODING_STYLE.md",
+    "bytes": 7363,
+    "sha256": "7d1a5e78e0f6bf2566b4d70abc03b013632987984d438f1503b825dcecee2ae5"
+  },
+  {
+    "source": "LICENSE.txt",
+    "local": "references/upstream/LICENSE.txt",
+    "bytes": 3910,
+    "sha256": "6e905a859f6d5ebf23d4b7cdfb8ac425c4ec5dd02b3b274901a967f3e452eb37"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 5752,
+    "sha256": "04560ea9cc45d4366232eaf46124103aaad5ae45587fd81e2b5108ec53d02600"
+  },
+  {
+    "source": "doc/Makefile",
+    "local": "references/upstream/doc/Makefile",
+    "bytes": 747,
+    "sha256": "65a0085f195b3c67ba47307d2876fdfb8cf275f1417945d5b57954cf3bea751a"
+  },
+  {
+    "source": "doc/source/basics.rst",
+    "local": "references/upstream/doc/source/basics.rst",
+    "bytes": 12896,
+    "sha256": "1ac3060a993cba63cf7618aa78a0b3ca8eb834fe5d65f8502c29be6bac9f53e6"
+  },
+  {
+    "source": "doc/source/complex-plugin.rst",
+    "local": "references/upstream/doc/source/complex-plugin.rst",
+    "bytes": 20902,
+    "sha256": "5d939272cb590251b836878aed62080bfc4a641d49be6b28912a1a02bb3e6a23"
+  },
+  {
+    "source": "doc/source/development.rst",
+    "local": "references/upstream/doc/source/development.rst",
+    "bytes": 107,
+    "sha256": "9997953c962693c350096d9db64e7ab2da15cb2557590733e95aa28d7993e6a9"
+  },
+  {
+    "source": "doc/source/getting-started-linux-tutorial.rst",
+    "local": "references/upstream/doc/source/getting-started-linux-tutorial.rst",
+    "bytes": 12552,
+    "sha256": "01309ca47d5130ccb58f106d773e5502e2294be6586d57392e6d56cd7933128f"
+  },
+  {
+    "source": "doc/source/getting-started-mac-tutorial.rst",
+    "local": "references/upstream/doc/source/getting-started-mac-tutorial.rst",
+    "bytes": 6384,
+    "sha256": "33d508b7a093ae99c777701c29c3415ab518168742e4ff36bf5cc343cd527776"
+  },
+  {
+    "source": "doc/source/getting-started-windows-tutorial.rst",
+    "local": "references/upstream/doc/source/getting-started-windows-tutorial.rst",
+    "bytes": 5793,
+    "sha256": "84276cb1de764fa9a32f20ea70b038241c9df6417eee2e8450e1bfa0fc610ede"
+  },
+  {
+    "source": "doc/source/glossary.rst",
+    "local": "references/upstream/doc/source/glossary.rst",
+    "bytes": 9535,
+    "sha256": "5511791f6f5ef184189072b07948a209ca6553c4c81c34a8ba5f69bc09a31e3d"
+  },
+  {
+    "source": "doc/source/index.rst",
+    "local": "references/upstream/doc/source/index.rst",
+    "bytes": 806,
+    "sha256": "819402a2499a1053e839b30256dcbfeee5df995407de9921804aa41c048fb540"
+  },
+  {
+    "source": "doc/source/simple-plugin.rst",
+    "local": "references/upstream/doc/source/simple-plugin.rst",
+    "bytes": 17532,
+    "sha256": "e055fb533e6b0f4d3d975b9e8a99eb11863ec05ff44a79c035db6f179f6ebcb5"
+  },
+  {
+    "source": "doc/source/symbol-tables.rst",
+    "local": "references/upstream/doc/source/symbol-tables.rst",
+    "bytes": 6537,
+    "sha256": "4fccc1e27d8067a68e5ea629889fd4334568955a09a583214dc986da7a9523e8"
+  },
+  {
+    "source": "doc/source/using-as-a-library.rst",
+    "local": "references/upstream/doc/source/using-as-a-library.rst",
+    "bytes": 14015,
+    "sha256": "086f679b8b99b563a5a432c4809886bae0990de57c743a10e76bcb626458db07"
+  },
+  {
+    "source": "doc/source/vol-cli.rst",
+    "local": "references/upstream/doc/source/vol-cli.rst",
+    "bytes": 6839,
+    "sha256": "1bbc209ffc60cf92bcee504b100f706c52327891a6bebb32a4ec469c41c8b476"
+  },
+  {
+    "source": "doc/source/vol2to3.rst",
+    "local": "references/upstream/doc/source/vol2to3.rst",
+    "bytes": 5971,
+    "sha256": "f9d8a9b113e56a6a24ca7a375d86d54b506ef40e020964481791d101200406c5"
+  },
+  {
+    "source": "doc/source/volshell.rst",
+    "local": "references/upstream/doc/source/volshell.rst",
+    "bytes": 11969,
+    "sha256": "988ad3a944de9494942ae158e8f36ec9c96b9bcd8641d5d13cb931ad80753750"
+  },
+  {
+    "source": "pyproject.toml",
+    "local": "references/upstream/pyproject.toml",
+    "bytes": 2368,
+    "sha256": "7dc76dc8a4da7bdda46f5e0b58951ccc508fffd8a20e8fc99884b41cf03c115b"
+  },
+  {
+    "source": "test/README.md",
+    "local": "references/upstream/test/README.md",
+    "bytes": 1241,
+    "sha256": "ca2771f3200e0022e6bfc2d644191f145c49ce7f73695c1ca8cb6327c8c1c57d"
+  },
+  {
+    "source": "test/test_cli.py",
+    "local": "references/upstream/test/test_cli.py",
+    "bytes": 2446,
+    "sha256": "ec5aae3260ea6b2743e2ab58499bfbf77f1e5e487c22693608f6efda2c25fa02"
+  },
+  {
+    "source": "vol.py",
+    "local": "references/upstream/vol.py",
+    "bytes": 504,
+    "sha256": "82f3c9c416243b0e41ff767c7485527e05064dbbc0c63f4250a4d03ea8df81b4"
+  },
+  {
+    "source": "volshell.py",
+    "local": "references/upstream/volshell.py",
+    "bytes": 321,
+    "sha256": "868115b3cf8654e438cb0bbda48d94090ca440df11ad8636d8238ac16593b301"
+  }
+]

@@ -1,0 +1,7760 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 232,
+    "crc32": "1a76e9c3",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.yaml",
+    "bytes": 739,
+    "crc32": "9197ed67",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/config.yml",
+    "bytes": 219,
+    "crc32": "90245909",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 481,
+    "crc32": "2c0664f1",
+    "symlink": false
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 874,
+    "crc32": "ffc689c4",
+    "symlink": false
+  },
+  {
+    "path": ".github/node-version.txt",
+    "bytes": 3,
+    "crc32": "8351f205",
+    "symlink": false
+  },
+  {
+    "path": ".github/pull_request_template.md",
+    "bytes": 164,
+    "crc32": "1f6131b9",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/autofix.yml",
+    "bytes": 1035,
+    "crc32": "b2e9cd6a",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/main.yml",
+    "bytes": 14118,
+    "crc32": "36184659",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/release.yml",
+    "bytes": 1112,
+    "crc32": "80287bb7",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 340,
+    "crc32": "9e003e3c",
+    "symlink": false
+  },
+  {
+    "path": ".python-version",
+    "bytes": 5,
+    "crc32": "1e187808",
+    "symlink": false
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 214,
+    "crc32": "b0c13028",
+    "symlink": false
+  },
+  {
+    "path": "CHANGELOG.md",
+    "bytes": 106232,
+    "crc32": "92de29eb",
+    "symlink": false
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 2868,
+    "crc32": "c2cd8534",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1079,
+    "crc32": "bd23954f",
+    "symlink": false
+  },
+  {
+    "path": "MANIFEST.in",
+    "bytes": 66,
+    "crc32": "e4b5c269",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 4015,
+    "crc32": "c9344643",
+    "symlink": false
+  },
+  {
+    "path": "SECURITY.md",
+    "bytes": 1347,
+    "crc32": "d2ab16da",
+    "symlink": false
+  },
+  {
+    "path": "codecov.yml",
+    "bytes": 346,
+    "crc32": "9e7bd772",
+    "symlink": false
+  },
+  {
+    "path": "docs/.gitignore",
+    "bytes": 65,
+    "crc32": "33ad8c12",
+    "symlink": false
+  },
+  {
+    "path": "docs/README.md",
+    "bytes": 724,
+    "crc32": "c859d1ec",
+    "symlink": false
+  },
+  {
+    "path": "docs/bucketassets/error.html",
+    "bytes": 216,
+    "crc32": "d7757c19",
+    "symlink": false
+  },
+  {
+    "path": "docs/bucketassets/robots.txt",
+    "bytes": 69,
+    "crc32": "08d9c2f3",
+    "symlink": false
+  },
+  {
+    "path": "docs/build.py",
+    "bytes": 586,
+    "crc32": "c2252465",
+    "symlink": false
+  },
+  {
+    "path": "docs/modd.conf",
+    "bytes": 82,
+    "crc32": "b61cce80",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_explicit.graffle/data.plist",
+    "bytes": 13239,
+    "crc32": "658c78d9",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_explicit.graffle/image3.icns",
+    "bytes": 97327,
+    "crc32": "3cdf818f",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_explicit.graffle/image6.tiff",
+    "bytes": 5075704,
+    "crc32": "6455f990",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_explicit_https.graffle/data.plist",
+    "bytes": 24732,
+    "crc32": "5fe2da73",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_explicit_https.graffle/image3.icns",
+    "bytes": 97327,
+    "crc32": "3cdf818f",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_explicit_https.graffle/image6.tiff",
+    "bytes": 5075704,
+    "crc32": "6455f990",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_transparent.graffle/data.plist",
+    "bytes": 18057,
+    "crc32": "4e93dd5c",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_transparent.graffle/image3.icns",
+    "bytes": 97327,
+    "crc32": "3cdf818f",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_transparent.graffle/image6.tiff",
+    "bytes": 5075704,
+    "crc32": "6455f990",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_transparent_https.graffle/data.plist",
+    "bytes": 25900,
+    "crc32": "9a2510df",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_transparent_https.graffle/image3.icns",
+    "bytes": 97327,
+    "crc32": "3cdf818f",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/_transparent_https.graffle/image6.tiff",
+    "bytes": 5075704,
+    "crc32": "6455f990",
+    "symlink": false
+  },
+  {
+    "path": "docs/raw/proxy-modes.vsdx",
+    "bytes": 192086,
+    "crc32": "d02c7a94",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/api-events.py",
+    "bytes": 5137,
+    "crc32": "79206163",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/api-render.py",
+    "bytes": 1874,
+    "crc32": "282cdd3a",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/clirecording/Dockerfile",
+    "bytes": 1157,
+    "crc32": "122f252c",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/clirecording/clidirector.py",
+    "bytes": 6104,
+    "crc32": "ceccf6e4",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/clirecording/docker/tmux.conf",
+    "bytes": 627,
+    "crc32": "f0074875",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/clirecording/generate_recordings.sh",
+    "bytes": 212,
+    "crc32": "0954bc92",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/clirecording/record.py",
+    "bytes": 333,
+    "crc32": "50a6955b",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/clirecording/screenplays.py",
+    "bytes": 10136,
+    "crc32": "e836b092",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/examples.py",
+    "bytes": 1707,
+    "crc32": "6488540b",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/filters.py",
+    "bytes": 208,
+    "crc32": "0562800b",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/options.py",
+    "bytes": 1628,
+    "crc32": "bf0b6198",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/pdoc-template/custom.css",
+    "bytes": 246,
+    "crc32": "6ee60d00",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/pdoc-template/frame.html.jinja2",
+    "bytes": 403,
+    "crc32": "66f93874",
+    "symlink": false
+  },
+  {
+    "path": "docs/scripts/pdoc-template/module.html.jinja2",
+    "bytes": 3367,
+    "crc32": "3d02b8c6",
+    "symlink": false
+  },
+  {
+    "path": "docs/setup.sh",
+    "bytes": 426,
+    "crc32": "1787d479",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/archetypes/default.md",
+    "bytes": 28,
+    "crc32": "98ac55e5",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/asciinema-player.css",
+    "bytes": 50722,
+    "crc32": "a82f55f0",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/asciinema-player.js",
+    "bytes": 582376,
+    "crc32": "f525204e",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/asciinema-tutorial.js",
+    "bytes": 1416,
+    "crc32": "78915c09",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/anchors.scss",
+    "bytes": 897,
+    "crc32": "a32d8d6e",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/asciinema-player.scss",
+    "bytes": 1277,
+    "crc32": "ac11e561",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/badges.scss",
+    "bytes": 335,
+    "crc32": "5d227a3a",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/example.scss",
+    "bytes": 157,
+    "crc32": "338fae07",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/github-button.scss",
+    "bytes": 243,
+    "crc32": "247c6e2d",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/search.scss",
+    "bytes": 350,
+    "crc32": "e64864a9",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/syntax-highlighting.scss",
+    "bytes": 205,
+    "crc32": "b3d76b77",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/components/syntax.css",
+    "bytes": 5090,
+    "crc32": "435b5467",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/content.scss",
+    "bytes": 1526,
+    "crc32": "e05f8ddc",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/header.scss",
+    "bytes": 545,
+    "crc32": "989005e6",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/layout.scss",
+    "bytes": 876,
+    "crc32": "60810f13",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/modern-normalize.css",
+    "bytes": 3573,
+    "crc32": "d38123b7",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/sidebar.scss",
+    "bytes": 1821,
+    "crc32": "c5316136",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/css/style.scss",
+    "bytes": 1005,
+    "crc32": "eab2e928",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/elasticlunr.min.js",
+    "bytes": 17929,
+    "crc32": "a8b48e18",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/logo-navbar.png",
+    "bytes": 2145,
+    "crc32": "b0cf9c1d",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_intercept_requests.cast",
+    "bytes": 187733,
+    "crc32": "7ed8ce31",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_intercept_requests_instructions.json",
+    "bytes": 2635,
+    "crc32": "9f837588",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_modify_requests.cast",
+    "bytes": 205883,
+    "crc32": "d118b310",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_modify_requests_instructions.json",
+    "bytes": 2842,
+    "crc32": "cb3c9a2f",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_replay_requests.cast",
+    "bytes": 119668,
+    "crc32": "45569ded",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_replay_requests_instructions.json",
+    "bytes": 1634,
+    "crc32": "8f8f4ff1",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_user_interface.cast",
+    "bytes": 500254,
+    "crc32": "5e053d64",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/recordings/mitmproxy_user_interface_instructions.json",
+    "bytes": 4243,
+    "crc32": "e3b7b16f",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/search.js",
+    "bytes": 4669,
+    "crc32": "e3f1d0ec",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/assets/version-selector.js",
+    "bytes": 2552,
+    "crc32": "64a421d4",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/config.toml",
+    "bytes": 494,
+    "crc32": "c8e4e655",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/_index.md",
+    "bytes": 4005,
+    "crc32": "585d5597",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons-api.md",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/_index.md",
+    "bytes": 35,
+    "crc32": "2e5796a0",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/api-changelog.md",
+    "bytes": 3524,
+    "crc32": "14ea98cb",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/commands.md",
+    "bytes": 4440,
+    "crc32": "0c7f2cf0",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/contentviews.md",
+    "bytes": 1991,
+    "crc32": "85a197e1",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/event-hooks.md",
+    "bytes": 742,
+    "crc32": "54a29626",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/examples.md",
+    "bytes": 133,
+    "crc32": "c0262d83",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/options.md",
+    "bytes": 3846,
+    "crc32": "5fdec5ea",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/addons/overview.md",
+    "bytes": 3727,
+    "crc32": "39ea0db7",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/_index.md",
+    "bytes": 32,
+    "crc32": "e78694c1",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.addonmanager.md",
+    "bytes": 159,
+    "crc32": "4fd3c637",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.certs.md",
+    "bytes": 138,
+    "crc32": "10346485",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.connection.md",
+    "bytes": 153,
+    "crc32": "0fb07135",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.contentviews.md",
+    "bytes": 159,
+    "crc32": "ae94e5df",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.coretypes.multidict.md",
+    "bytes": 180,
+    "crc32": "2cb6f2f5",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.dns.md",
+    "bytes": 132,
+    "crc32": "978049eb",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.flow.md",
+    "bytes": 135,
+    "crc32": "d6499347",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.http.md",
+    "bytes": 135,
+    "crc32": "cbd41676",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.net.server_spec.md",
+    "bytes": 168,
+    "crc32": "1e6f65a0",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.proxy.context.md",
+    "bytes": 162,
+    "crc32": "9a449af4",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.proxy.mode_specs.md",
+    "bytes": 171,
+    "crc32": "50465c50",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.proxy.server_hooks.md",
+    "bytes": 177,
+    "crc32": "7c098138",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.tcp.md",
+    "bytes": 132,
+    "crc32": "0bd7387c",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.tls.md",
+    "bytes": 132,
+    "crc32": "8bc4de1d",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.udp.md",
+    "bytes": 132,
+    "crc32": "59cc69f2",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/api/mitmproxy.websocket.md",
+    "bytes": 150,
+    "crc32": "00a9b75e",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/cli-tutorials/_index.md",
+    "bytes": 39,
+    "crc32": "1f4169b1",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/cli-tutorials/cli-01-user-interface.md",
+    "bytes": 621,
+    "crc32": "58276c41",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/cli-tutorials/cli-02-intercept-requests.md",
+    "bytes": 1009,
+    "crc32": "cf56c392",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/cli-tutorials/cli-03-modify-requests.md",
+    "bytes": 565,
+    "crc32": "966dc47a",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/cli-tutorials/cli-04-replay-requests.md",
+    "bytes": 844,
+    "crc32": "5ff6bf49",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/cli-tutorials/whats-next.md",
+    "bytes": 973,
+    "crc32": "76f4f3d7",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/_index.md",
+    "bytes": 31,
+    "crc32": "d76848af",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/certificates.md",
+    "bytes": 12633,
+    "crc32": "4c7ace11",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/commands.md",
+    "bytes": 2840,
+    "crc32": "770fe582",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/filters.md",
+    "bytes": 1849,
+    "crc32": "80d6d59c",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/how-mitmproxy-works.md",
+    "bytes": 11981,
+    "crc32": "13099d56",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/modes.md",
+    "bytes": 19437,
+    "crc32": "77bb786b",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/options.md",
+    "bytes": 2105,
+    "crc32": "a79d3520",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/concepts/protocols.md",
+    "bytes": 3759,
+    "crc32": "8e08320c",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/howto/_index.md",
+    "bytes": 24,
+    "crc32": "f0cba2bc",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/howto/ignore-domains.md",
+    "bytes": 4025,
+    "crc32": "e5930976",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/howto/install-system-trusted-ca-android.md",
+    "bytes": 9969,
+    "crc32": "98f2e530",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/howto/kubernetes.md",
+    "bytes": 386,
+    "crc32": "d5f878a2",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/howto/transparent-vms.md",
+    "bytes": 3378,
+    "crc32": "c2ddddd5",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/howto/transparent.md",
+    "bytes": 13378,
+    "crc32": "00b32aab",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/howto/wireshark-tls.md",
+    "bytes": 1268,
+    "crc32": "09c2cda3",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/overview/_index.md",
+    "bytes": 23,
+    "crc32": "a5e1192f",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/overview/features.md",
+    "bytes": 16865,
+    "crc32": "89d4dabc",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/overview/getting-started.md",
+    "bytes": 1834,
+    "crc32": "8a80b8df",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/overview/installation.md",
+    "bytes": 3782,
+    "crc32": "9469b820",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/tutorials/_index.md",
+    "bytes": 27,
+    "crc32": "baf423d6",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/tutorials/client-replay.md",
+    "bytes": 2673,
+    "crc32": "56d3d139",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/tutorials/highscores.md",
+    "bytes": 4245,
+    "crc32": "f3a7612c",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/web-tutorials/_index.md",
+    "bytes": 42,
+    "crc32": "ba249b37",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/web-tutorials/web-01-user-interface.md",
+    "bytes": 141,
+    "crc32": "ecf6f925",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/web-tutorials/web-02-intercepting-traffic.md",
+    "bytes": 153,
+    "crc32": "b138e9c6",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/web-tutorials/web-03-analysing-flows.md",
+    "bytes": 140,
+    "crc32": "b4ac6f34",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/web-tutorials/web-04-modifying-requests.md",
+    "bytes": 147,
+    "crc32": "2ea1b7f2",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/content/web-tutorials/web-05-replaying-flows.md",
+    "bytes": 138,
+    "crc32": "a750d6b7",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/examples",
+    "bytes": 14,
+    "crc32": "32bdffbf",
+    "symlink": true
+  },
+  {
+    "path": "docs/src/generated/.gitkeep",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/_default/baseof.html",
+    "bytes": 2593,
+    "crc32": "fb6cb639",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/_default/single.html",
+    "bytes": 125,
+    "crc32": "8c4ed167",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/index.searchindex.js",
+    "bytes": 1589,
+    "crc32": "2e343b79",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/partials/add-anchors.html",
+    "bytes": 161,
+    "crc32": "c11772e0",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/partials/edit-on-github.html",
+    "bytes": 244,
+    "crc32": "280ee01f",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/partials/outdated.html",
+    "bytes": 278,
+    "crc32": "8d64a59a",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/partials/sidebar.html",
+    "bytes": 1456,
+    "crc32": "be10c0ba",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/shortcodes/asciicast.html",
+    "bytes": 1041,
+    "crc32": "0d018674",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/shortcodes/example.html",
+    "bytes": 143,
+    "crc32": "ccfe297a",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/shortcodes/note.html",
+    "bytes": 50,
+    "crc32": "3dbbb6f6",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/shortcodes/readfile.html",
+    "bytes": 164,
+    "crc32": "445e206e",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/layouts/shortcodes/video.html",
+    "bytes": 117,
+    "crc32": "55190381",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/certinstall-webapp.png",
+    "bytes": 24219,
+    "crc32": "40e051bd",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/favicon.ico",
+    "bytes": 98065,
+    "crc32": "e33ab549",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/logo-docs.png",
+    "bytes": 9166,
+    "crc32": "305ede2f",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/how-mitmproxy-works-explicit-https.png",
+    "bytes": 78951,
+    "crc32": "cbe3fb12",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/how-mitmproxy-works-explicit.png",
+    "bytes": 65305,
+    "crc32": "e12aa113",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/how-mitmproxy-works-transparent-https.png",
+    "bytes": 79758,
+    "crc32": "eb5624f1",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/how-mitmproxy-works-transparent.png",
+    "bytes": 69375,
+    "crc32": "984c10d8",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes-regular.png",
+    "bytes": 18283,
+    "crc32": "30375fa2",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes-reverse.png",
+    "bytes": 12480,
+    "crc32": "33f9bf6f",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes-transparent-1.png",
+    "bytes": 10489,
+    "crc32": "f77bf2f8",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes-transparent-2.png",
+    "bytes": 16951,
+    "crc32": "fa4375b1",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes-transparent-3.png",
+    "bytes": 17192,
+    "crc32": "92433fbe",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes-transparent-wrong.png",
+    "bytes": 11333,
+    "crc32": "5e60d462",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes-upstream.png",
+    "bytes": 11537,
+    "crc32": "26c60888",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/schematics/proxy-modes.pdf",
+    "bytes": 335485,
+    "crc32": "7768bedc",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/screenshots/mitmproxy.png",
+    "bytes": 286915,
+    "crc32": "bb9fc12f",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/screenshots/mitmweb.png",
+    "bytes": 62415,
+    "crc32": "c16019b0",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/transparent-vms/step1_proxy.png",
+    "bytes": 246413,
+    "crc32": "afbb16ff",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/transparent-vms/step1_vbox_eth0.png",
+    "bytes": 28237,
+    "crc32": "6ebcfb15",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/transparent-vms/step1_vbox_eth1.png",
+    "bytes": 28765,
+    "crc32": "a2df80ff",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/transparent-vms/step2_proxied_vm.png",
+    "bytes": 36775,
+    "crc32": "77b7febb",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/tute-highscores/leaderboard.png",
+    "bytes": 448368,
+    "crc32": "a9e3a35a",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/tute-highscores/one.png",
+    "bytes": 141443,
+    "crc32": "b61d2344",
+    "symlink": false
+  },
+  {
+    "path": "docs/src/static/tute-highscores/supermega.png",
+    "bytes": 92889,
+    "crc32": "99c8047f",
+    "symlink": false
+  },
+  {
+    "path": "docs/upload-archive.sh",
+    "bytes": 509,
+    "crc32": "d3ab2898",
+    "symlink": false
+  },
+  {
+    "path": "docs/upload-stable.sh",
+    "bytes": 351,
+    "crc32": "c4ff419e",
+    "symlink": false
+  },
+  {
+    "path": "examples/README.md",
+    "bytes": 511,
+    "crc32": "8ed5fcb0",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/anatomy.py",
+    "bytes": 304,
+    "crc32": "5ea2b941",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/anatomy2.py",
+    "bytes": 123,
+    "crc32": "431ebcef",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/commands-flows.py",
+    "bytes": 514,
+    "crc32": "01f2e3f4",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/commands-paths.py",
+    "bytes": 814,
+    "crc32": "3d21058e",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/commands-simple.py",
+    "bytes": 318,
+    "crc32": "e9080b52",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/contentview-interactive.py",
+    "bytes": 450,
+    "crc32": "f6e22b37",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/contentview.py",
+    "bytes": 532,
+    "crc32": "3b357511",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/dns-simple.py",
+    "bytes": 1234,
+    "crc32": "74901b31",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/duplicate-modify-replay.py",
+    "bytes": 560,
+    "crc32": "50e413ec",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/filter-flows.py",
+    "bytes": 697,
+    "crc32": "e9a6a8bf",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-add-header.py",
+    "bytes": 250,
+    "crc32": "34ba3a61",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-modify-form.py",
+    "bytes": 490,
+    "crc32": "e63ac124",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-modify-query-string.py",
+    "bytes": 154,
+    "crc32": "7afedc84",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-redirect-requests.py",
+    "bytes": 378,
+    "crc32": "c7405a63",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-reply-from-proxy.py",
+    "bytes": 429,
+    "crc32": "adb9726c",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-stream-modify.py",
+    "bytes": 923,
+    "crc32": "c78af00d",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-stream-simple.py",
+    "bytes": 368,
+    "crc32": "299ab2f5",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/http-trailers.py",
+    "bytes": 2076,
+    "crc32": "19eb1acd",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/internet-in-mirror.py",
+    "bytes": 341,
+    "crc32": "29138695",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/io-read-saved-flows.py",
+    "bytes": 592,
+    "crc32": "96528ef4",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/io-write-flow-file.py",
+    "bytes": 972,
+    "crc32": "2d6b094c",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/log-events.py",
+    "bytes": 471,
+    "crc32": "7cb2622c",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/nonblocking.py",
+    "bytes": 1103,
+    "crc32": "fead8ba5",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/options-configure.py",
+    "bytes": 753,
+    "crc32": "7ed1a10c",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/options-simple.py",
+    "bytes": 579,
+    "crc32": "b75e8f6f",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/shutdown.py",
+    "bytes": 560,
+    "crc32": "2d88feba",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/tcp-simple.py",
+    "bytes": 853,
+    "crc32": "3e57134b",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/websocket-inject-message.py",
+    "bytes": 1277,
+    "crc32": "ab25ef37",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/websocket-simple.py",
+    "bytes": 760,
+    "crc32": "914cb62d",
+    "symlink": false
+  },
+  {
+    "path": "examples/addons/wsgi-flask-app.py",
+    "bytes": 970,
+    "crc32": "c2ab1e07",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/README.md",
+    "bytes": 661,
+    "crc32": "1abd3aa6",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/all_markers.py",
+    "bytes": 417,
+    "crc32": "99529dbb",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/block_dns_over_https.py",
+    "bytes": 10580,
+    "crc32": "c4123f25",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/change_upstream_proxy.py",
+    "bytes": 1345,
+    "crc32": "bead38cd",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/check_ssl_pinning.py",
+    "bytes": 2683,
+    "crc32": "777b3dcc",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/custom_next_layer.py",
+    "bytes": 1602,
+    "crc32": "c2a18c7b",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/dns_spoofing.py",
+    "bytes": 2000,
+    "crc32": "0ff9795a",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/domain_fronting.py",
+    "bytes": 3732,
+    "crc32": "182d86e8",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/full_transparency_shim.c",
+    "bytes": 2633,
+    "crc32": "2ba2f8de",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/har_dump.py",
+    "bytes": 78,
+    "crc32": "4fab6100",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/http_manipulate_cookies.py",
+    "bytes": 3549,
+    "crc32": "469eb1a7",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/httpdump.py",
+    "bytes": 2286,
+    "crc32": "8fd94431",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/jsondump.py",
+    "bytes": 8114,
+    "crc32": "5191eb0e",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/link_expander.py",
+    "bytes": 1493,
+    "crc32": "c9af411b",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/mitmproxywrapper.py",
+    "bytes": 6758,
+    "crc32": "1d348b1d",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/modify_body_inject_iframe.py",
+    "bytes": 698,
+    "crc32": "1f7e6587",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/ntlm_upstream_proxy.py",
+    "bytes": 8560,
+    "crc32": "be0e014f",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/portfile.py",
+    "bytes": 1198,
+    "crc32": "572220db",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/remote-debug.py",
+    "bytes": 852,
+    "crc32": "9d42aeb4",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/save_streamed_data.py",
+    "bytes": 4431,
+    "crc32": "c2a738f6",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/search.py",
+    "bytes": 2977,
+    "crc32": "c99b6fd9",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/sslstrip.py",
+    "bytes": 2676,
+    "crc32": "fdd1323a",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/suppress_error_responses.py",
+    "bytes": 867,
+    "crc32": "16bbf2b5",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/test_jsondump.py",
+    "bytes": 2587,
+    "crc32": "f300bf59",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/test_xss_scanner.py",
+    "bytes": 19275,
+    "crc32": "eb7aed9d",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/tls_passthrough.py",
+    "bytes": 4064,
+    "crc32": "78458a1e",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/upstream_pac.py",
+    "bytes": 3154,
+    "crc32": "07048345",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/mapping.py",
+    "bytes": 5845,
+    "crc32": "191b98cd",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/proxyauth_selenium.py",
+    "bytes": 5205,
+    "crc32": "d0505b5e",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/test_mapping.py",
+    "bytes": 5849,
+    "crc32": "8316b7d0",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/test_proxyauth_selenium.py",
+    "bytes": 4480,
+    "crc32": "06540d26",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/test_urldict.py",
+    "bytes": 2895,
+    "crc32": "f6d4c40e",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/test_urlindex.py",
+    "bytes": 8002,
+    "crc32": "9412bf02",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/test_urlinjection.py",
+    "bytes": 4254,
+    "crc32": "37dcdb6a",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/test_watchdog.py",
+    "bytes": 3115,
+    "crc32": "8b18f75c",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/urldict.py",
+    "bytes": 2754,
+    "crc32": "0c69d555",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/urlindex.py",
+    "bytes": 5350,
+    "crc32": "018af10e",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/urlinjection.py",
+    "bytes": 7118,
+    "crc32": "57a8d6dd",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/webscanner_helper/watchdog.py",
+    "bytes": 3251,
+    "crc32": "19f80ff9",
+    "symlink": false
+  },
+  {
+    "path": "examples/contrib/xss_scanner.py",
+    "bytes": 19998,
+    "crc32": "62b2d994",
+    "symlink": false
+  },
+  {
+    "path": "examples/keys.yaml",
+    "bytes": 245,
+    "crc32": "058f52d0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addonmanager.py",
+    "bytes": 10103,
+    "crc32": "373bbeb4",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/__init__.py",
+    "bytes": 2278,
+    "crc32": "04651cfb",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/anticache.py",
+    "bytes": 412,
+    "crc32": "22333c53",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/anticomp.py",
+    "bytes": 339,
+    "crc32": "9a409ab8",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/asgiapp.py",
+    "bytes": 4487,
+    "crc32": "0ac447e0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/block.py",
+    "bytes": 1550,
+    "crc32": "b6149403",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/blocklist.py",
+    "bytes": 2670,
+    "crc32": "0491bfe9",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/browser.py",
+    "bytes": 8409,
+    "crc32": "ead15372",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/clientplayback.py",
+    "bytes": 10484,
+    "crc32": "a8b2c7e1",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/command_history.py",
+    "bytes": 3449,
+    "crc32": "be8787f9",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/comment.py",
+    "bytes": 483,
+    "crc32": "66ffc856",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/core.py",
+    "bytes": 9491,
+    "crc32": "1771d6ad",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/cut.py",
+    "bytes": 6192,
+    "crc32": "01b701f0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/disable_h2c.py",
+    "bytes": 1409,
+    "crc32": "3386623a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/dns_resolver.py",
+    "bytes": 6144,
+    "crc32": "aaeeebb6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/dumper.py",
+    "bytes": 15123,
+    "crc32": "96f995fb",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/errorcheck.py",
+    "bytes": 1845,
+    "crc32": "7eee060d",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/eventstore.py",
+    "bytes": 1577,
+    "crc32": "e45c891a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/export.py",
+    "bytes": 7853,
+    "crc32": "4d78ef09",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/intercept.py",
+    "bytes": 1658,
+    "crc32": "5f69ced5",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/keepserving.py",
+    "bytes": 1602,
+    "crc32": "a04a28b6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/maplocal.py",
+    "bytes": 5003,
+    "crc32": "d9e814df",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/mapremote.py",
+    "bytes": 2130,
+    "crc32": "e5d50f43",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/modifybody.py",
+    "bytes": 2840,
+    "crc32": "5c6da254",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/modifyheaders.py",
+    "bytes": 3925,
+    "crc32": "aa29fcaa",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/next_layer.py",
+    "bytes": 18788,
+    "crc32": "33146923",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboarding.py",
+    "bytes": 918,
+    "crc32": "1f726ca2",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/__init__.py",
+    "bytes": 1486,
+    "crc32": "ace4d871",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/static/bootstrap.min.css",
+    "bytes": 160257,
+    "crc32": "e73936ed",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/static/images/favicon.ico",
+    "bytes": 5430,
+    "crc32": "7d19cc6a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/static/images/mitmproxy-long.png",
+    "bytes": 123829,
+    "crc32": "f2d1ea49",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/static/mitmproxy.css",
+    "bytes": 640,
+    "crc32": "ea30935e",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/icons/android-brands.svg",
+    "bytes": 535,
+    "crc32": "bbe6dc18",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/icons/apple-brands.svg",
+    "bytes": 665,
+    "crc32": "8c5c5807",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/icons/certificate-solid.svg",
+    "bytes": 1073,
+    "crc32": "ee63b8d5",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/icons/firefox-browser-brands.svg",
+    "bytes": 1850,
+    "crc32": "a4cdec2b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/icons/linux-brands.svg",
+    "bytes": 3718,
+    "crc32": "6440c769",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/icons/windows-brands.svg",
+    "bytes": 369,
+    "crc32": "f0160b61",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/index.html",
+    "bytes": 6569,
+    "crc32": "a01cdf38",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/onboardingapp/templates/layout.html",
+    "bytes": 801,
+    "crc32": "cb150a14",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/proxyauth.py",
+    "bytes": 9647,
+    "crc32": "c4c42e7a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/proxyserver.py",
+    "bytes": 14923,
+    "crc32": "2c746e87",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/readfile.py",
+    "bytes": 3243,
+    "crc32": "424cbf64",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/save.py",
+    "bytes": 6278,
+    "crc32": "ab4376a5",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/savehar.py",
+    "bytes": 11180,
+    "crc32": "410b99fc",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/script.py",
+    "bytes": 7672,
+    "crc32": "25b3a480",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/server_side_events.py",
+    "bytes": 780,
+    "crc32": "4acd6b6f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/serverplayback.py",
+    "bytes": 10524,
+    "crc32": "f99c5763",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/stickyauth.py",
+    "bytes": 1157,
+    "crc32": "a8ddff10",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/stickycookie.py",
+    "bytes": 3385,
+    "crc32": "e4fa5e3c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/strip_dns_https_records.py",
+    "bytes": 1335,
+    "crc32": "6ddb9d1e",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/termlog.py",
+    "bytes": 1566,
+    "crc32": "c679e227",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/tlsconfig.py",
+    "bytes": 27686,
+    "crc32": "971e5de3",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/update_alt_svc.py",
+    "bytes": 1070,
+    "crc32": "3cae138c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/upstream_auth.py",
+    "bytes": 2073,
+    "crc32": "75a9375f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/addons/view.py",
+    "bytes": 24100,
+    "crc32": "274a0eca",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/certs.py",
+    "bytes": 26365,
+    "crc32": "00d357d0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/command.py",
+    "bytes": 11369,
+    "crc32": "71329a03",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/command_lexer.py",
+    "bytes": 1049,
+    "crc32": "2dcf3c13",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/connection.py",
+    "bytes": 12822,
+    "crc32": "0323b842",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/__init__.py",
+    "bytes": 5792,
+    "crc32": "844d22ca",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_api.py",
+    "bytes": 3386,
+    "crc32": "08493940",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_compat.py",
+    "bytes": 2064,
+    "crc32": "7c4f5abc",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_registry.py",
+    "bytes": 2474,
+    "crc32": "d0335ca2",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_utils.py",
+    "bytes": 2918,
+    "crc32": "06b57909",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_css.py",
+    "bytes": 2040,
+    "crc32": "a4d5229b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_dns.py",
+    "bytes": 1606,
+    "crc32": "71a118e6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_graphql.py",
+    "bytes": 1698,
+    "crc32": "7e1bdf2f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_http3.py",
+    "bytes": 4759,
+    "crc32": "a44f05b7",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_image/__init__.py",
+    "bytes": 45,
+    "crc32": "04ddeb95",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_image/image_parser.py",
+    "bytes": 4184,
+    "crc32": "86294037",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_image/view.py",
+    "bytes": 1572,
+    "crc32": "5bc20e7e",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_javascript.py",
+    "bytes": 2038,
+    "crc32": "22fa20dc",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_json.py",
+    "bytes": 843,
+    "crc32": "07558d2b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_mqtt.py",
+    "bytes": 9506,
+    "crc32": "db2e9a20",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_multipart.py",
+    "bytes": 988,
+    "crc32": "bc614307",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_query.py",
+    "bytes": 840,
+    "crc32": "bfa1daf5",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_raw.py",
+    "bytes": 363,
+    "crc32": "8ba34d92",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_socketio.py",
+    "bytes": 2325,
+    "crc32": "05f5069d",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_urlencoded.py",
+    "bytes": 858,
+    "crc32": "4f9f68c0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_wbxml.py",
+    "bytes": 688,
+    "crc32": "9d6f0602",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_xml_html.py",
+    "bytes": 7348,
+    "crc32": "945b4ba0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/_view_zip.py",
+    "bytes": 732,
+    "crc32": "7922a225",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contentviews/base.py",
+    "bytes": 4018,
+    "crc32": "76020a6c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/README.md",
+    "bytes": 137,
+    "crc32": "45e81d94",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/click/LICENSE.BSD-3",
+    "bytes": 1475,
+    "crc32": "8d6d944c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/click/__init__.py",
+    "bytes": 5383,
+    "crc32": "a5105e89",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/imghdr.py",
+    "bytes": 3426,
+    "crc32": "844ce368",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/LICENSE",
+    "bytes": 79,
+    "crc32": "db660bb1",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/README.md",
+    "bytes": 121,
+    "crc32": "c58f5ce1",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/dtls_client_hello.ksy",
+    "bytes": 1875,
+    "crc32": "8de58717",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/dtls_client_hello.py",
+    "bytes": 6728,
+    "crc32": "7b5c78fb",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/exif.py",
+    "bytes": 25670,
+    "crc32": "48b402da",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/gif.py",
+    "bytes": 13088,
+    "crc32": "bd391185",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/google_protobuf.py",
+    "bytes": 5197,
+    "crc32": "e0b3dd38",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/ico.py",
+    "bytes": 3497,
+    "crc32": "f396dee7",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/jpeg.py",
+    "bytes": 9444,
+    "crc32": "3bbfbdae",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/make.sh",
+    "bytes": 941,
+    "crc32": "14d57e54",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/png.py",
+    "bytes": 20375,
+    "crc32": "e0215ff8",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/tls_client_hello.ksy",
+    "bytes": 1810,
+    "crc32": "3b867cf6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/tls_client_hello.py",
+    "bytes": 6289,
+    "crc32": "36df0ae0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/kaitaistruct/vlq_base128_le.py",
+    "bytes": 4366,
+    "crc32": "35b81a51",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/wbxml/ASCommandResponse.py",
+    "bytes": 2364,
+    "crc32": "30b009b3",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/wbxml/ASWBXML.py",
+    "bytes": 30335,
+    "crc32": "425c9d21",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/wbxml/ASWBXMLByteQueue.py",
+    "bytes": 3431,
+    "crc32": "c63dd276",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/wbxml/ASWBXMLCodePage.py",
+    "bytes": 1764,
+    "crc32": "7d38f31f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/wbxml/GlobalTokens.py",
+    "bytes": 1662,
+    "crc32": "cef7037c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/wbxml/InvalidDataException.py",
+    "bytes": 1328,
+    "crc32": "49b22ba4",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/contrib/wbxml/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/coretypes/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/coretypes/bidi.py",
+    "bytes": 794,
+    "crc32": "3f71a090",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/coretypes/multidict.py",
+    "bytes": 6115,
+    "crc32": "9874124f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/coretypes/serializable.py",
+    "bytes": 7051,
+    "crc32": "c2d3314c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/ctx.py",
+    "bytes": 315,
+    "crc32": "b0c36c41",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/dns.py",
+    "bytes": 20897,
+    "crc32": "24e24b1c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/eventsequence.py",
+    "bytes": 2395,
+    "crc32": "74be501f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/exceptions.py",
+    "bytes": 1096,
+    "crc32": "8951d38c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/flow.py",
+    "bytes": 9570,
+    "crc32": "44924720",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/flowfilter.py",
+    "bytes": 21158,
+    "crc32": "e8682056",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/hooks.py",
+    "bytes": 2821,
+    "crc32": "61280565",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/http.py",
+    "bytes": 43800,
+    "crc32": "2da0440a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/io/__init__.py",
+    "bytes": 214,
+    "crc32": "cc98c946",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/io/compat.py",
+    "bytes": 16133,
+    "crc32": "78c789b3",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/io/har.py",
+    "bytes": 5306,
+    "crc32": "3aaacc34",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/io/io.py",
+    "bytes": 3624,
+    "crc32": "eb114f9a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/io/tnetstring.py",
+    "bytes": 9023,
+    "crc32": "6bee73e5",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/log.py",
+    "bytes": 7276,
+    "crc32": "f1e21227",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/master.py",
+    "bytes": 5418,
+    "crc32": "4e46a468",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/check.py",
+    "bytes": 1120,
+    "crc32": "a629cb77",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/dns/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/dns/classes.py",
+    "bytes": 404,
+    "crc32": "34af4cb2",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/dns/domain_names.py",
+    "bytes": 5644,
+    "crc32": "5f4c8567",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/dns/https_records.py",
+    "bytes": 4347,
+    "crc32": "e10c3923",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/dns/op_codes.py",
+    "bytes": 503,
+    "crc32": "93258a68",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/dns/response_codes.py",
+    "bytes": 1130,
+    "crc32": "2fd4f318",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/dns/types.py",
+    "bytes": 2803,
+    "crc32": "a16e7d19",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/encoding.py",
+    "bytes": 6436,
+    "crc32": "d814797b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/free_port.py",
+    "bytes": 602,
+    "crc32": "262f16a9",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/cookies.py",
+    "bytes": 10218,
+    "crc32": "e1ba1a74",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/headers.py",
+    "bytes": 3950,
+    "crc32": "97d9f249",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/http1/__init__.py",
+    "bytes": 604,
+    "crc32": "728571dd",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/http1/assemble.py",
+    "bytes": 2832,
+    "crc32": "980c7fed",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/http1/read.py",
+    "bytes": 11817,
+    "crc32": "5b5407a0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/multipart.py",
+    "bytes": 3119,
+    "crc32": "afc5e181",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/status_codes.py",
+    "bytes": 4312,
+    "crc32": "1f0f3da4",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/url.py",
+    "bytes": 5829,
+    "crc32": "aece1ce7",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/user_agents.py",
+    "bytes": 1839,
+    "crc32": "596c82d7",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/http/validate.py",
+    "bytes": 6787,
+    "crc32": "4f94a92b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/local_ip.py",
+    "bytes": 1302,
+    "crc32": "9577a930",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/server_spec.py",
+    "bytes": 2089,
+    "crc32": "5411c9b6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/net/tls.py",
+    "bytes": 10504,
+    "crc32": "f9e0b5dd",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/options.py",
+    "bytes": 8835,
+    "crc32": "ba4c176c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/optmanager.py",
+    "bytes": 20674,
+    "crc32": "d4794888",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/platform/__init__.py",
+    "bytes": 970,
+    "crc32": "b222bfa9",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/platform/linux.py",
+    "bytes": 1563,
+    "crc32": "d54182e1",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/platform/openbsd.py",
+    "bytes": 57,
+    "crc32": "155bd04d",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/platform/osx.py",
+    "bytes": 1385,
+    "crc32": "a6764bcc",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/platform/pf.py",
+    "bytes": 1509,
+    "crc32": "3f0fa6f8",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/platform/windows.py",
+    "bytes": 19515,
+    "crc32": "52b59ad4",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/__init__.py",
+    "bytes": 1255,
+    "crc32": "966341e7",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/commands.py",
+    "bytes": 4339,
+    "crc32": "72cc6c6b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/context.py",
+    "bytes": 1500,
+    "crc32": "8bf585cf",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/events.py",
+    "bytes": 3327,
+    "crc32": "a900d9ec",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layer.py",
+    "bytes": 13309,
+    "crc32": "449b7c40",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/__init__.py",
+    "bytes": 609,
+    "crc32": "ed97418e",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/dns.py",
+    "bytes": 6408,
+    "crc32": "90e37734",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/__init__.py",
+    "bytes": 51257,
+    "crc32": "a394e006",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_base.py",
+    "bytes": 1310,
+    "crc32": "333ffd36",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_events.py",
+    "bytes": 4553,
+    "crc32": "738fda77",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_hooks.py",
+    "bytes": 3556,
+    "crc32": "8815e76d",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_http1.py",
+    "bytes": 20681,
+    "crc32": "1583c9fa",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_http2.py",
+    "bytes": 29921,
+    "crc32": "b6bc961c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_http3.py",
+    "bytes": 13533,
+    "crc32": "4b9c8cc0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_http_h2.py",
+    "bytes": 7984,
+    "crc32": "2e38a91e",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_http_h3.py",
+    "bytes": 12570,
+    "crc32": "5e7c2e46",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/http/_upstream_proxy.py",
+    "bytes": 4291,
+    "crc32": "f597e43f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/modes.py",
+    "bytes": 10489,
+    "crc32": "92d611fa",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/quic/__init__.py",
+    "bytes": 1315,
+    "crc32": "e92a5dee",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/quic/_client_hello_parser.py",
+    "bytes": 3575,
+    "crc32": "4e07151f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/quic/_commands.py",
+    "bytes": 2776,
+    "crc32": "0500b0e0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/quic/_events.py",
+    "bytes": 1939,
+    "crc32": "7f26794f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/quic/_hooks.py",
+    "bytes": 2465,
+    "crc32": "4a496686",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/quic/_raw_layers.py",
+    "bytes": 19238,
+    "crc32": "3df45ac8",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/quic/_stream_layers.py",
+    "bytes": 25964,
+    "crc32": "c1f14ddd",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/tcp.py",
+    "bytes": 4517,
+    "crc32": "63872dd0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/tls.py",
+    "bytes": 26179,
+    "crc32": "f8ba174a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/udp.py",
+    "bytes": 3901,
+    "crc32": "80fefd8b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/layers/websocket.py",
+    "bytes": 10133,
+    "crc32": "eb4b474d",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/mode_servers.py",
+    "bytes": 18684,
+    "crc32": "fd34f127",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/mode_specs.py",
+    "bytes": 10296,
+    "crc32": "a57d0a62",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/server.py",
+    "bytes": 24391,
+    "crc32": "ec92bbaa",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/server_hooks.py",
+    "bytes": 1676,
+    "crc32": "bc6825bb",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/tunnel.py",
+    "bytes": 8345,
+    "crc32": "01132e56",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/proxy/utils.py",
+    "bytes": 1605,
+    "crc32": "9c694b6b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/py.typed",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/script/__init__.py",
+    "bytes": 68,
+    "crc32": "fcfb7d5a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/script/concurrent.py",
+    "bytes": 892,
+    "crc32": "912f58c0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tcp.py",
+    "bytes": 2007,
+    "crc32": "3ee7512a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/test/taddons.py",
+    "bytes": 2762,
+    "crc32": "03cccc9b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/test/tflow.py",
+    "bytes": 7953,
+    "crc32": "076b91a6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/test/tutils.py",
+    "bytes": 2609,
+    "crc32": "4c3e175e",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tls.py",
+    "bytes": 5614,
+    "crc32": "a5cf15ed",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/cmdline.py",
+    "bytes": 5307,
+    "crc32": "1d97c791",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/__init__.py",
+    "bytes": 65,
+    "crc32": "16094097",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/commander/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/commander/commander.py",
+    "bytes": 8900,
+    "crc32": "917b39f5",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/commandexecutor.py",
+    "bytes": 1236,
+    "crc32": "c77cf604",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/commands.py",
+    "bytes": 4677,
+    "crc32": "aa668400",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/common.py",
+    "bytes": 26202,
+    "crc32": "0fc87bb4",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/consoleaddons.py",
+    "bytes": 25217,
+    "crc32": "feced365",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/defaultkeys.py",
+    "bytes": 9002,
+    "crc32": "9510fe1f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/eventlog.py",
+    "bytes": 1863,
+    "crc32": "9e596af9",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/flowdetailview.py",
+    "bytes": 5365,
+    "crc32": "f7f5ae95",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/flowlist.py",
+    "bytes": 3452,
+    "crc32": "cc34f030",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/flowview.py",
+    "bytes": 17988,
+    "crc32": "6fbe03c1",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/grideditor/__init__.py",
+    "bytes": 784,
+    "crc32": "3881264b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/grideditor/base.py",
+    "bytes": 13459,
+    "crc32": "3def6999",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/grideditor/col_bytes.py",
+    "bytes": 1276,
+    "crc32": "bb6d7917",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/grideditor/col_subgrid.py",
+    "bytes": 1042,
+    "crc32": "1a344c65",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/grideditor/col_text.py",
+    "bytes": 1290,
+    "crc32": "315d09b0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/grideditor/col_viewany.py",
+    "bytes": 715,
+    "crc32": "18f54508",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/grideditor/editors.py",
+    "bytes": 6050,
+    "crc32": "fab6b021",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/help.py",
+    "bytes": 3431,
+    "crc32": "9b7ac5c0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/keybindings.py",
+    "bytes": 5074,
+    "crc32": "fe52c18a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/keymap.py",
+    "bytes": 8157,
+    "crc32": "bed62ecf",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/layoutwidget.py",
+    "bytes": 980,
+    "crc32": "ca78805f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/master.py",
+    "bytes": 8382,
+    "crc32": "d102168a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/options.py",
+    "bytes": 8637,
+    "crc32": "75a612fb",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/overlay.py",
+    "bytes": 5762,
+    "crc32": "66869403",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/palettes.py",
+    "bytes": 18319,
+    "crc32": "4dfbd5ae",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/quickhelp.py",
+    "bytes": 6341,
+    "crc32": "b3b84a49",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/searchable.py",
+    "bytes": 2771,
+    "crc32": "6cfce267",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/signals.py",
+    "bytes": 1685,
+    "crc32": "6a3fc956",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/statusbar.py",
+    "bytes": 13222,
+    "crc32": "6b367bac",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/tabs.py",
+    "bytes": 1877,
+    "crc32": "8019c654",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/console/window.py",
+    "bytes": 10790,
+    "crc32": "3e2808e6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/dump.py",
+    "bytes": 777,
+    "crc32": "3a8ff3c2",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/main.py",
+    "bytes": 5505,
+    "crc32": "2cbb34cb",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/__init__.py",
+    "bytes": 61,
+    "crc32": "73a8b3c6",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/app.py",
+    "bytes": 33078,
+    "crc32": "25a5efc3",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/index.html",
+    "bytes": 659,
+    "crc32": "2cd7d137",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/master.py",
+    "bytes": 4274,
+    "crc32": "0acd1faf",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/favicon.ico",
+    "bytes": 365133,
+    "crc32": "2e8abbc1",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/fontawesome-webfont-B-jkhYfk.woff2",
+    "bytes": 77160,
+    "crc32": "5517c3a7",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/fontawesome-webfont-CDK5bt4p.woff",
+    "bytes": 98024,
+    "crc32": "e07b3318",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/fontawesome-webfont-CQDK8MU3.ttf",
+    "bytes": 165548,
+    "crc32": "c544bc5c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/fontawesome-webfont-D13rzr4g.svg",
+    "bytes": 444379,
+    "crc32": "5f3bf1ae",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/fontawesome-webfont-G5YE5S7X.eot",
+    "bytes": 165742,
+    "crc32": "ba1d704f",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/index-Be7e-cwP.js",
+    "bytes": 174407,
+    "crc32": "c416d075",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/index-DhPPoJ7G.css",
+    "bytes": 37465,
+    "crc32": "7440476c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/vendor-BS4xPthR.js",
+    "bytes": 899342,
+    "crc32": "bdde04fe",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static/vendor-Cg3S-P9H.css",
+    "bytes": 136646,
+    "crc32": "a0543cc2",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/static_viewer.py",
+    "bytes": 4009,
+    "crc32": "db806d5b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/templates/login.html",
+    "bytes": 1016,
+    "crc32": "715ee5f8",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/web_columns.py",
+    "bytes": 238,
+    "crc32": "3693bf8a",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/tools/web/webaddons.py",
+    "bytes": 5410,
+    "crc32": "ac1010ec",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/types.py",
+    "bytes": 13660,
+    "crc32": "73d3bea0",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/udp.py",
+    "bytes": 1814,
+    "crc32": "9555ea8d",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/arg_check.py",
+    "bytes": 4662,
+    "crc32": "ea39fc17",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/asyncio_utils.py",
+    "bytes": 2806,
+    "crc32": "7fdba978",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/data.py",
+    "bytes": 1084,
+    "crc32": "fb8f3f0b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/debug.py",
+    "bytes": 4131,
+    "crc32": "bbd359ae",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/emoji.py",
+    "bytes": 55796,
+    "crc32": "3b54f804",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/htpasswd.py",
+    "bytes": 2569,
+    "crc32": "e0bfd245",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/human.py",
+    "bytes": 2525,
+    "crc32": "980190bb",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/magisk.py",
+    "bytes": 3175,
+    "crc32": "c062c337",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/pyinstaller/__init__.py",
+    "bytes": 121,
+    "crc32": "f34f4fee",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/pyinstaller/hook-mitmproxy.addons.onboardingapp.py",
+    "bytes": 117,
+    "crc32": "7ec6992b",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/pyinstaller/hook-mitmproxy.py",
+    "bytes": 37,
+    "crc32": "f75cccc1",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/pyinstaller/hook-mitmproxy.tools.web.py",
+    "bytes": 106,
+    "crc32": "99e14179",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/signals.py",
+    "bytes": 4189,
+    "crc32": "29ebaec2",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/sliding_window.py",
+    "bytes": 866,
+    "crc32": "b856365c",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/spec.py",
+    "bytes": 645,
+    "crc32": "8fcf637d",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/strutils.py",
+    "bytes": 8961,
+    "crc32": "73a89da9",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/typecheck.py",
+    "bytes": 2206,
+    "crc32": "189871df",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/utils/vt_codes.py",
+    "bytes": 1763,
+    "crc32": "b8ea1004",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/version.py",
+    "bytes": 1737,
+    "crc32": "92f9adaf",
+    "symlink": false
+  },
+  {
+    "path": "mitmproxy/websocket.py",
+    "bytes": 5826,
+    "crc32": "f8ba38f8",
+    "symlink": false
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 9762,
+    "crc32": "7f73172b",
+    "symlink": false
+  },
+  {
+    "path": "release/.gitignore",
+    "bytes": 25,
+    "crc32": "dc0e6222",
+    "symlink": false
+  },
+  {
+    "path": "release/README.md",
+    "bytes": 2289,
+    "crc32": "aafc8252",
+    "symlink": false
+  },
+  {
+    "path": "release/build.py",
+    "bytes": 11212,
+    "crc32": "c558b5fb",
+    "symlink": false
+  },
+  {
+    "path": "release/deploy-microsoft-store.py",
+    "bytes": 5674,
+    "crc32": "2671f4c8",
+    "symlink": false
+  },
+  {
+    "path": "release/deploy.py",
+    "bytes": 3435,
+    "crc32": "fb7b30f1",
+    "symlink": false
+  },
+  {
+    "path": "release/docker/DockerHub-README.md",
+    "bytes": 2532,
+    "crc32": "c80b5389",
+    "symlink": false
+  },
+  {
+    "path": "release/docker/Dockerfile",
+    "bytes": 698,
+    "crc32": "d6d03b9e",
+    "symlink": false
+  },
+  {
+    "path": "release/docker/README.md",
+    "bytes": 197,
+    "crc32": "e227f6c2",
+    "symlink": false
+  },
+  {
+    "path": "release/docker/docker-entrypoint.sh",
+    "bytes": 668,
+    "crc32": "d3848a0c",
+    "symlink": false
+  },
+  {
+    "path": "release/github-release-notes.txt",
+    "bytes": 171,
+    "crc32": "cf5c6bbb",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/.gitignore",
+    "bytes": 25,
+    "crc32": "5eef5f72",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/license.xml.enc",
+    "bytes": 780,
+    "crc32": "e3a22c52",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/logo-installer-icon.png",
+    "bytes": 4506,
+    "crc32": "1b9affcf",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/logo-installer.png",
+    "bytes": 39467,
+    "crc32": "960d7eb7",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/logo.ico",
+    "bytes": 98065,
+    "crc32": "e33ab549",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/mitmproxy.xml",
+    "bytes": 6068,
+    "crc32": "3cc39478",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/run.ps1",
+    "bytes": 452,
+    "crc32": "719b7a84",
+    "symlink": false
+  },
+  {
+    "path": "release/installbuilder/setup/.gitignore",
+    "bytes": 14,
+    "crc32": "a99aeb17",
+    "symlink": false
+  },
+  {
+    "path": "release/release.py",
+    "bytes": 6853,
+    "crc32": "04087ad0",
+    "symlink": false
+  },
+  {
+    "path": "release/selftest.py",
+    "bytes": 1372,
+    "crc32": "27c1aded",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/.mitmproxy-wrapper",
+    "bytes": 87,
+    "crc32": "cdff51ab",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/icon.icns",
+    "bytes": 716278,
+    "crc32": "f6e971df",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/icon.ico",
+    "bytes": 365133,
+    "crc32": "2e8abbc1",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/macos-entitlements.plist",
+    "bytes": 499,
+    "crc32": "b29f9d20",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/mitmdump",
+    "bytes": 75,
+    "crc32": "6393a975",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/mitmproxy",
+    "bytes": 77,
+    "crc32": "426b6b6f",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/mitmweb",
+    "bytes": 74,
+    "crc32": "241d6111",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/onedir.spec",
+    "bytes": 1541,
+    "crc32": "5f700d34",
+    "symlink": false
+  },
+  {
+    "path": "release/specs/standalone.spec",
+    "bytes": 745,
+    "crc32": "add7c205",
+    "symlink": false
+  },
+  {
+    "path": "release/windows-installer/AppxManifest.xml",
+    "bytes": 5258,
+    "crc32": "c3ddd226",
+    "symlink": false
+  },
+  {
+    "path": "release/windows-installer/Assets/logo.150x150.png",
+    "bytes": 37556,
+    "crc32": "cccaef12",
+    "symlink": false
+  },
+  {
+    "path": "release/windows-installer/Assets/logo.44x44.png",
+    "bytes": 8859,
+    "crc32": "90885193",
+    "symlink": false
+  },
+  {
+    "path": "release/windows-installer/Assets/logo.50x50.png",
+    "bytes": 10440,
+    "crc32": "86a3dc49",
+    "symlink": false
+  },
+  {
+    "path": "test/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/bench/.gitignore",
+    "bytes": 8,
+    "crc32": "2892710a",
+    "symlink": false
+  },
+  {
+    "path": "test/bench/README.md",
+    "bytes": 779,
+    "crc32": "816f0dc9",
+    "symlink": false
+  },
+  {
+    "path": "test/bench/benchmark.py",
+    "bytes": 1697,
+    "crc32": "b99b31f4",
+    "symlink": false
+  },
+  {
+    "path": "test/bench/run-mitmdump",
+    "bytes": 106,
+    "crc32": "d11fcd5e",
+    "symlink": false
+  },
+  {
+    "path": "test/bench/run-mitmproxy",
+    "bytes": 108,
+    "crc32": "7faec6b7",
+    "symlink": false
+  },
+  {
+    "path": "test/conftest.py",
+    "bytes": 1800,
+    "crc32": "ced23d80",
+    "symlink": false
+  },
+  {
+    "path": "test/examples/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/examples/test_examples.py",
+    "bytes": 2503,
+    "crc32": "4036430b",
+    "symlink": false
+  },
+  {
+    "path": "test/filename_matching.py",
+    "bytes": 2173,
+    "crc32": "0504c1b9",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/bench.sh",
+    "bytes": 466,
+    "crc32": "d4af4d2e",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/dumperview.py",
+    "bytes": 1598,
+    "crc32": "0212062e",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/gen_sample_flows.py",
+    "bytes": 9040,
+    "crc32": "6cde923e",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/getcert",
+    "bytes": 175,
+    "crc32": "4027df66",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/hunt_memory_leaks.py",
+    "bytes": 2203,
+    "crc32": "3ff2ec79",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/inspect_dumpfile.py",
+    "bytes": 704,
+    "crc32": "3765b462",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/linkify-changelog.py",
+    "bytes": 381,
+    "crc32": "86240823",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/loggrep.py",
+    "bytes": 413,
+    "crc32": "0097e4b5",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/memoryleak.py",
+    "bytes": 1191,
+    "crc32": "841e2b81",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/memoryleak2.py",
+    "bytes": 624,
+    "crc32": "43e46d5d",
+    "symlink": false
+  },
+  {
+    "path": "test/helper_tools/passive_close.py",
+    "bytes": 694,
+    "crc32": "6387d89b",
+    "symlink": false
+  },
+  {
+    "path": "test/individual_coverage.py",
+    "bytes": 3706,
+    "crc32": "547a17ae",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/__init__.py",
+    "bytes": 265,
+    "crc32": "cad55d71",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_anticache.py",
+    "bytes": 730,
+    "crc32": "d991dd7d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_anticomp.py",
+    "bytes": 538,
+    "crc32": "b4e97faa",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_asgiapp.py",
+    "bytes": 3750,
+    "crc32": "7452b2fb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_block.py",
+    "bytes": 3150,
+    "crc32": "9fd65655",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_blocklist.py",
+    "bytes": 3608,
+    "crc32": "45cd8792",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_browser.py",
+    "bytes": 3412,
+    "crc32": "c3ed46b1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_clientplayback.py",
+    "bytes": 8016,
+    "crc32": "db443083",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_command_history.py",
+    "bytes": 10672,
+    "crc32": "a5878b83",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_comment.py",
+    "bytes": 265,
+    "crc32": "76d97296",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_core.py",
+    "bytes": 5427,
+    "crc32": "5d6ff2a9",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_cut.py",
+    "bytes": 7048,
+    "crc32": "2b3a80a3",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_disable_h2c.py",
+    "bytes": 1590,
+    "crc32": "f08d82c5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_dns_resolver.py",
+    "bytes": 6004,
+    "crc32": "030bc317",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_dumper.py",
+    "bytes": 10431,
+    "crc32": "8c81f417",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_errorcheck.py",
+    "bytes": 1225,
+    "crc32": "9a1f4168",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_eventstore.py",
+    "bytes": 1300,
+    "crc32": "9211f028",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_export.py",
+    "bytes": 13525,
+    "crc32": "a29b0b30",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_intercept.py",
+    "bytes": 2859,
+    "crc32": "4a8ab9dc",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_keepserving.py",
+    "bytes": 1300,
+    "crc32": "906d5fc3",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_maplocal.py",
+    "bytes": 7277,
+    "crc32": "aa8196d1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_mapremote.py",
+    "bytes": 1768,
+    "crc32": "d273c89c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_modifybody.py",
+    "bytes": 4260,
+    "crc32": "548ff695",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_modifyheaders.py",
+    "bytes": 5494,
+    "crc32": "fae66154",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_next_layer.py",
+    "bytes": 35435,
+    "crc32": "310c8637",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_onboarding.py",
+    "bytes": 1521,
+    "crc32": "77756d88",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_proxyauth.py",
+    "bytes": 9859,
+    "crc32": "7e4f6641",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_proxyserver.py",
+    "bytes": 31760,
+    "crc32": "e1acb914",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_readfile.py",
+    "bytes": 3663,
+    "crc32": "ca03262a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_save.py",
+    "bytes": 5447,
+    "crc32": "a3976147",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_savehar.py",
+    "bytes": 7616,
+    "crc32": "908ee382",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_script.py",
+    "bytes": 11268,
+    "crc32": "fd6f8559",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_server_side_events.py",
+    "bytes": 352,
+    "crc32": "7d1d842e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_serverplayback.py",
+    "bytes": 12978,
+    "crc32": "2d7bead9",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_stickyauth.py",
+    "bytes": 854,
+    "crc32": "83e7c2b5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_stickycookie.py",
+    "bytes": 4858,
+    "crc32": "7d978da2",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_strip_dns_https_records.py",
+    "bytes": 2983,
+    "crc32": "0ea08083",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_termlog.py",
+    "bytes": 1574,
+    "crc32": "8e2d6446",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_tlsconfig.py",
+    "bytes": 21883,
+    "crc32": "b747af81",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_update_alt_svc.py",
+    "bytes": 1495,
+    "crc32": "24e2af89",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_upstream_auth.py",
+    "bytes": 1721,
+    "crc32": "8a09e8c1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/addons/test_view.py",
+    "bytes": 18125,
+    "crc32": "a5a91f89",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/completion/aaa",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/completion/aab",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/completion/aac",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/completion/bbb/Readme.md",
+    "bytes": 225,
+    "crc32": "6687defa",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/_view_image/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/_view_image/test_image_parser.py",
+    "bytes": 9200,
+    "crc32": "247b64e9",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/_view_image/test_view.py",
+    "bytes": 1200,
+    "crc32": "ce81c77a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test___init__.py",
+    "bytes": 3288,
+    "crc32": "c96601ec",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__api.py",
+    "bytes": 2728,
+    "crc32": "41478eeb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__compat.py",
+    "bytes": 1953,
+    "crc32": "dc588bb6",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__registry.py",
+    "bytes": 2062,
+    "crc32": "8831ac74",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__utils.py",
+    "bytes": 3884,
+    "crc32": "91192fa9",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_css.py",
+    "bytes": 1277,
+    "crc32": "d889b5cb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_dns.py",
+    "bytes": 2013,
+    "crc32": "a9e745eb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_graphql.py",
+    "bytes": 1567,
+    "crc32": "9ae13b87",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_http3.py",
+    "bytes": 2262,
+    "crc32": "abd08087",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_javascript.py",
+    "bytes": 1329,
+    "crc32": "52477e22",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_json.py",
+    "bytes": 1440,
+    "crc32": "6b25b952",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_mqtt.py",
+    "bytes": 2410,
+    "crc32": "675b152f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_multipart.py",
+    "bytes": 1106,
+    "crc32": "f108a6e9",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_query.py",
+    "bytes": 650,
+    "crc32": "4031c668",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_raw.py",
+    "bytes": 410,
+    "crc32": "7a2fabf5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_socketio.py",
+    "bytes": 1582,
+    "crc32": "3c4d9cfd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_urlencoded.py",
+    "bytes": 739,
+    "crc32": "1d7039b5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_wbxml.py",
+    "bytes": 1034,
+    "crc32": "2354e829",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_xml_html.py",
+    "bytes": 1875,
+    "crc32": "508ebaec",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test__view_zip.py",
+    "bytes": 1548,
+    "crc32": "47f693c3",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_base.py",
+    "bytes": 866,
+    "crc32": "843781f9",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/animation-keyframe-formatted.css",
+    "bytes": 150,
+    "crc32": "b0bcaddd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/animation-keyframe.css",
+    "bytes": 138,
+    "crc32": "198afc35",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/blank-lines-and-spaces-formatted.css",
+    "bytes": 460,
+    "crc32": "64012340",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/blank-lines-and-spaces.css",
+    "bytes": 447,
+    "crc32": "241ceea1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/block-comment-formatted.css",
+    "bytes": 228,
+    "crc32": "a65b46ef",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/block-comment.css",
+    "bytes": 223,
+    "crc32": "c96a0192",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/empty-rule-formatted.css",
+    "bytes": 9,
+    "crc32": "596414a2",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/empty-rule.css",
+    "bytes": 7,
+    "crc32": "77379c24",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/import-directive-formatted.css",
+    "bytes": 92,
+    "crc32": "8c9a3d4b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/import-directive.css",
+    "bytes": 75,
+    "crc32": "1dfe254a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/indentation-formatted.css",
+    "bytes": 31,
+    "crc32": "fb0948d7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/indentation.css",
+    "bytes": 38,
+    "crc32": "dadc0896",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/media-directive-formatted.css",
+    "bytes": 150,
+    "crc32": "29b7484b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/media-directive.css",
+    "bytes": 137,
+    "crc32": "a96a3f07",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/quoted-string-formatted.css",
+    "bytes": 64,
+    "crc32": "de4b2565",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/quoted-string.css",
+    "bytes": 47,
+    "crc32": "10f1e23b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/selectors-formatted.css",
+    "bytes": 185,
+    "crc32": "2c6b905c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/selectors.css",
+    "bytes": 161,
+    "crc32": "51096864",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/simple-formatted.css",
+    "bytes": 131,
+    "crc32": "f32d0d92",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_css_data/simple.css",
+    "bytes": 109,
+    "crc32": "05daa9a0",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_grpc_data/msg1.bin",
+    "bytes": 60,
+    "crc32": "918de4e3",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_grpc_data/msg2.bin",
+    "bytes": 207,
+    "crc32": "db26f037",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_grpc_data/msg3.bin",
+    "bytes": 422,
+    "crc32": "8f05ab09",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_js_data/simple-formatted.js",
+    "bytes": 1526,
+    "crc32": "a7bed0bc",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_js_data/simple.js",
+    "bytes": 1130,
+    "crc32": "08317669",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_protobuf_data/protobuf01.bin",
+    "bytes": 38,
+    "crc32": "42386c0f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_protobuf_data/protobuf02-decoded.bin",
+    "bytes": 746,
+    "crc32": "a6945d4e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_protobuf_data/protobuf02.bin",
+    "bytes": 213,
+    "crc32": "1c624ece",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_protobuf_data/protobuf03-decoded.bin",
+    "bytes": 22,
+    "crc32": "3bdfa42b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_protobuf_data/protobuf03.bin",
+    "bytes": 8,
+    "crc32": "47a91cf1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_wbxml_data/data-formatted.wbxml",
+    "bytes": 234,
+    "crc32": "6561d66b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_wbxml_data/data.wbxml",
+    "bytes": 34,
+    "crc32": "0d112572",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/cdata-formatted.xml",
+    "bytes": 250,
+    "crc32": "817fd20d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/cdata.xml",
+    "bytes": 233,
+    "crc32": "f122246a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/comment-formatted.xml",
+    "bytes": 255,
+    "crc32": "af6f77af",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/comment.xml",
+    "bytes": 238,
+    "crc32": "65864a37",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/inline-formatted.html",
+    "bytes": 219,
+    "crc32": "2857fa75",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/inline.html",
+    "bytes": 196,
+    "crc32": "0ef686cd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/simple-formatted.html",
+    "bytes": 141,
+    "crc32": "17222582",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/simple.html",
+    "bytes": 126,
+    "crc32": "16cb4789",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/test-formatted.html",
+    "bytes": 1342,
+    "crc32": "560317f0",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/contentviews/test_xml_html_data/test.html",
+    "bytes": 658,
+    "crc32": "4213eaa7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/coretypes/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/coretypes/test_bidi.py",
+    "bytes": 316,
+    "crc32": "b9eff82d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/coretypes/test_multidict.py",
+    "bytes": 5438,
+    "crc32": "d3a4abfa",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/coretypes/test_serializable.py",
+    "bytes": 5268,
+    "crc32": "96c8b569",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/1.css",
+    "bytes": 96,
+    "crc32": "779ddaf9",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/addon.py",
+    "bytes": 433,
+    "crc32": "7d3dc047",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/concurrent_decorator.py",
+    "bytes": 174,
+    "crc32": "adeaf2b0",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/concurrent_decorator_class.py",
+    "bytes": 263,
+    "crc32": "9115591e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/concurrent_decorator_err.py",
+    "bytes": 76,
+    "crc32": "92e522b7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/configure.py",
+    "bytes": 392,
+    "crc32": "3e459b14",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/custom_option.py",
+    "bytes": 315,
+    "crc32": "c97894be",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/error.py",
+    "bytes": 118,
+    "crc32": "07384c28",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/import_error.py",
+    "bytes": 38,
+    "crc32": "338ab736",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/load_error.py",
+    "bytes": 36,
+    "crc32": "2e72fefa",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/recorder/a.py",
+    "bytes": 51,
+    "crc32": "13e63224",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/recorder/b.py",
+    "bytes": 51,
+    "crc32": "544648f4",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/recorder/c.py",
+    "bytes": 51,
+    "crc32": "69266144",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/recorder/e.py",
+    "bytes": 51,
+    "crc32": "e66694e4",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/recorder/recorder.py",
+    "bytes": 542,
+    "crc32": "d3c09ce1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/same_filename/addon.py",
+    "bytes": 9,
+    "crc32": "6dad4487",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/shutdown.py",
+    "bytes": 69,
+    "crc32": "c9f5a316",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/stream_modify.py",
+    "bytes": 228,
+    "crc32": "2e6e9953",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/addonscripts/tcp_stream_modify.py",
+    "bytes": 153,
+    "crc32": "cfd396d4",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/all.jpeg",
+    "bytes": 230334,
+    "crc32": "3c56b260",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/clientcert/.gitignore",
+    "bytes": 33,
+    "crc32": "744feeca",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/clientcert/127.0.0.1.pem",
+    "bytes": 2562,
+    "crc32": "ec4a1357",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/clientcert/client.cnf",
+    "bytes": 138,
+    "crc32": "a7d5b60b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/clientcert/client.pem",
+    "bytes": 2558,
+    "crc32": "e1f82c78",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/clientcert/make",
+    "bytes": 476,
+    "crc32": "381a7641",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/confdir/mitmproxy-ca-cert.cer",
+    "bytes": 969,
+    "crc32": "a179ca37",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/confdir/mitmproxy-ca-cert.p12",
+    "bytes": 1689,
+    "crc32": "7bc9c6bd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/confdir/mitmproxy-ca-cert.pem",
+    "bytes": 969,
+    "crc32": "a179ca37",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/confdir/mitmproxy-ca.pem",
+    "bytes": 1856,
+    "crc32": "940accab",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/confdir/mitmproxy-dhparam.pem",
+    "bytes": 770,
+    "crc32": "bb10ff03",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/confdir/mitmproxy-magisk-module.zip",
+    "bytes": 2921,
+    "crc32": "d2711d3c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/corrupted_har/broken_headers.json",
+    "bytes": 65,
+    "crc32": "14b1cfe7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/corrupted_har/brokenfile.har",
+    "bytes": 33,
+    "crc32": "d047946c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dercert",
+    "bytes": 1838,
+    "crc32": "b0db4ecc",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-010.mitm",
+    "bytes": 2140,
+    "crc32": "7481ad87",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-011.mitm",
+    "bytes": 5046,
+    "crc32": "2d5e6b75",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-018.mitm",
+    "bytes": 7786,
+    "crc32": "5428e9ed",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-019.mitm",
+    "bytes": 6093,
+    "crc32": "0b01587e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-10.mitm",
+    "bytes": 1389,
+    "crc32": "685e01f0",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-19.mitm",
+    "bytes": 131549,
+    "crc32": "0db72790",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-7-websocket.mitm",
+    "bytes": 23409,
+    "crc32": "ef36b8c1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/dumpfile-7.mitm",
+    "bytes": 12460,
+    "crc32": "9d00df53",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/compressed.zhar",
+    "bytes": 1957,
+    "crc32": "42929b4b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/corrupted_gzip_body.har",
+    "bytes": 3190,
+    "crc32": "3a971427",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/corrupted_gzip_body.mitm",
+    "bytes": 1945,
+    "crc32": "b5ae0bec",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/diff_data.har",
+    "bytes": 102953,
+    "crc32": "719e6f07",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/diff_data.mitm",
+    "bytes": 112602,
+    "crc32": "dcdc177c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/error_log.har",
+    "bytes": 6470,
+    "crc32": "d190fc43",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/error_log.mitm",
+    "bytes": 11105,
+    "crc32": "548d880b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/event_stream.har",
+    "bytes": 7380,
+    "crc32": "5b542b3b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/event_stream.mitm",
+    "bytes": 18962,
+    "crc32": "32122625",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/incomplete_log.har",
+    "bytes": 6615,
+    "crc32": "ae81f882",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/incomplete_log.mitm",
+    "bytes": 5610,
+    "crc32": "95aa946b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/successful_log.har",
+    "bytes": 9275,
+    "crc32": "48ebaa10",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/successful_log.mitm",
+    "bytes": 17514,
+    "crc32": "2d91e03f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/websocket.har",
+    "bytes": 18233,
+    "crc32": "18c39662",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/flows/websocket.mitm",
+    "bytes": 24955,
+    "crc32": "cc29607d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_extractor.har",
+    "bytes": 2746,
+    "crc32": "ebeb4ae4",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/charles.har",
+    "bytes": 29583,
+    "crc32": "b432e45c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/charles.json",
+    "bytes": 4186,
+    "crc32": "4103b692",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/chrome.har",
+    "bytes": 65642,
+    "crc32": "6791f82e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/chrome.json",
+    "bytes": 19577,
+    "crc32": "d7f8ef1c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/firefox.har",
+    "bytes": 260557,
+    "crc32": "603dc89a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/firefox.json",
+    "bytes": 62660,
+    "crc32": "529556e0",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/head-content-length.har",
+    "bytes": 6898,
+    "crc32": "5ed4100c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/head-content-length.json",
+    "bytes": 5787,
+    "crc32": "09a3505f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/insomnia.har",
+    "bytes": 2616,
+    "crc32": "ed0a6adb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/insomnia.json",
+    "bytes": 4008,
+    "crc32": "35b45e29",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/postdata.har",
+    "bytes": 6619,
+    "crc32": "7a3a57b2",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/postdata.json",
+    "bytes": 5034,
+    "crc32": "75b1e248",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/safari.har",
+    "bytes": 866866,
+    "crc32": "90251644",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/safari.json",
+    "bytes": 77464,
+    "crc32": "8f6b31fb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/with-bom.har",
+    "bytes": 6622,
+    "crc32": "345b75a0",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/har_files/with-bom.json",
+    "bytes": 5034,
+    "crc32": "75b1e248",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/htpasswd",
+    "bytes": 66,
+    "crc32": "c87c27db",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image.gif",
+    "bytes": 2398,
+    "crc32": "91eb54ce",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image.ico",
+    "bytes": 11502,
+    "crc32": "ce581127",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image.jpg",
+    "bytes": 1568,
+    "crc32": "c6d9218c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image.png",
+    "bytes": 9311,
+    "crc32": "60981e02",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/README.md",
+    "bytes": 808,
+    "crc32": "89fd635a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/all.jpeg",
+    "bytes": 230334,
+    "crc32": "3c56b260",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/app1.jpeg",
+    "bytes": 82670,
+    "crc32": "fc22a012",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/aspect.png",
+    "bytes": 1230326,
+    "crc32": "49fb14b7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/chi.gif",
+    "bytes": 85539,
+    "crc32": "4bafd1bc",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/comment.jpg",
+    "bytes": 1779,
+    "crc32": "22f4712e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/ct0n0g04.png",
+    "bytes": 273,
+    "crc32": "bfb20ba4",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/ct1n0g04.png",
+    "bytes": 792,
+    "crc32": "d804e217",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/cten0g04.png",
+    "bytes": 742,
+    "crc32": "427b060e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/ctzn0g04.png",
+    "bytes": 753,
+    "crc32": "65d9ed79",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/example.jpg",
+    "bytes": 1755,
+    "crc32": "066bcf89",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/g07n0g16.png",
+    "bytes": 321,
+    "crc32": "3a2b642a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/hopper.gif",
+    "bytes": 15305,
+    "crc32": "5783d05f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/image_parser/iss634.gif",
+    "bytes": 277517,
+    "crc32": "8fba2636",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/invalid-subject.pem",
+    "bytes": 1029,
+    "crc32": "8ecdb479",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/mitmproxy.pem",
+    "bytes": 3115,
+    "crc32": "ef0477f6",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/no_common_name.pem",
+    "bytes": 5288,
+    "crc32": "fa075c28",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/pf01",
+    "bytes": 899,
+    "crc32": "f75afcd2",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/pf02",
+    "bytes": 234,
+    "crc32": "6078ed45",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/replace",
+    "bytes": 16,
+    "crc32": "ece6e57e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/servercert/9da13359.0",
+    "bytes": 1266,
+    "crc32": "003de35c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/servercert/generate.py",
+    "bytes": 330,
+    "crc32": "56bbba4c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/servercert/self-signed.pem",
+    "bytes": 3018,
+    "crc32": "46d36854",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/servercert/trusted-leaf.pem",
+    "bytes": 2930,
+    "crc32": "f0bdfb37",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/servercert/trusted-root.pem",
+    "bytes": 2972,
+    "crc32": "5146bce6",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/test_config.yml",
+    "bytes": 93,
+    "crc32": "a46dac99",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/data/testkey.pem",
+    "bytes": 1880,
+    "crc32": "c5433a2c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/io/test_compat.py",
+    "bytes": 1108,
+    "crc32": "ad570e0b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/io/test_har.py",
+    "bytes": 1812,
+    "crc32": "9e4d79e8",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/io/test_io.py",
+    "bytes": 1878,
+    "crc32": "b2a7648c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/io/test_tnetstring.py",
+    "bytes": 5031,
+    "crc32": "53cb5dab",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/clientcert/.gitignore",
+    "bytes": 33,
+    "crc32": "744feeca",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/clientcert/client.cnf",
+    "bytes": 138,
+    "crc32": "a7d5b60b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/clientcert/client.pem",
+    "bytes": 2562,
+    "crc32": "e55244cf",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/clientcert/make",
+    "bytes": 470,
+    "crc32": "444c43c4",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/dercert",
+    "bytes": 1838,
+    "crc32": "b0db4ecc",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/dhparam.pem",
+    "bytes": 769,
+    "crc32": "4d326139",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/dsa_cert.pem",
+    "bytes": 1139,
+    "crc32": "ad4ba4af",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/ec_cert.pem",
+    "bytes": 696,
+    "crc32": "d4c25083",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/htpasswd",
+    "bytes": 43,
+    "crc32": "41f5c0ab",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/server.crt",
+    "bytes": 1403,
+    "crc32": "eb764463",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/server.key",
+    "bytes": 1704,
+    "crc32": "e3128191",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/text_cert",
+    "bytes": 9233,
+    "crc32": "666a2ab2",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/text_cert_2",
+    "bytes": 2395,
+    "crc32": "2c89210b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/text_cert_weird1",
+    "bytes": 1867,
+    "crc32": "71b2224f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/text_cert_with_comma",
+    "bytes": 1830,
+    "crc32": "236e0973",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/9da13359.0",
+    "bytes": 1266,
+    "crc32": "c1c27d8a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/example.mitmproxy.org.pem",
+    "bytes": 3054,
+    "crc32": "0e90c7bf",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/generate.py",
+    "bytes": 3293,
+    "crc32": "4013185e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/invalid-crl.crt",
+    "bytes": 1261,
+    "crc32": "3293c20b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/private-public-mismatch.pem",
+    "bytes": 2964,
+    "crc32": "3b78b6bd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/self-signed.crt",
+    "bytes": 1316,
+    "crc32": "973a5d8f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/self-signed.key",
+    "bytes": 1706,
+    "crc32": "640a597c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/self-signed.pem",
+    "bytes": 3022,
+    "crc32": "35249f65",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-chain-invalid.pem",
+    "bytes": 2975,
+    "crc32": "66a3b43d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-chain.pem",
+    "bytes": 4157,
+    "crc32": "9c920573",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-client-cert.crt",
+    "bytes": 1306,
+    "crc32": "2ecd19ec",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-client-cert.key",
+    "bytes": 1704,
+    "crc32": "0a630679",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-client-cert.pem",
+    "bytes": 3010,
+    "crc32": "511a8643",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-leaf-ip.crt",
+    "bytes": 1220,
+    "crc32": "fc198d9a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-leaf-ip.key",
+    "bytes": 1706,
+    "crc32": "b8d69a61",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-leaf-ip.pem",
+    "bytes": 2926,
+    "crc32": "84604ab7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-leaf.crt",
+    "bytes": 1350,
+    "crc32": "6a759dfd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-leaf.key",
+    "bytes": 1704,
+    "crc32": "bed45d39",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-leaf.pem",
+    "bytes": 3054,
+    "crc32": "0e90c7bf",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-root.crt",
+    "bytes": 1266,
+    "crc32": "c1c27d8a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-root.key",
+    "bytes": 1706,
+    "crc32": "4c390e94",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-root.pem",
+    "bytes": 2972,
+    "crc32": "1c313f7e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/data/verificationcerts/trusted-root.srl",
+    "bytes": 41,
+    "crc32": "ae63d057",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/dns/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/dns/test_classes.py",
+    "bytes": 264,
+    "crc32": "c58da489",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/dns/test_domain_names.py",
+    "bytes": 3791,
+    "crc32": "49cdf858",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/dns/test_https_records.py",
+    "bytes": 4965,
+    "crc32": "4ac1070f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/dns/test_op_codes.py",
+    "bytes": 293,
+    "crc32": "5496fffb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/dns/test_response_codes.py",
+    "bytes": 458,
+    "crc32": "c28d65a7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/dns/test_types.py",
+    "bytes": 244,
+    "crc32": "7a5a94d7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/http1/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/http1/test_assemble.py",
+    "bytes": 3885,
+    "crc32": "9f3c0ce8",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/http1/test_read.py",
+    "bytes": 8716,
+    "crc32": "332652df",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/test_cookies.py",
+    "bytes": 9383,
+    "crc32": "986850b5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/test_headers.py",
+    "bytes": 3174,
+    "crc32": "3386654f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/test_multipart.py",
+    "bytes": 1652,
+    "crc32": "d3c7c054",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/test_status_codes.py",
+    "bytes": 165,
+    "crc32": "8a196836",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/test_url.py",
+    "bytes": 6389,
+    "crc32": "29274c85",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/test_user_agents.py",
+    "bytes": 177,
+    "crc32": "00e65dee",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/http/test_validate.py",
+    "bytes": 3573,
+    "crc32": "552de26e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/test_check.py",
+    "bytes": 3146,
+    "crc32": "16ae21e6",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/test_encoding.py",
+    "bytes": 4303,
+    "crc32": "5a29f1aa",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/test_free_port.py",
+    "bytes": 305,
+    "crc32": "dbd4f355",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/test_local_ip.py",
+    "bytes": 538,
+    "crc32": "53244744",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/test_server_spec.py",
+    "bytes": 1358,
+    "crc32": "02b151da",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/test_tls.py",
+    "bytes": 3668,
+    "crc32": "a663a94f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/net/tools/getcertnames",
+    "bytes": 527,
+    "crc32": "fd9479b1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/platform/test_pf.py",
+    "bytes": 1228,
+    "crc32": "6c426796",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/bench.py",
+    "bytes": 1073,
+    "crc32": "519c1ec3",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/conftest.py",
+    "bytes": 777,
+    "crc32": "55317c2e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/http/hyper_h2_test_helpers.py",
+    "bytes": 4812,
+    "crc32": "40e349ca",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/http/test_http.py",
+    "bytes": 65566,
+    "crc32": "6520ae3f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/http/test_http1.py",
+    "bytes": 8826,
+    "crc32": "eae13950",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/http/test_http2.py",
+    "bytes": 45892,
+    "crc32": "1215678e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/http/test_http3.py",
+    "bytes": 42303,
+    "crc32": "652c778d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/http/test_http_fuzz.py",
+    "bytes": 17162,
+    "crc32": "9e990ab8",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/http/test_http_version_interop.py",
+    "bytes": 5043,
+    "crc32": "d120bb1f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/quic/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/quic/test__client_hello_parser.py",
+    "bytes": 2145,
+    "crc32": "c39e7697",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/quic/test__commands.py",
+    "bytes": 718,
+    "crc32": "c9beca82",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/quic/test__events.py",
+    "bytes": 381,
+    "crc32": "5cd16eb2",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/quic/test__hooks.py",
+    "bytes": 596,
+    "crc32": "7d6122d7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/quic/test__raw_layers.py",
+    "bytes": 11781,
+    "crc32": "e815aedc",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/quic/test__stream_layers.py",
+    "bytes": 46870,
+    "crc32": "5851355e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_dns.py",
+    "bytes": 14949,
+    "crc32": "06ae69a3",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_modes.py",
+    "bytes": 20247,
+    "crc32": "66b950cd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_socks5_fuzz.py",
+    "bytes": 607,
+    "crc32": "8791f787",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_tcp.py",
+    "bytes": 4536,
+    "crc32": "ade74c16",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_tls.py",
+    "bytes": 33836,
+    "crc32": "302870b5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_tls_fuzz.py",
+    "bytes": 1122,
+    "crc32": "e308b0d1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_udp.py",
+    "bytes": 3699,
+    "crc32": "6d1ff37c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/layers/test_websocket.py",
+    "bytes": 16112,
+    "crc32": "694d3b1e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_commands.py",
+    "bytes": 848,
+    "crc32": "df189a90",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_context.py",
+    "bytes": 445,
+    "crc32": "c9d526f5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_events.py",
+    "bytes": 994,
+    "crc32": "3c7d0740",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_layer.py",
+    "bytes": 6203,
+    "crc32": "eaa8cc14",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_mode_servers.py",
+    "bytes": 18100,
+    "crc32": "87374849",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_mode_specs.py",
+    "bytes": 3786,
+    "crc32": "c129ffa0",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_server.py",
+    "bytes": 3536,
+    "crc32": "c44c96ab",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_server_hooks.py",
+    "bytes": 84,
+    "crc32": "79dca388",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_tunnel.py",
+    "bytes": 9919,
+    "crc32": "d26a9b60",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_tutils.py",
+    "bytes": 4369,
+    "crc32": "a07dd972",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/test_utils.py",
+    "bytes": 911,
+    "crc32": "d68ebd51",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/proxy/tutils.py",
+    "bytes": 16200,
+    "crc32": "486159b5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/script/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/script/test_concurrent.py",
+    "bytes": 1176,
+    "crc32": "a77a8b80",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_addonmanager.py",
+    "bytes": 6347,
+    "crc32": "80291226",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_certs.py",
+    "bytes": 18794,
+    "crc32": "753e4549",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_command.py",
+    "bytes": 23533,
+    "crc32": "a224aadd",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_command_lexer.py",
+    "bytes": 1886,
+    "crc32": "b1647663",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_connection.py",
+    "bytes": 2731,
+    "crc32": "87bb871f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_ctx.py",
+    "bytes": 20,
+    "crc32": "18a69816",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_dns.py",
+    "bytes": 14407,
+    "crc32": "29d1aa30",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_eventsequence.py",
+    "bytes": 3237,
+    "crc32": "67a464ac",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_exceptions.py",
+    "bytes": 20,
+    "crc32": "18a69816",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_flow.py",
+    "bytes": 4840,
+    "crc32": "2f0276d3",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_flowfilter.py",
+    "bytes": 27225,
+    "crc32": "f5705cbb",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_hooks.py",
+    "bytes": 800,
+    "crc32": "01f51380",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_http.py",
+    "bytes": 39484,
+    "crc32": "a5adc170",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_log.py",
+    "bytes": 441,
+    "crc32": "54c5a6f2",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_master.py",
+    "bytes": 730,
+    "crc32": "bc0d942e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_options.py",
+    "bytes": 80,
+    "crc32": "50f9dfb4",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_optmanager.py",
+    "bytes": 13450,
+    "crc32": "45c0ff90",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_proxy.py",
+    "bytes": 995,
+    "crc32": "81cf0e8d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_taddons.py",
+    "bytes": 207,
+    "crc32": "ce946fd5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_tcp.py",
+    "bytes": 1511,
+    "crc32": "90b510c6",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_tls.py",
+    "bytes": 4044,
+    "crc32": "9043724c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_typemanager.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_types.py",
+    "bytes": 12831,
+    "crc32": "0a4dd709",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_udp.py",
+    "bytes": 1511,
+    "crc32": "a73ec971",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_version.py",
+    "bytes": 1126,
+    "crc32": "7ac89148",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/test_websocket.py",
+    "bytes": 2108,
+    "crc32": "89479b27",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/conftest.py",
+    "bytes": 1784,
+    "crc32": "8471ca12",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_commander.py",
+    "bytes": 11418,
+    "crc32": "f76d846e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_common.py",
+    "bytes": 1357,
+    "crc32": "9d839ca7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_contentview.py",
+    "bytes": 1158,
+    "crc32": "945fd671",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_defaultkeys.py",
+    "bytes": 650,
+    "crc32": "6ef12b49",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_flowview.py",
+    "bytes": 3090,
+    "crc32": "735deed7",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_integration.py",
+    "bytes": 688,
+    "crc32": "34094ebf",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_keymap.py",
+    "bytes": 6145,
+    "crc32": "167b974d",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_master.py",
+    "bytes": 903,
+    "crc32": "c8440e52",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_palettes.py",
+    "bytes": 486,
+    "crc32": "3930e88c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_quickhelp.py",
+    "bytes": 2068,
+    "crc32": "29fafe4b",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/console/test_statusbar.py",
+    "bytes": 5443,
+    "crc32": "2718c0d6",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/test_cmdline.py",
+    "bytes": 623,
+    "crc32": "caef8caa",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/test_dump.py",
+    "bytes": 682,
+    "crc32": "275c8388",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/test_main.py",
+    "bytes": 1312,
+    "crc32": "bed3ac03",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/web/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/web/test_app.py",
+    "bytes": 21511,
+    "crc32": "8c174e9a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/web/test_master.py",
+    "bytes": 711,
+    "crc32": "82dbb55e",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/web/test_static_viewer.py",
+    "bytes": 2617,
+    "crc32": "40c0ddad",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/web/test_web_columns.py",
+    "bytes": 143,
+    "crc32": "9226f79a",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/tools/web/test_webaddons.py",
+    "bytes": 3140,
+    "crc32": "c2796295",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_arg_check.py",
+    "bytes": 1987,
+    "crc32": "484d5cb1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_asyncio_utils.py",
+    "bytes": 1703,
+    "crc32": "4b08af4c",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_data.py",
+    "bytes": 196,
+    "crc32": "76652f96",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_debug.py",
+    "bytes": 829,
+    "crc32": "66a9944f",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_emoji.py",
+    "bytes": 160,
+    "crc32": "4ec355ce",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_htpasswd.py",
+    "bytes": 1850,
+    "crc32": "05022160",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_human.py",
+    "bytes": 2295,
+    "crc32": "743df0d1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_magisk.py",
+    "bytes": 1028,
+    "crc32": "94b96fe1",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_signals.py",
+    "bytes": 1553,
+    "crc32": "24f46bd5",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_sliding_window.py",
+    "bytes": 565,
+    "crc32": "0d9d2269",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_spec.py",
+    "bytes": 622,
+    "crc32": "42743204",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_strutils.py",
+    "bytes": 6587,
+    "crc32": "6be72481",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_typecheck.py",
+    "bytes": 2996,
+    "crc32": "a8430e77",
+    "symlink": false
+  },
+  {
+    "path": "test/mitmproxy/utils/test_vt_codes.py",
+    "bytes": 133,
+    "crc32": "513bf8a1",
+    "symlink": false
+  },
+  {
+    "path": "test/run-tests-offline.sh",
+    "bytes": 86,
+    "crc32": "9c346fca",
+    "symlink": false
+  },
+  {
+    "path": "test/wg-test-client/LICENSE",
+    "bytes": 3537,
+    "crc32": "748db166",
+    "symlink": false
+  },
+  {
+    "path": "test/wg-test-client/README.md",
+    "bytes": 376,
+    "crc32": "c4bfe9b6",
+    "symlink": false
+  },
+  {
+    "path": "test/wg-test-client/linux-x86_64",
+    "bytes": 2245592,
+    "crc32": "6d4e5a93",
+    "symlink": false
+  },
+  {
+    "path": "test/wg-test-client/macos-aarch64",
+    "bytes": 599281,
+    "crc32": "3593c7a2",
+    "symlink": false
+  },
+  {
+    "path": "test/wg-test-client/macos-x86_64",
+    "bytes": 741064,
+    "crc32": "49eda212",
+    "symlink": false
+  },
+  {
+    "path": "test/wg-test-client/test.conf",
+    "bytes": 135,
+    "crc32": "dbdea186",
+    "symlink": false
+  },
+  {
+    "path": "test/wg-test-client/windows-x86_64.exe",
+    "bytes": 416256,
+    "crc32": "0bb5bb9f",
+    "symlink": false
+  },
+  {
+    "path": "uv.lock",
+    "bytes": 291822,
+    "crc32": "94586b06",
+    "symlink": false
+  },
+  {
+    "path": "web/.editorconfig",
+    "bytes": 118,
+    "crc32": "cb492c6d",
+    "symlink": false
+  },
+  {
+    "path": "web/.prettierignore",
+    "bytes": 122,
+    "crc32": "b695d25a",
+    "symlink": false
+  },
+  {
+    "path": "web/README.md",
+    "bytes": 1349,
+    "crc32": "fa1afc8c",
+    "symlink": false
+  },
+  {
+    "path": "web/eslint.config.mjs",
+    "bytes": 1875,
+    "crc32": "e123556f",
+    "symlink": false
+  },
+  {
+    "path": "web/gen/all",
+    "bytes": 147,
+    "crc32": "a4ffd13c",
+    "symlink": false
+  },
+  {
+    "path": "web/gen/backend_consts.py",
+    "bytes": 1090,
+    "crc32": "578ea042",
+    "symlink": false
+  },
+  {
+    "path": "web/gen/options_js.py",
+    "bytes": 1622,
+    "crc32": "6174e3ab",
+    "symlink": false
+  },
+  {
+    "path": "web/gen/state_js.py",
+    "bytes": 1959,
+    "crc32": "5f4bbc5a",
+    "symlink": false
+  },
+  {
+    "path": "web/gen/tflow_js.py",
+    "bytes": 2961,
+    "crc32": "51597655",
+    "symlink": false
+  },
+  {
+    "path": "web/gen/web_columns.py",
+    "bytes": 1035,
+    "crc32": "75a3ed57",
+    "symlink": false
+  },
+  {
+    "path": "web/index.html",
+    "bytes": 521,
+    "crc32": "59f2ec81",
+    "symlink": false
+  },
+  {
+    "path": "web/jest.config.js",
+    "bytes": 978,
+    "crc32": "904960c5",
+    "symlink": false
+  },
+  {
+    "path": "web/package-lock.json",
+    "bytes": 557667,
+    "crc32": "8f7e43e0",
+    "symlink": false
+  },
+  {
+    "path": "web/package.json",
+    "bytes": 2019,
+    "crc32": "9e6be32a",
+    "symlink": false
+  },
+  {
+    "path": "web/public/static/favicon.ico",
+    "bytes": 365133,
+    "crc32": "2e8abbc1",
+    "symlink": false
+  },
+  {
+    "path": "web/setup-global-jest.js",
+    "bytes": 59,
+    "crc32": "a9c3bed5",
+    "symlink": false
+  },
+  {
+    "path": "web/setup-jest.js",
+    "bytes": 555,
+    "crc32": "2abc0a2e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/app.less",
+    "bytes": 535,
+    "crc32": "a816489e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/badges.less",
+    "bytes": 1959,
+    "crc32": "0fbea387",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/capture-setup.less",
+    "bytes": 164,
+    "crc32": "9738798c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/codemirror.less",
+    "bytes": 90,
+    "crc32": "1b2097bc",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/command.less",
+    "bytes": 497,
+    "crc32": "d80909b6",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/contentview.less",
+    "bytes": 849,
+    "crc32": "c4ca76d8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/dropdown.less",
+    "bytes": 1168,
+    "crc32": "1b0fa3c1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/eventlog.less",
+    "bytes": 1135,
+    "crc32": "f60048d7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/flowdetail.less",
+    "bytes": 4235,
+    "crc32": "a217c0b7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/flowtable.less",
+    "bytes": 4712,
+    "crc32": "65fd1ff3",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/flowview.less",
+    "bytes": 705,
+    "crc32": "5e6a352f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/footer.less",
+    "bytes": 317,
+    "crc32": "f49d3227",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/global.less",
+    "bytes": 15095,
+    "crc32": "5e5f2c65",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/header.less",
+    "bytes": 4578,
+    "crc32": "c30225c5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/layout.less",
+    "bytes": 1208,
+    "crc32": "cac24373",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/modal.less",
+    "bytes": 2151,
+    "crc32": "7e6d71bd",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/mode.less",
+    "bytes": 9269,
+    "crc32": "c7f9d5fb",
+    "symlink": false
+  },
+  {
+    "path": "web/src/css/tabs.less",
+    "bytes": 1590,
+    "crc32": "4b1f444b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/backends/staticSpec.tsx",
+    "bytes": 540,
+    "crc32": "f92faf1f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/backends/websocketSpec.tsx",
+    "bytes": 5958,
+    "crc32": "c679d968",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/CommandBarSpec.tsx",
+    "bytes": 3299,
+    "crc32": "67076a51",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/EventLog/EventListSpec.tsx",
+    "bytes": 2589,
+    "crc32": "22a071eb",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/EventLog/__snapshots__/EventListSpec.tsx.snap",
+    "bytes": 817,
+    "crc32": "b7227b24",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/EventLogSpec.tsx",
+    "bytes": 449,
+    "crc32": "1ac7568c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowTable/FlowColumnsSpec.tsx",
+    "bytes": 6105,
+    "crc32": "9aab84a8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowTable/FlowRowSpec.tsx",
+    "bytes": 1911,
+    "crc32": "4470a39c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowTable/FlowTableHeadSpec.tsx",
+    "bytes": 1037,
+    "crc32": "13598d84",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowTable/__snapshots__/FlowColumnsSpec.tsx.snap",
+    "bytes": 18217,
+    "crc32": "f0b5076d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowTable/__snapshots__/FlowRowSpec.tsx.snap",
+    "bytes": 6492,
+    "crc32": "a82a34ff",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowTable/__snapshots__/FlowTableHeadSpec.tsx.snap",
+    "bytes": 1882,
+    "crc32": "84238cb4",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowTableSpec.tsx",
+    "bytes": 2822,
+    "crc32": "154767e5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowView/ConnectionSpec.tsx",
+    "bytes": 1026,
+    "crc32": "4a6d847e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FlowViewSpec.tsx",
+    "bytes": 2136,
+    "crc32": "b1d7e965",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/FooterSpec.tsx",
+    "bytes": 2018,
+    "crc32": "efefc1b9",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/CaptureMenuSpec.tsx",
+    "bytes": 342,
+    "crc32": "e8acc46b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/ConnectionIndicatorSpec.tsx",
+    "bytes": 808,
+    "crc32": "a462a94b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/FileMenuSpec.tsx",
+    "bytes": 512,
+    "crc32": "c858c6d3",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/FilterDocsSpec.tsx",
+    "bytes": 693,
+    "crc32": "b3c04ca9",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/FilterInputSpec.tsx",
+    "bytes": 6237,
+    "crc32": "e8bb9022",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/FlowMenuSpec.tsx",
+    "bytes": 264,
+    "crc32": "d94b6e60",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/MainMenuSpec.tsx",
+    "bytes": 270,
+    "crc32": "aaa68c41",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/MenuToggleSpec.tsx",
+    "bytes": 1457,
+    "crc32": "47fd9ecf",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/OptionMenuSpec.tsx",
+    "bytes": 1016,
+    "crc32": "9596a01a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/CaptureMenuSpec.tsx.snap",
+    "bytes": 129,
+    "crc32": "35a4c118",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/ConnectionIndicatorSpec.tsx.snap",
+    "bytes": 704,
+    "crc32": "3bb293d0",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/FileMenuSpec.tsx.snap",
+    "bytes": 214,
+    "crc32": "f6821a7a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/FilterDocsSpec.tsx.snap",
+    "bytes": 1861,
+    "crc32": "3510d444",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/FilterInputSpec.tsx.snap",
+    "bytes": 967,
+    "crc32": "b7069786",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/FlowMenuSpec.tsx.snap",
+    "bytes": 8915,
+    "crc32": "d8413e4f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/MainMenuSpec.tsx.snap",
+    "bytes": 4662,
+    "crc32": "70abd3ad",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/MenuToggleSpec.tsx.snap",
+    "bytes": 766,
+    "crc32": "747b51d1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Header/__snapshots__/OptionMenuSpec.tsx.snap",
+    "bytes": 6592,
+    "crc32": "3599a41e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/HeaderSpec.tsx",
+    "bytes": 832,
+    "crc32": "d876ae44",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modal/ModalSpec.tsx",
+    "bytes": 438,
+    "crc32": "2eaff6b4",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modal/OptionModalSpec.tsx",
+    "bytes": 1513,
+    "crc32": "6939d1a7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modal/OptionSpec.tsx",
+    "bytes": 2565,
+    "crc32": "34b9562a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modal/__snapshots__/ModalSpec.tsx.snap",
+    "bytes": 7076,
+    "crc32": "a3d5e5a8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modal/__snapshots__/OptionModalSpec.tsx.snap",
+    "bytes": 1099,
+    "crc32": "f89b8e98",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modal/__snapshots__/OptionSpec.tsx.snap",
+    "bytes": 474,
+    "crc32": "31d30316",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modes/CaptureSetupSpec.tsx",
+    "bytes": 363,
+    "crc32": "b49fefa7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modes/LocalDropdownSpec.tsx",
+    "bytes": 2602,
+    "crc32": "bcd47b8b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modes/RegularSpec.tsx",
+    "bytes": 960,
+    "crc32": "1f059b4b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modes/__snapshots__/CaptureSetupSpec.tsx.snap",
+    "bytes": 393,
+    "crc32": "b8f74ad5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modes/__snapshots__/LocalDropdownSpec.tsx.snap",
+    "bytes": 3349,
+    "crc32": "e1f45f1a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/Modes/__snapshots__/RegularSpec.tsx.snap",
+    "bytes": 5161,
+    "crc32": "d78ad512",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/ProxyAppSpec.tsx",
+    "bytes": 754,
+    "crc32": "772cae88",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/__snapshots__/CommandBarSpec.tsx.snap",
+    "bytes": 2792,
+    "crc32": "0da68d48",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/__snapshots__/EventLogSpec.tsx.snap",
+    "bytes": 5174,
+    "crc32": "eda6b3e5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/__snapshots__/FlowTableSpec.tsx.snap",
+    "bytes": 24046,
+    "crc32": "87e73782",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/__snapshots__/FlowViewSpec.tsx.snap",
+    "bytes": 46697,
+    "crc32": "b42fa223",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/__snapshots__/HeaderSpec.tsx.snap",
+    "bytes": 32602,
+    "crc32": "f49b101e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/ButtonSpec.tsx",
+    "bytes": 830,
+    "crc32": "2a630c50",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/DocsLinkSpec.tsx",
+    "bytes": 588,
+    "crc32": "2597f14d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/DropdownSpec.tsx",
+    "bytes": 1686,
+    "crc32": "5b30cf92",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/FileChooserSpec.tsx",
+    "bytes": 349,
+    "crc32": "ed509da4",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/SplitterSpec.tsx",
+    "bytes": 1562,
+    "crc32": "1372be4d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/ToggleButtonSpec.tsx",
+    "bytes": 556,
+    "crc32": "95829b46",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/__snapshots__/ButtonSpec.tsx.snap",
+    "bytes": 1241,
+    "crc32": "8f5fea91",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/__snapshots__/DocsLinkSpec.tsx.snap",
+    "bytes": 1097,
+    "crc32": "e8d69a40",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/__snapshots__/DropdownSpec.tsx.snap",
+    "bytes": 2700,
+    "crc32": "6a4f48fc",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/__snapshots__/FileChooserSpec.tsx.snap",
+    "bytes": 765,
+    "crc32": "66bf2a69",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/__snapshots__/SplitterSpec.tsx.snap",
+    "bytes": 975,
+    "crc32": "d2439109",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/common/__snapshots__/ToggleButtonSpec.tsx.snap",
+    "bytes": 719,
+    "crc32": "d35844c7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/CodeEditorSpec.tsx",
+    "bytes": 1551,
+    "crc32": "8e81e2a7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/HttpMessageSpec.tsx",
+    "bytes": 7842,
+    "crc32": "b6190719",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/LineRendererSpec.tsx",
+    "bytes": 743,
+    "crc32": "0bae714b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/ViewSelectorSpec.tsx",
+    "bytes": 607,
+    "crc32": "6199f623",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/__snapshots__/CodeEditorSpec.tsx.snap",
+    "bytes": 12856,
+    "crc32": "5e1aaded",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/__snapshots__/HttpMessageSpec.tsx.snap",
+    "bytes": 15479,
+    "crc32": "163d0734",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/__snapshots__/LineRendererSpec.tsx.snap",
+    "bytes": 812,
+    "crc32": "52d5dc59",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/__snapshots__/ViewSelectorSpec.tsx.snap",
+    "bytes": 2200,
+    "crc32": "0fc924de",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/contentviews/useContentSpec.tsx",
+    "bytes": 1104,
+    "crc32": "7116ea98",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/editors/ValidateEditorSpec.tsx",
+    "bytes": 972,
+    "crc32": "0ae828b1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/editors/ValueEditorSpec.tsx",
+    "bytes": 809,
+    "crc32": "e7c2a01f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/editors/__snapshots__/ValidateEditorSpec.tsx.snap",
+    "bytes": 201,
+    "crc32": "be23f47b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/editors/__snapshots__/ValueEditorSpec.tsx.snap",
+    "bytes": 195,
+    "crc32": "efdc66e8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/helpers/AutoScrollSpec.tsx",
+    "bytes": 1781,
+    "crc32": "a260e178",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/helpers/ThemeManagerSpec.tsx",
+    "bytes": 1841,
+    "crc32": "a5ce5c9a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/components/helpers/VirtualScrollSpec.tsx",
+    "bytes": 2091,
+    "crc32": "64dade3d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/_tbackendstate.ts",
+    "bytes": 1828,
+    "crc32": "c8504cbd",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/_tflow.ts",
+    "bytes": 12137,
+    "crc32": "0e75c829",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/backendStateSpec.tsx",
+    "bytes": 552,
+    "crc32": "57ead680",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/commandBarSpec.tsx",
+    "bytes": 352,
+    "crc32": "be00a856",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/connectionSpec.tsx",
+    "bytes": 1754,
+    "crc32": "90b3d425",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/eventLogSpec.tsx",
+    "bytes": 2856,
+    "crc32": "b0ebb8d6",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/flows/_backend_actionsSpec.ts",
+    "bytes": 4576,
+    "crc32": "ce76b1d1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/flows/_utilsSpec.ts",
+    "bytes": 5042,
+    "crc32": "5f464e03",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/flows/benchSpec.ts",
+    "bytes": 1210,
+    "crc32": "132b5a96",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/flows/indexSpec.tsx",
+    "bytes": 16407,
+    "crc32": "ee97cf40",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/dnsSpec.tsx",
+    "bytes": 3587,
+    "crc32": "1bf9fb7d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/localSpec.tsx",
+    "bytes": 3111,
+    "crc32": "d2653112",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/regularSpec.tsx",
+    "bytes": 3676,
+    "crc32": "bd18f918",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/reverseSpec.tsx",
+    "bytes": 7513,
+    "crc32": "e9b58a51",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/socksSpec.tsx",
+    "bytes": 3635,
+    "crc32": "484e3ea2",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/transparentSpec.tsx",
+    "bytes": 3836,
+    "crc32": "b575dc38",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/upstreamSpec.tsx",
+    "bytes": 4860,
+    "crc32": "82be3887",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/utilsSpec.tsx",
+    "bytes": 1829,
+    "crc32": "073dc8b6",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/modes/wireguardSpec.tsx",
+    "bytes": 4363,
+    "crc32": "d0fbee0c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/optionsSpec.tsx",
+    "bytes": 2826,
+    "crc32": "5614a25e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/options_metaSpec.tsx",
+    "bytes": 749,
+    "crc32": "f232c526",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/processesSpec.tsx",
+    "bytes": 2000,
+    "crc32": "080a4150",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/tutils.ts",
+    "bytes": 6589,
+    "crc32": "14760857",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/ui/filterSpec.tsx",
+    "bytes": 450,
+    "crc32": "35d8dac7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/ui/flowSpec.tsx",
+    "bytes": 711,
+    "crc32": "7bf6ee0c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/ui/indexSpec.tsx",
+    "bytes": 330,
+    "crc32": "b9c69e68",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/ui/keyboardSpec.tsx",
+    "bytes": 6856,
+    "crc32": "c9d39d89",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/ui/modalSpec.tsx",
+    "bytes": 686,
+    "crc32": "00463c40",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/ducks/ui/optionEditorSpec.tsx",
+    "bytes": 2118,
+    "crc32": "7b8064b4",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/flow/utilsSpec.tsx",
+    "bytes": 6444,
+    "crc32": "765f6799",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/dnsSpec.ts",
+    "bytes": 967,
+    "crc32": "b6b3405e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/indexSpec.ts",
+    "bytes": 1942,
+    "crc32": "8570350a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/localSpec.ts",
+    "bytes": 919,
+    "crc32": "2ceddd8d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/regularSpec.ts",
+    "bytes": 1007,
+    "crc32": "8dfa6d0e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/reverseSpec.ts",
+    "bytes": 1351,
+    "crc32": "78b0d517",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/socksSpec.ts",
+    "bytes": 989,
+    "crc32": "d290ef07",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/transparentSpec.ts",
+    "bytes": 1047,
+    "crc32": "acf3e9a0",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/upstreamSpec.ts",
+    "bytes": 1204,
+    "crc32": "b04f209b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/modes/wireguardSpec.ts",
+    "bytes": 1209,
+    "crc32": "74b5c833",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/test-utils.tsx",
+    "bytes": 700,
+    "crc32": "03436dcf",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/urlStateSpec.tsx",
+    "bytes": 4019,
+    "crc32": "69e67683",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/__tests__/utilsSpec.tsx",
+    "bytes": 2928,
+    "crc32": "0c2a9949",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/app.tsx",
+    "bytes": 1217,
+    "crc32": "f06db0c1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/backends/consts.ts",
+    "bytes": 413,
+    "crc32": "4f244813",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/backends/static.tsx",
+    "bytes": 1602,
+    "crc32": "a2effa19",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/backends/websocket.tsx",
+    "bytes": 7625,
+    "crc32": "4a55e1ba",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/CommandBar.tsx",
+    "bytes": 9715,
+    "crc32": "0951578a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/EventLog.tsx",
+    "bytes": 2872,
+    "crc32": "6e21def2",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/EventLog/EventList.tsx",
+    "bytes": 4439,
+    "crc32": "3bccebcf",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowTable.tsx",
+    "bytes": 7231,
+    "crc32": "7dc15e4d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowTable/FlowColumns.tsx",
+    "bytes": 6076,
+    "crc32": "b197d8d5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowTable/FlowRow.tsx",
+    "bytes": 2069,
+    "crc32": "27a4fa9d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowTable/FlowTableHead.tsx",
+    "bytes": 2153,
+    "crc32": "c9a57d1d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView.tsx",
+    "bytes": 5147,
+    "crc32": "5db973c5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/Comment.tsx",
+    "bytes": 782,
+    "crc32": "de17542b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/Connection.tsx",
+    "bytes": 5141,
+    "crc32": "3227a047",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/DnsMessages.tsx",
+    "bytes": 3411,
+    "crc32": "6dd23893",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/Error.tsx",
+    "bytes": 585,
+    "crc32": "5906921a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/HttpMessages.tsx",
+    "bytes": 6421,
+    "crc32": "2f4a4e24",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/Messages.tsx",
+    "bytes": 3015,
+    "crc32": "03793f9b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/TcpMessages.tsx",
+    "bytes": 366,
+    "crc32": "bced99fa",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/Timing.tsx",
+    "bytes": 3493,
+    "crc32": "2207ed79",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/UdpMessages.tsx",
+    "bytes": 364,
+    "crc32": "d5ec4c03",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/FlowView/WebSocket.tsx",
+    "bytes": 1248,
+    "crc32": "d2a93f8b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Footer.tsx",
+    "bytes": 3735,
+    "crc32": "8309b3d9",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header.tsx",
+    "bytes": 2704,
+    "crc32": "96067c43",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/CaptureMenu.tsx",
+    "bytes": 225,
+    "crc32": "d4f6876d",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/ConnectionIndicator.tsx",
+    "bytes": 1549,
+    "crc32": "0bdfe503",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/FileMenu.tsx",
+    "bytes": 2332,
+    "crc32": "2ecc4972",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/FilterDocs.tsx",
+    "bytes": 2457,
+    "crc32": "8fe051fc",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/FilterInput.tsx",
+    "bytes": 5050,
+    "crc32": "864e2980",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/FlowListMenu.tsx",
+    "bytes": 2651,
+    "crc32": "dfbedad0",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/FlowMenu.tsx",
+    "bytes": 9716,
+    "crc32": "f4a84364",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/MenuToggle.tsx",
+    "bytes": 1880,
+    "crc32": "0791e236",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Header/OptionMenu.tsx",
+    "bytes": 3751,
+    "crc32": "4a531efa",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/MainView.tsx",
+    "bytes": 1123,
+    "crc32": "f6e793d1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modal/Modal.tsx",
+    "bytes": 549,
+    "crc32": "88af267a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modal/ModalLayout.tsx",
+    "bytes": 671,
+    "crc32": "2b290f38",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modal/ModalList.tsx",
+    "bytes": 277,
+    "crc32": "e0656357",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modal/OptionInput.tsx",
+    "bytes": 5214,
+    "crc32": "da788a43",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modal/OptionModal.tsx",
+    "bytes": 3530,
+    "crc32": "e3906d2c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes.tsx",
+    "bytes": 2007,
+    "crc32": "2efdd0d9",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/CaptureSetup.tsx",
+    "bytes": 2750,
+    "crc32": "38d48130",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Dns.tsx",
+    "bytes": 3034,
+    "crc32": "2a3b6670",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Local.tsx",
+    "bytes": 3550,
+    "crc32": "3347f20f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/LocalDropdown.tsx",
+    "bytes": 7795,
+    "crc32": "0c8b6c98",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/MissingMode.tsx",
+    "bytes": 538,
+    "crc32": "af355603",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/ModeToggle.tsx",
+    "bytes": 866,
+    "crc32": "e878a6d9",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Popover.tsx",
+    "bytes": 2159,
+    "crc32": "eaaa08c7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Regular.tsx",
+    "bytes": 3133,
+    "crc32": "892755a5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Reverse.tsx",
+    "bytes": 5376,
+    "crc32": "dcd77218",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Socks.tsx",
+    "bytes": 3083,
+    "crc32": "25a37505",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Transparent.tsx",
+    "bytes": 3383,
+    "crc32": "bf230800",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Upstream.tsx",
+    "bytes": 3543,
+    "crc32": "45033754",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/Modes/Wireguard.tsx",
+    "bytes": 3623,
+    "crc32": "2d581bec",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/ProxyApp.tsx",
+    "bytes": 2649,
+    "crc32": "96d19e07",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/Badge.tsx",
+    "bytes": 275,
+    "crc32": "a9469ac2",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/Button.tsx",
+    "bytes": 928,
+    "crc32": "3dafa340",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/DocsLink.tsx",
+    "bytes": 448,
+    "crc32": "3ba53944",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/Dropdown.tsx",
+    "bytes": 3944,
+    "crc32": "fc2ddc29",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/FileChooser.tsx",
+    "bytes": 1373,
+    "crc32": "e95e56bf",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/HideInStatic.tsx",
+    "bytes": 228,
+    "crc32": "fb4793ff",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/Icon.tsx",
+    "bytes": 3111,
+    "crc32": "ab18ed30",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/Splitter.tsx",
+    "bytes": 3600,
+    "crc32": "c324bec5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/common/ToggleButton.tsx",
+    "bytes": 631,
+    "crc32": "a54e27ec",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/contentviews/CodeEditor.tsx",
+    "bytes": 2181,
+    "crc32": "0df63b55",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/contentviews/ContentRenderer.tsx",
+    "bytes": 914,
+    "crc32": "4cc96756",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/contentviews/HttpMessage.tsx",
+    "bytes": 7770,
+    "crc32": "efff2855",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/contentviews/ViewSelector.tsx",
+    "bytes": 1020,
+    "crc32": "1c283475",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/contentviews/useContent.tsx",
+    "bytes": 1113,
+    "crc32": "5185f82f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/contentviews/useContentView.tsx",
+    "bytes": 1701,
+    "crc32": "cdd7aa6b",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/editors/KeyValueListEditor.tsx",
+    "bytes": 5322,
+    "crc32": "0c770941",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/editors/ValidateEditor.tsx",
+    "bytes": 1028,
+    "crc32": "5f3eaed8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/editors/ValueEditor.tsx",
+    "bytes": 6296,
+    "crc32": "b964b563",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/helpers/AutoScroll.tsx",
+    "bytes": 563,
+    "crc32": "2e39cfa4",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/helpers/ThemeManager.tsx",
+    "bytes": 424,
+    "crc32": "53fd2aa1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/helpers/VirtualScroll.tsx",
+    "bytes": 2368,
+    "crc32": "21827d39",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/components/helpers/useTheme.ts",
+    "bytes": 1238,
+    "crc32": "1b607393",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/README.md",
+    "bytes": 47,
+    "crc32": "e169df6f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/_options_gen.ts",
+    "bytes": 6599,
+    "crc32": "5bb5b890",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/backendState.ts",
+    "bytes": 1757,
+    "crc32": "1e5d810f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/commandBar.ts",
+    "bytes": 506,
+    "crc32": "830eabf1",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/connection.ts",
+    "bytes": 1216,
+    "crc32": "cdd129f3",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/eventLog.ts",
+    "bytes": 2218,
+    "crc32": "c7e3ba24",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/flows/_backend_actions.ts",
+    "bytes": 2590,
+    "crc32": "de166902",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/flows/_compat.ts",
+    "bytes": 654,
+    "crc32": "31ee96ef",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/flows/_utils.ts",
+    "bytes": 3503,
+    "crc32": "8cc78dab",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/flows/index.ts",
+    "bytes": 14834,
+    "crc32": "ecc459b0",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/hooks.ts",
+    "bytes": 618,
+    "crc32": "23ea4ce2",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/index.ts",
+    "bytes": 167,
+    "crc32": "29273f07",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes.ts",
+    "bytes": 774,
+    "crc32": "c6bbe4a9",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/dns.ts",
+    "bytes": 1162,
+    "crc32": "65d0a456",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/local.ts",
+    "bytes": 1086,
+    "crc32": "3dd3107c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/regular.ts",
+    "bytes": 1217,
+    "crc32": "0f036f79",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/reverse.ts",
+    "bytes": 4304,
+    "crc32": "7562f4b0",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/socks.ts",
+    "bytes": 1200,
+    "crc32": "d82979b5",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/transparent.ts",
+    "bytes": 1266,
+    "crc32": "4a37e650",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/upstream.ts",
+    "bytes": 1417,
+    "crc32": "7429f224",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/utils.ts",
+    "bytes": 3753,
+    "crc32": "4656b2f3",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/modes/wireguard.ts",
+    "bytes": 1404,
+    "crc32": "1b80bb5f",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/options.ts",
+    "bytes": 2907,
+    "crc32": "a279def8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/options_meta.ts",
+    "bytes": 696,
+    "crc32": "2f471d50",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/processes.ts",
+    "bytes": 1455,
+    "crc32": "1b01e0d8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/store.ts",
+    "bytes": 1522,
+    "crc32": "962a6b93",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/ui/filter.ts",
+    "bytes": 785,
+    "crc32": "f4282519",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/ui/flow.ts",
+    "bytes": 890,
+    "crc32": "cc2a2b72",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/ui/index.ts",
+    "bytes": 343,
+    "crc32": "6b117c30",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/ui/keyboard.tsx",
+    "bytes": 4123,
+    "crc32": "b57da9ee",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/ui/modal.ts",
+    "bytes": 616,
+    "crc32": "09aa5a3c",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/ui/optionsEditor.ts",
+    "bytes": 1798,
+    "crc32": "aa530e64",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/ducks/ui/tabs.ts",
+    "bytes": 528,
+    "crc32": "cfb8c165",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/filt/command.js",
+    "bytes": 22630,
+    "crc32": "3b8ec1a2",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/filt/command.peg",
+    "bytes": 898,
+    "crc32": "f08c3868",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/filt/filt.js",
+    "bytes": 91232,
+    "crc32": "a89550f4",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/filt/filt.peg",
+    "bytes": 11179,
+    "crc32": "91f14b95",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/flow.ts",
+    "bytes": 3506,
+    "crc32": "5ef28a09",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/flow/export.ts",
+    "bytes": 697,
+    "crc32": "934f10b9",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/flow/utils.ts",
+    "bytes": 9758,
+    "crc32": "260f6722",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/dns.ts",
+    "bytes": 414,
+    "crc32": "072eae43",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/index.ts",
+    "bytes": 1762,
+    "crc32": "974e45b3",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/local.ts",
+    "bytes": 409,
+    "crc32": "1f8b9adb",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/regular.ts",
+    "bytes": 430,
+    "crc32": "0e92efa7",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/reverse.ts",
+    "bytes": 1145,
+    "crc32": "c1f24570",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/socks.ts",
+    "bytes": 423,
+    "crc32": "62d4130e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/transparent.ts",
+    "bytes": 446,
+    "crc32": "114106b8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/upstream.ts",
+    "bytes": 696,
+    "crc32": "1fabfd0a",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/modes/wireguard.ts",
+    "bytes": 598,
+    "crc32": "d848539e",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/urlState.ts",
+    "bytes": 3770,
+    "crc32": "9147d5a8",
+    "symlink": false
+  },
+  {
+    "path": "web/src/js/utils.ts",
+    "bytes": 7010,
+    "crc32": "468e7aec",
+    "symlink": false
+  },
+  {
+    "path": "web/tsconfig.json",
+    "bytes": 253,
+    "crc32": "2436a59e",
+    "symlink": false
+  },
+  {
+    "path": "web/vite.config.ts",
+    "bytes": 1086,
+    "crc32": "aa81b212",
+    "symlink": false
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "repo": "openai/skills",
+  "ref": "main",
+  "commit": "49f948faa9258a0c61caceaf225e179651397431",
+  "fetchedAtUTC": "2026-10-13T07:20:09.884972+00:00",
+  "selectionOnly": true,
+  "upstreamCodeExecuted": false,
+  "requestedPathsAbsentAtCommit": [],
+  "fileCount": 13,
+  "totalBytes": 96085,
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/README.md",
+      "bytes": 1840,
+      "gitBlobSha": "c205d307226b98189c28cbcce6ff792cbb7b2d05",
+      "sha256": "0f6a07580f3c627253e15a58dd0439e135049ec38eb16cf3587f7e50abc6f590"
+    },
+    {
+      "path": "skills/.curated/pdf/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/pdf/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/pdf/LICENSE.txt",
+      "bytes": 10776,
+      "gitBlobSha": "13e25df86ce06eb6488e6a6bc5c5847f5dedc352",
+      "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+    },
+    {
+      "path": "skills/.curated/pdf/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/pdf/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/pdf/SKILL.md",
+      "bytes": 2517,
+      "gitBlobSha": "fd5d56058f10202e4f50a30bc2906f39696024a1",
+      "sha256": "d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2"
+    },
+    {
+      "path": "skills/.curated/jupyter-notebook/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/jupyter-notebook/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook/LICENSE.txt",
+      "bytes": 10776,
+      "gitBlobSha": "13e25df86ce06eb6488e6a6bc5c5847f5dedc352",
+      "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+    },
+    {
+      "path": "skills/.curated/jupyter-notebook/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/jupyter-notebook/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook/SKILL.md",
+      "bytes": 4154,
+      "gitBlobSha": "e1d1748cac9e9313c8229763751714628d1f6853",
+      "sha256": "62f102e8554b25716dccef0ffab4572d4e3eaf05ccc76562d33a065bc9c521fb"
+    },
+    {
+      "path": "skills/.curated/speech/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/speech/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/LICENSE.txt",
+      "bytes": 10776,
+      "gitBlobSha": "13e25df86ce06eb6488e6a6bc5c5847f5dedc352",
+      "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+    },
+    {
+      "path": "skills/.curated/speech/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/speech/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/SKILL.md",
+      "bytes": 7241,
+      "gitBlobSha": "54727b1f84831739e7262b4db8271ada026d20c7",
+      "sha256": "d6120efc03ea0e80204f687801cfaec8efc4519a3430b68e13e4ebd8e1c69b52"
+    },
+    {
+      "path": "skills/.curated/transcribe/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/transcribe/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe/LICENSE.txt",
+      "bytes": 10776,
+      "gitBlobSha": "13e25df86ce06eb6488e6a6bc5c5847f5dedc352",
+      "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+    },
+    {
+      "path": "skills/.curated/transcribe/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/transcribe/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe/SKILL.md",
+      "bytes": 2834,
+      "gitBlobSha": "757576f9bbd1782f14fcc28ca85159139a2b8fa5",
+      "sha256": "f530021da9f377362ee4214e0bc689cbb5404640d2eb88ee272d51d61f530a09"
+    },
+    {
+      "path": "skills/.curated/notion-knowledge-capture/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/notion-knowledge-capture/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-knowledge-capture/LICENSE.txt",
+      "bytes": 1057,
+      "gitBlobSha": "08717083b66cc66a7d45267fd9a6998e79bddf04",
+      "sha256": "0f377d9b2a1db642e4b0531ffa126e96d9bc6c085f8d9441f220fb25f723c6f8"
+    },
+    {
+      "path": "skills/.curated/notion-knowledge-capture/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.curated/notion-knowledge-capture/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-knowledge-capture/SKILL.md",
+      "bytes": 3316,
+      "gitBlobSha": "5d347f66e6b494328a81f3ecb4fd7865f95b0067",
+      "sha256": "b49383b229bc766190ea22bb58502cfcf7e08449f5fce55a104eef1e54e27f00"
+    },
+    {
+      "path": "skills/.system/skill-creator/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.system/skill-creator/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/LICENSE.txt",
+      "bytes": 11358,
+      "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "skills/.system/skill-creator/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--skills/upstream/skills/.system/skill-creator/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/skills/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md",
+      "bytes": 18664,
+      "gitBlobSha": "72bc0b97e7a6476254a9d5c424c9971748402ec3",
+      "sha256": "a17383bfb1448637ac1f757ad891ddb9676fa30b0eff620200f0e1cbc0cc0d50"
+    }
+  ]
+}

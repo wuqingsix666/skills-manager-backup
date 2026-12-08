@@ -1,0 +1,152 @@
+[
+  {
+    "source": ".github/CODE_OF_CONDUCT.md",
+    "local": "references/upstream/.github/CODE_OF_CONDUCT.md",
+    "bytes": 3213,
+    "sha256": "86ed898293f074a76717cc5ae7d0e1f6ac12795f437d26368b7fbc9ec8d922ba"
+  },
+  {
+    "source": ".github/CONTRIBUTING.md",
+    "local": "references/upstream/.github/CONTRIBUTING.md",
+    "bytes": 5303,
+    "sha256": "d1635df75bb819fefb0cc6a721874830e2a278fa61c0089dd2d4361db7e48c8d"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 2391,
+    "sha256": "4b14a04e2b45027c89ad68b0590f92b1955f572a75a550fd16e59123dc2c7719"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 693,
+    "sha256": "ae27c29b6ece96264c2df7dc27437f3dec6b16c0e54111a0f0d128fdc595ad9d"
+  },
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 633,
+    "sha256": "8999359417bb03b17c90bc9c33eeadd337fc619e3d4a74bebdd14223210ff47b"
+  },
+  {
+    "source": ".github/SECURITY.md",
+    "local": "references/upstream/.github/SECURITY.md",
+    "bytes": 5696,
+    "sha256": "73ba8fe3157fd19b99389fdb25450d458d8502059c46bedebaed99b5f7637be9"
+  },
+  {
+    "source": ".github/SUPPORT.md",
+    "local": "references/upstream/.github/SUPPORT.md",
+    "bytes": 244,
+    "sha256": "6d2de750fd261fd7a6335a6ccb142df38b273a5c819ad4af9349c2e1ca8811f0"
+  },
+  {
+    "source": ".gitmodules",
+    "local": "references/upstream/.gitmodules",
+    "bytes": 133,
+    "sha256": "a8f52810d06c571e478c05189b3678842ec53af598b1357a209d80111bb3de11"
+  },
+  {
+    "source": "AGENTS.md",
+    "local": "references/upstream/AGENTS.md",
+    "bytes": 9921,
+    "sha256": "02698e5e1ebe66f09050f1fbe25c921db98309d1abc49f3b9581ed4d9dc642b2"
+  },
+  {
+    "source": "CLAUDE.md",
+    "local": "references/upstream/CLAUDE.md",
+    "bytes": 9,
+    "sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 2909,
+    "sha256": "05a6bcf9da0c6894e21ca7beaa719ab2e6d83d73b65807d72e78f14fbd8040c5"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 35134,
+    "sha256": "8f4ef73fa17c16c04fbf16cf2041db022b0c141609127285536dab67c25debdd"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 11997,
+    "sha256": "293e0409132af7dc3f6eff9fff3c3999f58046c3d46b2bed04b0cb8147d5fe88"
+  },
+  {
+    "source": "docker/docker-compose.yml",
+    "local": "references/upstream/docker/docker-compose.yml",
+    "bytes": 2024,
+    "sha256": "1372e3be5e5726460b8cb01da5b8321a8ea647ba59a94e4098c492bd6d2a73ca"
+  },
+  {
+    "source": "manage.py",
+    "local": "references/upstream/manage.py",
+    "bytes": 563,
+    "sha256": "b5bff88a48d27df3a93b0cc7c0a7497e46935a21b398225af914636e500ff539"
+  },
+  {
+    "source": "mobsf/MobSF/management/commands/clear_tasks.py",
+    "local": "references/upstream/mobsf/MobSF/management/commands/clear_tasks.py",
+    "bytes": 491,
+    "sha256": "393749277685c9c6af4c0b45ee12ea52c73fc7f691c05ff9f47c4bbbb6da51f8"
+  },
+  {
+    "source": "mobsf/MobSF/management/commands/create_roles.py",
+    "local": "references/upstream/mobsf/MobSF/management/commands/create_roles.py",
+    "bytes": 388,
+    "sha256": "e1814de7cb13ba6acc03197e95195acb5097924123ab4513fa4e53aa06da4675"
+  },
+  {
+    "source": "mobsf/__main__.py",
+    "local": "references/upstream/mobsf/__main__.py",
+    "bytes": 1596,
+    "sha256": "e2592e651ffdfa6285587558f53bc3fe992f874e4fbea8ba7199dd7b1f32bd99"
+  },
+  {
+    "source": "mobsf/install/windows/readme.md",
+    "local": "references/upstream/mobsf/install/windows/readme.md",
+    "bytes": 2458,
+    "sha256": "1e67b8c10a0b805493eba612e1685a705e171ecfac93ad7c0e0c52f7e0086df6"
+  },
+  {
+    "source": "mobsf/static/fonts/Open_Sans/LICENSE.txt",
+    "local": "references/upstream/mobsf/static/fonts/Open_Sans/LICENSE.txt",
+    "bytes": 11560,
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  {
+    "source": "pyproject.toml",
+    "local": "references/upstream/pyproject.toml",
+    "bytes": 2134,
+    "sha256": "0f7b1a462e117cffeda55c9decd7803cb0b2074f73822108fd7cb0bc4f52545b"
+  },
+  {
+    "source": "run.sh",
+    "local": "references/upstream/run.sh",
+    "bytes": 819,
+    "sha256": "468bf199e481619855a822634405900a576db1584ec50196406945b1a1aa08ec"
+  },
+  {
+    "source": "scripts/entrypoint.sh",
+    "local": "references/upstream/scripts/entrypoint.sh",
+    "bytes": 459,
+    "sha256": "ee8b40992a2a7481ab38edd305d854481e2a3f2f7c35252a98cad7c266882129"
+  },
+  {
+    "source": "setup.sh",
+    "local": "references/upstream/setup.sh",
+    "bytes": 2091,
+    "sha256": "3e8eab11ad648b3fad898eb14bf365f1da7bd6287dec081e5f9964ea9772be70"
+  },
+  {
+    "source": "tox.ini",
+    "local": "references/upstream/tox.ini",
+    "bytes": 2180,
+    "sha256": "91521d6410f3df2167eff102795c48d7a9a4b4470a3749ebac6aea0531c2bc90"
+  }
+]

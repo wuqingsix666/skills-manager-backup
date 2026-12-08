@@ -1,0 +1,1778 @@
+[
+  {
+    "path": ".codespellrc",
+    "bytes": 426,
+    "crc32": "2a86ebf4",
+    "symlink": false
+  },
+  {
+    "path": ".config/nextest.toml",
+    "bytes": 313,
+    "crc32": "5af20a89",
+    "symlink": false
+  },
+  {
+    "path": ".github/FUNDING.yml",
+    "bytes": 641,
+    "crc32": "6828c257",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 671,
+    "crc32": "4784bcc3",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 595,
+    "crc32": "b42da428",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/proposal--large-feature--large-idea-.md",
+    "bytes": 162,
+    "crc32": "76a06236",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/technical-debt.md",
+    "bytes": 217,
+    "crc32": "42c9f85a",
+    "symlink": false
+  },
+  {
+    "path": ".github/build.yml",
+    "bytes": 5877,
+    "crc32": "7cf4a4c8",
+    "symlink": false
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 724,
+    "crc32": "fe6dfa32",
+    "symlink": false
+  },
+  {
+    "path": ".github/release-drafter.yml",
+    "bytes": 639,
+    "crc32": "07672345",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/codespell.yml",
+    "bytes": 981,
+    "crc32": "3fc397c4",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/dependabot-auto-merge.yml",
+    "bytes": 929,
+    "crc32": "e0db5347",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/dependency-review.yml",
+    "bytes": 438,
+    "crc32": "1fdf925b",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/quickstart.yml",
+    "bytes": 3169,
+    "crc32": "553f3c53",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/release-builds.yml",
+    "bytes": 2799,
+    "crc32": "1e35135c",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/release.yml",
+    "bytes": 7226,
+    "crc32": "e1b3e9f6",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/scorecards.yml",
+    "bytes": 1104,
+    "crc32": "7046655c",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/stalePRS.yml",
+    "bytes": 842,
+    "crc32": "4dc71339",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 283,
+    "crc32": "25b221e6",
+    "symlink": false
+  },
+  {
+    "path": "Cargo.lock",
+    "bytes": 163464,
+    "crc32": "9ed11ba1",
+    "symlink": false
+  },
+  {
+    "path": "Cargo.toml",
+    "bytes": 4475,
+    "crc32": "35c7478a",
+    "symlink": false
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 509,
+    "crc32": "56237074",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1079,
+    "crc32": "9389fc86",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 22557,
+    "crc32": "a029a880",
+    "symlink": false
+  },
+  {
+    "path": "SECURITY.md",
+    "bytes": 604,
+    "crc32": "8c99c29a",
+    "symlink": false
+  },
+  {
+    "path": "benches/README.md",
+    "bytes": 5534,
+    "crc32": "ad99e796",
+    "symlink": false
+  },
+  {
+    "path": "benches/checkers.rs",
+    "bytes": 2492,
+    "crc32": "3b43ce9f",
+    "symlink": false
+  },
+  {
+    "path": "benches/common/mod.rs",
+    "bytes": 5676,
+    "crc32": "6da88bb3",
+    "symlink": false
+  },
+  {
+    "path": "benches/crib.rs",
+    "bytes": 4144,
+    "crc32": "3346e5f4",
+    "symlink": false
+  },
+  {
+    "path": "benches/data/checkers.toml",
+    "bytes": 6029,
+    "crc32": "65a810ad",
+    "symlink": false
+  },
+  {
+    "path": "benches/data/config.toml",
+    "bytes": 602,
+    "crc32": "ee7da9a1",
+    "symlink": false
+  },
+  {
+    "path": "benches/data/decoders.toml",
+    "bytes": 555826,
+    "crc32": "0d9c4303",
+    "symlink": false
+  },
+  {
+    "path": "benches/data/search.toml",
+    "bytes": 67997,
+    "crc32": "3d850ce8",
+    "symlink": false
+  },
+  {
+    "path": "benches/data/wordlist.txt",
+    "bytes": 39945,
+    "crc32": "d8414260",
+    "symlink": false
+  },
+  {
+    "path": "benches/decoders.rs",
+    "bytes": 4324,
+    "crc32": "1f5b7156",
+    "symlink": false
+  },
+  {
+    "path": "benches/search.rs",
+    "bytes": 4113,
+    "crc32": "771ec39e",
+    "symlink": false
+  },
+  {
+    "path": "benches/startup.rs",
+    "bytes": 9249,
+    "crc32": "4e8a7125",
+    "symlink": false
+  },
+  {
+    "path": "docs/README.md",
+    "bytes": 2581,
+    "crc32": "2f5e3dd0",
+    "symlink": false
+  },
+  {
+    "path": "docs/ares_architecture.md",
+    "bytes": 7942,
+    "crc32": "7a873329",
+    "symlink": false
+  },
+  {
+    "path": "docs/ares_overview.md",
+    "bytes": 7098,
+    "crc32": "d2911892",
+    "symlink": false
+  },
+  {
+    "path": "docs/astar.md",
+    "bytes": 6829,
+    "crc32": "6de5550f",
+    "symlink": false
+  },
+  {
+    "path": "docs/astar_algorithm_improvements.md",
+    "bytes": 7394,
+    "crc32": "3db9edaf",
+    "symlink": false
+  },
+  {
+    "path": "docs/astar_decoder_specific_nodes.md",
+    "bytes": 5234,
+    "crc32": "e9c18926",
+    "symlink": false
+  },
+  {
+    "path": "docs/astar_human_checker_improvements.md",
+    "bytes": 10136,
+    "crc32": "bac2d83f",
+    "symlink": false
+  },
+  {
+    "path": "docs/astar_node_with_decoder_implementation_plan.md",
+    "bytes": 16866,
+    "crc32": "08ce0a37",
+    "symlink": false
+  },
+  {
+    "path": "docs/benchmarks.md",
+    "bytes": 11946,
+    "crc32": "ec74f794",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-03-11-fix-duplicate-human-prompts.md",
+    "bytes": 2329,
+    "crc32": "c2a4768f",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-03-21-add-vigenere-decoder.md",
+    "bytes": 1473,
+    "crc32": "522f4e38",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-01-wordlist-checker.md",
+    "bytes": 1631,
+    "crc32": "b997114d",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-02-sensitivity-trait.md",
+    "bytes": 1918,
+    "crc32": "e7a7bc5e",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-10-astar-refactor.md",
+    "bytes": 1472,
+    "crc32": "ebb112fc",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-10-astar-simplified-heuristic-rewrite.md",
+    "bytes": 5637,
+    "crc32": "e31c965a",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-10-astar-simplified-heuristic.md",
+    "bytes": 15744,
+    "crc32": "112d2c0b",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-10-improve-string-pruning.md",
+    "bytes": 1645,
+    "crc32": "23c48160",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-10-remove-cipher-mapping.md",
+    "bytes": 1277,
+    "crc32": "ec3da3b8",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-10-remove-decoder-popularity.md",
+    "bytes": 1491,
+    "crc32": "8a9dc447",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/2024-07-10-wait-athena-checker.md",
+    "bytes": 2306,
+    "crc32": "3af0ce87",
+    "symlink": false
+  },
+  {
+    "path": "docs/changes/wordlist.md",
+    "bytes": 16372,
+    "crc32": "ac8d885e",
+    "symlink": false
+  },
+  {
+    "path": "docs/config_file_implementation_plan.md",
+    "bytes": 5889,
+    "crc32": "68375072",
+    "symlink": false
+  },
+  {
+    "path": "docs/database_implementation.md",
+    "bytes": 4852,
+    "crc32": "2bbf714b",
+    "symlink": false
+  },
+  {
+    "path": "docs/enhanced_detection_plan.md",
+    "bytes": 10390,
+    "crc32": "f22364e0",
+    "symlink": false
+  },
+  {
+    "path": "docs/first_run_implementation_plan.md",
+    "bytes": 5550,
+    "crc32": "fcf7f78a",
+    "symlink": false
+  },
+  {
+    "path": "docs/hash_crack_decoder_plan.md",
+    "bytes": 17584,
+    "crc32": "e6b35d15",
+    "symlink": false
+  },
+  {
+    "path": "docs/incident_response.md",
+    "bytes": 148,
+    "crc32": "44faf9e8",
+    "symlink": false
+  },
+  {
+    "path": "docs/invisible_characters.md",
+    "bytes": 3242,
+    "crc32": "932bb26d",
+    "symlink": false
+  },
+  {
+    "path": "docs/package-managers.md",
+    "bytes": 467,
+    "crc32": "7bd8c9cf",
+    "symlink": false
+  },
+  {
+    "path": "docs/parallel_astar_implementation.md",
+    "bytes": 22678,
+    "crc32": "13fb5686",
+    "symlink": false
+  },
+  {
+    "path": "docs/parallel_astar_implementation_clarifications.md",
+    "bytes": 4300,
+    "crc32": "2be84a95",
+    "symlink": false
+  },
+  {
+    "path": "docs/parallel_astar_search.md",
+    "bytes": 5976,
+    "crc32": "00e8c100",
+    "symlink": false
+  },
+  {
+    "path": "docs/parallelization.md",
+    "bytes": 6211,
+    "crc32": "e98b0b95",
+    "symlink": false
+  },
+  {
+    "path": "docs/plaintext_identification.md",
+    "bytes": 9022,
+    "crc32": "a4b21a78",
+    "symlink": false
+  },
+  {
+    "path": "docs/sensitivity.md",
+    "bytes": 2190,
+    "crc32": "d55c0de2",
+    "symlink": false
+  },
+  {
+    "path": "docs/storage.md",
+    "bytes": 1782,
+    "crc32": "3d6e4a83",
+    "symlink": false
+  },
+  {
+    "path": "docs/threat_model.md",
+    "bytes": 118,
+    "crc32": "888a8845",
+    "symlink": false
+  },
+  {
+    "path": "docs/using_ares.md",
+    "bytes": 7723,
+    "crc32": "8b27b7f1",
+    "symlink": false
+  },
+  {
+    "path": "docs/wait_athena.md",
+    "bytes": 22212,
+    "crc32": "e5ca47d3",
+    "symlink": false
+  },
+  {
+    "path": "docs/wordlist.md",
+    "bytes": 16372,
+    "crc32": "ac8d885e",
+    "symlink": false
+  },
+  {
+    "path": "examples/decode.rs",
+    "bytes": 4801,
+    "crc32": "efb5b36f",
+    "symlink": false
+  },
+  {
+    "path": "images/README.md",
+    "bytes": 637,
+    "crc32": "3c500dad",
+    "symlink": false
+  },
+  {
+    "path": "images/better_demo.cast",
+    "bytes": 3630,
+    "crc32": "4bb7f7f1",
+    "symlink": false
+  },
+  {
+    "path": "images/better_demo.svg",
+    "bytes": 15839,
+    "crc32": "4e5353e9",
+    "symlink": false
+  },
+  {
+    "path": "images/decoding.tape",
+    "bytes": 3183,
+    "crc32": "a082d0ed",
+    "symlink": false
+  },
+  {
+    "path": "images/first_run.tape",
+    "bytes": 3543,
+    "crc32": "3f209857",
+    "symlink": false
+  },
+  {
+    "path": "images/lemmeknow.cast",
+    "bytes": 4656,
+    "crc32": "f1a99593",
+    "symlink": false
+  },
+  {
+    "path": "images/lemmeknow.svg",
+    "bytes": 17676,
+    "crc32": "d925e96f",
+    "symlink": false
+  },
+  {
+    "path": "images/main_demo.cast",
+    "bytes": 1195,
+    "crc32": "0c070068",
+    "symlink": false
+  },
+  {
+    "path": "images/main_demo.svg",
+    "bytes": 7044,
+    "crc32": "0c6a831a",
+    "symlink": false
+  },
+  {
+    "path": "images/repomix-output.txt",
+    "bytes": 60217,
+    "crc32": "aefd96c4",
+    "symlink": false
+  },
+  {
+    "path": "justfile",
+    "bytes": 413,
+    "crc32": "2599385a",
+    "symlink": false
+  },
+  {
+    "path": "security/SECURITY.md",
+    "bytes": 2580,
+    "crc32": "3c06511d",
+    "symlink": false
+  },
+  {
+    "path": "security/incident_response.md",
+    "bytes": 5739,
+    "crc32": "0058ed69",
+    "symlink": false
+  },
+  {
+    "path": "security/threat_model.md",
+    "bytes": 5150,
+    "crc32": "cd73df8f",
+    "symlink": false
+  },
+  {
+    "path": "src/api_library_input_struct.rs",
+    "bytes": 2019,
+    "crc32": "f618c5e5",
+    "symlink": false
+  },
+  {
+    "path": "src/bin/ciphey-mcp/decode_with.rs",
+    "bytes": 24228,
+    "crc32": "1dbe04c7",
+    "symlink": false
+  },
+  {
+    "path": "src/bin/ciphey-mcp/detect.rs",
+    "bytes": 14010,
+    "crc32": "457d45f9",
+    "symlink": false
+  },
+  {
+    "path": "src/bin/ciphey-mcp/main.rs",
+    "bytes": 1728,
+    "crc32": "29e5f66d",
+    "symlink": false
+  },
+  {
+    "path": "src/bin/ciphey-mcp/server.rs",
+    "bytes": 35513,
+    "crc32": "3b91221d",
+    "symlink": false
+  },
+  {
+    "path": "src/bin/ciphey-mcp/worker.rs",
+    "bytes": 23500,
+    "crc32": "39b5116a",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/athena.rs",
+    "bytes": 11464,
+    "crc32": "087a3d0a",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/checker_result.rs",
+    "bytes": 1313,
+    "crc32": "efdf5478",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/checker_type.rs",
+    "bytes": 3362,
+    "crc32": "53100ab4",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/default_checker.rs",
+    "bytes": 1656,
+    "crc32": "84388ab8",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/english.rs",
+    "bytes": 7037,
+    "crc32": "6fc634ab",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/human_checker.rs",
+    "bytes": 8039,
+    "crc32": "40c6f911",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/lemmeknow_checker.rs",
+    "bytes": 8405,
+    "crc32": "5c499781",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/mod.rs",
+    "bytes": 12244,
+    "crc32": "28f64981",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/password.rs",
+    "bytes": 2869,
+    "crc32": "4b3d00b1",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/regex_checker.rs",
+    "bytes": 2555,
+    "crc32": "c01ad203",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/wait_athena.rs",
+    "bytes": 8266,
+    "crc32": "a12185f5",
+    "symlink": false
+  },
+  {
+    "path": "src/checkers/wordlist.rs",
+    "bytes": 4448,
+    "crc32": "d565926f",
+    "symlink": false
+  },
+  {
+    "path": "src/cli/first_run.rs",
+    "bytes": 22343,
+    "crc32": "4519e8ec",
+    "symlink": false
+  },
+  {
+    "path": "src/cli/mod.rs",
+    "bytes": 7766,
+    "crc32": "0001e0a3",
+    "symlink": false
+  },
+  {
+    "path": "src/cli_input_parser/README.md",
+    "bytes": 126,
+    "crc32": "ec4698f1",
+    "symlink": false
+  },
+  {
+    "path": "src/cli_input_parser/mod.rs",
+    "bytes": 391,
+    "crc32": "08e3510c",
+    "symlink": false
+  },
+  {
+    "path": "src/cli_pretty_printing/README.md",
+    "bytes": 293,
+    "crc32": "218fc294",
+    "symlink": false
+  },
+  {
+    "path": "src/cli_pretty_printing/mod.rs",
+    "bytes": 24174,
+    "crc32": "35931b15",
+    "symlink": false
+  },
+  {
+    "path": "src/cli_pretty_printing/tests.rs",
+    "bytes": 4641,
+    "crc32": "29336243",
+    "symlink": false
+  },
+  {
+    "path": "src/config/mod.rs",
+    "bytes": 18003,
+    "crc32": "da898265",
+    "symlink": false
+  },
+  {
+    "path": "src/config/readme.md",
+    "bytes": 139,
+    "crc32": "e9aea379",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/README.md",
+    "bytes": 129,
+    "crc32": "7ddf0814",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/a1z26_decoder.rs",
+    "bytes": 9618,
+    "crc32": "fd26ac75",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/aaencode_decoder.rs",
+    "bytes": 34888,
+    "crc32": "b7b7c995",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/affine_decoder.rs",
+    "bytes": 34157,
+    "crc32": "1994e908",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/api/functions.rs",
+    "bytes": 50490,
+    "crc32": "24afd3a7",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/api/keys.rs",
+    "bytes": 29657,
+    "crc32": "1494e874",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/api/mod.rs",
+    "bytes": 13071,
+    "crc32": "91f4f929",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/api/tests.rs",
+    "bytes": 53465,
+    "crc32": "1d4ebfb9",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/ascii85_decoder.rs",
+    "bytes": 16107,
+    "crc32": "346d4901",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/ascii_shift_decoder.rs",
+    "bytes": 49462,
+    "crc32": "adfe4195",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/atbash_decoder.rs",
+    "bytes": 5720,
+    "crc32": "c8af9681",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/backslash_escape_decoder.rs",
+    "bytes": 26003,
+    "crc32": "537bc93b",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/baconian_decoder.rs",
+    "bytes": 29536,
+    "crc32": "1835d3fd",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base100_decoder.rs",
+    "bytes": 18337,
+    "crc32": "867dcbf0",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base32_decoder.rs",
+    "bytes": 7436,
+    "crc32": "d7c3b8dc",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base36_decoder.rs",
+    "bytes": 16163,
+    "crc32": "dde38d53",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base58_bitcoin_decoder.rs",
+    "bytes": 6947,
+    "crc32": "24cf0541",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base58_flickr_decoder.rs",
+    "bytes": 6872,
+    "crc32": "0dda5e01",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base58_monero_decoder.rs",
+    "bytes": 6890,
+    "crc32": "606e614d",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base58_ripple_decoder.rs",
+    "bytes": 6890,
+    "crc32": "d355839e",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base64_alt_decoder.rs",
+    "bytes": 33133,
+    "crc32": "3dfad9d5",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base64_decoder.rs",
+    "bytes": 8949,
+    "crc32": "465c4730",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base65536_decoder.rs",
+    "bytes": 6204,
+    "crc32": "8dd43821",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base85_decoder.rs",
+    "bytes": 14465,
+    "crc32": "c58f5edb",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base91_decoder.rs",
+    "bytes": 6231,
+    "crc32": "f91f4240",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/base92_decoder.rs",
+    "bytes": 20209,
+    "crc32": "87821f5d",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/baudot_decoder.rs",
+    "bytes": 28446,
+    "crc32": "5dd48164",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/beaufort_decoder.rs",
+    "bytes": 57463,
+    "crc32": "a5f3cb11",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/big_integer_decoder.rs",
+    "bytes": 22167,
+    "crc32": "c33de153",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/binary_decoder.rs",
+    "bytes": 9648,
+    "crc32": "1b9ae22d",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/braille_decoder.rs",
+    "bytes": 5644,
+    "crc32": "33f3cff9",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/brainfuck_interpreter.rs",
+    "bytes": 10355,
+    "crc32": "b9d3676d",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/bzip2_decoder.rs",
+    "bytes": 41782,
+    "crc32": "bfffa22a",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/caesar_decoder.rs",
+    "bytes": 11300,
+    "crc32": "bba4a28f",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/citrix_ctx1_decoder.rs",
+    "bytes": 7221,
+    "crc32": "e6807c9f",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/core_socialist_values_decoder.rs",
+    "bytes": 25735,
+    "crc32": "e1a8a1e5",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/crack_results.rs",
+    "bytes": 14410,
+    "crc32": "55dcfd1b",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/decimal_decoder.rs",
+    "bytes": 19319,
+    "crc32": "6bfcf45e",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/dna_codon_decoder.rs",
+    "bytes": 18106,
+    "crc32": "4b63fa53",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/dtmf_decoder.rs",
+    "bytes": 26560,
+    "crc32": "57991d0a",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/gzip_decoder.rs",
+    "bytes": 32672,
+    "crc32": "dcbb4596",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/hexadecimal_decoder.rs",
+    "bytes": 9682,
+    "crc32": "bd8ed676",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/hexdump_decoder.rs",
+    "bytes": 40736,
+    "crc32": "3add8f60",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/hill_decoder.rs",
+    "bytes": 69242,
+    "crc32": "78fffb5a",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/html_entity_decoder.rs",
+    "bytes": 17211,
+    "crc32": "591b97c2",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/interface.rs",
+    "bytes": 4953,
+    "crc32": "f690b943",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/jsfuck_decoder.rs",
+    "bytes": 78271,
+    "crc32": "198788ba",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/jwt_decoder.rs",
+    "bytes": 23868,
+    "crc32": "9cf97b67",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/keyboard_layout_decoder.rs",
+    "bytes": 44676,
+    "crc32": "68f30e16",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/keyboard_shift_decoder.rs",
+    "bytes": 44178,
+    "crc32": "945f3543",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/leetspeak_decoder.rs",
+    "bytes": 33492,
+    "crc32": "7830cc58",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/mime_encoded_word_decoder.rs",
+    "bytes": 21082,
+    "crc32": "1d95f715",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/mod.rs",
+    "bytes": 31346,
+    "crc32": "93294434",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/monoalphabetic_substitution_decoder.rs",
+    "bytes": 85067,
+    "crc32": "6192f685",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/morse_code.rs",
+    "bytes": 10580,
+    "crc32": "341f34c4",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/multi_tap_decoder.rs",
+    "bytes": 23428,
+    "crc32": "4fce31b4",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/nato_phonetic_decoder.rs",
+    "bytes": 32341,
+    "crc32": "bf4d6a3c",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/null_cipher_decoder.rs",
+    "bytes": 45420,
+    "crc32": "8ba31057",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/octal_decoder.rs",
+    "bytes": 15806,
+    "crc32": "c0dfab8f",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/ook_decoder.rs",
+    "bytes": 28717,
+    "crc32": "d71d619d",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/playfair_decoder.rs",
+    "bytes": 66818,
+    "crc32": "b79c4c85",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/polybius_decoder.rs",
+    "bytes": 32693,
+    "crc32": "f3bebd16",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/punycode_decoder.rs",
+    "bytes": 27451,
+    "crc32": "14cde42e",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/quoted_printable_decoder.rs",
+    "bytes": 14998,
+    "crc32": "34e1589a",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/railfence_decoder.rs",
+    "bytes": 11586,
+    "crc32": "4f6b8660",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/raw_deflate_decoder.rs",
+    "bytes": 41383,
+    "crc32": "ccaed23f",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/reverse_decoder.rs",
+    "bytes": 3758,
+    "crc32": "acceafcc",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/rot18_decoder.rs",
+    "bytes": 31799,
+    "crc32": "95977711",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/rot47_decoder.rs",
+    "bytes": 7240,
+    "crc32": "48dde80f",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/route_transposition_decoder.rs",
+    "bytes": 60825,
+    "crc32": "7315219e",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/standard_galactic_alphabet_decoder.rs",
+    "bytes": 26581,
+    "crc32": "01be518b",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/substitution_generic_decoder.rs",
+    "bytes": 7748,
+    "crc32": "9f7eba2c",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/t9_decoder.rs",
+    "bytes": 48396,
+    "crc32": "45283240",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/tap_code_decoder.rs",
+    "bytes": 31690,
+    "crc32": "56ab14ae",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/unicode_escape_decoder.rs",
+    "bytes": 25083,
+    "crc32": "86abb9f3",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/unicode_fancy_text_decoder.rs",
+    "bytes": 38017,
+    "crc32": "10ea7096",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/url_decoder.rs",
+    "bytes": 5999,
+    "crc32": "17cba83b",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/utf16_decoder.rs",
+    "bytes": 19755,
+    "crc32": "bd18be03",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/uuencode_decoder.rs",
+    "bytes": 22992,
+    "crc32": "43df5c04",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/vigenere_autokey_decoder.rs",
+    "bytes": 51900,
+    "crc32": "7b29407b",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/vigenere_decoder.rs",
+    "bytes": 26477,
+    "crc32": "9d7e809b",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/xor_repeating_key_decoder.rs",
+    "bytes": 57793,
+    "crc32": "03e89eb4",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/xor_single_byte_decoder.rs",
+    "bytes": 39777,
+    "crc32": "62aea88d",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/xz_decoder.rs",
+    "bytes": 56334,
+    "crc32": "5a12028f",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/yunying_decoder.rs",
+    "bytes": 17008,
+    "crc32": "f307873a",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/z85_decoder.rs",
+    "bytes": 6686,
+    "crc32": "02286843",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/zero_width_decoder.rs",
+    "bytes": 37349,
+    "crc32": "740fe390",
+    "symlink": false
+  },
+  {
+    "path": "src/decoders/zlib_decoder.rs",
+    "bytes": 32293,
+    "crc32": "b282fbbb",
+    "symlink": false
+  },
+  {
+    "path": "src/detection.rs",
+    "bytes": 33489,
+    "crc32": "a15ac027",
+    "symlink": false
+  },
+  {
+    "path": "src/error.rs",
+    "bytes": 1599,
+    "crc32": "c7a3e0f4",
+    "symlink": false
+  },
+  {
+    "path": "src/filtration_system/README.md",
+    "bytes": 143,
+    "crc32": "26fe29c2",
+    "symlink": false
+  },
+  {
+    "path": "src/filtration_system/mod.rs",
+    "bytes": 34112,
+    "crc32": "6e59734f",
+    "symlink": false
+  },
+  {
+    "path": "src/lib.rs",
+    "bytes": 19937,
+    "crc32": "df8cc5f9",
+    "symlink": false
+  },
+  {
+    "path": "src/main.rs",
+    "bytes": 1410,
+    "crc32": "bdb4e171",
+    "symlink": false
+  },
+  {
+    "path": "src/searchers/README.md",
+    "bytes": 524,
+    "crc32": "4d04ec3d",
+    "symlink": false
+  },
+  {
+    "path": "src/searchers/astar.rs",
+    "bytes": 24953,
+    "crc32": "a31fcc40",
+    "symlink": false
+  },
+  {
+    "path": "src/searchers/bfs.rs",
+    "bytes": 5795,
+    "crc32": "a3078c1a",
+    "symlink": false
+  },
+  {
+    "path": "src/searchers/helper_functions.rs",
+    "bytes": 13778,
+    "crc32": "d493d998",
+    "symlink": false
+  },
+  {
+    "path": "src/searchers/mod.rs",
+    "bytes": 13781,
+    "crc32": "1249cf81",
+    "symlink": false
+  },
+  {
+    "path": "src/searchers/search_node.rs",
+    "bytes": 677,
+    "crc32": "bf33673f",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/README.md",
+    "bytes": 345,
+    "crc32": "0819b947",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/database.rs",
+    "bytes": 56687,
+    "crc32": "02ab7e99",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/invisible_chars/chars.txt",
+    "bytes": 1570,
+    "crc32": "71cd4157",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/mod.rs",
+    "bytes": 2565,
+    "crc32": "a71fe5d6",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/ngrams/english_bigrams.txt",
+    "bytes": 7064,
+    "crc32": "c9799a1c",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/ngrams/english_quadgrams.txt",
+    "bytes": 469816,
+    "crc32": "a83400b2",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/ngrams/english_words.txt",
+    "bytes": 95120,
+    "crc32": "4ff3b8a3",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/ngrams/gen_quadgrams.py",
+    "bytes": 7144,
+    "crc32": "5dde90e4",
+    "symlink": false
+  },
+  {
+    "path": "src/storage/wait_athena_storage.rs",
+    "bytes": 2233,
+    "crc32": "c28e248a",
+    "symlink": false
+  },
+  {
+    "path": "src/timer/mod.rs",
+    "bytes": 4659,
+    "crc32": "d058e03b",
+    "symlink": false
+  },
+  {
+    "path": "tests/aaencode_decoder.rs",
+    "bytes": 5133,
+    "crc32": "d28d03c3",
+    "symlink": false
+  },
+  {
+    "path": "tests/affine_integration_test.rs",
+    "bytes": 1789,
+    "crc32": "ac337de9",
+    "symlink": false
+  },
+  {
+    "path": "tests/ascii_shift_crib.rs",
+    "bytes": 1848,
+    "crc32": "3dd75982",
+    "symlink": false
+  },
+  {
+    "path": "tests/ascii_shift_decoder.rs",
+    "bytes": 4764,
+    "crc32": "5e6a5860",
+    "symlink": false
+  },
+  {
+    "path": "tests/backslash_escape_decoder.rs",
+    "bytes": 4376,
+    "crc32": "6e7c4b7a",
+    "symlink": false
+  },
+  {
+    "path": "tests/base100_decoder.rs",
+    "bytes": 3603,
+    "crc32": "5a3676f4",
+    "symlink": false
+  },
+  {
+    "path": "tests/base36_decoder.rs",
+    "bytes": 3255,
+    "crc32": "0829bdd5",
+    "symlink": false
+  },
+  {
+    "path": "tests/base64_alt_decoder.rs",
+    "bytes": 5072,
+    "crc32": "10aef4e2",
+    "symlink": false
+  },
+  {
+    "path": "tests/base92_decoder.rs",
+    "bytes": 3195,
+    "crc32": "7dd2f32d",
+    "symlink": false
+  },
+  {
+    "path": "tests/baudot_decoder.rs",
+    "bytes": 5425,
+    "crc32": "063565e1",
+    "symlink": false
+  },
+  {
+    "path": "tests/beaufort_decoder.rs",
+    "bytes": 4256,
+    "crc32": "3285b369",
+    "symlink": false
+  },
+  {
+    "path": "tests/big_integer_decoder.rs",
+    "bytes": 3462,
+    "crc32": "fa848952",
+    "symlink": false
+  },
+  {
+    "path": "tests/bzip2_decoder.rs",
+    "bytes": 6693,
+    "crc32": "334ab413",
+    "symlink": false
+  },
+  {
+    "path": "tests/cli.rs",
+    "bytes": 13946,
+    "crc32": "f63c0ef0",
+    "symlink": false
+  },
+  {
+    "path": "tests/cli_color_test.rs",
+    "bytes": 3025,
+    "crc32": "91fa02d1",
+    "symlink": false
+  },
+  {
+    "path": "tests/core_socialist_values_decoder.rs",
+    "bytes": 4036,
+    "crc32": "06abe7de",
+    "symlink": false
+  },
+  {
+    "path": "tests/ctf_corpus.rs",
+    "bytes": 21972,
+    "crc32": "25e17116",
+    "symlink": false
+  },
+  {
+    "path": "tests/data/ctf_corpus.json",
+    "bytes": 114959,
+    "crc32": "9e2187fe",
+    "symlink": false
+  },
+  {
+    "path": "tests/decimal_decoder.rs",
+    "bytes": 2668,
+    "crc32": "f8015c85",
+    "symlink": false
+  },
+  {
+    "path": "tests/dna_codon_decoder.rs",
+    "bytes": 3564,
+    "crc32": "c6428f8a",
+    "symlink": false
+  },
+  {
+    "path": "tests/dtmf_decoder.rs",
+    "bytes": 3097,
+    "crc32": "bad87534",
+    "symlink": false
+  },
+  {
+    "path": "tests/gzip_decoder.rs",
+    "bytes": 6055,
+    "crc32": "57ded8bf",
+    "symlink": false
+  },
+  {
+    "path": "tests/hexdump_decoder.rs",
+    "bytes": 4446,
+    "crc32": "55b34424",
+    "symlink": false
+  },
+  {
+    "path": "tests/hill_decoder.rs",
+    "bytes": 3816,
+    "crc32": "67fb4059",
+    "symlink": false
+  },
+  {
+    "path": "tests/hill_decoder_crib.rs",
+    "bytes": 1485,
+    "crc32": "a85eb542",
+    "symlink": false
+  },
+  {
+    "path": "tests/html_entity_test.rs",
+    "bytes": 1865,
+    "crc32": "182c2d7f",
+    "symlink": false
+  },
+  {
+    "path": "tests/integration_test.rs",
+    "bytes": 22844,
+    "crc32": "48571e51",
+    "symlink": false
+  },
+  {
+    "path": "tests/jsfuck_decoder.rs",
+    "bytes": 4140,
+    "crc32": "8c037d4d",
+    "symlink": false
+  },
+  {
+    "path": "tests/jsfuck_decoder_crib.rs",
+    "bytes": 1476,
+    "crc32": "b35e6c58",
+    "symlink": false
+  },
+  {
+    "path": "tests/keyboard_layout_decoder.rs",
+    "bytes": 4496,
+    "crc32": "21899073",
+    "symlink": false
+  },
+  {
+    "path": "tests/keyboard_shift_decoder.rs",
+    "bytes": 2937,
+    "crc32": "382bca80",
+    "symlink": false
+  },
+  {
+    "path": "tests/leetspeak_decoder.rs",
+    "bytes": 4215,
+    "crc32": "c31a8a0c",
+    "symlink": false
+  },
+  {
+    "path": "tests/mcp_stdio.rs",
+    "bytes": 26105,
+    "crc32": "bd20dab8",
+    "symlink": false
+  },
+  {
+    "path": "tests/mime_encoded_word_decoder.rs",
+    "bytes": 2488,
+    "crc32": "90d9c524",
+    "symlink": false
+  },
+  {
+    "path": "tests/multi_tap_decoder.rs",
+    "bytes": 2960,
+    "crc32": "7070b121",
+    "symlink": false
+  },
+  {
+    "path": "tests/nato_phonetic_decoder.rs",
+    "bytes": 4180,
+    "crc32": "46484bca",
+    "symlink": false
+  },
+  {
+    "path": "tests/nato_phonetic_decoder_crib.rs",
+    "bytes": 3324,
+    "crc32": "d89dc4b3",
+    "symlink": false
+  },
+  {
+    "path": "tests/null_cipher_crib.rs",
+    "bytes": 2437,
+    "crc32": "5c41ee37",
+    "symlink": false
+  },
+  {
+    "path": "tests/octal_integration_test.rs",
+    "bytes": 1797,
+    "crc32": "e8d80246",
+    "symlink": false
+  },
+  {
+    "path": "tests/ook_decoder.rs",
+    "bytes": 7713,
+    "crc32": "3a5c3be4",
+    "symlink": false
+  },
+  {
+    "path": "tests/playfair_decoder.rs",
+    "bytes": 2849,
+    "crc32": "fc87583d",
+    "symlink": false
+  },
+  {
+    "path": "tests/polybius_decoder.rs",
+    "bytes": 2717,
+    "crc32": "ec76ed9c",
+    "symlink": false
+  },
+  {
+    "path": "tests/punycode_decoder.rs",
+    "bytes": 3023,
+    "crc32": "b6d917c4",
+    "symlink": false
+  },
+  {
+    "path": "tests/raw_deflate_decoder.rs",
+    "bytes": 5171,
+    "crc32": "bfc60eb3",
+    "symlink": false
+  },
+  {
+    "path": "tests/rot18_decoder.rs",
+    "bytes": 4847,
+    "crc32": "8c7b6309",
+    "symlink": false
+  },
+  {
+    "path": "tests/route_transposition_decoder.rs",
+    "bytes": 3677,
+    "crc32": "00e692c6",
+    "symlink": false
+  },
+  {
+    "path": "tests/standard_galactic_alphabet_decoder.rs",
+    "bytes": 4835,
+    "crc32": "3114456f",
+    "symlink": false
+  },
+  {
+    "path": "tests/t9_decoder.rs",
+    "bytes": 2251,
+    "crc32": "cd4ee7f9",
+    "symlink": false
+  },
+  {
+    "path": "tests/tap_code_decoder.rs",
+    "bytes": 4008,
+    "crc32": "a1c70861",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_fixtures/README.md",
+    "bytes": 63,
+    "crc32": "daca51e1",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_fixtures/aaencode_npm.tsv",
+    "bytes": 36004,
+    "crc32": "b4fb6943",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_fixtures/aaencode_utf8jp.tsv",
+    "bytes": 35974,
+    "crc32": "6c1bf419",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_fixtures/base64_3_times_with_no_new_line",
+    "bytes": 64,
+    "crc32": "5e1db700",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_fixtures/cryptopals_set1_challenge6.txt",
+    "bytes": 3900,
+    "crc32": "d3d170e9",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_fixtures/jsfuck.toml",
+    "bytes": 623317,
+    "crc32": "478a6ad5",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_fixtures/rot13_base64_hex_with_newline",
+    "bytes": 60,
+    "crc32": "5209e052",
+    "symlink": false
+  },
+  {
+    "path": "tests/unicode_escape_decoder.rs",
+    "bytes": 2633,
+    "crc32": "1b6d9805",
+    "symlink": false
+  },
+  {
+    "path": "tests/unicode_fancy_text_decoder.rs",
+    "bytes": 3858,
+    "crc32": "fd3520b6",
+    "symlink": false
+  },
+  {
+    "path": "tests/uuencode_decoder.rs",
+    "bytes": 3411,
+    "crc32": "a02f873f",
+    "symlink": false
+  },
+  {
+    "path": "tests/vigenere_autokey_crib.rs",
+    "bytes": 1537,
+    "crc32": "5e9ac4f9",
+    "symlink": false
+  },
+  {
+    "path": "tests/vigenere_autokey_decoder.rs",
+    "bytes": 2980,
+    "crc32": "7e4ba3a3",
+    "symlink": false
+  },
+  {
+    "path": "tests/xor_single_byte.rs",
+    "bytes": 2624,
+    "crc32": "8489773e",
+    "symlink": false
+  },
+  {
+    "path": "tests/xz_decoder.rs",
+    "bytes": 6173,
+    "crc32": "1a4cb85a",
+    "symlink": false
+  },
+  {
+    "path": "tests/yunying_decoder.rs",
+    "bytes": 3749,
+    "crc32": "6eda1343",
+    "symlink": false
+  },
+  {
+    "path": "tests/zero_width_crib.rs",
+    "bytes": 4580,
+    "crc32": "eefc848b",
+    "symlink": false
+  },
+  {
+    "path": "tests/zero_width_decoder.rs",
+    "bytes": 5307,
+    "crc32": "979d9b98",
+    "symlink": false
+  },
+  {
+    "path": "tests/zlib_decoder.rs",
+    "bytes": 3049,
+    "crc32": "7b604d27",
+    "symlink": false
+  }
+]

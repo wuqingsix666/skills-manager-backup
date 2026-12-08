@@ -1,0 +1,2414 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 35148,
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+  },
+  {
+    "source": "client/command/opfor/testdata/corpus/bof_collection/LICENSE",
+    "local": "references/upstream/client/command/opfor/testdata/corpus/bof_collection/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "client/command/opfor/testdata/corpus/bof_collection/NOTICE",
+    "local": "references/upstream/client/command/opfor/testdata/corpus/bof_collection/NOTICE",
+    "bytes": 1143,
+    "sha256": "6ae8b5adb7ed197d2309a74c2b9d0f06d4d16ae5dc78f969463ef402cbe3ddb1"
+  },
+  {
+    "source": "client/command/opfor/testdata/corpus/operatorskit/LICENSE",
+    "local": "references/upstream/client/command/opfor/testdata/corpus/operatorskit/LICENSE",
+    "bytes": 1065,
+    "sha256": "9524147be78ba52fe70b5167deebb4f9e9aafc945c393657086b07127159a769"
+  },
+  {
+    "source": "client/licenses/licenses.go",
+    "local": "references/upstream/client/licenses/licenses.go",
+    "bytes": 23608,
+    "sha256": "25c167b1bfdcd67cff5b52ae89e333c015fb06be65026c8988d8dac65e2a7534"
+  },
+  {
+    "source": "implant/sliver/encoders/basex/LICENSE",
+    "local": "references/upstream/implant/sliver/encoders/basex/LICENSE",
+    "bytes": 1065,
+    "sha256": "125e2c95e2260c3f79cbc490fb02df6fd6a0f330d119f47b203ab16735763ce8"
+  },
+  {
+    "source": "implant/sliver/locale/jibberjabber/LICENSE",
+    "local": "references/upstream/implant/sliver/locale/jibberjabber/LICENSE",
+    "bytes": 10830,
+    "sha256": "1c57a832ebd8d56c3ed8480a9514a89bce25f35458a018e0ac30a5429c56cf8f"
+  },
+  {
+    "source": "implant/sliver/netstat/LICENSE",
+    "local": "references/upstream/implant/sliver/netstat/LICENSE",
+    "bytes": 1072,
+    "sha256": "72b1d69cda1ccbb89d4f86e27a20fb36f21da1cf688b45842dc0047da3c89d3c"
+  },
+  {
+    "source": "implant/sliver/proxy/LICENSE.txt",
+    "local": "references/upstream/implant/sliver/proxy/LICENSE.txt",
+    "bytes": 1524,
+    "sha256": "4e97db7722b71a2a02b6f2734e120dcfe212a65a9c7a4855a1664ec1263b5460"
+  },
+  {
+    "source": "implant/sliver/shell/pty/License",
+    "local": "references/upstream/implant/sliver/shell/pty/License",
+    "bytes": 1056,
+    "sha256": "a2a1cea59d9c2d71908082f516f86bb560abf857646ecf69d70c121ead14aef4"
+  },
+  {
+    "source": "implant/sliver/transports/httpclient/drivers/win/LICENSE.txt",
+    "local": "references/upstream/implant/sliver/transports/httpclient/drivers/win/LICENSE.txt",
+    "bytes": 35147,
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source": "implant/sliver/winhttp/LICENSE.txt",
+    "local": "references/upstream/implant/sliver/winhttp/LICENSE.txt",
+    "bytes": 1524,
+    "sha256": "4e97db7722b71a2a02b6f2734e120dcfe212a65a9c7a4855a1664ec1263b5460"
+  },
+  {
+    "source": "implant/vendor/filippo.io/age/LICENSE",
+    "local": "references/upstream/implant/vendor/filippo.io/age/LICENSE",
+    "bytes": 1458,
+    "sha256": "f5bbba1618a84c37b9b89fa6995b3e917a888999b179fac1a2dd5e059a527283"
+  },
+  {
+    "source": "implant/vendor/github.com/BurntSushi/xgb/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/BurntSushi/xgb/LICENSE",
+    "bytes": 2478,
+    "sha256": "2566d7f8d69e655b718d344d740ffde59543e6a337abed114b6fbaf6ec4e27f3"
+  },
+  {
+    "source": "implant/vendor/github.com/Microsoft/go-winio/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/Microsoft/go-winio/LICENSE",
+    "bytes": 1077,
+    "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+  },
+  {
+    "source": "implant/vendor/github.com/Ne0nd0g/go-clr/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/Ne0nd0g/go-clr/LICENSE",
+    "bytes": 496,
+    "sha256": "2de3e602c846af9d165fa9113f1ccc1286ff3757983b678625f0d0f442cd89da"
+  },
+  {
+    "source": "implant/vendor/github.com/davecgh/go-spew/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/davecgh/go-spew/LICENSE",
+    "bytes": 766,
+    "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251"
+  },
+  {
+    "source": "implant/vendor/github.com/ebitengine/purego/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/ebitengine/purego/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "implant/vendor/github.com/gen2brain/shm/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/gen2brain/shm/LICENSE",
+    "bytes": 1476,
+    "sha256": "4f3d932051b97f45a30107f8d0243a186fabe4aa60c3a401472a95e596b1b1d1"
+  },
+  {
+    "source": "implant/vendor/github.com/google/btree/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/google/btree/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "implant/vendor/github.com/hashicorp/go-uuid/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/hashicorp/go-uuid/LICENSE",
+    "bytes": 15922,
+    "sha256": "60222c28c1a7f6a92c7df98e5c5f4459e624e6e285e0b9b94467af5f6ab3343d"
+  },
+  {
+    "source": "implant/vendor/github.com/hashicorp/yamux/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/hashicorp/yamux/LICENSE",
+    "bytes": 15956,
+    "sha256": "ba36895caa0717b51eacc64ad50ef0b399482e1b82b93cfcdd065307409b3d9d"
+  },
+  {
+    "source": "implant/vendor/github.com/jcmturner/gofork/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/jcmturner/gofork/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "implant/vendor/github.com/kbinani/screenshot/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/kbinani/screenshot/LICENSE",
+    "bytes": 1064,
+    "sha256": "72aab19fc905ac4f1828b6c04903d5ff85b7c3132b70dbf548792ec5bf863b34"
+  },
+  {
+    "source": "implant/vendor/github.com/lesnuages/go-winio/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/lesnuages/go-winio/LICENSE",
+    "bytes": 1077,
+    "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+  },
+  {
+    "source": "implant/vendor/github.com/lxn/win/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/lxn/win/LICENSE",
+    "bytes": 1399,
+    "sha256": "477325a745ae8d13ecc36399645c702a16062e8e05952a2286b46e74ff51d0a8"
+  },
+  {
+    "source": "implant/vendor/github.com/miekg/dns/COPYRIGHT",
+    "local": "references/upstream/implant/vendor/github.com/miekg/dns/COPYRIGHT",
+    "bytes": 512,
+    "sha256": "66550c0ad5ca7ec1e08683e5f872cc45c741f311eee3b8ee484206ecbf9c740d"
+  },
+  {
+    "source": "implant/vendor/github.com/miekg/dns/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/miekg/dns/LICENSE",
+    "bytes": 1613,
+    "sha256": "629ccac021fbccd2efd2d1697f30f08d9d125804510118591743102b163bc9e7"
+  },
+  {
+    "source": "implant/vendor/github.com/pmezard/go-difflib/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/pmezard/go-difflib/LICENSE",
+    "bytes": 1445,
+    "sha256": "2eb550be6801c1ea434feba53bf6d12e7c71c90253e0a9de4a4f46cf88b56477"
+  },
+  {
+    "source": "implant/vendor/github.com/sliverarmory/reflektor/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/sliverarmory/reflektor/LICENSE",
+    "bytes": 35148,
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+  },
+  {
+    "source": "implant/vendor/github.com/sliverarmory/reflektor/memmod/COPYING",
+    "local": "references/upstream/implant/vendor/github.com/sliverarmory/reflektor/memmod/COPYING",
+    "bytes": 1084,
+    "sha256": "76ab82fe34e6ad03d064b0fdf4ba892e28fc20f740aeda49b5ac8d58c727a20f"
+  },
+  {
+    "source": "implant/vendor/github.com/stretchr/testify/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/stretchr/testify/LICENSE",
+    "bytes": 1103,
+    "sha256": "f8e536c1c7b695810427095dc85f5f80d44ff7c10535e8a9486cf393e2599189"
+  },
+  {
+    "source": "implant/vendor/github.com/tetratelabs/wazero/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/tetratelabs/wazero/LICENSE",
+    "bytes": 11349,
+    "sha256": "c46f033d017a5af71a1de0105ec56c41bd47f81a0bbdf779fffe316336dc7c1f"
+  },
+  {
+    "source": "implant/vendor/github.com/tetratelabs/wazero/NOTICE",
+    "local": "references/upstream/implant/vendor/github.com/tetratelabs/wazero/NOTICE",
+    "bytes": 42,
+    "sha256": "e6f0c5c151a3ff1eba8f5930a31ec084ca6d7adda43c8675ab81f7d36af50b4f"
+  },
+  {
+    "source": "implant/vendor/github.com/things-go/go-socks5/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/things-go/go-socks5/LICENSE",
+    "bytes": 1079,
+    "sha256": "831892cd31b9eef0311bb1de9014527ef5d3592eed7add1f9f829510d2065e62"
+  },
+  {
+    "source": "implant/vendor/github.com/yiya1989/sshkrb5/LICENSE",
+    "local": "references/upstream/implant/vendor/github.com/yiya1989/sshkrb5/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/crypto/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/crypto/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/mod/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/mod/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/net/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/net/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/sync/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/sync/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/sys/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/sys/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/text/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/text/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/time/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/time/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "implant/vendor/golang.org/x/tools/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.org/x/tools/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "implant/vendor/golang.zx2c4.com/wintun/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.zx2c4.com/wintun/LICENSE",
+    "bytes": 1023,
+    "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
+  },
+  {
+    "source": "implant/vendor/golang.zx2c4.com/wireguard/LICENSE",
+    "local": "references/upstream/implant/vendor/golang.zx2c4.com/wireguard/LICENSE",
+    "bytes": 1023,
+    "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
+  },
+  {
+    "source": "implant/vendor/google.golang.org/protobuf/LICENSE",
+    "local": "references/upstream/implant/vendor/google.golang.org/protobuf/LICENSE",
+    "bytes": 1479,
+    "sha256": "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+  },
+  {
+    "source": "implant/vendor/gopkg.in/jcmturner/aescts.v1/LICENSE",
+    "local": "references/upstream/implant/vendor/gopkg.in/jcmturner/aescts.v1/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "implant/vendor/gopkg.in/jcmturner/dnsutils.v1/LICENSE",
+    "local": "references/upstream/implant/vendor/gopkg.in/jcmturner/dnsutils.v1/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "implant/vendor/gopkg.in/jcmturner/goidentity.v3/LICENSE",
+    "local": "references/upstream/implant/vendor/gopkg.in/jcmturner/goidentity.v3/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "implant/vendor/gopkg.in/jcmturner/gokrb5.v7/LICENSE",
+    "local": "references/upstream/implant/vendor/gopkg.in/jcmturner/gokrb5.v7/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "implant/vendor/gopkg.in/jcmturner/rpc.v1/LICENSE",
+    "local": "references/upstream/implant/vendor/gopkg.in/jcmturner/rpc.v1/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "implant/vendor/gopkg.in/yaml.v3/LICENSE",
+    "local": "references/upstream/implant/vendor/gopkg.in/yaml.v3/LICENSE",
+    "bytes": 2151,
+    "sha256": "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+  },
+  {
+    "source": "implant/vendor/gopkg.in/yaml.v3/NOTICE",
+    "local": "references/upstream/implant/vendor/gopkg.in/yaml.v3/NOTICE",
+    "bytes": 560,
+    "sha256": "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+  },
+  {
+    "source": "implant/vendor/gvisor.dev/gvisor/LICENSE",
+    "local": "references/upstream/implant/vendor/gvisor.dev/gvisor/LICENSE",
+    "bytes": 12519,
+    "sha256": "5af94223052169198cfa2195455b7d87209d9aa0fff4705822f328b4b272facb"
+  },
+  {
+    "source": "server/db/wasmsqlite/License",
+    "local": "references/upstream/server/db/wasmsqlite/License",
+    "bytes": 1097,
+    "sha256": "59f62caa972078dc1664ce928b5e5d51b78633fc43b78894d2dab83bc504edee"
+  },
+  {
+    "source": "util/encoders/basex/LICENSE",
+    "local": "references/upstream/util/encoders/basex/LICENSE",
+    "bytes": 1065,
+    "sha256": "125e2c95e2260c3f79cbc490fb02df6fd6a0f330d119f47b203ab16735763ce8"
+  },
+  {
+    "source": "util/minisign/LICENSE",
+    "local": "references/upstream/util/minisign/LICENSE",
+    "bytes": 1076,
+    "sha256": "d2e73e3423b8898d7d2fba4e55a2abb43969603fe32fdd468f197ff238969d28"
+  },
+  {
+    "source": "vendor/cel.dev/expr/LICENSE",
+    "local": "references/upstream/vendor/cel.dev/expr/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/charm.land/bubbles/v2/LICENSE",
+    "local": "references/upstream/vendor/charm.land/bubbles/v2/LICENSE",
+    "bytes": 1081,
+    "sha256": "373b3931e66627aadcfebd7771df93f3439203147e587a924508c63e20184d7f"
+  },
+  {
+    "source": "vendor/charm.land/bubbletea/v2/LICENSE",
+    "local": "references/upstream/vendor/charm.land/bubbletea/v2/LICENSE",
+    "bytes": 1081,
+    "sha256": "373b3931e66627aadcfebd7771df93f3439203147e587a924508c63e20184d7f"
+  },
+  {
+    "source": "vendor/charm.land/glamour/v2/LICENSE",
+    "local": "references/upstream/vendor/charm.land/glamour/v2/LICENSE",
+    "bytes": 1080,
+    "sha256": "30bf812ed0c30e86192cb609b74cf5f2a7303553f7e10ddbfc926172af115b89"
+  },
+  {
+    "source": "vendor/charm.land/huh/v2/LICENSE",
+    "local": "references/upstream/vendor/charm.land/huh/v2/LICENSE",
+    "bytes": 1069,
+    "sha256": "7d6383ae24645c61294bad8cb1be56114af794c34f3c47ea52d1e468a5cec00f"
+  },
+  {
+    "source": "vendor/charm.land/lipgloss/v2/LICENSE",
+    "local": "references/upstream/vendor/charm.land/lipgloss/v2/LICENSE",
+    "bytes": 1081,
+    "sha256": "3f531fb89f23b218fbe16b24fb5950418fa1f0046db5cfddb2c1e0d6d39bfcc0"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/auth/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/auth/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/auth/oauth2adapt/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/auth/oauth2adapt/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/compute/metadata/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/compute/metadata/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/firestore/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/firestore/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/iam/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/iam/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/longrunning/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/longrunning/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/monitoring/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/monitoring/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/cloud.google.com/go/storage/LICENSE",
+    "local": "references/upstream/vendor/cloud.google.com/go/storage/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/filippo.io/age/LICENSE",
+    "local": "references/upstream/vendor/filippo.io/age/LICENSE",
+    "bytes": 1516,
+    "sha256": "c5d65279d02955c0fc2294ae417c3add650d228f4f5c82bd6d531fc26c89cd96"
+  },
+  {
+    "source": "vendor/filippo.io/edwards25519/LICENSE",
+    "local": "references/upstream/vendor/filippo.io/edwards25519/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/filippo.io/hpke/LICENSE",
+    "local": "references/upstream/vendor/filippo.io/hpke/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/firebase.google.com/go/v4/LICENSE",
+    "local": "references/upstream/vendor/firebase.google.com/go/v4/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/Binject/binjection/LICENSE",
+    "local": "references/upstream/vendor/github.com/Binject/binjection/LICENSE",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "source": "vendor/github.com/Binject/debug/LICENSE",
+    "local": "references/upstream/vendor/github.com/Binject/debug/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/github.com/Binject/shellcode/LICENSE",
+    "local": "references/upstream/vendor/github.com/Binject/shellcode/LICENSE",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "source": "vendor/github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp/LICENSE",
+    "local": "references/upstream/vendor/github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric/LICENSE",
+    "local": "references/upstream/vendor/github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping/LICENSE",
+    "local": "references/upstream/vendor/github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/MicahParks/keyfunc/LICENSE",
+    "local": "references/upstream/vendor/github.com/MicahParks/keyfunc/LICENSE",
+    "bytes": 11341,
+    "sha256": "3076430af5b3c5aff3e9941961fcf8dd68c986fd71fdf137ae9d86ea989385d8"
+  },
+  {
+    "source": "vendor/github.com/Microsoft/go-winio/LICENSE",
+    "local": "references/upstream/vendor/github.com/Microsoft/go-winio/LICENSE",
+    "bytes": 1077,
+    "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+  },
+  {
+    "source": "vendor/github.com/Ne0nd0g/go-clr/LICENSE",
+    "local": "references/upstream/vendor/github.com/Ne0nd0g/go-clr/LICENSE",
+    "bytes": 496,
+    "sha256": "2de3e602c846af9d165fa9113f1ccc1286ff3757983b678625f0d0f442cd89da"
+  },
+  {
+    "source": "vendor/github.com/PagerDuty/go-pagerduty/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/PagerDuty/go-pagerduty/LICENSE.txt",
+    "bytes": 11345,
+    "sha256": "e0171bb27b68961aa12c98217cb7cafd3f5112884032a69208759eecc4d10ea9"
+  },
+  {
+    "source": "vendor/github.com/PagerDuty/go-pagerduty/license.go",
+    "local": "references/upstream/vendor/github.com/PagerDuty/go-pagerduty/license.go",
+    "bytes": 1977,
+    "sha256": "720cae5cf2540e97fa35d0c504ce6bd3244b372e4ab3d102bbb1c7859abd9621"
+  },
+  {
+    "source": "vendor/github.com/RocketChat/Rocket.Chat.Go.SDK/LICENSE",
+    "local": "references/upstream/vendor/github.com/RocketChat/Rocket.Chat.Go.SDK/LICENSE",
+    "bytes": 1068,
+    "sha256": "474aee1b95899064fe46a73a56755472ab8f361139ededaae69a211fbd7ca0d8"
+  },
+  {
+    "source": "vendor/github.com/SherClockHolmes/webpush-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/SherClockHolmes/webpush-go/LICENSE",
+    "bytes": 1069,
+    "sha256": "0c065563a77bd48b5ba9094cb935b3f8cc7c6b026130986dd028202c4210e46e"
+  },
+  {
+    "source": "vendor/github.com/VirusTotal/vt-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/VirusTotal/vt-go/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/github.com/VividCortex/ewma/LICENSE",
+    "local": "references/upstream/vendor/github.com/VividCortex/ewma/LICENSE",
+    "bytes": 1072,
+    "sha256": "9a6c3aa72d265f8f5fd6068d3de786741acb89edccf1c4011bc6a8b2ca64668c"
+  },
+  {
+    "source": "vendor/github.com/akutz/memconn/LICENSE",
+    "local": "references/upstream/vendor/github.com/akutz/memconn/LICENSE",
+    "bytes": 11356,
+    "sha256": "db1ed8cccea0d0fb5d92b7c59d9aa78a5bbcd047972519c6a21a4416937f2ebf"
+  },
+  {
+    "source": "vendor/github.com/alecthomas/chroma/COPYING",
+    "local": "references/upstream/vendor/github.com/alecthomas/chroma/COPYING",
+    "bytes": 1055,
+    "sha256": "e7bf754e7153012a3a8ff697d21acd6c12e590d6a55f2aef8ee83616aa9a795f"
+  },
+  {
+    "source": "vendor/github.com/alecthomas/chroma/v2/COPYING",
+    "local": "references/upstream/vendor/github.com/alecthomas/chroma/v2/COPYING",
+    "bytes": 5569,
+    "sha256": "13654b052f885cb3fa47d7343e13975d9c8a64c3bcd84993c35d5eb01f22b23f"
+  },
+  {
+    "source": "vendor/github.com/alexbrainman/sspi/LICENSE",
+    "local": "references/upstream/vendor/github.com/alexbrainman/sspi/LICENSE",
+    "bytes": 1479,
+    "sha256": "dd26a7abddd02e2d0aba97805b31f248ef7835d9e10da289b22e3b8ab78b324d"
+  },
+  {
+    "source": "vendor/github.com/appleboy/go-fcm/LICENSE",
+    "local": "references/upstream/vendor/github.com/appleboy/go-fcm/LICENSE",
+    "bytes": 1072,
+    "sha256": "46bbb79e047315a8da39aeab7f7c57fb47864d86ef5d3277da467dcaaefe7bb1"
+  },
+  {
+    "source": "vendor/github.com/atc0005/go-teams-notify/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/atc0005/go-teams-notify/v2/LICENSE",
+    "bytes": 1113,
+    "sha256": "912c5bf16159e5026968610c08b78911f8bf4c00af5a2526df3d54b52a81ecf1"
+  },
+  {
+    "source": "vendor/github.com/atotto/clipboard/LICENSE",
+    "local": "references/upstream/vendor/github.com/atotto/clipboard/LICENSE",
+    "bytes": 1471,
+    "sha256": "2c4bac8e2a97180d6e7758c37de85d1cda1859aaf85b56da15d935d2d9a5564f"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/NOTICE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/NOTICE.txt",
+    "bytes": 120,
+    "sha256": "a6e830174d62dafad3a718384772ea1f4c0e27989f050932dc442a5e3ddad080"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/config/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/config/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/credentials/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/credentials/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/internal/configsources/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/internal/configsources/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/internal/sync/singleflight/LICENSE",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/internal/sync/singleflight/LICENSE",
+    "bytes": 1479,
+    "sha256": "f5122de47ce62d57dcd3e57cdf778ceacc3a847645de3332fea58903def93ecb"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/internal/v4a/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/internal/v4a/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/ses/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/ses/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/signin/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/signin/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/sns/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/sns/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/sso/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/sso/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/ssooidc/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/ssooidc/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/aws-sdk-go-v2/service/sts/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/aws/aws-sdk-go-v2/service/sts/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/aws/smithy-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/aws/smithy-go/LICENSE",
+    "bytes": 10142,
+    "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+  },
+  {
+    "source": "vendor/github.com/aws/smithy-go/NOTICE",
+    "local": "references/upstream/vendor/github.com/aws/smithy-go/NOTICE",
+    "bytes": 67,
+    "sha256": "d4290ed64c2edd0fce1d84e3f9dfb2881240fe534def76b8cd29ed6af683e287"
+  },
+  {
+    "source": "vendor/github.com/aws/smithy-go/internal/sync/singleflight/LICENSE",
+    "local": "references/upstream/vendor/github.com/aws/smithy-go/internal/sync/singleflight/LICENSE",
+    "bytes": 1479,
+    "sha256": "f5122de47ce62d57dcd3e57cdf778ceacc3a847645de3332fea58903def93ecb"
+  },
+  {
+    "source": "vendor/github.com/aymerick/douceur/LICENSE",
+    "local": "references/upstream/vendor/github.com/aymerick/douceur/LICENSE",
+    "bytes": 1084,
+    "sha256": "a91ec19456c4efb3d9fc22dc9c1ec60ec3701a9e8f4be511ebcf908c04288ffb"
+  },
+  {
+    "source": "vendor/github.com/bahlo/generic-list-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/bahlo/generic-list-go/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/github.com/blinkbean/dingtalk/LICENSE",
+    "local": "references/upstream/vendor/github.com/blinkbean/dingtalk/LICENSE",
+    "bytes": 1066,
+    "sha256": "79e3c0fe1daab321b55e7858bb01a7457773d42e26135bda57fd79880b3f7d1a"
+  },
+  {
+    "source": "vendor/github.com/bradfitz/gomemcache/LICENSE",
+    "local": "references/upstream/vendor/github.com/bradfitz/gomemcache/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/buger/jsonparser/LICENSE",
+    "local": "references/upstream/vendor/github.com/buger/jsonparser/LICENSE",
+    "bytes": 1070,
+    "sha256": "632b59709152e1b5bfd3e2794848bcd2f4c70e3e175646726dbf53439ea1dbe1"
+  },
+  {
+    "source": "vendor/github.com/bwmarrin/discordgo/LICENSE",
+    "local": "references/upstream/vendor/github.com/bwmarrin/discordgo/LICENSE",
+    "bytes": 1482,
+    "sha256": "17a412a84e477d955ab94e21185adad7542a09d0388c8a172de95b3787b07886"
+  },
+  {
+    "source": "vendor/github.com/caarlos0/go-reddit/v3/LICENSE",
+    "local": "references/upstream/vendor/github.com/caarlos0/go-reddit/v3/LICENSE",
+    "bytes": 2654,
+    "sha256": "70fa03e24ffc4fb6953cb234f6b9361e1ee812882a1d60f46f1d90b00531a6d9"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace-shlex/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace-shlex/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace/LICENSE.appendix",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace/LICENSE.appendix",
+    "bytes": 99,
+    "sha256": "31ce4444fde49684c714a6df78360d6095a833370004226d99278c28718e30a3"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace/LICENSE.txt",
+    "bytes": 10140,
+    "sha256": "5e3400b93bbb099e83e52bab885e7441750673c21f97988ca3f1240639b63283"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace/third_party/github.com/acarl005/stripansi/LICENSE",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace/third_party/github.com/acarl005/stripansi/LICENSE",
+    "bytes": 1071,
+    "sha256": "53d72b0698ee5dfb05c614698d52b98e37f45d337e1f59f63186cccf52766bb3"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace/third_party/github.com/drone/envsubst/LICENSE",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace/third_party/github.com/drone/envsubst/LICENSE",
+    "bytes": 1065,
+    "sha256": "6ed5e52fe9c2f84ae6c5059a20c5349deff41f24984c2654fadc92547bb715de"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace/third_party/github.com/elves/elvish/LICENSE",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace/third_party/github.com/elves/elvish/LICENSE",
+    "bytes": 1300,
+    "sha256": "1912e3785c0eb8d78e0ceed945b32596c11d0f9088aa5c1ad8f18f134f08c500"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace/third_party/github.com/mitchellh/go-ps/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace/third_party/github.com/mitchellh/go-ps/LICENSE.md",
+    "bytes": 1085,
+    "sha256": "3c377fad2e5ae1d7081c7c2f16da867a87cca1d1f5f1aa7ed0b8a16bb553142a"
+  },
+  {
+    "source": "vendor/github.com/carapace-sh/carapace/third_party/golang.org/x/sys/LICENSE",
+    "local": "references/upstream/vendor/github.com/carapace-sh/carapace/third_party/golang.org/x/sys/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/github.com/catppuccin/go/LICENSE",
+    "local": "references/upstream/vendor/github.com/catppuccin/go/LICENSE",
+    "bytes": 1067,
+    "sha256": "814096d2c34cc216c624738a49356f32b7237733b4f7edb0685f4e50ef5074ba"
+  },
+  {
+    "source": "vendor/github.com/cenkalti/backoff/v4/LICENSE",
+    "local": "references/upstream/vendor/github.com/cenkalti/backoff/v4/LICENSE",
+    "bytes": 1077,
+    "sha256": "5c0476add4c38b55d0ed5ac11b85e00c38f26e1caee20dfe3ab58190103d1fbc"
+  },
+  {
+    "source": "vendor/github.com/cespare/xxhash/v2/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/cespare/xxhash/v2/LICENSE.txt",
+    "bytes": 1068,
+    "sha256": "f566a9f97bacdaf00d9f21dd991e81dc11201c4e016c86b470799429a1c9a79c"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/colorprofile/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/colorprofile/LICENSE",
+    "bytes": 1080,
+    "sha256": "57d6eeeb336030b89c0e0d12cf869f84b97a481cd00b350ef21fca995da5a39a"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/harmonica/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/harmonica/LICENSE",
+    "bytes": 1076,
+    "sha256": "f5c39bb50a9366698111f27bff6652167cd7aa9c0d9ee538d3a3f2ba13d35ec8"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/ultraviolet/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/ultraviolet/LICENSE",
+    "bytes": 1075,
+    "sha256": "8a77c755a1d1fbdc932e86f0449549121820b6f4cc1234b12fcfc8d38013c1de"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/ansi/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/ansi/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/exp/charmtone/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/exp/charmtone/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/exp/ordered/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/exp/ordered/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/exp/slice/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/exp/slice/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/exp/strings/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/exp/strings/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/term/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/term/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/termios/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/termios/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/charmbracelet/x/windows/LICENSE",
+    "local": "references/upstream/vendor/github.com/charmbracelet/x/windows/LICENSE",
+    "bytes": 1076,
+    "sha256": "0baa4a5942a801d93f4050d2bc0039d8c037105fcd335230d118eec99a11782b"
+  },
+  {
+    "source": "vendor/github.com/cheggaaa/pb/v3/LICENSE",
+    "local": "references/upstream/vendor/github.com/cheggaaa/pb/v3/LICENSE",
+    "bytes": 1480,
+    "sha256": "398c0ea1c3ac6ae548f77b1f5c9217b2fe717de3ea19a57e025fb2f686b91025"
+  },
+  {
+    "source": "vendor/github.com/chromedp/cdproto/LICENSE",
+    "local": "references/upstream/vendor/github.com/chromedp/cdproto/LICENSE",
+    "bytes": 1084,
+    "sha256": "a0420372ef7d3cf6d111994ee3ed30e606d5043ee9be12b270f6441b60e19bab"
+  },
+  {
+    "source": "vendor/github.com/chromedp/chromedp/LICENSE",
+    "local": "references/upstream/vendor/github.com/chromedp/chromedp/LICENSE",
+    "bytes": 1084,
+    "sha256": "a0420372ef7d3cf6d111994ee3ed30e606d5043ee9be12b270f6441b60e19bab"
+  },
+  {
+    "source": "vendor/github.com/chromedp/sysutil/LICENSE",
+    "local": "references/upstream/vendor/github.com/chromedp/sysutil/LICENSE",
+    "bytes": 1084,
+    "sha256": "7c3f40700432f459a90770b4108f8526a6a62380c2a2720d8cf279ea8751662a"
+  },
+  {
+    "source": "vendor/github.com/clipperhouse/displaywidth/LICENSE",
+    "local": "references/upstream/vendor/github.com/clipperhouse/displaywidth/LICENSE",
+    "bytes": 1069,
+    "sha256": "fcdcc889a11c39c73d36019b838af41b418eb7811af12b746ace40c3074bb96c"
+  },
+  {
+    "source": "vendor/github.com/clipperhouse/uax29/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/clipperhouse/uax29/v2/LICENSE",
+    "bytes": 1069,
+    "sha256": "07e9e3daaccc707c9b7d535ed1405a65d37919fdd42197fe55e68820e974688c"
+  },
+  {
+    "source": "vendor/github.com/cncf/xds/go/LICENSE",
+    "local": "references/upstream/vendor/github.com/cncf/xds/go/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/coder/websocket/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/coder/websocket/LICENSE.txt",
+    "bytes": 720,
+    "sha256": "cc0975a5f6305145bdd7b41ce9479632fdac3870e6ac4281f28017f18c767c4e"
+  },
+  {
+    "source": "vendor/github.com/creachadair/msync/LICENSE",
+    "local": "references/upstream/vendor/github.com/creachadair/msync/LICENSE",
+    "bytes": 1421,
+    "sha256": "1d45f7789b678c742a045d7a6923c2762f667dc2523b9b4c01fe240d24c83083"
+  },
+  {
+    "source": "vendor/github.com/cschomburg/go-pushbullet/LICENSE",
+    "local": "references/upstream/vendor/github.com/cschomburg/go-pushbullet/LICENSE",
+    "bytes": 1107,
+    "sha256": "a02c21f299b69ff1ce8705c2fb834a6733a0c128890ba220f9a87c280c3e42a6"
+  },
+  {
+    "source": "vendor/github.com/dblohm7/wingoes/LICENSE",
+    "local": "references/upstream/vendor/github.com/dblohm7/wingoes/LICENSE",
+    "bytes": 1522,
+    "sha256": "d92e8b4d5e41d2effe12a1df45143765c2256bb915553a4515a16ffd9603c06a"
+  },
+  {
+    "source": "vendor/github.com/demisto/goxforce/LICENSE",
+    "local": "references/upstream/vendor/github.com/demisto/goxforce/LICENSE",
+    "bytes": 1075,
+    "sha256": "09687dcc3f4cc07f2c72f0c924d331a93d319e61b4eab8e552d2a3d43c9ec822"
+  },
+  {
+    "source": "vendor/github.com/dghubble/oauth1/LICENSE",
+    "local": "references/upstream/vendor/github.com/dghubble/oauth1/LICENSE",
+    "bytes": 1079,
+    "sha256": "028c42155242f245a1410582d4c710bfef77c2a0ecdff5f16f7db518140e14e9"
+  },
+  {
+    "source": "vendor/github.com/dghubble/sling/LICENSE",
+    "local": "references/upstream/vendor/github.com/dghubble/sling/LICENSE",
+    "bytes": 1079,
+    "sha256": "028c42155242f245a1410582d4c710bfef77c2a0ecdff5f16f7db518140e14e9"
+  },
+  {
+    "source": "vendor/github.com/dgryski/go-rendezvous/LICENSE",
+    "local": "references/upstream/vendor/github.com/dgryski/go-rendezvous/LICENSE",
+    "bytes": 1105,
+    "sha256": "11f46ac1bc076fc405c06fd087226e5dd87b9c2e6b8dfda5153c79b5b6f01362"
+  },
+  {
+    "source": "vendor/github.com/dlclark/regexp2/LICENSE",
+    "local": "references/upstream/vendor/github.com/dlclark/regexp2/LICENSE",
+    "bytes": 1072,
+    "sha256": "9be5d04bb4d706914d5bf943710da4afeb42048f7c529902fb57c82762a991a9"
+  },
+  {
+    "source": "vendor/github.com/dlclark/regexp2/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/dlclark/regexp2/v2/LICENSE",
+    "bytes": 1072,
+    "sha256": "9be5d04bb4d706914d5bf943710da4afeb42048f7c529902fb57c82762a991a9"
+  },
+  {
+    "source": "vendor/github.com/drswork/go-twitter/LICENSE",
+    "local": "references/upstream/vendor/github.com/drswork/go-twitter/LICENSE",
+    "bytes": 1120,
+    "sha256": "1c058b5169a48416c8ea9cb74f9cffa69f31359a7e8eeaaf5f2063b1c69e86f3"
+  },
+  {
+    "source": "vendor/github.com/dustin/go-humanize/LICENSE",
+    "local": "references/upstream/vendor/github.com/dustin/go-humanize/LICENSE",
+    "bytes": 1136,
+    "sha256": "a973b4498c13eb74baa2a8e5c351426a6826f2fcdd909916dbe53ee2e755fd71"
+  },
+  {
+    "source": "vendor/github.com/ebitengine/purego/LICENSE",
+    "local": "references/upstream/vendor/github.com/ebitengine/purego/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/github.com/envoyproxy/go-control-plane/envoy/LICENSE",
+    "local": "references/upstream/vendor/github.com/envoyproxy/go-control-plane/envoy/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/github.com/envoyproxy/protoc-gen-validate/LICENSE",
+    "local": "references/upstream/vendor/github.com/envoyproxy/protoc-gen-validate/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/fatih/color/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/fatih/color/LICENSE.md",
+    "bytes": 1079,
+    "sha256": "de95ed802d2f90e3c72cb3c9a927cca5f2aec234a3ef1250232db0f8178b2d93"
+  },
+  {
+    "source": "vendor/github.com/fatih/structs/LICENSE",
+    "local": "references/upstream/vendor/github.com/fatih/structs/LICENSE",
+    "bytes": 1078,
+    "sha256": "8f09e42906e1a3c7bd39629a17225b3b62f25783444d8d75ad5d6657916915df"
+  },
+  {
+    "source": "vendor/github.com/felixge/httpsnoop/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/felixge/httpsnoop/LICENSE.txt",
+    "bytes": 1101,
+    "sha256": "8108e14b5cb2b6bcd51583d3849ef0c2b5c4de61758256c20308bc70d1775dbb"
+  },
+  {
+    "source": "vendor/github.com/fxamacker/cbor/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/fxamacker/cbor/v2/LICENSE",
+    "bytes": 1076,
+    "sha256": "78cad457d5ea7318230f3d969d4cdf29cef45524a1fc8ca3a97646da1ad7a841"
+  },
+  {
+    "source": "vendor/github.com/gaissmai/bart/LICENSE",
+    "local": "references/upstream/vendor/github.com/gaissmai/bart/LICENSE",
+    "bytes": 1072,
+    "sha256": "12d27746d111da33969df0ecaa9b799e22c42db7d0b6a5164f383ec934233a41"
+  },
+  {
+    "source": "vendor/github.com/gen2brain/shm/LICENSE",
+    "local": "references/upstream/vendor/github.com/gen2brain/shm/LICENSE",
+    "bytes": 1476,
+    "sha256": "4f3d932051b97f45a30107f8d0243a186fabe4aa60c3a401472a95e596b1b1d1"
+  },
+  {
+    "source": "vendor/github.com/glebarez/go-sqlite/LICENSE",
+    "local": "references/upstream/vendor/github.com/glebarez/go-sqlite/LICENSE",
+    "bytes": 1489,
+    "sha256": "c6fe05491a60ae13bcd223088d2705e36dede24e5587226231d2459ada5c4822"
+  },
+  {
+    "source": "vendor/github.com/glebarez/sqlite/License",
+    "local": "references/upstream/vendor/github.com/glebarez/sqlite/License",
+    "bytes": 1097,
+    "sha256": "59f62caa972078dc1664ce928b5e5d51b78633fc43b78894d2dab83bc504edee"
+  },
+  {
+    "source": "vendor/github.com/go-jose/go-jose/v4/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-jose/go-jose/v4/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/go-jose/go-jose/v4/json/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-jose/go-jose/v4/json/LICENSE",
+    "bytes": 1479,
+    "sha256": "dd26a7abddd02e2d0aba97805b31f248ef7835d9e10da289b22e3b8ab78b324d"
+  },
+  {
+    "source": "vendor/github.com/go-json-experiment/json/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-json-experiment/json/LICENSE",
+    "bytes": 1479,
+    "sha256": "14a34c4db2d21bf9cf80d028b802cd22fed9bf597a6c2db7ce30ee6ffd04967a"
+  },
+  {
+    "source": "vendor/github.com/go-lark/lark/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-lark/lark/LICENSE",
+    "bytes": 1069,
+    "sha256": "47423c6396f6ec242cfaf2384580229efaba774985c4a9f73d9dce7014ef8d34"
+  },
+  {
+    "source": "vendor/github.com/go-logr/logr/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-logr/logr/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/github.com/go-logr/stdr/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-logr/stdr/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/go-playground/locales/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-playground/locales/LICENSE",
+    "bytes": 1079,
+    "sha256": "a1a5ca382f9e8c646fa05240a74a6554bbc3084b5675f84c9eaafd3d95686612"
+  },
+  {
+    "source": "vendor/github.com/go-playground/universal-translator/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-playground/universal-translator/LICENSE",
+    "bytes": 1080,
+    "sha256": "a55d0c6e1a35ee6cf13afb4bbc3c8801cc570d7ac8edcd5e4503892f1c7ff4f7"
+  },
+  {
+    "source": "vendor/github.com/go-redis/redis/v8/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-redis/redis/v8/LICENSE",
+    "bytes": 1318,
+    "sha256": "60f543bf667cb2081ce1aff22e24a4f1d6b2a9119783796551b35ecd6830753a"
+  },
+  {
+    "source": "vendor/github.com/go-sql-driver/mysql/LICENSE",
+    "local": "references/upstream/vendor/github.com/go-sql-driver/mysql/LICENSE",
+    "bytes": 16726,
+    "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+  },
+  {
+    "source": "vendor/github.com/go-telegram-bot-api/telegram-bot-api/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/go-telegram-bot-api/telegram-bot-api/LICENSE.txt",
+    "bytes": 1073,
+    "sha256": "4da9382d3f29a3c833bd2ddcf13ef2fd773d26d4ebc944ff671b881c10e5ffaf"
+  },
+  {
+    "source": "vendor/github.com/gobwas/httphead/LICENSE",
+    "local": "references/upstream/vendor/github.com/gobwas/httphead/LICENSE",
+    "bytes": 1082,
+    "sha256": "7d168561ad5212bf5b3023d55cba37c9594eb011ba74445d99f82055be662589"
+  },
+  {
+    "source": "vendor/github.com/gobwas/pool/LICENSE",
+    "local": "references/upstream/vendor/github.com/gobwas/pool/LICENSE",
+    "bytes": 1106,
+    "sha256": "bcc745631c0144db2c601650c55d108172c80d601cf2346c71594a0bc32f6f1c"
+  },
+  {
+    "source": "vendor/github.com/gobwas/ws/LICENSE",
+    "local": "references/upstream/vendor/github.com/gobwas/ws/LICENSE",
+    "bytes": 1106,
+    "sha256": "db823214b3ef18274418accda3812faac38a1545b8bd589aeb613a849b949c7a"
+  },
+  {
+    "source": "vendor/github.com/godbus/dbus/v5/LICENSE",
+    "local": "references/upstream/vendor/github.com/godbus/dbus/v5/LICENSE",
+    "bytes": 1328,
+    "sha256": "e4646a82a976369d7ae8f6ed5c11d35dc0af18433a8ccc24c85b459ad8b95128"
+  },
+  {
+    "source": "vendor/github.com/gofrs/uuid/LICENSE",
+    "local": "references/upstream/vendor/github.com/gofrs/uuid/LICENSE",
+    "bytes": 1082,
+    "sha256": "92a328e1d5f3269b42e2ce32b4494eafdb3132f204a911c5c95cf3d8465490e4"
+  },
+  {
+    "source": "vendor/github.com/golang-jwt/jwt/v4/LICENSE",
+    "local": "references/upstream/vendor/github.com/golang-jwt/jwt/v4/LICENSE",
+    "bytes": 1100,
+    "sha256": "fe26ca41577b9b2b4448050a24b25e5753af66b5d5945d5d36094e7790bfcb2f"
+  },
+  {
+    "source": "vendor/github.com/golang-jwt/jwt/v5/LICENSE",
+    "local": "references/upstream/vendor/github.com/golang-jwt/jwt/v5/LICENSE",
+    "bytes": 1100,
+    "sha256": "fe26ca41577b9b2b4448050a24b25e5753af66b5d5945d5d36094e7790bfcb2f"
+  },
+  {
+    "source": "vendor/github.com/golang/groupcache/LICENSE",
+    "local": "references/upstream/vendor/github.com/golang/groupcache/LICENSE",
+    "bytes": 10273,
+    "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+  },
+  {
+    "source": "vendor/github.com/golang/protobuf/LICENSE",
+    "local": "references/upstream/vendor/github.com/golang/protobuf/LICENSE",
+    "bytes": 1480,
+    "sha256": "8778a9fc1eaffb03ab873caae251df2d224f6b5502be8777d3cd573a4dd43903"
+  },
+  {
+    "source": "vendor/github.com/google/btree/LICENSE",
+    "local": "references/upstream/vendor/github.com/google/btree/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/google/go-cmp/LICENSE",
+    "local": "references/upstream/vendor/github.com/google/go-cmp/LICENSE",
+    "bytes": 1479,
+    "sha256": "17b5d209ba8f9684257ecfcff87df6ceda6194143a8fbd074f29727cff6f0c40"
+  },
+  {
+    "source": "vendor/github.com/google/go-querystring/LICENSE",
+    "local": "references/upstream/vendor/github.com/google/go-querystring/LICENSE",
+    "bytes": 1471,
+    "sha256": "d906c9396b6805d16bbaaa8844c58a44c46159bfe494443c1e4cfbc791103dcc"
+  },
+  {
+    "source": "vendor/github.com/google/s2a-go/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/google/s2a-go/LICENSE.md",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/google/uuid/LICENSE",
+    "local": "references/upstream/vendor/github.com/google/uuid/LICENSE",
+    "bytes": 1480,
+    "sha256": "0a8d61ed3cbfd5312326e8126c31ce9c627a283adc99131b56896d29ada04b2d"
+  },
+  {
+    "source": "vendor/github.com/googleapis/enterprise-certificate-proxy/LICENSE",
+    "local": "references/upstream/vendor/github.com/googleapis/enterprise-certificate-proxy/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/googleapis/gax-go/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/googleapis/gax-go/v2/LICENSE",
+    "bytes": 1471,
+    "sha256": "b95218cd9607855a6536384c0262922b30a0c2bf56e4ced790240f3a3bac4722"
+  },
+  {
+    "source": "vendor/github.com/gorilla/css/LICENSE",
+    "local": "references/upstream/vendor/github.com/gorilla/css/LICENSE",
+    "bytes": 1482,
+    "sha256": "af11d643d903cb178a641d7512879285287844f7a6c0611e2d0c6b131e50188b"
+  },
+  {
+    "source": "vendor/github.com/gorilla/mux/LICENSE",
+    "local": "references/upstream/vendor/github.com/gorilla/mux/LICENSE",
+    "bytes": 1481,
+    "sha256": "0b77fdea862f869ef4f201ac5649bdbd38ccb055c7f6454dffae9e2adb4941c1"
+  },
+  {
+    "source": "vendor/github.com/gorilla/websocket/LICENSE",
+    "local": "references/upstream/vendor/github.com/gorilla/websocket/LICENSE",
+    "bytes": 1312,
+    "sha256": "2be1b548b0387ca8948e1bb9434e709126904d15f622cc2d0d8e7f186e4d122d"
+  },
+  {
+    "source": "vendor/github.com/gregdel/pushover/LICENSE",
+    "local": "references/upstream/vendor/github.com/gregdel/pushover/LICENSE",
+    "bytes": 1110,
+    "sha256": "107073e3ad62cbaa59ed017fc7f561151bf8c85b70467e8ca992e3877b200c1e"
+  },
+  {
+    "source": "vendor/github.com/grpc-ecosystem/go-grpc-middleware/LICENSE",
+    "local": "references/upstream/vendor/github.com/grpc-ecosystem/go-grpc-middleware/LICENSE",
+    "bytes": 11340,
+    "sha256": "332c4f0a1a657a8937ad0caf7a335a31ec72343821481e364d8894f568c8b010"
+  },
+  {
+    "source": "vendor/github.com/hashicorp/go-uuid/LICENSE",
+    "local": "references/upstream/vendor/github.com/hashicorp/go-uuid/LICENSE",
+    "bytes": 15962,
+    "sha256": "87b250b11ffadc5f872cb676caa219e2871e454ddd562d9e532d52d5c9b7520d"
+  },
+  {
+    "source": "vendor/github.com/hashicorp/yamux/LICENSE",
+    "local": "references/upstream/vendor/github.com/hashicorp/yamux/LICENSE",
+    "bytes": 15956,
+    "sha256": "ba36895caa0717b51eacc64ad50ef0b399482e1b82b93cfcdd065307409b3d9d"
+  },
+  {
+    "source": "vendor/github.com/hdevalence/ed25519consensus/LICENSE",
+    "local": "references/upstream/vendor/github.com/hdevalence/ed25519consensus/LICENSE",
+    "bytes": 1537,
+    "sha256": "789be8b214a1871d8d1a5ab157f8f4ad74cd889087762bd5cced07ed589b6bc7"
+  },
+  {
+    "source": "vendor/github.com/inconshreveable/mousetrap/LICENSE",
+    "local": "references/upstream/vendor/github.com/inconshreveable/mousetrap/LICENSE",
+    "bytes": 11360,
+    "sha256": "4819582701f150b28a563a6cd8ed0bf5a754e3c67b90ad38d78ba4131bf77795"
+  },
+  {
+    "source": "vendor/github.com/invopop/jsonschema/COPYING",
+    "local": "references/upstream/vendor/github.com/invopop/jsonschema/COPYING",
+    "bytes": 1055,
+    "sha256": "ed76298aa9c218e9010aa186c1107ceb6c7618db50ae0222b9a1b4196101a411"
+  },
+  {
+    "source": "vendor/github.com/jackc/pgpassfile/LICENSE",
+    "local": "references/upstream/vendor/github.com/jackc/pgpassfile/LICENSE",
+    "bytes": 1073,
+    "sha256": "adb1663fda031df8f4344aa68f299fd87d80353e31339406742ded21dae65702"
+  },
+  {
+    "source": "vendor/github.com/jackc/pgservicefile/LICENSE",
+    "local": "references/upstream/vendor/github.com/jackc/pgservicefile/LICENSE",
+    "bytes": 1073,
+    "sha256": "fc505773403fe869ed64cc2235cdd13988a427bb7e3a7e7004a3f4b27420f8fc"
+  },
+  {
+    "source": "vendor/github.com/jackc/pgx/v5/LICENSE",
+    "local": "references/upstream/vendor/github.com/jackc/pgx/v5/LICENSE",
+    "bytes": 1078,
+    "sha256": "467f95e074fe23079a5623ed652619682692041b8551da27e3c2ddb9659a1507"
+  },
+  {
+    "source": "vendor/github.com/jackc/pgx/v5/pgproto3/notice_response.go",
+    "local": "references/upstream/vendor/github.com/jackc/pgx/v5/pgproto3/notice_response.go",
+    "bytes": 722,
+    "sha256": "4b9071daf5f9975eb936c370200709bb7433862c5d4a32d21db65620133f4a8e"
+  },
+  {
+    "source": "vendor/github.com/jackc/puddle/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/jackc/puddle/v2/LICENSE",
+    "bytes": 1073,
+    "sha256": "2d50e98a4900b4d6457a38d39c1432fdc156fc2f7b365f2e33ec9344acbb0057"
+  },
+  {
+    "source": "vendor/github.com/jcmturner/gofork/LICENSE",
+    "local": "references/upstream/vendor/github.com/jcmturner/gofork/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/github.com/jedib0t/go-pretty/v6/LICENSE",
+    "local": "references/upstream/vendor/github.com/jedib0t/go-pretty/v6/LICENSE",
+    "bytes": 1064,
+    "sha256": "3bae97d2a030c19562fab307f791630ce40a90052a51df83d16ed9cfebd49a07"
+  },
+  {
+    "source": "vendor/github.com/jezek/xgb/LICENSE",
+    "local": "references/upstream/vendor/github.com/jezek/xgb/LICENSE",
+    "bytes": 2478,
+    "sha256": "2566d7f8d69e655b718d344d740ffde59543e6a337abed114b6fbaf6ec4e27f3"
+  },
+  {
+    "source": "vendor/github.com/jinzhu/inflection/LICENSE",
+    "local": "references/upstream/vendor/github.com/jinzhu/inflection/LICENSE",
+    "bytes": 1075,
+    "sha256": "a2e27d9b06edb292d37f31504b59a9f56f5211db26e21873fa060b1184801129"
+  },
+  {
+    "source": "vendor/github.com/jinzhu/now/License",
+    "local": "references/upstream/vendor/github.com/jinzhu/now/License",
+    "bytes": 1097,
+    "sha256": "59f62caa972078dc1664ce928b5e5d51b78633fc43b78894d2dab83bc504edee"
+  },
+  {
+    "source": "vendor/github.com/jordan-wright/email/LICENSE",
+    "local": "references/upstream/vendor/github.com/jordan-wright/email/LICENSE",
+    "bytes": 1080,
+    "sha256": "2be9ca477eb5bff300a1f26af9773606e5bb9dd87a0bba0a998f0915d4097cfd"
+  },
+  {
+    "source": "vendor/github.com/jsimonetti/rtnetlink/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/jsimonetti/rtnetlink/LICENSE.md",
+    "bytes": 1085,
+    "sha256": "1f61baf667aacf74c2d17abcfc0ba6e9267265460a508629307c08020dcae39c"
+  },
+  {
+    "source": "vendor/github.com/kballard/go-shellquote/LICENSE",
+    "local": "references/upstream/vendor/github.com/kballard/go-shellquote/LICENSE",
+    "bytes": 1057,
+    "sha256": "3c0dbd7f2068b713b6784788ffde16a5b91baa86a61a1357e43beb97475a90b3"
+  },
+  {
+    "source": "vendor/github.com/kbinani/screenshot/LICENSE",
+    "local": "references/upstream/vendor/github.com/kbinani/screenshot/LICENSE",
+    "bytes": 1064,
+    "sha256": "72aab19fc905ac4f1828b6c04903d5ff85b7c3132b70dbf548792ec5bf863b34"
+  },
+  {
+    "source": "vendor/github.com/kevinburke/go-types/LICENSE",
+    "local": "references/upstream/vendor/github.com/kevinburke/go-types/LICENSE",
+    "bytes": 1056,
+    "sha256": "e9ef22f683f2df225c37cdb43c044c30f918cd282b65c84d7b5251d814acb128"
+  },
+  {
+    "source": "vendor/github.com/kevinburke/rest/LICENSE",
+    "local": "references/upstream/vendor/github.com/kevinburke/rest/LICENSE",
+    "bytes": 1054,
+    "sha256": "c2a1b52dfb3a0cd829bd6116a36b4aa0ccc39b23feb13a1d7289f45f3358a488"
+  },
+  {
+    "source": "vendor/github.com/kevinburke/twilio-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/kevinburke/twilio-go/LICENSE",
+    "bytes": 1074,
+    "sha256": "e2c1dd8c6216ee51914b1dfb4d4731d0e46eabfdfc1e8ba26ba67431066a501d"
+  },
+  {
+    "source": "vendor/github.com/klauspost/compress/LICENSE",
+    "local": "references/upstream/vendor/github.com/klauspost/compress/LICENSE",
+    "bytes": 16733,
+    "sha256": "0d9e582ee4bff57bf1189c9e514e6da7ce277f9cd3bc2d488b22fbb39a6d87cf"
+  },
+  {
+    "source": "vendor/github.com/klauspost/compress/internal/snapref/LICENSE",
+    "local": "references/upstream/vendor/github.com/klauspost/compress/internal/snapref/LICENSE",
+    "bytes": 1486,
+    "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+  },
+  {
+    "source": "vendor/github.com/klauspost/compress/zstd/internal/xxhash/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/klauspost/compress/zstd/internal/xxhash/LICENSE.txt",
+    "bytes": 1068,
+    "sha256": "f566a9f97bacdaf00d9f21dd991e81dc11201c4e016c86b470799429a1c9a79c"
+  },
+  {
+    "source": "vendor/github.com/klauspost/cpuid/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/klauspost/cpuid/v2/LICENSE",
+    "bytes": 1078,
+    "sha256": "5d966570d7a442d4e969892860a914e542c97f262c873baee8f0aa48e1f40212"
+  },
+  {
+    "source": "vendor/github.com/leodido/go-urn/LICENSE",
+    "local": "references/upstream/vendor/github.com/leodido/go-urn/LICENSE",
+    "bytes": 1075,
+    "sha256": "fe81a9072afbfe0fe32b0bc99a852d697d14fbbca99b0b1878ac8f5dcbdd6ee6"
+  },
+  {
+    "source": "vendor/github.com/lesnuages/go-winio/LICENSE",
+    "local": "references/upstream/vendor/github.com/lesnuages/go-winio/LICENSE",
+    "bytes": 1077,
+    "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+  },
+  {
+    "source": "vendor/github.com/line/line-bot-sdk-go/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/line/line-bot-sdk-go/LICENSE.txt",
+    "bytes": 11343,
+    "sha256": "53bb9aedb6d2c9eff2c7d653658b6733df0952928faef07af63fc2d9044132d4"
+  },
+  {
+    "source": "vendor/github.com/lucasb-eyer/go-colorful/LICENSE",
+    "local": "references/upstream/vendor/github.com/lucasb-eyer/go-colorful/LICENSE",
+    "bytes": 1055,
+    "sha256": "1e4cf2a117516ec1b54041d68ed4f5d331878b04de3386f4790e7b5b9c04e1ec"
+  },
+  {
+    "source": "vendor/github.com/lxn/win/LICENSE",
+    "local": "references/upstream/vendor/github.com/lxn/win/LICENSE",
+    "bytes": 1399,
+    "sha256": "477325a745ae8d13ecc36399645c702a16062e8e05952a2286b46e74ff51d0a8"
+  },
+  {
+    "source": "vendor/github.com/mailgun/mailgun-go/v5/LICENSE",
+    "local": "references/upstream/vendor/github.com/mailgun/mailgun-go/v5/LICENSE",
+    "bytes": 1502,
+    "sha256": "129284220dd196e502efc0a903ae6c280deb68d70ece0dbc58ab590d9f46457c"
+  },
+  {
+    "source": "vendor/github.com/mailru/easyjson/LICENSE",
+    "local": "references/upstream/vendor/github.com/mailru/easyjson/LICENSE",
+    "bytes": 1057,
+    "sha256": "87baa92c3100cf37441761262d622db99492ee386a063460d4676143db49af57"
+  },
+  {
+    "source": "vendor/github.com/mark3labs/mcp-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/mark3labs/mcp-go/LICENSE",
+    "bytes": 1071,
+    "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+  },
+  {
+    "source": "vendor/github.com/mattn/go-colorable/LICENSE",
+    "local": "references/upstream/vendor/github.com/mattn/go-colorable/LICENSE",
+    "bytes": 1085,
+    "sha256": "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+  },
+  {
+    "source": "vendor/github.com/mattn/go-isatty/LICENSE",
+    "local": "references/upstream/vendor/github.com/mattn/go-isatty/LICENSE",
+    "bytes": 1099,
+    "sha256": "08eab1118c80885fa1fa6a6dd7303f65a379fcb3733e063d20d1bbc2c76e6fa1"
+  },
+  {
+    "source": "vendor/github.com/mattn/go-runewidth/LICENSE",
+    "local": "references/upstream/vendor/github.com/mattn/go-runewidth/LICENSE",
+    "bytes": 1085,
+    "sha256": "88a2379b3ca34bf5c57127aff9dcb802bbb60ece0805cdbda65b3bd115f971d9"
+  },
+  {
+    "source": "vendor/github.com/mattn/go-sqlite3/LICENSE",
+    "local": "references/upstream/vendor/github.com/mattn/go-sqlite3/LICENSE",
+    "bytes": 1085,
+    "sha256": "afa48e5e64dc610298d80b010ae7a3450f61a79500a9f1d1697ff6dcbbfa1f72"
+  },
+  {
+    "source": "vendor/github.com/mdlayher/netlink/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/mdlayher/netlink/LICENSE.md",
+    "bytes": 1075,
+    "sha256": "fc7c6fc520ba7d8bded1f601c13ed3918709b13e8b45c37820fdeddaecc9992a"
+  },
+  {
+    "source": "vendor/github.com/mdlayher/socket/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/mdlayher/socket/LICENSE.md",
+    "bytes": 1070,
+    "sha256": "7ac20f598f63dfd35c7c6c3844073af0bebfa436cfe58b91af9ac17cd727ea42"
+  },
+  {
+    "source": "vendor/github.com/microcosm-cc/bluemonday/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/microcosm-cc/bluemonday/LICENSE.md",
+    "bytes": 1518,
+    "sha256": "a8e8489f1168b5f3e0ebb43d7fe1c78a2fd7db9939c1a6cb555940a4b631f8d2"
+  },
+  {
+    "source": "vendor/github.com/miekg/dns/COPYRIGHT",
+    "local": "references/upstream/vendor/github.com/miekg/dns/COPYRIGHT",
+    "bytes": 512,
+    "sha256": "66550c0ad5ca7ec1e08683e5f872cc45c741f311eee3b8ee484206ecbf9c740d"
+  },
+  {
+    "source": "vendor/github.com/miekg/dns/LICENSE",
+    "local": "references/upstream/vendor/github.com/miekg/dns/LICENSE",
+    "bytes": 1568,
+    "sha256": "f200ff9bad73385db2ed81e23ee2c1fe069eb5776e17fae4ee85ad0a9e1361a5"
+  },
+  {
+    "source": "vendor/github.com/mileusna/viber/LICENSE",
+    "local": "references/upstream/vendor/github.com/mileusna/viber/LICENSE",
+    "bytes": 1073,
+    "sha256": "f76af28d3d364793ac0e1dd90629d400b1f74448d4be7daa57a92f3a695fd6ae"
+  },
+  {
+    "source": "vendor/github.com/mitchellh/go-ps/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/mitchellh/go-ps/LICENSE.md",
+    "bytes": 1085,
+    "sha256": "3c377fad2e5ae1d7081c7c2f16da867a87cca1d1f5f1aa7ed0b8a16bb553142a"
+  },
+  {
+    "source": "vendor/github.com/mitchellh/hashstructure/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/mitchellh/hashstructure/v2/LICENSE",
+    "bytes": 1085,
+    "sha256": "f48b778b7fccb6650f915cf4527c941a9578f8876a2911d035c4e44641a916be"
+  },
+  {
+    "source": "vendor/github.com/moloch--/asciicast/LICENSE",
+    "local": "references/upstream/vendor/github.com/moloch--/asciicast/LICENSE",
+    "bytes": 1109,
+    "sha256": "e36f811f31f3ad9d2ba68230258747bcb868ab59e8640fab3733fbe179bb7cf4"
+  },
+  {
+    "source": "vendor/github.com/moloch--/go-keystone/LICENSE",
+    "local": "references/upstream/vendor/github.com/moloch--/go-keystone/LICENSE",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "source": "vendor/github.com/moloch--/sgn/LICENSE",
+    "local": "references/upstream/vendor/github.com/moloch--/sgn/LICENSE",
+    "bytes": 1067,
+    "sha256": "cb9d559c32ccd3005ec48cc2d64a6da480c1ced8b9737c093189772d8f078ada"
+  },
+  {
+    "source": "vendor/github.com/muesli/cancelreader/LICENSE",
+    "local": "references/upstream/vendor/github.com/muesli/cancelreader/LICENSE",
+    "bytes": 1095,
+    "sha256": "8c139dbbc83b4fb055b4100b6b9402f7de3dd6bbca05015bdfcc4b392c8cfd5f"
+  },
+  {
+    "source": "vendor/github.com/ncruces/go-sqlite3/LICENSE",
+    "local": "references/upstream/vendor/github.com/ncruces/go-sqlite3/LICENSE",
+    "bytes": 1068,
+    "sha256": "8929c89a593807bf0c042272adc7301376a661050876bd702ebdd36cd7c55d2b"
+  },
+  {
+    "source": "vendor/github.com/ncruces/go-strftime/LICENSE",
+    "local": "references/upstream/vendor/github.com/ncruces/go-strftime/LICENSE",
+    "bytes": 1068,
+    "sha256": "38ae43959daf953a393a585b2988672cb65a5a541aca0d0be5e72595a0a16883"
+  },
+  {
+    "source": "vendor/github.com/ncruces/julianday/LICENSE",
+    "local": "references/upstream/vendor/github.com/ncruces/julianday/LICENSE",
+    "bytes": 1068,
+    "sha256": "38ae43959daf953a393a585b2988672cb65a5a541aca0d0be5e72595a0a16883"
+  },
+  {
+    "source": "vendor/github.com/nikoksr/notify/LICENSE",
+    "local": "references/upstream/vendor/github.com/nikoksr/notify/LICENSE",
+    "bytes": 1100,
+    "sha256": "32250d7c8b98d398b411b892ee0839e7132b769db12c624f1c515fd59528367a"
+  },
+  {
+    "source": "vendor/github.com/oapi-codegen/runtime/LICENSE",
+    "local": "references/upstream/vendor/github.com/oapi-codegen/runtime/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/olekukonko/tablewriter/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/olekukonko/tablewriter/LICENSE.md",
+    "bytes": 1058,
+    "sha256": "0583acca2b32a7e4f7bc2d98422b2f55097333273731b3ba2a16d66f9e422744"
+  },
+  {
+    "source": "vendor/github.com/openai/openai-go/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/openai/openai-go/v2/LICENSE",
+    "bytes": 11336,
+    "sha256": "d711ed37bb19ae7249af8d093b8fc6ea758fd3554b92ac61500c1ad3cc0e3fb9"
+  },
+  {
+    "source": "vendor/github.com/pires/go-proxyproto/LICENSE",
+    "local": "references/upstream/vendor/github.com/pires/go-proxyproto/LICENSE",
+    "bytes": 11341,
+    "sha256": "666f1951be1d543e744818d232bb311a4a310fd1d344288642c796fca39af3c7"
+  },
+  {
+    "source": "vendor/github.com/pkg/errors/LICENSE",
+    "local": "references/upstream/vendor/github.com/pkg/errors/LICENSE",
+    "bytes": 1312,
+    "sha256": "8d427fd87bc9579ea368fde3d49f9ca22eac857f91a9dec7e3004bdfab7dee86"
+  },
+  {
+    "source": "vendor/github.com/planetscale/vtprotobuf/LICENSE",
+    "local": "references/upstream/vendor/github.com/planetscale/vtprotobuf/LICENSE",
+    "bytes": 1596,
+    "sha256": "c108a2604f8958f647b56b83b11a31ae85648a77cb9aa0f093c0ab9ffffe2222"
+  },
+  {
+    "source": "vendor/github.com/plivo/plivo-go/v7/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/plivo/plivo-go/v7/LICENSE.txt",
+    "bytes": 1055,
+    "sha256": "f939ac57662de5c060626df43dfed786546b8e2366bdf96a15c94c8a191e4df7"
+  },
+  {
+    "source": "vendor/github.com/prometheus-community/pro-bing/LICENSE",
+    "local": "references/upstream/vendor/github.com/prometheus-community/pro-bing/LICENSE",
+    "bytes": 1132,
+    "sha256": "4d03a1f133c70aae7bb91daa3b1152facb48d4387958a200d5bb17f10f36cd2d"
+  },
+  {
+    "source": "vendor/github.com/reeflective/console/LICENSE",
+    "local": "references/upstream/vendor/github.com/reeflective/console/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/reeflective/readline/LICENSE",
+    "local": "references/upstream/vendor/github.com/reeflective/readline/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/reeflective/readline/inputrc/LICENSE",
+    "local": "references/upstream/vendor/github.com/reeflective/readline/inputrc/LICENSE",
+    "bytes": 1084,
+    "sha256": "8c7798a7eafb9d9c56456f50fe74dccb24d7be36c7c9f0e093367ccc6fa23cb7"
+  },
+  {
+    "source": "vendor/github.com/remyoudompheng/bigfft/LICENSE",
+    "local": "references/upstream/vendor/github.com/remyoudompheng/bigfft/LICENSE",
+    "bytes": 1479,
+    "sha256": "dd26a7abddd02e2d0aba97805b31f248ef7835d9e10da289b22e3b8ab78b324d"
+  },
+  {
+    "source": "vendor/github.com/rivo/uniseg/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/rivo/uniseg/LICENSE.txt",
+    "bytes": 1072,
+    "sha256": "a59885f5f0f3b3c07cf9444db5fe399b6f0791eac82055f7b85cc65500551039"
+  },
+  {
+    "source": "vendor/github.com/rs/zerolog/LICENSE",
+    "local": "references/upstream/vendor/github.com/rs/zerolog/LICENSE",
+    "bytes": 1072,
+    "sha256": "1b8f6b05dd66f6eec835515706886cb01bf00358cb9312301ed6ad23d6b2d008"
+  },
+  {
+    "source": "vendor/github.com/rsteube/carapace-shlex/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/rsteube/carapace-shlex/LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/github.com/rsteube/carapace/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/rsteube/carapace/LICENSE.txt",
+    "bytes": 10140,
+    "sha256": "5e3400b93bbb099e83e52bab885e7441750673c21f97988ca3f1240639b63283"
+  },
+  {
+    "source": "vendor/github.com/rsteube/carapace/third_party/github.com/acarl005/stripansi/LICENSE",
+    "local": "references/upstream/vendor/github.com/rsteube/carapace/third_party/github.com/acarl005/stripansi/LICENSE",
+    "bytes": 1071,
+    "sha256": "53d72b0698ee5dfb05c614698d52b98e37f45d337e1f59f63186cccf52766bb3"
+  },
+  {
+    "source": "vendor/github.com/rsteube/carapace/third_party/github.com/drone/envsubst/LICENSE",
+    "local": "references/upstream/vendor/github.com/rsteube/carapace/third_party/github.com/drone/envsubst/LICENSE",
+    "bytes": 1065,
+    "sha256": "6ed5e52fe9c2f84ae6c5059a20c5349deff41f24984c2654fadc92547bb715de"
+  },
+  {
+    "source": "vendor/github.com/rsteube/carapace/third_party/github.com/elves/elvish/LICENSE",
+    "local": "references/upstream/vendor/github.com/rsteube/carapace/third_party/github.com/elves/elvish/LICENSE",
+    "bytes": 1300,
+    "sha256": "1912e3785c0eb8d78e0ceed945b32596c11d0f9088aa5c1ad8f18f134f08c500"
+  },
+  {
+    "source": "vendor/github.com/rsteube/carapace/third_party/github.com/mitchellh/go-ps/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/rsteube/carapace/third_party/github.com/mitchellh/go-ps/LICENSE.md",
+    "bytes": 1085,
+    "sha256": "3c377fad2e5ae1d7081c7c2f16da867a87cca1d1f5f1aa7ed0b8a16bb553142a"
+  },
+  {
+    "source": "vendor/github.com/rsteube/carapace/third_party/golang.org/x/sys/LICENSE",
+    "local": "references/upstream/vendor/github.com/rsteube/carapace/third_party/golang.org/x/sys/LICENSE",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/github.com/safchain/ethtool/LICENSE",
+    "local": "references/upstream/vendor/github.com/safchain/ethtool/LICENSE",
+    "bytes": 11354,
+    "sha256": "9b630bec609d7f1fa60387ecf3ccc3e1c86e8e18503ae07d050c26b174bbc8d9"
+  },
+  {
+    "source": "vendor/github.com/sendgrid/rest/LICENSE",
+    "local": "references/upstream/vendor/github.com/sendgrid/rest/LICENSE",
+    "bytes": 1097,
+    "sha256": "d2654c53ea74723104ed54d7d42f395d3b357cadcc8c964652c059cda0ff96d9"
+  },
+  {
+    "source": "vendor/github.com/sendgrid/sendgrid-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/sendgrid/sendgrid-go/LICENSE",
+    "bytes": 1097,
+    "sha256": "c190eb689480a3ee2f68d00e96e26bfa7735dbfc79acff1a978fad5b45cfa5a4"
+  },
+  {
+    "source": "vendor/github.com/silenceper/wechat/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/silenceper/wechat/v2/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/github.com/sirupsen/logrus/LICENSE",
+    "local": "references/upstream/vendor/github.com/sirupsen/logrus/LICENSE",
+    "bytes": 1082,
+    "sha256": "51a0c9ec7f8b7634181b8d4c03e5b5d204ac21d6e72f46c313973424664b2e6b"
+  },
+  {
+    "source": "vendor/github.com/slack-go/slack/LICENSE",
+    "local": "references/upstream/vendor/github.com/slack-go/slack/LICENSE",
+    "bytes": 1293,
+    "sha256": "f9b2a94e137999705233a0f9ba90d747be6a18a1fa0b2526d53a1f754a8f9707"
+  },
+  {
+    "source": "vendor/github.com/sliverarmory/beignet/LICENSE",
+    "local": "references/upstream/vendor/github.com/sliverarmory/beignet/LICENSE",
+    "bytes": 35148,
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+  },
+  {
+    "source": "vendor/github.com/sliverarmory/malasada/LICENSE",
+    "local": "references/upstream/vendor/github.com/sliverarmory/malasada/LICENSE",
+    "bytes": 35148,
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+  },
+  {
+    "source": "vendor/github.com/sliverarmory/opfor/LICENSE",
+    "local": "references/upstream/vendor/github.com/sliverarmory/opfor/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/sliverarmory/opfor/NOTICE",
+    "local": "references/upstream/vendor/github.com/sliverarmory/opfor/NOTICE",
+    "bytes": 2909,
+    "sha256": "d6c06e19280a0c19652dce5d75d1745e051b4a61ed4a3802216851c35886d16a"
+  },
+  {
+    "source": "vendor/github.com/sliverarmory/opfor/internal/regexp2/LICENSE",
+    "local": "references/upstream/vendor/github.com/sliverarmory/opfor/internal/regexp2/LICENSE",
+    "bytes": 1072,
+    "sha256": "9be5d04bb4d706914d5bf943710da4afeb42048f7c529902fb57c82762a991a9"
+  },
+  {
+    "source": "vendor/github.com/sliverarmory/reflektor/LICENSE",
+    "local": "references/upstream/vendor/github.com/sliverarmory/reflektor/LICENSE",
+    "bytes": 35148,
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+  },
+  {
+    "source": "vendor/github.com/sliverarmory/reflektor/memmod/COPYING",
+    "local": "references/upstream/vendor/github.com/sliverarmory/reflektor/memmod/COPYING",
+    "bytes": 1084,
+    "sha256": "76ab82fe34e6ad03d064b0fdf4ba892e28fc20f740aeda49b5ac8d58c727a20f"
+  },
+  {
+    "source": "vendor/github.com/spf13/cast/LICENSE",
+    "local": "references/upstream/vendor/github.com/spf13/cast/LICENSE",
+    "bytes": 1079,
+    "sha256": "feb6d17a0e7a64e5ab0f7e2b0e0ee3e69c1a6396626fd554dc0cddaa06851b44"
+  },
+  {
+    "source": "vendor/github.com/spf13/cobra/LICENSE.txt",
+    "local": "references/upstream/vendor/github.com/spf13/cobra/LICENSE.txt",
+    "bytes": 10140,
+    "sha256": "5e3400b93bbb099e83e52bab885e7441750673c21f97988ca3f1240639b63283"
+  },
+  {
+    "source": "vendor/github.com/spf13/pflag/LICENSE",
+    "local": "references/upstream/vendor/github.com/spf13/pflag/LICENSE",
+    "bytes": 1531,
+    "sha256": "b8514c577c1c4b46cee454d5a882b15fa411e72c5bd7f801f241591789fce61a"
+  },
+  {
+    "source": "vendor/github.com/spiffe/go-spiffe/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/spiffe/go-spiffe/v2/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/stretchr/objx/LICENSE",
+    "local": "references/upstream/vendor/github.com/stretchr/objx/LICENSE",
+    "bytes": 1117,
+    "sha256": "b2663894033a05fd80261176cd8da1d72546e25842d5c1abcc852ca23b6b61b0"
+  },
+  {
+    "source": "vendor/github.com/stretchr/testify/LICENSE",
+    "local": "references/upstream/vendor/github.com/stretchr/testify/LICENSE",
+    "bytes": 1103,
+    "sha256": "f8e536c1c7b695810427095dc85f5f80d44ff7c10535e8a9486cf393e2599189"
+  },
+  {
+    "source": "vendor/github.com/stretchr/testify/internal/difflib/LICENSE",
+    "local": "references/upstream/vendor/github.com/stretchr/testify/internal/difflib/LICENSE",
+    "bytes": 1444,
+    "sha256": "c615fb76b7891c9b36b0e352c111d5a2fe77c0111e4129a23659b25b26c3fdd2"
+  },
+  {
+    "source": "vendor/github.com/stretchr/testify/internal/spew/LICENSE",
+    "local": "references/upstream/vendor/github.com/stretchr/testify/internal/spew/LICENSE",
+    "bytes": 766,
+    "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251"
+  },
+  {
+    "source": "vendor/github.com/tailscale/certstore/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/tailscale/certstore/LICENSE.md",
+    "bytes": 1067,
+    "sha256": "e4a0c3d87230b78d441e4666fba1ab95211fd1e9be76bf445d664685ae0a9e48"
+  },
+  {
+    "source": "vendor/github.com/tailscale/go-winio/LICENSE",
+    "local": "references/upstream/vendor/github.com/tailscale/go-winio/LICENSE",
+    "bytes": 1077,
+    "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+  },
+  {
+    "source": "vendor/github.com/tailscale/goupnp/LICENSE",
+    "local": "references/upstream/vendor/github.com/tailscale/goupnp/LICENSE",
+    "bytes": 1321,
+    "sha256": "440688406aeb546bad566031c8a01531a01a683166f7010380fcc0f68d830311"
+  },
+  {
+    "source": "vendor/github.com/tailscale/hujson/LICENSE",
+    "local": "references/upstream/vendor/github.com/tailscale/hujson/LICENSE",
+    "bytes": 1478,
+    "sha256": "a125b6c2721809b6c2a8761771932611833008ed8697d752b3e35d36e4bbd83e"
+  },
+  {
+    "source": "vendor/github.com/tailscale/peercred/LICENSE",
+    "local": "references/upstream/vendor/github.com/tailscale/peercred/LICENSE",
+    "bytes": 1522,
+    "sha256": "8e0db394107481655ef6a46baace86aaead5fc9b4c5ce83b9fa16037e891d03c"
+  },
+  {
+    "source": "vendor/github.com/tailscale/web-client-prebuilt/LICENSE",
+    "local": "references/upstream/vendor/github.com/tailscale/web-client-prebuilt/LICENSE",
+    "bytes": 1510,
+    "sha256": "d1ee1c7947d4b2c1963ea214d5324f1d4c89f2f1d0f0224889b4dfb868dad725"
+  },
+  {
+    "source": "vendor/github.com/tailscale/wireguard-go/LICENSE",
+    "local": "references/upstream/vendor/github.com/tailscale/wireguard-go/LICENSE",
+    "bytes": 1023,
+    "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
+  },
+  {
+    "source": "vendor/github.com/technoweenie/multipartstreamer/LICENSE",
+    "local": "references/upstream/vendor/github.com/technoweenie/multipartstreamer/LICENSE",
+    "bytes": 1056,
+    "sha256": "e968be3c8c5b91eb51c24fbb14820c7a4505c021f68f98aa20acf8afa867962b"
+  },
+  {
+    "source": "vendor/github.com/tetratelabs/wazero/LICENSE",
+    "local": "references/upstream/vendor/github.com/tetratelabs/wazero/LICENSE",
+    "bytes": 11349,
+    "sha256": "c46f033d017a5af71a1de0105ec56c41bd47f81a0bbdf779fffe316336dc7c1f"
+  },
+  {
+    "source": "vendor/github.com/tetratelabs/wazero/NOTICE",
+    "local": "references/upstream/vendor/github.com/tetratelabs/wazero/NOTICE",
+    "bytes": 42,
+    "sha256": "e6f0c5c151a3ff1eba8f5930a31ec084ca6d7adda43c8675ab81f7d36af50b4f"
+  },
+  {
+    "source": "vendor/github.com/textmagic/textmagic-rest-go-v2/v3/LICENSE",
+    "local": "references/upstream/vendor/github.com/textmagic/textmagic-rest-go-v2/v3/LICENSE",
+    "bytes": 1066,
+    "sha256": "26aaf3c5ae401a8ea0999d1f5b9d9bb209ccfd6b068f86f63d22e4077708917a"
+  },
+  {
+    "source": "vendor/github.com/thedevsaddam/gojsonq/v2/LICENSE.md",
+    "local": "references/upstream/vendor/github.com/thedevsaddam/gojsonq/v2/LICENSE.md",
+    "bytes": 1134,
+    "sha256": "6baef92671abea7e5b10bb50f691ee8329422baf46ef6cd5bf29928bf38adee1"
+  },
+  {
+    "source": "vendor/github.com/things-go/go-socks5/LICENSE",
+    "local": "references/upstream/vendor/github.com/things-go/go-socks5/LICENSE",
+    "bytes": 1079,
+    "sha256": "831892cd31b9eef0311bb1de9014527ef5d3592eed7add1f9f829510d2065e62"
+  },
+  {
+    "source": "vendor/github.com/tidwall/gjson/LICENSE",
+    "local": "references/upstream/vendor/github.com/tidwall/gjson/LICENSE",
+    "bytes": 1077,
+    "sha256": "be83ad53208d03a9fe08c7fac231cabf79422989ef5706bff217bd35104ebf07"
+  },
+  {
+    "source": "vendor/github.com/tidwall/match/LICENSE",
+    "local": "references/upstream/vendor/github.com/tidwall/match/LICENSE",
+    "bytes": 1077,
+    "sha256": "be83ad53208d03a9fe08c7fac231cabf79422989ef5706bff217bd35104ebf07"
+  },
+  {
+    "source": "vendor/github.com/tidwall/pretty/LICENSE",
+    "local": "references/upstream/vendor/github.com/tidwall/pretty/LICENSE",
+    "bytes": 1077,
+    "sha256": "0ca70311227fe097c662dece3f359e3317fa7f9d41f8d29eb45fc5135e216139"
+  },
+  {
+    "source": "vendor/github.com/tidwall/sjson/LICENSE",
+    "local": "references/upstream/vendor/github.com/tidwall/sjson/LICENSE",
+    "bytes": 1078,
+    "sha256": "dbf5e2aa91aee5f19a1ce2cc7891e2ac37204b6461c0adc539426636e27b208e"
+  },
+  {
+    "source": "vendor/github.com/ttacon/builder/LICENSE",
+    "local": "references/upstream/vendor/github.com/ttacon/builder/LICENSE",
+    "bytes": 1078,
+    "sha256": "c12c9e8a07d0927dd9fdd5d57d43d09195cc0b118f1c7acd42bf785521b6102c"
+  },
+  {
+    "source": "vendor/github.com/ttacon/libphonenumber/LICENSE",
+    "local": "references/upstream/vendor/github.com/ttacon/libphonenumber/LICENSE",
+    "bytes": 1077,
+    "sha256": "da49d1f07f1aed5176a70ffe10994903adf0bec12dfeed52bb224d01b40a2d29"
+  },
+  {
+    "source": "vendor/github.com/ulikunitz/xz/LICENSE",
+    "local": "references/upstream/vendor/github.com/ulikunitz/xz/LICENSE",
+    "bytes": 1447,
+    "sha256": "701cbcc144a7c865b072f27547e66ddbf17ac44a3bd21f71149ace02518f107c"
+  },
+  {
+    "source": "vendor/github.com/utahta/go-linenotify/LICENSE",
+    "local": "references/upstream/vendor/github.com/utahta/go-linenotify/LICENSE",
+    "bytes": 1068,
+    "sha256": "e58be89dd534a04cce3b51860a7af1cb2d2fdb7598c54be70165e4123cf233e0"
+  },
+  {
+    "source": "vendor/github.com/wk8/go-ordered-map/v2/LICENSE",
+    "local": "references/upstream/vendor/github.com/wk8/go-ordered-map/v2/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/github.com/x448/float16/LICENSE",
+    "local": "references/upstream/vendor/github.com/x448/float16/LICENSE",
+    "bytes": 1102,
+    "sha256": "a555f1194fdac34da70fb416968f7e2217b02352c26c1eac2fa45fcb4290ae8d"
+  },
+  {
+    "source": "vendor/github.com/xlab/treeprint/LICENSE",
+    "local": "references/upstream/vendor/github.com/xlab/treeprint/LICENSE",
+    "bytes": 1101,
+    "sha256": "52323e7c7c14ed38010ab5879499eb2afd4abcce543750d0c3faf28d83c8d862"
+  },
+  {
+    "source": "vendor/github.com/xo/terminfo/LICENSE",
+    "local": "references/upstream/vendor/github.com/xo/terminfo/LICENSE",
+    "bytes": 1078,
+    "sha256": "1f5f51151ba96f0492ce288bd007242f924fdad9f04002e175e951644340a891"
+  },
+  {
+    "source": "vendor/github.com/yiya1989/sshkrb5/LICENSE",
+    "local": "references/upstream/vendor/github.com/yiya1989/sshkrb5/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/github.com/yosida95/uritemplate/v3/LICENSE",
+    "local": "references/upstream/vendor/github.com/yosida95/uritemplate/v3/LICENSE",
+    "bytes": 1546,
+    "sha256": "0761aadfb1921103752869ee942d4a71bdd54494697684d4b13dc17ad9781191"
+  },
+  {
+    "source": "vendor/github.com/yuin/goldmark-emoji/LICENSE",
+    "local": "references/upstream/vendor/github.com/yuin/goldmark-emoji/LICENSE",
+    "bytes": 1071,
+    "sha256": "64ce0d485c3558737f049b960abc5dde745f4122daaae1869ebc066566cc35f1"
+  },
+  {
+    "source": "vendor/github.com/yuin/goldmark/LICENSE",
+    "local": "references/upstream/vendor/github.com/yuin/goldmark/LICENSE",
+    "bytes": 1071,
+    "sha256": "c1d6f653c38c80294dc7994647ba0dcc508ce64a86996303c804efa2f7982bff"
+  },
+  {
+    "source": "vendor/github.com/zeebo/xxh3/LICENSE",
+    "local": "references/upstream/vendor/github.com/zeebo/xxh3/LICENSE",
+    "bytes": 1371,
+    "sha256": "f19854b341534d1f2314c0c70d9cd2bb4fa1f7c86fffdc4444ca33cccce412ba"
+  },
+  {
+    "source": "vendor/go.mau.fi/util/LICENSE",
+    "local": "references/upstream/vendor/go.mau.fi/util/LICENSE",
+    "bytes": 16725,
+    "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/auto/sdk/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/auto/sdk/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/contrib/detectors/gcp/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/contrib/detectors/gcp/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/otel/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/otel/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/otel/metric/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/otel/metric/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/otel/sdk/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/otel/sdk/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/otel/sdk/metric/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/otel/sdk/metric/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.opentelemetry.io/otel/trace/LICENSE",
+    "local": "references/upstream/vendor/go.opentelemetry.io/otel/trace/LICENSE",
+    "bytes": 12892,
+    "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+  },
+  {
+    "source": "vendor/go.yaml.in/yaml/v3/LICENSE",
+    "local": "references/upstream/vendor/go.yaml.in/yaml/v3/LICENSE",
+    "bytes": 2151,
+    "sha256": "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+  },
+  {
+    "source": "vendor/go.yaml.in/yaml/v3/NOTICE",
+    "local": "references/upstream/vendor/go.yaml.in/yaml/v3/NOTICE",
+    "bytes": 560,
+    "sha256": "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+  },
+  {
+    "source": "vendor/go4.org/mem/LICENSE",
+    "local": "references/upstream/vendor/go4.org/mem/LICENSE",
+    "bytes": 11358,
+    "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+  },
+  {
+    "source": "vendor/go4.org/netipx/LICENSE",
+    "local": "references/upstream/vendor/go4.org/netipx/LICENSE",
+    "bytes": 1487,
+    "sha256": "1bfc4f32f4ec8ca8fce54bd2d97784f003786753a69a78ca74ffae1574037fb9"
+  },
+  {
+    "source": "vendor/golang.org/x/crypto/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/crypto/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/exp/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/exp/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/mod/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/mod/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/net/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/net/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/oauth2/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/oauth2/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/sync/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/sync/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/sys/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/sys/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/term/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/term/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/text/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/text/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/time/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/time/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.org/x/tools/LICENSE",
+    "local": "references/upstream/vendor/golang.org/x/tools/LICENSE",
+    "bytes": 1453,
+    "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+  },
+  {
+    "source": "vendor/golang.zx2c4.com/wintun/LICENSE",
+    "local": "references/upstream/vendor/golang.zx2c4.com/wintun/LICENSE",
+    "bytes": 1023,
+    "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
+  },
+  {
+    "source": "vendor/golang.zx2c4.com/wireguard/LICENSE",
+    "local": "references/upstream/vendor/golang.zx2c4.com/wireguard/LICENSE",
+    "bytes": 1023,
+    "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
+  },
+  {
+    "source": "vendor/golang.zx2c4.com/wireguard/wgctrl/LICENSE.md",
+    "local": "references/upstream/vendor/golang.zx2c4.com/wireguard/wgctrl/LICENSE.md",
+    "bytes": 1075,
+    "sha256": "e386a66ee99a45d00b07eb636c934bfb5d3c34b580b9404aaae8a9135ee400f7"
+  },
+  {
+    "source": "vendor/golang.zx2c4.com/wireguard/windows/COPYING",
+    "local": "references/upstream/vendor/golang.zx2c4.com/wireguard/windows/COPYING",
+    "bytes": 1084,
+    "sha256": "76ab82fe34e6ad03d064b0fdf4ba892e28fc20f740aeda49b5ac8d58c727a20f"
+  },
+  {
+    "source": "vendor/google.golang.org/api/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/api/LICENSE",
+    "bytes": 1475,
+    "sha256": "110244b02140866ee37d17fa7449436a377ec3b85a481fbb208f4c87964382de"
+  },
+  {
+    "source": "vendor/google.golang.org/api/internal/third_party/uritemplates/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/api/internal/third_party/uritemplates/LICENSE",
+    "bytes": 1478,
+    "sha256": "fc0a2f71df4e8f047902da53d1f85301be43e0f360fc167057a2d04658ed2ba9"
+  },
+  {
+    "source": "vendor/google.golang.org/appengine/v2/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/appengine/v2/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/google.golang.org/genproto/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/genproto/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/google.golang.org/genproto/googleapis/api/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/genproto/googleapis/api/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/google.golang.org/genproto/googleapis/rpc/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/genproto/googleapis/rpc/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/google.golang.org/grpc/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/grpc/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "vendor/google.golang.org/grpc/NOTICE.txt",
+    "local": "references/upstream/vendor/google.golang.org/grpc/NOTICE.txt",
+    "bytes": 554,
+    "sha256": "693ff28ec216d5112ac1bbfe64ef539005867d1c7bd427b57d579683293b947f"
+  },
+  {
+    "source": "vendor/google.golang.org/protobuf/LICENSE",
+    "local": "references/upstream/vendor/google.golang.org/protobuf/LICENSE",
+    "bytes": 1479,
+    "sha256": "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+  },
+  {
+    "source": "vendor/gopkg.in/go-playground/validator.v9/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/go-playground/validator.v9/LICENSE",
+    "bytes": 1077,
+    "sha256": "9e321f6a1db81616a6c344d3aefddf9834fef23bdd913eae0db283dfa6753dff"
+  },
+  {
+    "source": "vendor/gopkg.in/jcmturner/aescts.v1/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/jcmturner/aescts.v1/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/gopkg.in/jcmturner/dnsutils.v1/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/jcmturner/dnsutils.v1/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/gopkg.in/jcmturner/goidentity.v3/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/jcmturner/goidentity.v3/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/gopkg.in/jcmturner/gokrb5.v7/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/jcmturner/gokrb5.v7/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "vendor/gopkg.in/jcmturner/rpc.v1/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/jcmturner/rpc.v1/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "vendor/gopkg.in/natefinch/lumberjack.v2/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/natefinch/lumberjack.v2/LICENSE",
+    "bytes": 1077,
+    "sha256": "9622cbfd055d92991dcf523a256840424cc6356eab93beb4a93a973dec046492"
+  },
+  {
+    "source": "vendor/gopkg.in/yaml.v3/LICENSE",
+    "local": "references/upstream/vendor/gopkg.in/yaml.v3/LICENSE",
+    "bytes": 2151,
+    "sha256": "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+  },
+  {
+    "source": "vendor/gopkg.in/yaml.v3/NOTICE",
+    "local": "references/upstream/vendor/gopkg.in/yaml.v3/NOTICE",
+    "bytes": 560,
+    "sha256": "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+  },
+  {
+    "source": "vendor/gorm.io/driver/mysql/License",
+    "local": "references/upstream/vendor/gorm.io/driver/mysql/License",
+    "bytes": 1097,
+    "sha256": "59f62caa972078dc1664ce928b5e5d51b78633fc43b78894d2dab83bc504edee"
+  },
+  {
+    "source": "vendor/gorm.io/driver/postgres/License",
+    "local": "references/upstream/vendor/gorm.io/driver/postgres/License",
+    "bytes": 1097,
+    "sha256": "59f62caa972078dc1664ce928b5e5d51b78633fc43b78894d2dab83bc504edee"
+  },
+  {
+    "source": "vendor/gorm.io/driver/sqlite/License",
+    "local": "references/upstream/vendor/gorm.io/driver/sqlite/License",
+    "bytes": 1097,
+    "sha256": "59f62caa972078dc1664ce928b5e5d51b78633fc43b78894d2dab83bc504edee"
+  },
+  {
+    "source": "vendor/gorm.io/gorm/LICENSE",
+    "local": "references/upstream/vendor/gorm.io/gorm/LICENSE",
+    "bytes": 1101,
+    "sha256": "a7535fe9fee1f534b47846eee31be7492c73fb766e6f4fe9433a427e16e147c3"
+  },
+  {
+    "source": "vendor/gvisor.dev/gvisor/LICENSE",
+    "local": "references/upstream/vendor/gvisor.dev/gvisor/LICENSE",
+    "bytes": 12519,
+    "sha256": "5af94223052169198cfa2195455b7d87209d9aa0fff4705822f328b4b272facb"
+  },
+  {
+    "source": "vendor/maunium.net/go/mautrix/LICENSE",
+    "local": "references/upstream/vendor/maunium.net/go/mautrix/LICENSE",
+    "bytes": 16725,
+    "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+  },
+  {
+    "source": "vendor/modernc.org/libc/COPYRIGHT-MUSL",
+    "local": "references/upstream/vendor/modernc.org/libc/COPYRIGHT-MUSL",
+    "bytes": 6204,
+    "sha256": "f9bc4423732350eb0b3f7ed7e91d530298476f8fec0c6c427a1c04ade22655af"
+  },
+  {
+    "source": "vendor/modernc.org/libc/LICENSE",
+    "local": "references/upstream/vendor/modernc.org/libc/LICENSE",
+    "bytes": 1482,
+    "sha256": "95ff867eb55a56935fa7492406cfa953fb7c13ca73f4c0a86ae05756b4605600"
+  },
+  {
+    "source": "vendor/modernc.org/libc/LICENSE-GO",
+    "local": "references/upstream/vendor/modernc.org/libc/LICENSE-GO",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/modernc.org/libc/honnef.co/go/netdb/LICENSE",
+    "local": "references/upstream/vendor/modernc.org/libc/honnef.co/go/netdb/LICENSE",
+    "bytes": 1058,
+    "sha256": "657707d00e00d3077e4ccfac2d6a123ad908c3f503370798eb2cb52e68e135a6"
+  },
+  {
+    "source": "vendor/modernc.org/mathutil/LICENSE",
+    "local": "references/upstream/vendor/modernc.org/mathutil/LICENSE",
+    "bytes": 1486,
+    "sha256": "bfa9bf72a72ca009fd62a8f84fca3dca67e51d93af96352723646599898b6cf5"
+  },
+  {
+    "source": "vendor/modernc.org/memory/LICENSE",
+    "local": "references/upstream/vendor/modernc.org/memory/LICENSE",
+    "bytes": 1484,
+    "sha256": "59895e669f48f168b6b858358f6005779cdf40a265f7828813061b56af67b496"
+  },
+  {
+    "source": "vendor/modernc.org/memory/LICENSE-GO",
+    "local": "references/upstream/vendor/modernc.org/memory/LICENSE-GO",
+    "bytes": 1479,
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "source": "vendor/modernc.org/memory/LICENSE-LOGO",
+    "local": "references/upstream/vendor/modernc.org/memory/LICENSE-LOGO",
+    "bytes": 62,
+    "sha256": "5ae5bee3072a841376451b48d8cfcec7188e10543926d5870828d36c8a750dc5"
+  },
+  {
+    "source": "vendor/modernc.org/memory/LICENSE-MMAP-GO",
+    "local": "references/upstream/vendor/modernc.org/memory/LICENSE-MMAP-GO",
+    "bytes": 1518,
+    "sha256": "c2eba69f20d05414538c3a5df7694dde392e065ff70882e1625e90f5d6659fff"
+  },
+  {
+    "source": "vendor/modernc.org/sqlite/LICENSE",
+    "local": "references/upstream/vendor/modernc.org/sqlite/LICENSE",
+    "bytes": 1489,
+    "sha256": "c6fe05491a60ae13bcd223088d2705e36dede24e5587226231d2459ada5c4822"
+  },
+  {
+    "source": "vendor/mvdan.cc/sh/v3/LICENSE",
+    "local": "references/upstream/vendor/mvdan.cc/sh/v3/LICENSE",
+    "bytes": 1488,
+    "sha256": "ce63850f77649f00d1394045e2794ffb09a5596beabac51c9548edd958845d7c"
+  },
+  {
+    "source": "vendor/tailscale.com/LICENSE",
+    "local": "references/upstream/vendor/tailscale.com/LICENSE",
+    "bytes": 1510,
+    "sha256": "d1ee1c7947d4b2c1963ea214d5324f1d4c89f2f1d0f0224889b4dfb868dad725"
+  },
+  {
+    "source": "vendor/tailscale.com/licenses/licenses.go",
+    "local": "references/upstream/vendor/tailscale.com/licenses/licenses.go",
+    "bytes": 629,
+    "sha256": "db96120e71dfa065a0c2fba771500c7348bb93fe8db63599bf6802de7c587b21"
+  }
+]

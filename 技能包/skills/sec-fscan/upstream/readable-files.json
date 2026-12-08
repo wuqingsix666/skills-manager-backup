@@ -1,0 +1,584 @@
+[
+  {
+    "source": ".github/RELEASE.md",
+    "local": "references/upstream/.github/RELEASE.md",
+    "bytes": 2846,
+    "sha256": "cd096fd6301356f9eb10320796ff06d57cb08397e3370e394f4eea77a9600506"
+  },
+  {
+    "source": ".github/release-notes/v2.2.0-rc.1.md",
+    "local": "references/upstream/.github/release-notes/v2.2.0-rc.1.md",
+    "bytes": 6521,
+    "sha256": "4a0f00281adc3ae1b63bc4474d7265ab0d7f249e08033d301bab06bc3e765eb9"
+  },
+  {
+    "source": ".github/release-notes/v2.2.0-rc.md",
+    "local": "references/upstream/.github/release-notes/v2.2.0-rc.md",
+    "bytes": 3929,
+    "sha256": "22847bd4418d4f4545df51c986583b82ebff0544ccd7038ac18f7820ab861460"
+  },
+  {
+    "source": ".github/release-notes/v2.2.0.md",
+    "local": "references/upstream/.github/release-notes/v2.2.0.md",
+    "bytes": 4243,
+    "sha256": "b44b59e1797cefdfdf1395ab557e9754340ea67a01252b9a6562d23bfe43a052"
+  },
+  {
+    "source": ".github/release-notes/v2.2.1.md",
+    "local": "references/upstream/.github/release-notes/v2.2.1.md",
+    "bytes": 2193,
+    "sha256": "f1e44d8d8914df5bb4b0b81da6ba4a2b7efde5c09fbb4dd406fc8a0f324cd8c9"
+  },
+  {
+    "source": ".github/release-notes/v2.2.2.md",
+    "local": "references/upstream/.github/release-notes/v2.2.2.md",
+    "bytes": 2389,
+    "sha256": "b54056eee354b21f200c4893816f8b4730fecdac0c7c718bbbe5c6cb0795d4f2"
+  },
+  {
+    "source": ".golangci.yml",
+    "local": "references/upstream/.golangci.yml",
+    "bytes": 946,
+    "sha256": "bffe1bb78e0e4e7701a7ae2ad6ed76b3b33c11e2c20bf05759e2b71c80bf5ad2"
+  },
+  {
+    "source": "LICENSE.txt",
+    "local": "references/upstream/LICENSE.txt",
+    "bytes": 1065,
+    "sha256": "9e9a6cba6e93bb83c334d47b92861615b5be438e1076644ff64e7b0f35100379"
+  },
+  {
+    "source": "Makefile",
+    "local": "references/upstream/Makefile",
+    "bytes": 6512,
+    "sha256": "6a160d55ad257af55ea3a135a73437bf623ca0400625273bebc536312b292509"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 12093,
+    "sha256": "e89c57336906d42e7e10430dfdf4477bda7c4ccd43e0d484fa17ec85990bc297"
+  },
+  {
+    "source": "README_EN.md",
+    "local": "references/upstream/README_EN.md",
+    "bytes": 13355,
+    "sha256": "1aef684d3e056b046d34320fdd6a4a56064afde9f28c0c85091bd308f0e77fe0"
+  },
+  {
+    "source": "SKILL.md",
+    "local": "references/upstream/SKILL.md.source.md",
+    "bytes": 9904,
+    "sha256": "a949cebf90302a2a6df3cc5949de178527f85b9ffb1ebb86807e571fac8e3dea"
+  },
+  {
+    "source": "fscan-lab/README.md",
+    "local": "references/upstream/fscan-lab/README.md",
+    "bytes": 976,
+    "sha256": "4fe301bf0a66ec950176bf142fef95aaf30063247da0a56ed10a9617b76b0ba8"
+  },
+  {
+    "source": "fscan-lab/backend/Dockerfile",
+    "local": "references/upstream/fscan-lab/backend/Dockerfile",
+    "bytes": 341,
+    "sha256": "f97a997d877ce154f2bc239e8495ee96b2eff3c5020c39d8639a4315dbdd1a91"
+  },
+  {
+    "source": "fscan-lab/backend/go.mod",
+    "local": "references/upstream/fscan-lab/backend/go.mod",
+    "bytes": 1428,
+    "sha256": "6707e70d1f8cd2a06d4b8fe0bd4159a82a46a307c7afb02ac0feba1360bd7843"
+  },
+  {
+    "source": "fscan-lab/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/docker-compose.yml",
+    "bytes": 9934,
+    "sha256": "e1157bea1d195e0fc24dd503e99153f987c13b0ef5fe9c6d8f0494f6e027ed74"
+  },
+  {
+    "source": "fscan-lab/docker/attacker/Dockerfile",
+    "local": "references/upstream/fscan-lab/docker/attacker/Dockerfile",
+    "bytes": 1179,
+    "sha256": "14c2757571630148a5c1b70a0b7d91097d4ffbd995b75708187de03ca3e5ee57"
+  },
+  {
+    "source": "fscan-lab/docker/firewall/Dockerfile",
+    "local": "references/upstream/fscan-lab/docker/firewall/Dockerfile",
+    "bytes": 179,
+    "sha256": "3c50944060336ab8b39c61b5e0f8abd8e0d1ce47a697fc994b10b050862744ac"
+  },
+  {
+    "source": "fscan-lab/frontend/Dockerfile",
+    "local": "references/upstream/fscan-lab/frontend/Dockerfile",
+    "bytes": 280,
+    "sha256": "93a3425eececa81a1fdc41d004c88fdea84e4e5066ec47996b1a0da4a357124e"
+  },
+  {
+    "source": "fscan-lab/frontend/package.json",
+    "local": "references/upstream/fscan-lab/frontend/package.json",
+    "bytes": 1004,
+    "sha256": "599c2109a2dc0205ad94ebfc49685cc69bd07d9e327699e742dddd4a6252f95f"
+  },
+  {
+    "source": "fscan-lab/test-services/ActiveMQ/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/ActiveMQ/Dockerfile",
+    "bytes": 425,
+    "sha256": "0aa5194d2937d8157ce520912e19310573ee0974fb086c2ff7337f7d18ddd3c9"
+  },
+  {
+    "source": "fscan-lab/test-services/ActiveMQ/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/ActiveMQ/README.txt",
+    "bytes": 123,
+    "sha256": "5ade0b9febc0cb1eccb1dc536b8a359ceaad7cace48ee2de0e1e2b9e12611172"
+  },
+  {
+    "source": "fscan-lab/test-services/ActiveMQ/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/ActiveMQ/docker-compose.yml",
+    "bytes": 417,
+    "sha256": "58f5a7376e155823eaa5194962ee2b8f924d435bbd6be2b810bcaba61c0b8e7d"
+  },
+  {
+    "source": "fscan-lab/test-services/Cassandra/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Cassandra/README.txt",
+    "bytes": 158,
+    "sha256": "39cf30ede93bb908c51815e58a9fb8f44ce8d071b9b04ee4e9182ac9b237efb3"
+  },
+  {
+    "source": "fscan-lab/test-services/Elasticsearch/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Elasticsearch/Dockerfile",
+    "bytes": 535,
+    "sha256": "e2617f1aedd2b9517097eaa323aa8fe6dcc9a63d49d0286c3b6a2ed5ecf41df8"
+  },
+  {
+    "source": "fscan-lab/test-services/Elasticsearch/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Elasticsearch/README.txt",
+    "bytes": 83,
+    "sha256": "b6ac4978e312e93d8eb2b6b9b6337cce9557e55b96873a8e978f379496d0e6f7"
+  },
+  {
+    "source": "fscan-lab/test-services/FTP/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/FTP/README.txt",
+    "bytes": 139,
+    "sha256": "82b83810f995cb72f9d8db6591c1537198b26ba4a3576163f4c4c759cc085986"
+  },
+  {
+    "source": "fscan-lab/test-services/FTP/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/FTP/docker-compose.yml",
+    "bytes": 335,
+    "sha256": "7bc6b85839d689e3214a58da2b0b9517490d24d8005b59ca0891628f218ace0c"
+  },
+  {
+    "source": "fscan-lab/test-services/IMAP/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/IMAP/Dockerfile",
+    "bytes": 1821,
+    "sha256": "61de322cdacdd756167ec43fabc99c7ff90ccba373614f0c0a564f92cf2804ab"
+  },
+  {
+    "source": "fscan-lab/test-services/IMAP/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/IMAP/README.txt",
+    "bytes": 90,
+    "sha256": "3e9e83e8620e75965d592c5c9209e267275970dee7cbef982ed8b930f5778191"
+  },
+  {
+    "source": "fscan-lab/test-services/Kafka/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Kafka/README.txt",
+    "bytes": 20,
+    "sha256": "1a6282d5258afd952a1d1972d7c6955fa8e1db450b8f446fcae80d783b03ede0"
+  },
+  {
+    "source": "fscan-lab/test-services/Kafka/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/Kafka/docker-compose.yml",
+    "bytes": 944,
+    "sha256": "77734d7f262e3f8418e50f194fa1896f2f26f9b43e001f25edd5423ae818c90a"
+  },
+  {
+    "source": "fscan-lab/test-services/LDAP/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/LDAP/Dockerfile",
+    "bytes": 488,
+    "sha256": "a84d3be3ded853160afb7d399487029eb44cc217ba96d20762bec165a5ce6fb3"
+  },
+  {
+    "source": "fscan-lab/test-services/LDAP/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/LDAP/README.txt",
+    "bytes": 90,
+    "sha256": "40f7644c83d5684a5cf8fac578bd827e202dcb65e1c70c35bd98b422aab36be2"
+  },
+  {
+    "source": "fscan-lab/test-services/MSSQL/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/MSSQL/Dockerfile",
+    "bytes": 356,
+    "sha256": "5f6b05261b0dac28fef6ee7fd17f86f6dabc6bc2ade1e6b4023071b15a45630e"
+  },
+  {
+    "source": "fscan-lab/test-services/MSSQL/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/MSSQL/README.txt",
+    "bytes": 105,
+    "sha256": "cf3a09074c109fe345a331c4791dd052895694ef09e18211dd3b53d0cf2ed91b"
+  },
+  {
+    "source": "fscan-lab/test-services/Memcached/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Memcached/Dockerfile",
+    "bytes": 245,
+    "sha256": "5cde4b0fd44c1a71809c81b9afaff04078bb591db5c39005f52992f9527c4092"
+  },
+  {
+    "source": "fscan-lab/test-services/Memcached/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Memcached/README.txt",
+    "bytes": 119,
+    "sha256": "a88f4fd6648a6d03e922887c491846bc5a18040de321a7eb12b3163c7a53adb7"
+  },
+  {
+    "source": "fscan-lab/test-services/Modbus/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Modbus/README.txt",
+    "bytes": 54,
+    "sha256": "14bc49d9d23fedc86ebcb43c34bf5f385ad5b4477968d50d08676b73dc97c339"
+  },
+  {
+    "source": "fscan-lab/test-services/Mongodb/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Mongodb/Dockerfile",
+    "bytes": 311,
+    "sha256": "81389e625fd41b3b511890f712ef4ae15a0198d12873497235ee708b4a6b3b13"
+  },
+  {
+    "source": "fscan-lab/test-services/Mongodb/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Mongodb/README.txt",
+    "bytes": 113,
+    "sha256": "c63b80fcd8736e2390b1bcaa25f309e92c53b0a087275ff58b1d0124c5be8eff"
+  },
+  {
+    "source": "fscan-lab/test-services/MySQL/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/MySQL/Dockerfile",
+    "bytes": 355,
+    "sha256": "9c3fcc30bf9599f198d5d023d8d4245cb8fdc48f0b7f118253bad66817fe755c"
+  },
+  {
+    "source": "fscan-lab/test-services/MySQL/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/MySQL/README.txt",
+    "bytes": 93,
+    "sha256": "ac69036900244ce835dddc3d277245521123dbfe8ddae7eaa4b0b9ad1fedfce9"
+  },
+  {
+    "source": "fscan-lab/test-services/Neo4j/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Neo4j/Dockerfile",
+    "bytes": 173,
+    "sha256": "8b60dfc98184f6dc540bec7baaed41202a42c908df45ad8a4cd5d33427858230"
+  },
+  {
+    "source": "fscan-lab/test-services/Neo4j/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/Neo4j/docker-compose.yml",
+    "bytes": 229,
+    "sha256": "e8f13c11148d1ae6b485e744934a040b5fd565a119480cf4773b0ac2d31c17fa"
+  },
+  {
+    "source": "fscan-lab/test-services/Oracle/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Oracle/Dockerfile",
+    "bytes": 334,
+    "sha256": "f022898a3cceba828c0148e87401637546dd0345603acd74556f95a45984a80d"
+  },
+  {
+    "source": "fscan-lab/test-services/Oracle/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Oracle/README.txt",
+    "bytes": 261,
+    "sha256": "7512481a159cb944afe48d48b9b645cc49baa348d8185ce3b7daf4dff41dd9bb"
+  },
+  {
+    "source": "fscan-lab/test-services/POP3/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/POP3/Dockerfile",
+    "bytes": 1521,
+    "sha256": "e927c274a56c543336d1c3b329d602ed4240c0b2c26d65d007987c00ceb94ecd"
+  },
+  {
+    "source": "fscan-lab/test-services/POP3/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/POP3/README.txt",
+    "bytes": 92,
+    "sha256": "2da0974e093750311911849a4e6d5bd24030ca5ca2adfd5c834d75a7f41b056a"
+  },
+  {
+    "source": "fscan-lab/test-services/Postgre/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Postgre/Dockerfile",
+    "bytes": 279,
+    "sha256": "ded8f626cc4303b9ccfa199cea7b57624e7b173520c9c7b1bbd6fbf13155e2b8"
+  },
+  {
+    "source": "fscan-lab/test-services/Postgre/README.md",
+    "local": "references/upstream/fscan-lab/test-services/Postgre/README.md",
+    "bytes": 108,
+    "sha256": "1f0caf78e1e7688237b96701dc96c91c4aaab97e8da91161834cf55b5227c51b"
+  },
+  {
+    "source": "fscan-lab/test-services/RabbitMQ/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/RabbitMQ/Dockerfile",
+    "bytes": 242,
+    "sha256": "219b1cfba15d8fe32aab9e5932be353056d1b5fdacb2be15ab72554e8a619ab7"
+  },
+  {
+    "source": "fscan-lab/test-services/RabbitMQ/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/RabbitMQ/README.txt",
+    "bytes": 108,
+    "sha256": "3855bff14c9e6fe4ff38f4e9236c3f439adffc92bf07d2157e4dbad86edebb8a"
+  },
+  {
+    "source": "fscan-lab/test-services/Redis/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Redis/Dockerfile",
+    "bytes": 888,
+    "sha256": "011ceb0a0e75451ad79736ea15368c9ff31a7e58c18ddc5007a66088fc7dfd7a"
+  },
+  {
+    "source": "fscan-lab/test-services/Redis/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Redis/README.txt",
+    "bytes": 105,
+    "sha256": "7e0c66fea4ee47c97647b0b9c1bce8d5fe2c990d33467c03cac0dccdedcb4e7e"
+  },
+  {
+    "source": "fscan-lab/test-services/Redis/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/Redis/docker-compose.yml",
+    "bytes": 252,
+    "sha256": "39f644365ff351e354aa3081bab2f77f5fbd525d6daa9fabf43690a78dac8691"
+  },
+  {
+    "source": "fscan-lab/test-services/Rsync/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Rsync/Dockerfile",
+    "bytes": 1501,
+    "sha256": "801a80fb7cd57018ac438df1d1b160adab73373a865705496bc93e448be0a1dd"
+  },
+  {
+    "source": "fscan-lab/test-services/Rsync/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Rsync/README.txt",
+    "bytes": 84,
+    "sha256": "674cd5900d5913a4ee7d82490c6b92c4e6c35e3b5950bdca6a07295c75f978b1"
+  },
+  {
+    "source": "fscan-lab/test-services/Rsync/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/Rsync/docker-compose.yml",
+    "bytes": 135,
+    "sha256": "9cd7923807b7568b9446d16aa4ac5c7e101404c300fee910cfaae0172c2d4340"
+  },
+  {
+    "source": "fscan-lab/test-services/SMB/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/SMB/Dockerfile",
+    "bytes": 1517,
+    "sha256": "e29e3a2b7b68e5c84c79fc49862fe92f5a7f39633a11bc53c876c4b07998badf"
+  },
+  {
+    "source": "fscan-lab/test-services/SMTP/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/SMTP/Dockerfile",
+    "bytes": 1584,
+    "sha256": "61a224b0f1815f871bc742638e454e0b7b19c95e115164155c42d3de6e1bf138"
+  },
+  {
+    "source": "fscan-lab/test-services/SMTP/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/SMTP/README.txt",
+    "bytes": 77,
+    "sha256": "732b0a95c4387b43aa6f834a1f01687b9b601308d792ccc02811a635bf17fe4c"
+  },
+  {
+    "source": "fscan-lab/test-services/SMTP/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/SMTP/docker-compose.yml",
+    "bytes": 131,
+    "sha256": "b7c92e05ce2b0d0fd93605a21a17415e0926525e69f9257d3c836a4e864ae36c"
+  },
+  {
+    "source": "fscan-lab/test-services/SNMP/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/SNMP/Dockerfile",
+    "bytes": 752,
+    "sha256": "a9244d2aa30ec8d5f0cea1bf029378cc64b036d5afcfbc2285f4d2fe32151517"
+  },
+  {
+    "source": "fscan-lab/test-services/SNMP/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/SNMP/README.txt",
+    "bytes": 83,
+    "sha256": "c97b1340a8b810599dad7d7be8ddf572aa0083c73cfc1ff04ad7e3ffc9842069"
+  },
+  {
+    "source": "fscan-lab/test-services/SNMP/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/SNMP/docker-compose.yml",
+    "bytes": 137,
+    "sha256": "90fff772789904e2ed24a1b75d058e005e578c691fabfb83a55eda9434aa9489"
+  },
+  {
+    "source": "fscan-lab/test-services/SSH/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/SSH/Dockerfile",
+    "bytes": 1949,
+    "sha256": "00dc4474e88dadf956918d453cd31eb66bd56a44dc15cab9b7cad82e8d90d208"
+  },
+  {
+    "source": "fscan-lab/test-services/SSH/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/SSH/README.txt",
+    "bytes": 64,
+    "sha256": "5f0b8c65d881584be7b71bf786ddd10fcfc942ba002c18ea02e5f0cd65133e67"
+  },
+  {
+    "source": "fscan-lab/test-services/SSH/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/SSH/docker-compose.yml",
+    "bytes": 420,
+    "sha256": "98192402e01c768c401bee49456020e853bb0dd29815989ff8ddcc15782c7944"
+  },
+  {
+    "source": "fscan-lab/test-services/SSH/entrypoint.sh",
+    "local": "references/upstream/fscan-lab/test-services/SSH/entrypoint.sh",
+    "bytes": 315,
+    "sha256": "21af1c56dac94e7c41a0f55666b85b48c37ae13366720ffb5b4f6649309cf551"
+  },
+  {
+    "source": "fscan-lab/test-services/Telnet/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Telnet/Dockerfile",
+    "bytes": 384,
+    "sha256": "4605bc138937c3baa7e7d7fe021f975cf724732b2985228b30a5cd5a183ccb37"
+  },
+  {
+    "source": "fscan-lab/test-services/Telnet/README.md",
+    "local": "references/upstream/fscan-lab/test-services/Telnet/README.md",
+    "bytes": 85,
+    "sha256": "d11d3cc67cbbaa8a369ac02b63df3f844d94487b0f5a0ec9f57b9a35647b53a2"
+  },
+  {
+    "source": "fscan-lab/test-services/Telnet/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/Telnet/docker-compose.yml",
+    "bytes": 135,
+    "sha256": "0ef3660c008266b07f71261d573124130a99bb03175566c4d1170145c610a676"
+  },
+  {
+    "source": "fscan-lab/test-services/Tomcat/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Tomcat/Dockerfile",
+    "bytes": 463,
+    "sha256": "bdb57291a22c821682c3d2464e88b0c04d8d5e71b403ee6ba4f6635936b07688"
+  },
+  {
+    "source": "fscan-lab/test-services/Tomcat/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Tomcat/README.txt",
+    "bytes": 87,
+    "sha256": "ddbf22cd039e015886b63d83c41a9e6c6f6e398952bf81dc0cc149eab90f9ade"
+  },
+  {
+    "source": "fscan-lab/test-services/VNC/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/VNC/Dockerfile",
+    "bytes": 917,
+    "sha256": "a3249dd1716444192281cba9e3e25e6297f18d6792ed7a9365d821553f6d95a9"
+  },
+  {
+    "source": "fscan-lab/test-services/VNC/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/VNC/README.txt",
+    "bytes": 66,
+    "sha256": "6d5131035d8b92cf5a6a44cb01292193ba8289c355419ffc4e2991ca3b582ffe"
+  },
+  {
+    "source": "fscan-lab/test-services/VNC/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/VNC/docker-compose.yml",
+    "bytes": 133,
+    "sha256": "ec0b95b7ea6def5dcacfdb891c1560c08dc0b930467d60eb917231f8b22287b5"
+  },
+  {
+    "source": "fscan-lab/test-services/Weblogic/Dockerfile",
+    "local": "references/upstream/fscan-lab/test-services/Weblogic/Dockerfile",
+    "bytes": 520,
+    "sha256": "f49e569a375846a56e64daa40ca8eb5f1b8c6f7885127829f3422b042c5168df"
+  },
+  {
+    "source": "fscan-lab/test-services/Weblogic/README.txt",
+    "local": "references/upstream/fscan-lab/test-services/Weblogic/README.txt",
+    "bytes": 106,
+    "sha256": "1633611d90f94504644cae0555c19de077917e9279be21fbb48eabc42bbabac8"
+  },
+  {
+    "source": "fscan-lab/test-services/Zabbix/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/Zabbix/docker-compose.yml",
+    "bytes": 1279,
+    "sha256": "18d1d3141d6273b0f653e9d8d34033295476efacb039032ec0b851be401c5c9c"
+  },
+  {
+    "source": "fscan-lab/test-services/docker-compose.yml",
+    "local": "references/upstream/fscan-lab/test-services/docker-compose.yml",
+    "bytes": 8361,
+    "sha256": "ca24e8e60da0fc18da1660b77f43f705787f67ebc910f976af20e6d745ace8f4"
+  },
+  {
+    "source": "go.mod",
+    "local": "references/upstream/go.mod",
+    "bytes": 2784,
+    "sha256": "a0379b9bfb18ab1df10012d33f64ea1227356c51bfeab93d2250ce3270f917ae"
+  },
+  {
+    "source": "libs/grdp/LICENSE",
+    "local": "references/upstream/libs/grdp/LICENSE",
+    "bytes": 35146,
+    "sha256": "c53a65c2fd561c87eaabf1072ef5dcab8653042bc15308465f52413585eb6271"
+  },
+  {
+    "source": "libs/grdp/README.md",
+    "local": "references/upstream/libs/grdp/README.md",
+    "bytes": 875,
+    "sha256": "e025fffa0602ecf72971100e1b358f1a1fc9b491ffcad6c50c6f17a0e45114d2"
+  },
+  {
+    "source": "main_cli.go",
+    "local": "references/upstream/main_cli.go",
+    "bytes": 1938,
+    "sha256": "c0c5ea711b10671b14c726d8a2669a5fd015c3bb4eebdc01328b515210ea9337"
+  },
+  {
+    "source": "main_cli_plugins.go",
+    "local": "references/upstream/main_cli_plugins.go",
+    "bytes": 1839,
+    "sha256": "1a666efeb15ac19f51085bdbd0618dc8818c919c166a4fcc883ddd62fd337df3"
+  },
+  {
+    "source": "main_cli_plugins_test.go",
+    "local": "references/upstream/main_cli_plugins_test.go",
+    "bytes": 4197,
+    "sha256": "12c012004b77bc9208d0df4f13898ccd93f02ee1c31813a2246bdd221697a5fb"
+  },
+  {
+    "source": "main_web.go",
+    "local": "references/upstream/main_web.go",
+    "bytes": 679,
+    "sha256": "286e056b95a5875e3d4298e31bc3ed22c32145dcd6c51bedecde0a9404e54b11"
+  },
+  {
+    "source": "pkg/fscan/README.md",
+    "local": "references/upstream/pkg/fscan/README.md",
+    "bytes": 4724,
+    "sha256": "546f558181787f6b0a721c432e0bd5296b307ac9d7cbc55169aaf64cdbe3282b"
+  },
+  {
+    "source": "plugins/README.md",
+    "local": "references/upstream/plugins/README.md",
+    "bytes": 6855,
+    "sha256": "79020fbc3d3b8ddbc9761cc1c5b13e75691702ebc4efa4914aefc8dcedbea5b8"
+  },
+  {
+    "source": "plugins/services/README.md",
+    "local": "references/upstream/plugins/services/README.md",
+    "bytes": 1449,
+    "sha256": "ad44530299f95541a5a544d5ae0f1aa4972d8edee0fe1fa33ea2f9d6a2dcb13c"
+  },
+  {
+    "source": "tests/integration/docker-compose.yml",
+    "local": "references/upstream/tests/integration/docker-compose.yml",
+    "bytes": 6347,
+    "sha256": "a84363abf3680cbf6fa5c9ee7601bd2d77419b1b7c9aa460955080c145ff6f0a"
+  },
+  {
+    "source": "web-ui/README.md",
+    "local": "references/upstream/web-ui/README.md",
+    "bytes": 2555,
+    "sha256": "f58b5b17f83db63c09a9f2c059ec435ac8a3feb66f9337391ed5f3f62cff4e63"
+  },
+  {
+    "source": "web-ui/package.json",
+    "local": "references/upstream/web-ui/package.json",
+    "bytes": 1675,
+    "sha256": "3ffe74c67dae27bb3c8f3a8e201accae51520cb6facda36ec39fe0c37ac775c3"
+  },
+  {
+    "source": "webscan/fingerprint/README.md",
+    "local": "references/upstream/webscan/fingerprint/README.md",
+    "bytes": 5638,
+    "sha256": "2785311ebb6c098729dae8f10b12af7b97c982257ae2a4189ba09a4948220ebd"
+  },
+  {
+    "source": "webscan/pocs/THIRD_PARTY_NOTICES.md",
+    "local": "references/upstream/webscan/pocs/THIRD_PARTY_NOTICES.md",
+    "bytes": 1460,
+    "sha256": "07938e5c94832468fcfdba41c33ab1f19db624abe27e52294138a67654b268ef"
+  }
+]

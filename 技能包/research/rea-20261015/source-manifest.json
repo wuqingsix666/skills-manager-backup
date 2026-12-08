@@ -1,0 +1,935 @@
+{
+  "repo": "morluto/rea",
+  "commit": "3b79af28e80785afce9f5998d8f03289402a1847",
+  "basis": "GitHub 6.5.0 release tag; actual npm skill retained separately with byte differences recorded",
+  "fetchedAtUTC": "2026-10-15T12:27:38.650370+00:00",
+  "selectionOnly": true,
+  "fileCount": 113,
+  "totalBytes": 3634535,
+  "files": [
+    {
+      "path": ".agents/skills/reverse-engineer-anything/SKILL.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/.agents/skills/reverse-engineer-anything/SKILL.md",
+      "localPath": "research/rea-20261015/upstream/.agents/skills/reverse-engineer-anything/SKILL.md",
+      "bytes": 22500,
+      "gitBlobSha": "426a05ae56f1270514268751459575f00330631a",
+      "sha256": "278a5826b004ebd33b83c9534f3081d8e4c0eae514be96a0124ceb6f3081d21c"
+    },
+    {
+      "path": ".agents/skills/reverse-engineer-anything/references/android-applications.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/.agents/skills/reverse-engineer-anything/references/android-applications.md",
+      "localPath": "research/rea-20261015/upstream/.agents/skills/reverse-engineer-anything/references/android-applications.md",
+      "bytes": 1992,
+      "gitBlobSha": "896f15f85efaa03503eacfd598bed7db6bf791ea",
+      "sha256": "412d9cb462d85b07f6fdbc2453dd741ca3da2c0dbba627867d5624df94afa74c"
+    },
+    {
+      "path": ".agents/skills/reverse-engineer-anything/references/connection-and-recovery.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/.agents/skills/reverse-engineer-anything/references/connection-and-recovery.md",
+      "localPath": "research/rea-20261015/upstream/.agents/skills/reverse-engineer-anything/references/connection-and-recovery.md",
+      "bytes": 8823,
+      "gitBlobSha": "0feae3ac487cdedd43b48ad7ae16feb8fd5779b1",
+      "sha256": "a33760c84ae100f6ffd27d666e515956c5014ac33a6ee2414807833ae666a2b1"
+    },
+    {
+      "path": ".agents/skills/reverse-engineer-anything/references/evidence-workflows.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/.agents/skills/reverse-engineer-anything/references/evidence-workflows.md",
+      "localPath": "research/rea-20261015/upstream/.agents/skills/reverse-engineer-anything/references/evidence-workflows.md",
+      "bytes": 4363,
+      "gitBlobSha": "539bfb6b2fb07c91ff89d27c5582c4637def420b",
+      "sha256": "2bdee98a843d018cf850c706111bb74c459ba8640da00799e9208122e4d5ab80"
+    },
+    {
+      "path": ".agents/skills/reverse-engineer-anything/references/javascript-applications.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/.agents/skills/reverse-engineer-anything/references/javascript-applications.md",
+      "localPath": "research/rea-20261015/upstream/.agents/skills/reverse-engineer-anything/references/javascript-applications.md",
+      "bytes": 9949,
+      "gitBlobSha": "29b4718fefdc0abcba74910199be83b8f7242393",
+      "sha256": "b3e5e999833baac828addbb6b7a4ed859f0c68befd465812597bf19c27aa7a0b"
+    },
+    {
+      "path": ".agents/skills/reverse-engineer-anything/references/native-and-artifacts.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/.agents/skills/reverse-engineer-anything/references/native-and-artifacts.md",
+      "localPath": "research/rea-20261015/upstream/.agents/skills/reverse-engineer-anything/references/native-and-artifacts.md",
+      "bytes": 17722,
+      "gitBlobSha": "789b7a89eae49924454e4b09eeb2fb25c5ab5a1a",
+      "sha256": "1d2ac5f64feb5ad6ef8b98d803d570e1c48aa588281ff91a4bbf50d40f924450"
+    },
+    {
+      "path": ".agents/skills/reverse-engineer-anything/references/runtime-observation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/.agents/skills/reverse-engineer-anything/references/runtime-observation.md",
+      "localPath": "research/rea-20261015/upstream/.agents/skills/reverse-engineer-anything/references/runtime-observation.md",
+      "bytes": 4798,
+      "gitBlobSha": "df75bcaf3d136405673cd1e86c7f830c353b7398",
+      "sha256": "fea85e2005a8fd1c86a946eeede24c20e57592a1deb36576b45216e9854803c8"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/LICENSE",
+      "localPath": "research/rea-20261015/upstream/LICENSE",
+      "bytes": 1064,
+      "gitBlobSha": "2d476d24fa5a9ae2ab35e5fd121494049eb2ee5d",
+      "sha256": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b"
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/README.md",
+      "localPath": "research/rea-20261015/upstream/README.md",
+      "bytes": 22125,
+      "gitBlobSha": "2be1774fc0e7229028fcaa99d367cb3e26633e6f",
+      "sha256": "005e4c8acaa5a2a56f17bfac8f68b9fc9b3531bb370ed5f410154b65aa3ff124"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/THIRD_PARTY_NOTICES.md",
+      "localPath": "research/rea-20261015/upstream/THIRD_PARTY_NOTICES.md",
+      "bytes": 24111,
+      "gitBlobSha": "5fceaaa474d54a16508ac8759f9e737ff72eb396",
+      "sha256": "43e579cc53ead3b9ebe1ca78b594bf8acabd341eab8065194e4226bc11d0ac12"
+    },
+    {
+      "path": "docs/.vitepress/config.ts",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/.vitepress/config.ts",
+      "localPath": "research/rea-20261015/upstream/docs/.vitepress/config.ts",
+      "bytes": 3686,
+      "gitBlobSha": "440338f9874387e5c8e2b718504d67601d5aa732",
+      "sha256": "145a6ac399bfb6a2333918f3b2939de042f068b4b81773ec9e2d3122d28fded5"
+    },
+    {
+      "path": "docs/adb-device-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/adb-device-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/adb-device-analysis.md",
+      "bytes": 16996,
+      "gitBlobSha": "60fecc227b1720e6e9c52ebd2ec1bba95296055f",
+      "sha256": "31e842c5ae666d19278fda376538492209e528ae01feaf32e2a18abd151c9c19"
+    },
+    {
+      "path": "docs/android-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/android-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/android-analysis.md",
+      "bytes": 19399,
+      "gitBlobSha": "1bad043531007d58dedb3b87b7d0551337f59d42",
+      "sha256": "71e70a3c76984ffe12754422774d1edacc78ff316d9a063aa018cf499025da13"
+    },
+    {
+      "path": "docs/apktool-resource-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/apktool-resource-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/apktool-resource-analysis.md",
+      "bytes": 4842,
+      "gitBlobSha": "447d6ccfc5553171d3e593080f20ddd2fa7cbb6a",
+      "sha256": "a21e979588111faa4bbc8e8b2eb3802d71d4fa22ec99ac09192d0261ccf2e446"
+    },
+    {
+      "path": "docs/apple-application-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/apple-application-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/apple-application-analysis.md",
+      "bytes": 13378,
+      "gitBlobSha": "666717fc5ed086ca2c83551632239f88aea21f36",
+      "sha256": "32bf274360ae01fe633c5c1d953960aeed82a63bd01c31435a1ef3f92cdf4f83"
+    },
+    {
+      "path": "docs/architecture.mermaid",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/architecture.mermaid",
+      "localPath": "research/rea-20261015/upstream/docs/architecture.mermaid",
+      "bytes": 7852,
+      "gitBlobSha": "90dd41ab17bd8711a625475b35a21f02447a28c1",
+      "sha256": "1906eff7bb7b46d11fb5f9c6f9f679c8143d94b1131394453f1733ed9f2183e1"
+    },
+    {
+      "path": "docs/assets/discord.svg",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/assets/discord.svg",
+      "localPath": "research/rea-20261015/upstream/docs/assets/discord.svg",
+      "bytes": 1420,
+      "gitBlobSha": "afd2765d57a2da6f922cf213ed5b2595ae48edfb",
+      "sha256": "d376697cb26eeee761d4e6950a884426c7d51143af1db0ca972d173dfc315bb8"
+    },
+    {
+      "path": "docs/binary-diagnostics.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/binary-diagnostics.md",
+      "localPath": "research/rea-20261015/upstream/docs/binary-diagnostics.md",
+      "bytes": 11816,
+      "gitBlobSha": "0e6a3f196f4eb1e67df607b311844b7be66a3c8e",
+      "sha256": "efdaeea45f2b88f949b3aaa98f92dc5c0a1333441275af7f90b08be2904711db"
+    },
+    {
+      "path": "docs/browser-observation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/browser-observation.md",
+      "localPath": "research/rea-20261015/upstream/docs/browser-observation.md",
+      "bytes": 28015,
+      "gitBlobSha": "9c52ae8779cafae3d5beeaa545f7ac13afd30f31",
+      "sha256": "b418cb5d3577734cf0b0314e6bbc8519991e753cc51af077e3fb385ffad4e151"
+    },
+    {
+      "path": "docs/browser-scenario-contract.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/browser-scenario-contract.md",
+      "localPath": "research/rea-20261015/upstream/docs/browser-scenario-contract.md",
+      "bytes": 18397,
+      "gitBlobSha": "a581129b704e6bedb18bcfce44daf4df6ac1dd2a",
+      "sha256": "1523aab8ca899165867a4630b7d441a20fc6de553a147c1938232835a8fc8803"
+    },
+    {
+      "path": "docs/cli.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/cli.md",
+      "localPath": "research/rea-20261015/upstream/docs/cli.md",
+      "bytes": 17463,
+      "gitBlobSha": "407e5d3f03b77223bfefe97a8cfbfcef978bd715",
+      "sha256": "c20cae8c771dfbba1005d030d9661ee92be68f5e83a00469a3de2d9dce099e10"
+    },
+    {
+      "path": "docs/client-configuration.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/client-configuration.md",
+      "localPath": "research/rea-20261015/upstream/docs/client-configuration.md",
+      "bytes": 22284,
+      "gitBlobSha": "b661983c9c8e451523fd5f9f5fe8f9495fa1c1a1",
+      "sha256": "a24a17067626cd628408f274446328211edffa6797260e9ec279380c183e89b7"
+    },
+    {
+      "path": "docs/client-verification.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/client-verification.md",
+      "localPath": "research/rea-20261015/upstream/docs/client-verification.md",
+      "bytes": 35946,
+      "gitBlobSha": "575cc61d2410ff9bc2395b5abcfa4b93bea3c92e",
+      "sha256": "e6bafe042200885607b88c64fff64862820fc0b9d87109e39bd1c3c58276dc63"
+    },
+    {
+      "path": "docs/electron-fuses.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/electron-fuses.md",
+      "localPath": "research/rea-20261015/upstream/docs/electron-fuses.md",
+      "bytes": 4237,
+      "gitBlobSha": "4b02f73675f758eaf56e6e40be84ab5071aa9ae7",
+      "sha256": "968301f605a32fe6e81e67292ee6d31f21b0e1a4d55327029bbaa6faa19d83f2"
+    },
+    {
+      "path": "docs/electron-observation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/electron-observation.md",
+      "localPath": "research/rea-20261015/upstream/docs/electron-observation.md",
+      "bytes": 7502,
+      "gitBlobSha": "e702978d941f37b749f8e921dd658e809f446a18",
+      "sha256": "2507f6f3107b3d66be3c246c55b3056efcd7b03c11c1bf755f955cb7a90c79a5"
+    },
+    {
+      "path": "docs/error-contract.schema.json",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/error-contract.schema.json",
+      "localPath": "research/rea-20261015/upstream/docs/error-contract.schema.json",
+      "bytes": 22725,
+      "gitBlobSha": "b79e8cee3144cb78a67bd8fa1424a167576ccff3",
+      "sha256": "fcab08006e03204a5c22bb99c069947f98897dd010e0d6b49e4b88cfc79a1ffd"
+    },
+    {
+      "path": "docs/evm-bytecode.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/evm-bytecode.md",
+      "localPath": "research/rea-20261015/upstream/docs/evm-bytecode.md",
+      "bytes": 8511,
+      "gitBlobSha": "1e28542fb75447e1747dc5639354dea39583ae1b",
+      "sha256": "57d5af830bb67883cab98513ae043b56521378ce174d5b13036980ad1cfb7693"
+    },
+    {
+      "path": "docs/firmware-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/firmware-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/firmware-analysis.md",
+      "bytes": 10695,
+      "gitBlobSha": "152819177f8dce2124dea2a6a541e701cee227ed",
+      "sha256": "e422b4816b1dbc912680afefb8e23acfd8ead4aea08c3d722d4ccb5207933609"
+    },
+    {
+      "path": "docs/flutter-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/flutter-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/flutter-analysis.md",
+      "bytes": 11573,
+      "gitBlobSha": "df68ee9ccc56a7d398a3d1ecc5ce087bd21ade08",
+      "sha256": "6db41b3d35c927192bcb2438bfc94324acfd6fc91eb0c9cdfbfead2dcaaecccb"
+    },
+    {
+      "path": "docs/frida-instrumentation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/frida-instrumentation.md",
+      "localPath": "research/rea-20261015/upstream/docs/frida-instrumentation.md",
+      "bytes": 4405,
+      "gitBlobSha": "718af30c248b3c113d944bd146fd48f36b5181fb",
+      "sha256": "fcc16de3169016a5ce1bb0c89056d828a265750f7644c2dbc810a7248bcbed87"
+    },
+    {
+      "path": "docs/ghidra-dos.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ghidra-dos.md",
+      "localPath": "research/rea-20261015/upstream/docs/ghidra-dos.md",
+      "bytes": 10150,
+      "gitBlobSha": "487899bb750ab4d795bfffb3705847f5987daeb9",
+      "sha256": "41997ae9c4f16a26c3cf33412ecd454ca90459a49a24067c7ca5896365384993"
+    },
+    {
+      "path": "docs/ghidra-mips.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ghidra-mips.md",
+      "localPath": "research/rea-20261015/upstream/docs/ghidra-mips.md",
+      "bytes": 18066,
+      "gitBlobSha": "45969f262b0eedb4fa5c69824e5ebfc12030ea46",
+      "sha256": "2c2d271124cb0e5daca2e604fd929e99e14357f5c91549b85ef238bb599f1805"
+    },
+    {
+      "path": "docs/ghidra-nativeaot.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ghidra-nativeaot.md",
+      "localPath": "research/rea-20261015/upstream/docs/ghidra-nativeaot.md",
+      "bytes": 8784,
+      "gitBlobSha": "394d7fdf5f86d6526acc220ae288a6c829ed6c15",
+      "sha256": "4d088f228f1d69f71b2ca1af015e9174f896ec53215e12b94cea14d83fe0fa4f"
+    },
+    {
+      "path": "docs/ghidra-ppc.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ghidra-ppc.md",
+      "localPath": "research/rea-20261015/upstream/docs/ghidra-ppc.md",
+      "bytes": 4472,
+      "gitBlobSha": "03415837855d5b4323059cf141ba1a498891ecfc",
+      "sha256": "aa95a61e6ec6beb67a624c00389a7a8b2a67dcd1b862851799cbce490c61b4e5"
+    },
+    {
+      "path": "docs/ghidra-provider.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ghidra-provider.md",
+      "localPath": "research/rea-20261015/upstream/docs/ghidra-provider.md",
+      "bytes": 23139,
+      "gitBlobSha": "819d55ee56c3dc0172f00563999c654968ec9729",
+      "sha256": "3bc5fa2a89745a3fcf6d84043dcdd59214aefc611199c3bc40d7f653d29352c6"
+    },
+    {
+      "path": "docs/ghidra-psp.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ghidra-psp.md",
+      "localPath": "research/rea-20261015/upstream/docs/ghidra-psp.md",
+      "bytes": 5829,
+      "gitBlobSha": "52938d5eeed2a790879af3de8c272e765d5905db",
+      "sha256": "e0f0eb22ec07ec2c94e9bb8500c518ffd0594a89f9d958e178aa0e99f1ff5298"
+    },
+    {
+      "path": "docs/ghidra-riscv.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ghidra-riscv.md",
+      "localPath": "research/rea-20261015/upstream/docs/ghidra-riscv.md",
+      "bytes": 6412,
+      "gitBlobSha": "afae01948a072040873d7fd911adab62647a28ed",
+      "sha256": "f3fe5f0232d445691f0f05cf3c3aef142dc7a2eee843cc7866faa2caab964a7b"
+    },
+    {
+      "path": "docs/go-binaries.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/go-binaries.md",
+      "localPath": "research/rea-20261015/upstream/docs/go-binaries.md",
+      "bytes": 5581,
+      "gitBlobSha": "134a8c74d4782233c421578b4cf36196a5909c23",
+      "sha256": "60eb1644a2664f27b7699be6b45beff4e5b75d168edff694e38aaa5b00c3e304"
+    },
+    {
+      "path": "docs/harmony-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/harmony-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/harmony-analysis.md",
+      "bytes": 4118,
+      "gitBlobSha": "3d61cf7412a16a22f3f94edbce6ef1f8dd29dc9c",
+      "sha256": "3b1295e8d2ca0991422a025a6f3b235d253e8dd88e69364ef5ffd0ca7b186991"
+    },
+    {
+      "path": "docs/http3-capture-lab.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/http3-capture-lab.md",
+      "localPath": "research/rea-20261015/upstream/docs/http3-capture-lab.md",
+      "bytes": 10417,
+      "gitBlobSha": "b4a41ebb4dfa60d6981fb3375f80540036f06cbe",
+      "sha256": "2fdffff3f32dc45684c499632e396274547be5fe7211e85255c767ead6bff8c7"
+    },
+    {
+      "path": "docs/ida-provider.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/ida-provider.md",
+      "localPath": "research/rea-20261015/upstream/docs/ida-provider.md",
+      "bytes": 20821,
+      "gitBlobSha": "4e446051684a73e116a930492f809ab5a748e64d",
+      "sha256": "2468ed882cb2522b8bbc28d354fc40bb7e4f365c32dc68924700d52fa22f42b5"
+    },
+    {
+      "path": "docs/index.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/index.md",
+      "localPath": "research/rea-20261015/upstream/docs/index.md",
+      "bytes": 6086,
+      "gitBlobSha": "5acee1b55c648ce0a5b794af636884a5e3452450",
+      "sha256": "9d1b34d692149ddf50cf377edea4272969b174d7f37d91f2a16fbbfe3de0f02b"
+    },
+    {
+      "path": "docs/installation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/installation.md",
+      "localPath": "research/rea-20261015/upstream/docs/installation.md",
+      "bytes": 63223,
+      "gitBlobSha": "7cd250772bd8280a4878c7dc9e80c8d9a082854f",
+      "sha256": "08fd88fdb397015c57bcfffd6ae864af8fce9cce356347d05b9d0e74a2a44ba1"
+    },
+    {
+      "path": "docs/javascript-application-graph.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/javascript-application-graph.md",
+      "localPath": "research/rea-20261015/upstream/docs/javascript-application-graph.md",
+      "bytes": 11028,
+      "gitBlobSha": "48e17bf447bb939f7556a03d094ab24c024da3d5",
+      "sha256": "e590042bab18a55b68dfa94a7dcdae716f39d5aea51ac7d3a45e8debea1794cd"
+    },
+    {
+      "path": "docs/javascript-application-workflows.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/javascript-application-workflows.md",
+      "localPath": "research/rea-20261015/upstream/docs/javascript-application-workflows.md",
+      "bytes": 19919,
+      "gitBlobSha": "9c5475737fb5c26842efb8fe2fc83d453d5ca8b0",
+      "sha256": "34dd0f0e6bbca5cf7acd849d4afc1610493de688cf9f66a2378ea08dff8b43d0"
+    },
+    {
+      "path": "docs/javascript-artifact-reconstruction.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/javascript-artifact-reconstruction.md",
+      "localPath": "research/rea-20261015/upstream/docs/javascript-artifact-reconstruction.md",
+      "bytes": 37180,
+      "gitBlobSha": "c37a99002a781893fbd51ca0df6217494c7beaf8",
+      "sha256": "f590246e4092c99171bdfb7818375e475bc6343a6a73cd7c5f14334bc01bb5b6"
+    },
+    {
+      "path": "docs/javascript-recovery.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/javascript-recovery.md",
+      "localPath": "research/rea-20261015/upstream/docs/javascript-recovery.md",
+      "bytes": 6911,
+      "gitBlobSha": "dc183a3b87dbdfde73bda56a743588d0971b0113",
+      "sha256": "726325c02361cb2f6e1e5c1c9f45e50e1efd2f5f572fb5af973efa777f5d4a6e"
+    },
+    {
+      "path": "docs/javascript-runtime-observation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/javascript-runtime-observation.md",
+      "localPath": "research/rea-20261015/upstream/docs/javascript-runtime-observation.md",
+      "bytes": 8063,
+      "gitBlobSha": "439572eba06f2fbe95aabee9bb602332d2a13f77",
+      "sha256": "dc58584b50012d08275285a63bcce08a764a836ae0e1b7cf1fe44746dbd20d84"
+    },
+    {
+      "path": "docs/javascript-runtime-reconciliation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/javascript-runtime-reconciliation.md",
+      "localPath": "research/rea-20261015/upstream/docs/javascript-runtime-reconciliation.md",
+      "bytes": 8568,
+      "gitBlobSha": "a0a60057458748ca5de10c2846312458d2d169f5",
+      "sha256": "77529048a0a1cb6f31310918738ebc2fb7ce9db16afaf3de0b27a0d9c0357847"
+    },
+    {
+      "path": "docs/jeb-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/jeb-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/jeb-analysis.md",
+      "bytes": 4223,
+      "gitBlobSha": "60175325746c55ad4a46d35bf0a10bcab5e7cf52",
+      "sha256": "15c06dc00338e9970a88e1bf0c78f4cfb3f8a9cf888fdc6766689959d6f36060"
+    },
+    {
+      "path": "docs/managed-code-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/managed-code-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/managed-code-analysis.md",
+      "bytes": 31353,
+      "gitBlobSha": "27b7c7e54b4cd23eb8736aa8dbee8ab7342105c8",
+      "sha256": "7191d14a65cc4d4cb378634a8ac304ca21f3aee1b4c40c471fcd97eba778c5cf"
+    },
+    {
+      "path": "docs/mcp-contracts.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/mcp-contracts.md",
+      "localPath": "research/rea-20261015/upstream/docs/mcp-contracts.md",
+      "bytes": 49794,
+      "gitBlobSha": "02218bf51f1538193855d65369c500ed9f596b0b",
+      "sha256": "9368e35752183ecf1aa84fae3de27318ef37e7835d2070ee65103450a619d3f9"
+    },
+    {
+      "path": "docs/mcp-prompts.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/mcp-prompts.md",
+      "localPath": "research/rea-20261015/upstream/docs/mcp-prompts.md",
+      "bytes": 7027,
+      "gitBlobSha": "6233d9de1ace93ff3b506bb712c2e826400ee097",
+      "sha256": "6bd9684f4de66a5b9561595895616b48ada1ae79ba9ac87daa449e34890e1723"
+    },
+    {
+      "path": "docs/migration-6.2.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/migration-6.2.md",
+      "localPath": "research/rea-20261015/upstream/docs/migration-6.2.md",
+      "bytes": 8536,
+      "gitBlobSha": "8955f39f7a930f2bd8418e11a0adb875bd20a2b1",
+      "sha256": "4a6b5c28839639879c64440edeb591189b05f8f9f0c30a912eccccfac6ddc751"
+    },
+    {
+      "path": "docs/native-investigation.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/native-investigation.md",
+      "localPath": "research/rea-20261015/upstream/docs/native-investigation.md",
+      "bytes": 37623,
+      "gitBlobSha": "2476f7bc5fa9d8eab42e306a94dbf5790cb05919",
+      "sha256": "aee0290f7b72092645b9fdf21c6c7d075f84f9161dfa23f3b55fad75e8d3c245"
+    },
+    {
+      "path": "docs/packet-captures.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/packet-captures.md",
+      "localPath": "research/rea-20261015/upstream/docs/packet-captures.md",
+      "bytes": 11044,
+      "gitBlobSha": "8db097386533c5932eab9a6ad141133f19071a7a",
+      "sha256": "fc7eb00a23386b157f7b2ef65f0a3b3c464582e013383f57b00805f21ee62b56"
+    },
+    {
+      "path": "docs/pcap-analysis.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/pcap-analysis.md",
+      "localPath": "research/rea-20261015/upstream/docs/pcap-analysis.md",
+      "bytes": 6414,
+      "gitBlobSha": "1df3e5ccd14921cddab92173c3858f0ed309e714",
+      "sha256": "eefb110c432e84cf406d8e6b22135e299928059f7ffb15d33677f3ca8219912d"
+    },
+    {
+      "path": "docs/process-capture.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/process-capture.md",
+      "localPath": "research/rea-20261015/upstream/docs/process-capture.md",
+      "bytes": 26112,
+      "gitBlobSha": "2bf0d06da75739d4573f6e03d92f0954125f0f2c",
+      "sha256": "23d20b05808e6848824c7bfbe3d2530af8ab21dd6c11d07274fdc001b625ff62"
+    },
+    {
+      "path": "docs/raw-binary.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/raw-binary.md",
+      "localPath": "research/rea-20261015/upstream/docs/raw-binary.md",
+      "bytes": 6336,
+      "gitBlobSha": "8d251d010265f9b128e24e378f733532ec188f56",
+      "sha256": "eb97a4b3071acf99643cfa7f4374b1d6147dcfbde05c03e078a227a0c14e2eb6"
+    },
+    {
+      "path": "docs/readme/README_ar.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_ar.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_ar.md",
+      "bytes": 27358,
+      "gitBlobSha": "41e32a2b0e5954cbd4a17cf7b380d7c1aed4a6b9",
+      "sha256": "03523be2d9bb584638762f60c2b29665fa4e1bacfdbe5b5a6363118e8178b820"
+    },
+    {
+      "path": "docs/readme/README_de.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_de.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_de.md",
+      "bytes": 23035,
+      "gitBlobSha": "3f5d2cca5d1dd92c311a3845551aeb8d5fb3b4c4",
+      "sha256": "637aa60ac602d089280ccefdbc914da36153ada7d2ff44c36fa00965f2b5783b"
+    },
+    {
+      "path": "docs/readme/README_el.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_el.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_el.md",
+      "bytes": 38396,
+      "gitBlobSha": "5586432d33f51fafd59a97d3a533a83c549b1b0f",
+      "sha256": "eaa1fa78872c9cda720772fabe493e7562c42965e8e61e7a290f75c48fbc2d9c"
+    },
+    {
+      "path": "docs/readme/README_es.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_es.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_es.md",
+      "bytes": 23267,
+      "gitBlobSha": "612896748de020ceea235e4568232d762906c658",
+      "sha256": "de79a01a860a6054423d09b84ea5a14d2070eda64c3ab696ef8c3cf85dac570f"
+    },
+    {
+      "path": "docs/readme/README_fa.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_fa.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_fa.md",
+      "bytes": 29199,
+      "gitBlobSha": "835f165b94daa72a11984f190c736cefb7f818ff",
+      "sha256": "a6f67fc32e9c1ef1fe51b26b2fabbdf6ef2dabe0b9c08479cb2d7d2e12593479"
+    },
+    {
+      "path": "docs/readme/README_fr.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_fr.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_fr.md",
+      "bytes": 23800,
+      "gitBlobSha": "fa896b763899ea8ccd6acfe05e77b7a1947c3372",
+      "sha256": "f8bb408e57ec5d1a0533dc305910afa12b04d116b3e2dfb08b68f36b5b018854"
+    },
+    {
+      "path": "docs/readme/README_id.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_id.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_id.md",
+      "bytes": 22676,
+      "gitBlobSha": "dcae5ed92c401a844cc3726c20f8cc701474a286",
+      "sha256": "2473d673293896d2538b8340940cf94f6bb0a47ca61866b1b9b096ab09934e44"
+    },
+    {
+      "path": "docs/readme/README_it.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_it.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_it.md",
+      "bytes": 22312,
+      "gitBlobSha": "ac5526395014c5f655122e5adef118b301e8c01e",
+      "sha256": "01761bf5d51114f46f851eb80b74b5042aa3544ca6f4b9fc5712a23f2dc0f5f7"
+    },
+    {
+      "path": "docs/readme/README_ja.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_ja.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_ja.md",
+      "bytes": 25924,
+      "gitBlobSha": "b667d10a5665c63207f404ef27ba7acec0b650b2",
+      "sha256": "f233bff4e7978e07fe5df13d78fe59394556b9853d3c5f9745652d6a2807c0d9"
+    },
+    {
+      "path": "docs/readme/README_ko.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_ko.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_ko.md",
+      "bytes": 25477,
+      "gitBlobSha": "4c9f1f92094f4fd3e3cd1990e4e27b5172bf6283",
+      "sha256": "ac9ea573dd08a80ea4f28d51984ac2aa2092a8c50343527c9774414f7d74bbff"
+    },
+    {
+      "path": "docs/readme/README_pl.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_pl.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_pl.md",
+      "bytes": 23018,
+      "gitBlobSha": "c1633a72141e53a6502ee7cf2170f09e41116830",
+      "sha256": "cff597d61aab63c934414675981bad8094670ba614482b93b93d4b776f2e89a8"
+    },
+    {
+      "path": "docs/readme/README_pt-BR.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_pt-BR.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_pt-BR.md",
+      "bytes": 22854,
+      "gitBlobSha": "1fa0153cf3dd479d8cff6bf324f599d2d701cfa2",
+      "sha256": "8d0581b15901cd7100413794daf1e7c4f7fed0b674dbda9a050a10c9257b19c6"
+    },
+    {
+      "path": "docs/readme/README_ru.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_ru.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_ru.md",
+      "bytes": 31625,
+      "gitBlobSha": "650696b8ec4c2b4613424c0d6d702e635489b62c",
+      "sha256": "12e7c76b58ee6e45f8f4dcfc89ffb062ea957fae051f58b76f2828754cf6e369"
+    },
+    {
+      "path": "docs/readme/README_th.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_th.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_th.md",
+      "bytes": 37788,
+      "gitBlobSha": "b033285d5f40f09bc74848ffdd1b876fdd0eefbc",
+      "sha256": "ecf2aa8ccd8acaa966cec80c8474772bc1c04f56d7e5b70a9fb75170ebcfbecb"
+    },
+    {
+      "path": "docs/readme/README_tr.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_tr.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_tr.md",
+      "bytes": 24838,
+      "gitBlobSha": "120463b6073213d8bf27afa682b0e4c86ce2fd7a",
+      "sha256": "b53091f27a05574ffa20cb65b82f628d3e05f56fe0f1237f27696a4aa769b738"
+    },
+    {
+      "path": "docs/readme/README_uk.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_uk.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_uk.md",
+      "bytes": 31505,
+      "gitBlobSha": "68f460ba4da4e2a2889111112a315c93c9791c43",
+      "sha256": "fdb97d927b4233b2035003a809174c522791e7851010bcd81ce8712b48baf0cd"
+    },
+    {
+      "path": "docs/readme/README_vi.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_vi.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_vi.md",
+      "bytes": 25220,
+      "gitBlobSha": "6ebc1e2ad0d2d45cd7fe40f5d9a54b0f36877074",
+      "sha256": "2481bef96e86321c4e37292a7b7c63b02cedcd7d3ee7547a3e077df16e3eed47"
+    },
+    {
+      "path": "docs/readme/README_zh-TW.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_zh-TW.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_zh-TW.md",
+      "bytes": 20172,
+      "gitBlobSha": "2823839cef877d16933f1e372ee64d87b773e6c7",
+      "sha256": "8eec4a8c0da8b5201f78e0d71afb1035a13a0de1678d685e768ce05dd32e5d84"
+    },
+    {
+      "path": "docs/readme/README_zh.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/readme/README_zh.md",
+      "localPath": "research/rea-20261015/upstream/docs/readme/README_zh.md",
+      "bytes": 19990,
+      "gitBlobSha": "1f592c96157117e71c149819cd0c60804a867337",
+      "sha256": "307099c466b749f844cb5f8fecc61f26006b1e3eeafdb241a71f4a748d2cef4c"
+    },
+    {
+      "path": "docs/reconstruction-obligation-ledgers.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/reconstruction-obligation-ledgers.md",
+      "localPath": "research/rea-20261015/upstream/docs/reconstruction-obligation-ledgers.md",
+      "bytes": 10389,
+      "gitBlobSha": "ffb0b9999cd940e26b6b3e8c2fc5e47609f8d3a8",
+      "sha256": "82ee9affe409284d3b0e3352c543359848e6d834b8d4e873bd26b98c8f322ca2"
+    },
+    {
+      "path": "docs/reconstruction-readiness.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/reconstruction-readiness.md",
+      "localPath": "research/rea-20261015/upstream/docs/reconstruction-readiness.md",
+      "bytes": 5253,
+      "gitBlobSha": "cf4784aca8c2760131292f90eeea4e4ab1aeea16",
+      "sha256": "0479c2a7c8dbc809db1feef6be5db7c6d551283137e48e5c28c3179be41c14a9"
+    },
+    {
+      "path": "docs/recorded-crashes.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/recorded-crashes.md",
+      "localPath": "research/rea-20261015/upstream/docs/recorded-crashes.md",
+      "bytes": 5512,
+      "gitBlobSha": "bd508d051cae9a3945fc3123ee1f83985ae1211e",
+      "sha256": "731388bb3c9be1ac894db117c603e33822b8cd72f0ff7d68eb8ef53852ef20cb"
+    },
+    {
+      "path": "docs/releases/6.4.0.contributions.json",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/releases/6.4.0.contributions.json",
+      "localPath": "research/rea-20261015/upstream/docs/releases/6.4.0.contributions.json",
+      "bytes": 415295,
+      "gitBlobSha": "e5a5898a5a2531f011a68fcc056e5693a796e110",
+      "sha256": "21d40e563c79379e23c87534add488ed66cdcee99f04df8b6b99bfea458f6e65"
+    },
+    {
+      "path": "docs/releases/6.5.0.contributions.json",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/releases/6.5.0.contributions.json",
+      "localPath": "research/rea-20261015/upstream/docs/releases/6.5.0.contributions.json",
+      "bytes": 1497855,
+      "gitBlobSha": "f886cd66a58f43c284e7744cca7f161e3203d045",
+      "sha256": "08c86c03c70d4d56018b6a106d85ee7eaee6e8c105659885e66eaa74446165b0"
+    },
+    {
+      "path": "docs/releasing.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/releasing.md",
+      "localPath": "research/rea-20261015/upstream/docs/releasing.md",
+      "bytes": 15683,
+      "gitBlobSha": "60fdb23cfd50c6436be009d4c46bfec2ce070d7a",
+      "sha256": "c8ddfb2ea713bcf06c73c0e825a2c609e7035d4f9a764ffcc9863386ec9cf03a"
+    },
+    {
+      "path": "docs/reverse-engineering-tools.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/reverse-engineering-tools.md",
+      "localPath": "research/rea-20261015/upstream/docs/reverse-engineering-tools.md",
+      "bytes": 9610,
+      "gitBlobSha": "124c92dc0be2bad796ef65201f848a86c1b9a7e3",
+      "sha256": "770e385a4b17a92b5dceba994eb367e8c75a5bed6287006de2ffb8d2c183e59f"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/roadmap.md",
+      "localPath": "research/rea-20261015/upstream/docs/roadmap.md",
+      "bytes": 1761,
+      "gitBlobSha": "75d9f46797826356ac77ce0062b3b805d84000db",
+      "sha256": "9dd988a6c62d8f63cad455920a8c68876cb67f4d2827b16824606c4678e4c5f1"
+    },
+    {
+      "path": "docs/rust-binaries.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/rust-binaries.md",
+      "localPath": "research/rea-20261015/upstream/docs/rust-binaries.md",
+      "bytes": 3537,
+      "gitBlobSha": "e0f7a28f1c2deaa93a2a31a8b83e1b873000f586",
+      "sha256": "4be2408323d165b136e6e29de5cb8e46848cb906d3df888f1ee58f0c16d663ad"
+    },
+    {
+      "path": "docs/signal-recordings.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/signal-recordings.md",
+      "localPath": "research/rea-20261015/upstream/docs/signal-recordings.md",
+      "bytes": 8039,
+      "gitBlobSha": "69b14d1935c48430d09e56f46f27f2da68605297",
+      "sha256": "37dc53998f7b66386e14b5045ade947d07bfb872430a169f9d1583fcfe00c96f"
+    },
+    {
+      "path": "docs/specs/2356-wasm-interface-comparison/plan.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/2356-wasm-interface-comparison/plan.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/2356-wasm-interface-comparison/plan.md",
+      "bytes": 583,
+      "gitBlobSha": "a5b9e8ac3a13f25075d03f54011dbd32d9425a71",
+      "sha256": "764539d4aa4728c1df7ae91804d2d24073a458f409f67fee5d012cea9157ebbb"
+    },
+    {
+      "path": "docs/specs/2356-wasm-interface-comparison/spec.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/2356-wasm-interface-comparison/spec.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/2356-wasm-interface-comparison/spec.md",
+      "bytes": 3538,
+      "gitBlobSha": "b4dfb7778d0d0a062d47cc66fe169e12decf38c3",
+      "sha256": "efd5a74cbef28e3c657d351a5b29483a51a62317a9f105419d4d56b9882b84ac"
+    },
+    {
+      "path": "docs/specs/2356-wasm-interface-comparison/tasks.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/2356-wasm-interface-comparison/tasks.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/2356-wasm-interface-comparison/tasks.md",
+      "bytes": 350,
+      "gitBlobSha": "722ace2c9525618737db4fc8ec34e5c88cd01326",
+      "sha256": "2922c0f8a8fce539dfe4fd2a167a4665c9f6f3df43f1bf2e513da4bb1ebbc056"
+    },
+    {
+      "path": "docs/specs/2356-wasm-interface-comparison/verification.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/2356-wasm-interface-comparison/verification.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/2356-wasm-interface-comparison/verification.md",
+      "bytes": 2702,
+      "gitBlobSha": "ca531e8e4a585d741b5a472911a7aae6ddf0f066",
+      "sha256": "14fd9595ea757447a7a2f584cac12c52695a01d1cb55f30bbc8088dbb0f4c7fd"
+    },
+    {
+      "path": "docs/specs/solidity/cbor-metadata/plan.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/solidity/cbor-metadata/plan.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/solidity/cbor-metadata/plan.md",
+      "bytes": 2200,
+      "gitBlobSha": "04b601b66803017fe1378e60d6a98f20efd80396",
+      "sha256": "7353e3daa26ffdc66281822426a2f252af3f2a598646d2a3219f444dc541e243"
+    },
+    {
+      "path": "docs/specs/solidity/cbor-metadata/spec.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/solidity/cbor-metadata/spec.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/solidity/cbor-metadata/spec.md",
+      "bytes": 2324,
+      "gitBlobSha": "ea08dcc9046a760b70592d7605aed080beca2b68",
+      "sha256": "b4590225f0480b24407b654ce7449ec47e7c1ab29cc1b6a7ab731d991cfbf043"
+    },
+    {
+      "path": "docs/specs/solidity/cbor-metadata/tasks.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/solidity/cbor-metadata/tasks.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/solidity/cbor-metadata/tasks.md",
+      "bytes": 455,
+      "gitBlobSha": "e80aefa01d306633c42382903f510005523d7b71",
+      "sha256": "7c5c8229682d6b668ac72cbc764e83527c9b6a98a9b14ae98958af59794c80b3"
+    },
+    {
+      "path": "docs/specs/solidity/cbor-metadata/verification.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/specs/solidity/cbor-metadata/verification.md",
+      "localPath": "research/rea-20261015/upstream/docs/specs/solidity/cbor-metadata/verification.md",
+      "bytes": 2630,
+      "gitBlobSha": "dae558d9451a782815e32e9c3b7710e4136a00e4",
+      "sha256": "8f5f33c20d30fa70e02c7e4c85f41572cb6bc1214fc2e95c85ee1abbc1204305"
+    },
+    {
+      "path": "docs/sqlite-databases.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/sqlite-databases.md",
+      "localPath": "research/rea-20261015/upstream/docs/sqlite-databases.md",
+      "bytes": 8128,
+      "gitBlobSha": "3b8f40b01f893fa971b1cbae37f16be6c4028248",
+      "sha256": "f7b0c57b03c2874059cfacabb0dd9bc0ee994f89694274eab89d2e9392736d16"
+    },
+    {
+      "path": "docs/testing.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/testing.md",
+      "localPath": "research/rea-20261015/upstream/docs/testing.md",
+      "bytes": 94124,
+      "gitBlobSha": "d5a4cf4bc96bf33afe9645fba0e58ccf7c1c0dc2",
+      "sha256": "aea1bac0cf203a4c41a4eeb5de71dc4ef34929c8eb4047cc3899c13ec5383fc0"
+    },
+    {
+      "path": "docs/tool-design.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/tool-design.md",
+      "localPath": "research/rea-20261015/upstream/docs/tool-design.md",
+      "bytes": 5829,
+      "gitBlobSha": "6117ff6d03e689aa1c9a3dcf521d62800d71ce92",
+      "sha256": "22de6981f98f88c0b04dea8ba019ff90bbe1e8ba79733660bc65e6ba9604a142"
+    },
+    {
+      "path": "docs/user-visible-errors.csv",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/user-visible-errors.csv",
+      "localPath": "research/rea-20261015/upstream/docs/user-visible-errors.csv",
+      "bytes": 33448,
+      "gitBlobSha": "02237dcdcca602547882313871b607d359c32641",
+      "sha256": "481e9a52ed3a6d6c23f797e8b0e4d9321db207f55430e3afa715f4fe54ae2561"
+    },
+    {
+      "path": "docs/wasm-artifacts.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/wasm-artifacts.md",
+      "localPath": "research/rea-20261015/upstream/docs/wasm-artifacts.md",
+      "bytes": 7944,
+      "gitBlobSha": "12d4da85b628f7503e294d196eff9d23ab3f2594",
+      "sha256": "ad149a8b228aae0576938d6b1fcb401eee0aa1b93de1de1e009600cb3238e61b"
+    },
+    {
+      "path": "docs/web-network-captures.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/web-network-captures.md",
+      "localPath": "research/rea-20261015/upstream/docs/web-network-captures.md",
+      "bytes": 30621,
+      "gitBlobSha": "6e29731fd0bb419a9690fc1e8eca0403eff5c85d",
+      "sha256": "eae013774e660d2580ed78dadfbea859d6ee2c4228000967b0cd4af715aa98a8"
+    },
+    {
+      "path": "docs/web-runtime.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/web-runtime.md",
+      "localPath": "research/rea-20261015/upstream/docs/web-runtime.md",
+      "bytes": 9906,
+      "gitBlobSha": "9514f66cf1bc674b24d326e13faf9f3f4e47e2b7",
+      "sha256": "e7ef35d15d333c43b12902bc8ba7a92b5437234ee4342849c87bfa1f3649d0ec"
+    },
+    {
+      "path": "docs/web-source-location.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/web-source-location.md",
+      "localPath": "research/rea-20261015/upstream/docs/web-source-location.md",
+      "bytes": 7280,
+      "gitBlobSha": "d415a9f1b3e68afa67522d50198570d78a3dc236",
+      "sha256": "69743605b6cef7d5789923c1d6bef7622222f678ffea9c7710d714598cd6ee8a"
+    },
+    {
+      "path": "docs/website-module-trace.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/website-module-trace.md",
+      "localPath": "research/rea-20261015/upstream/docs/website-module-trace.md",
+      "bytes": 4338,
+      "gitBlobSha": "5dc2d57a6d0e7dd230a8db921e4a18088cafd758",
+      "sha256": "2ad4609b3b61a06d40e10bdcd839e7b534423ad8e6d715f7c6373f7af1a50fde"
+    },
+    {
+      "path": "docs/website-script-export.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/website-script-export.md",
+      "localPath": "research/rea-20261015/upstream/docs/website-script-export.md",
+      "bytes": 5205,
+      "gitBlobSha": "1af4ad295111993be02288cfd4e455d0614d3f44",
+      "sha256": "e850e0e9d316f26f3b3f149deaa3c51b66e6cef0fcea45dac61aed8b95f09f50"
+    },
+    {
+      "path": "docs/windows-ghidra-p0.md",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/docs/windows-ghidra-p0.md",
+      "localPath": "research/rea-20261015/upstream/docs/windows-ghidra-p0.md",
+      "bytes": 11822,
+      "gitBlobSha": "61ec46ddc774c37ce26a6b98a7743302690e6529",
+      "sha256": "17e537fac21d63c84ed2737a3398fd2d248feca072ae8a6f671fe0fe1be024cb"
+    },
+    {
+      "path": "package.json",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/package.json",
+      "localPath": "research/rea-20261015/upstream/package.json",
+      "bytes": 23946,
+      "gitBlobSha": "12a81a9867a2269ba1dd4242b8f016fc883bac5f",
+      "sha256": "a500302319c1214a8bb6c9a8b4a4a090806e95eef884204a9d9fbb4003050a6c"
+    },
+    {
+      "path": "src/application/investigation/EvidenceLedger.ts",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/src/application/investigation/EvidenceLedger.ts",
+      "localPath": "research/rea-20261015/upstream/src/application/investigation/EvidenceLedger.ts",
+      "bytes": 17328,
+      "gitBlobSha": "0cb1c5e2964843768e2e46668838c9e4afd602f8",
+      "sha256": "2bb0afdc3da89daa9cd6691766b922da898ac496b655d7da9ef333679b6d6f86"
+    },
+    {
+      "path": "src/application/investigation/UnknownEvidence.ts",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/src/application/investigation/UnknownEvidence.ts",
+      "localPath": "research/rea-20261015/upstream/src/application/investigation/UnknownEvidence.ts",
+      "bytes": 2084,
+      "gitBlobSha": "b1d4955e7559d9032494550928ea02586758711a",
+      "sha256": "74c2d3c97c35dc42f3f49f5276bf66ca827f73843e8502c17103b2d9da899068"
+    },
+    {
+      "path": "src/contracts/evidenceInputContracts.ts",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/src/contracts/evidenceInputContracts.ts",
+      "localPath": "research/rea-20261015/upstream/src/contracts/evidenceInputContracts.ts",
+      "bytes": 681,
+      "gitBlobSha": "02b2bd0e645d652171def8c3e9d444aa5ebfedb4",
+      "sha256": "16c50f50c2dbd3a32b68493ded8da5a0b9724359c0882a760caf436ad9729681"
+    },
+    {
+      "path": "src/domain/evidence.ts",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/src/domain/evidence.ts",
+      "localPath": "research/rea-20261015/upstream/src/domain/evidence.ts",
+      "bytes": 15255,
+      "gitBlobSha": "49cb2a22951db53ec4f5fb6703d66af1010187b3",
+      "sha256": "e1b19554129936f994d528b950bb616370d75b579034cb296dbef0ec7fc43d55"
+    },
+    {
+      "path": "src/domain/javascript/javascriptApplicationEvidenceSchemas.ts",
+      "url": "https://raw.githubusercontent.com/morluto/rea/3b79af28e80785afce9f5998d8f03289402a1847/src/domain/javascript/javascriptApplicationEvidenceSchemas.ts",
+      "localPath": "research/rea-20261015/upstream/src/domain/javascript/javascriptApplicationEvidenceSchemas.ts",
+      "bytes": 14608,
+      "gitBlobSha": "73f3798952dc40854bf12ed64742199cf0ca1cad",
+      "sha256": "b5229e409aa0b2a9e1470254ca93ab987ca26f1bc9e9f94ab44e89c749df59ca"
+    }
+  ],
+  "completeSkillDirectory": true,
+  "upstreamCodeExecuted": false,
+  "excluded": [
+    {
+      "path": "docs/assets/rea-hopper-analysis.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5435606ae9822d5debe3274bc3cd3f956e9b00e1",
+      "size": 1355107,
+      "url": "https://api.github.com/repos/morluto/rea/git/blobs/5435606ae9822d5debe3274bc3cd3f956e9b00e1"
+    },
+    {
+      "path": "docs/assets/rea-showcases.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b637ebb074c6d4d6a466f0075dd4c5b2736f22f1",
+      "size": 49446,
+      "url": "https://api.github.com/repos/morluto/rea/git/blobs/b637ebb074c6d4d6a466f0075dd4c5b2736f22f1"
+    }
+  ]
+}

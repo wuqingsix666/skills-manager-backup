@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c897c789-5dfc-4ea5-92b7-b39141740346",
+  "path": "rev-dex-dumper",
+  "path_key": "rev-dex-dumper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

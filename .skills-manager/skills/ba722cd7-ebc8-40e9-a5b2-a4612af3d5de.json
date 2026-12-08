@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba722cd7-ebc8-40e9-a5b2-a4612af3d5de",
+  "path": "rev-unicorn-debug",
+  "path_key": "rev-unicorn-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

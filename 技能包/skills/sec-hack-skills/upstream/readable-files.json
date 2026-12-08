@@ -1,0 +1,1016 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 1065,
+    "sha256": "92b640638bf4ca37756dee0284c84c3600e8d17a7fa61ac8c179d79bdb3ef735"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 41492,
+    "sha256": "3102fa528964657658f26e6b837597d327366d98dfad674819899e06eaf831b9"
+  },
+  {
+    "source": "README_CN.md",
+    "local": "references/upstream/README_CN.md",
+    "bytes": 39181,
+    "sha256": "733073f5effa10691ea8ae7f54052b8904573f38e2a1a89df2c763af3286ebcb"
+  },
+  {
+    "source": "skills/401-403-bypass-techniques/SKILL.md",
+    "local": "references/upstream/skills/401-403-bypass-techniques/SKILL.md",
+    "bytes": 10349,
+    "sha256": "71212134e73c7f192947143114a1596c33c65f31b06912d10b05fc172accd6a4"
+  },
+  {
+    "source": "skills/active-directory-acl-abuse/BLOODHOUND_PATHS.md",
+    "local": "references/upstream/skills/active-directory-acl-abuse/BLOODHOUND_PATHS.md",
+    "bytes": 7305,
+    "sha256": "285eb5fdf7f283e10b4ad87c7f019c53b983c86c59c9d01fa038c3d954c2607e"
+  },
+  {
+    "source": "skills/active-directory-acl-abuse/SKILL.md",
+    "local": "references/upstream/skills/active-directory-acl-abuse/SKILL.md",
+    "bytes": 9622,
+    "sha256": "0ac12347c7b2259397c1857b1ac103a9fb8ef3690be261e6d09fd06223122e95"
+  },
+  {
+    "source": "skills/active-directory-certificate-services/ADCS_ESC_MATRIX.md",
+    "local": "references/upstream/skills/active-directory-certificate-services/ADCS_ESC_MATRIX.md",
+    "bytes": 7122,
+    "sha256": "4dccf93b7a5a73b782b646fbb88e4724afc83382ba8d34838ff11dbdc43af793"
+  },
+  {
+    "source": "skills/active-directory-certificate-services/SKILL.md",
+    "local": "references/upstream/skills/active-directory-certificate-services/SKILL.md",
+    "bytes": 10153,
+    "sha256": "c065e6bf50063b9cee60daff576b9ce6659613fe670a5de764203a98a7e39648"
+  },
+  {
+    "source": "skills/active-directory-kerberos-attacks/KERBEROS_ATTACK_CHAINS.md",
+    "local": "references/upstream/skills/active-directory-kerberos-attacks/KERBEROS_ATTACK_CHAINS.md",
+    "bytes": 7380,
+    "sha256": "32bd31082daa7ae56291acde2b1d59e1199c041c5b35c6c8da19f63926db1ed5"
+  },
+  {
+    "source": "skills/active-directory-kerberos-attacks/SKILL.md",
+    "local": "references/upstream/skills/active-directory-kerberos-attacks/SKILL.md",
+    "bytes": 10713,
+    "sha256": "a9812725edef8bb4b6034e3984e14b75bd3e32711fc15e7dd5e5aefc6416f973"
+  },
+  {
+    "source": "skills/ai-ml-security/SKILL.md",
+    "local": "references/upstream/skills/ai-ml-security/SKILL.md",
+    "bytes": 16184,
+    "sha256": "c0182081a9e54c647d7a383ec76e2bad128c72d8775698b2a909a10d51f037f8"
+  },
+  {
+    "source": "skills/android-pentesting-tricks/FRIDA_SCRIPTS.md",
+    "local": "references/upstream/skills/android-pentesting-tricks/FRIDA_SCRIPTS.md",
+    "bytes": 14101,
+    "sha256": "30c1f8a154459a64c76789a4180fb3943b67447cae7ec5f315b2291ad2fb3cd7"
+  },
+  {
+    "source": "skills/android-pentesting-tricks/SKILL.md",
+    "local": "references/upstream/skills/android-pentesting-tricks/SKILL.md",
+    "bytes": 12955,
+    "sha256": "5e8575899292f25dae5309930475726ace46c1a8fa83176e4a3dedb8cc3f380c"
+  },
+  {
+    "source": "skills/anti-debugging-techniques/ANTI_DEBUG_MATRIX.md",
+    "local": "references/upstream/skills/anti-debugging-techniques/ANTI_DEBUG_MATRIX.md",
+    "bytes": 9450,
+    "sha256": "01a03c23b377af4bbd4af2d79b5cf3e87f78ba933b5e751e04976b215d9ce1a4"
+  },
+  {
+    "source": "skills/anti-debugging-techniques/SKILL.md",
+    "local": "references/upstream/skills/anti-debugging-techniques/SKILL.md",
+    "bytes": 13911,
+    "sha256": "4f26ae837d36e0632e65928132e740f1492fd189d75b69b5064689303a50e10a"
+  },
+  {
+    "source": "skills/api-auth-and-jwt-abuse/SKILL.md",
+    "local": "references/upstream/skills/api-auth-and-jwt-abuse/SKILL.md",
+    "bytes": 2267,
+    "sha256": "f77a15d45c313eea6c4851bec19eec4ffe577c651c425f71a466ac12b3d34734"
+  },
+  {
+    "source": "skills/api-authorization-and-bola/SKILL.md",
+    "local": "references/upstream/skills/api-authorization-and-bola/SKILL.md",
+    "bytes": 1795,
+    "sha256": "449db8e0e1fdb64f7045d7f44773814ce0947ef382236b740051f2d8d16ef8ba"
+  },
+  {
+    "source": "skills/api-recon-and-docs/SKILL.md",
+    "local": "references/upstream/skills/api-recon-and-docs/SKILL.md",
+    "bytes": 1823,
+    "sha256": "eeb0dce2b9ed820e37d510d9e6d0d67b8a2972715fef5384d96a291340b4916a"
+  },
+  {
+    "source": "skills/api-sec/SKILL.md",
+    "local": "references/upstream/skills/api-sec/SKILL.md",
+    "bytes": 2390,
+    "sha256": "d3da8c0ed9b11b621cda769310d9dea451e635909fc4a8911fc298243d0a4bca"
+  },
+  {
+    "source": "skills/arbitrary-write-to-rce/SKILL.md",
+    "local": "references/upstream/skills/arbitrary-write-to-rce/SKILL.md",
+    "bytes": 13105,
+    "sha256": "e01c2f2b665d6e35d5f65dff573f2a1b244d0a2a9bc7a4184dcb3d70944278cf"
+  },
+  {
+    "source": "skills/attack-surface-mapping/SKILL.md",
+    "local": "references/upstream/skills/attack-surface-mapping/SKILL.md",
+    "bytes": 10448,
+    "sha256": "b0acdfa1ec5c3af62be62b1e5df64669a4a9bd6c0b0e1baff31f509fb3e673be"
+  },
+  {
+    "source": "skills/attack-surface-mapping/SURFACE_PATTERNS.md",
+    "local": "references/upstream/skills/attack-surface-mapping/SURFACE_PATTERNS.md",
+    "bytes": 5846,
+    "sha256": "af6428c42b90be12f47b15510bf78bcb2045d37885eedd8890e907ca9e09176f"
+  },
+  {
+    "source": "skills/auth-sec/SKILL.md",
+    "local": "references/upstream/skills/auth-sec/SKILL.md",
+    "bytes": 2362,
+    "sha256": "f960753f76bfcb0dc7014a0214588308d7799c1ed34d9c17f98d594a3e2447ab"
+  },
+  {
+    "source": "skills/authbypass-authentication-flaws/SKILL.md",
+    "local": "references/upstream/skills/authbypass-authentication-flaws/SKILL.md",
+    "bytes": 15177,
+    "sha256": "e930a9b5079274300b8481bf6923b8e710dbadab8acb00a99d4691408ae40255"
+  },
+  {
+    "source": "skills/binary-protection-bypass/PROTECTION_BYPASS_MATRIX.md",
+    "local": "references/upstream/skills/binary-protection-bypass/PROTECTION_BYPASS_MATRIX.md",
+    "bytes": 7801,
+    "sha256": "4208d7dc74e65bb9db2ff3aa640e09f8d890177b67ad54a2f3bc28fe2f1717fe"
+  },
+  {
+    "source": "skills/binary-protection-bypass/SKILL.md",
+    "local": "references/upstream/skills/binary-protection-bypass/SKILL.md",
+    "bytes": 12037,
+    "sha256": "90765916f7a28235a1eedbdca97213422bf2228e1605cecfbd293e95b93de5b8"
+  },
+  {
+    "source": "skills/browser-exploitation-v8/SKILL.md",
+    "local": "references/upstream/skills/browser-exploitation-v8/SKILL.md",
+    "bytes": 12459,
+    "sha256": "47a589e8a3dd9540ac8fe95f75105cc53a5e2c6f5500689f5c97677c36a73538"
+  },
+  {
+    "source": "skills/browser-exploitation-v8/V8_EXPLOITATION_PATTERNS.md",
+    "local": "references/upstream/skills/browser-exploitation-v8/V8_EXPLOITATION_PATTERNS.md",
+    "bytes": 9198,
+    "sha256": "6c3d385e16c15e93c1323447160779a729780ccf94f98a736488fe999f577da2"
+  },
+  {
+    "source": "skills/business-logic-vuln/SKILL.md",
+    "local": "references/upstream/skills/business-logic-vuln/SKILL.md",
+    "bytes": 1236,
+    "sha256": "f03a613f2d373d4f959e57f1448b1f03fa8904e452346f3cfdd5047d1fc93ce2"
+  },
+  {
+    "source": "skills/business-logic-vulnerabilities/CHECKLIST.md",
+    "local": "references/upstream/skills/business-logic-vulnerabilities/CHECKLIST.md",
+    "bytes": 37158,
+    "sha256": "0be1e179a4d1b8063fd7280a809890fb6fdd654ce99d7fb4a42d7c629a622c46"
+  },
+  {
+    "source": "skills/business-logic-vulnerabilities/METHODOLOGY.md",
+    "local": "references/upstream/skills/business-logic-vulnerabilities/METHODOLOGY.md",
+    "bytes": 20717,
+    "sha256": "bf98a9b32aafbd620fccd86780ad5be647b12b7aff908ded7ff569705c0041d3"
+  },
+  {
+    "source": "skills/business-logic-vulnerabilities/SCENARIOS.md",
+    "local": "references/upstream/skills/business-logic-vulnerabilities/SCENARIOS.md",
+    "bytes": 38149,
+    "sha256": "56767aef514c7ae75656322dcc1ddea6c98eac39e2e41ceb1d48767599f48d87"
+  },
+  {
+    "source": "skills/business-logic-vulnerabilities/SKILL.md",
+    "local": "references/upstream/skills/business-logic-vulnerabilities/SKILL.md",
+    "bytes": 31571,
+    "sha256": "91eb8e5cc29c0c26bd1ba3945028d9fcf3124672d939040512e365a14b14da70"
+  },
+  {
+    "source": "skills/classical-cipher-analysis/SKILL.md",
+    "local": "references/upstream/skills/classical-cipher-analysis/SKILL.md",
+    "bytes": 19665,
+    "sha256": "8bfe313fd732d0b5722d43dd0ab250c34a44b418fc95049fc78a8e9da8f6812f"
+  },
+  {
+    "source": "skills/clickjacking/SKILL.md",
+    "local": "references/upstream/skills/clickjacking/SKILL.md",
+    "bytes": 5059,
+    "sha256": "e8d576fea77ec24f32078e7d98d3edc0da8c55985867660bfbb67204a6655661"
+  },
+  {
+    "source": "skills/cmdi-command-injection/SKILL.md",
+    "local": "references/upstream/skills/cmdi-command-injection/SKILL.md",
+    "bytes": 19898,
+    "sha256": "1f01c44613fb102543ecc5f04ebbb6e7f59174e714df9fa51b4c0b926e45556b"
+  },
+  {
+    "source": "skills/code-obfuscation-deobfuscation/SKILL.md",
+    "local": "references/upstream/skills/code-obfuscation-deobfuscation/SKILL.md",
+    "bytes": 13817,
+    "sha256": "ab19c3ed661da134584696532d16066186177a399f843cd30e5b6c268578aa42"
+  },
+  {
+    "source": "skills/container-escape-techniques/DOCKER_ESCAPE_CHAINS.md",
+    "local": "references/upstream/skills/container-escape-techniques/DOCKER_ESCAPE_CHAINS.md",
+    "bytes": 9154,
+    "sha256": "78c5aabb0942137a4dcdb4ac20b4f8f516b3803a765f0eac62f3eb2635b85534"
+  },
+  {
+    "source": "skills/container-escape-techniques/SKILL.md",
+    "local": "references/upstream/skills/container-escape-techniques/SKILL.md",
+    "bytes": 9603,
+    "sha256": "7ab2698347f00a9abdfb3e50bc758c71965fb4346fd5059c6a568d62de665cd2"
+  },
+  {
+    "source": "skills/cors-cross-origin-misconfiguration/SCENARIOS.md",
+    "local": "references/upstream/skills/cors-cross-origin-misconfiguration/SCENARIOS.md",
+    "bytes": 5012,
+    "sha256": "2b74b7d65c307bded667641403af83c047cc9c71db899286527efda756a4457b"
+  },
+  {
+    "source": "skills/cors-cross-origin-misconfiguration/SKILL.md",
+    "local": "references/upstream/skills/cors-cross-origin-misconfiguration/SKILL.md",
+    "bytes": 9629,
+    "sha256": "2de7a95491bc5dca4b4fe52126c72b8231ff17bcdd8a5c75a1f32c2ea748b993"
+  },
+  {
+    "source": "skills/crlf-injection/SKILL.md",
+    "local": "references/upstream/skills/crlf-injection/SKILL.md",
+    "bytes": 4871,
+    "sha256": "03a3f55658d3d6f17c051764024dfec99074ec23d9a03983ddab5c470620634e"
+  },
+  {
+    "source": "skills/csp-bypass-advanced/SKILL.md",
+    "local": "references/upstream/skills/csp-bypass-advanced/SKILL.md",
+    "bytes": 12594,
+    "sha256": "55bf3a08e10f886b8947341f7f7303e28bd6a45e739bdf9c25d342befa6c6ca4"
+  },
+  {
+    "source": "skills/csrf-cross-site-request-forgery/SKILL.md",
+    "local": "references/upstream/skills/csrf-cross-site-request-forgery/SKILL.md",
+    "bytes": 16781,
+    "sha256": "b837b92b54fa30bdc0005a8bc462b06f62e6e6514fa3ed32ca052b0a3e4679eb"
+  },
+  {
+    "source": "skills/csv-formula-injection/SKILL.md",
+    "local": "references/upstream/skills/csv-formula-injection/SKILL.md",
+    "bytes": 4539,
+    "sha256": "f1218bcfcf193c7651b093441d0ac55d3db2c201450698020d32f20e0e8d554a"
+  },
+  {
+    "source": "skills/dangling-markup-injection/SKILL.md",
+    "local": "references/upstream/skills/dangling-markup-injection/SKILL.md",
+    "bytes": 13582,
+    "sha256": "0fce78cc132da80e1ea1a706a5c2d34252fe9cfd4d2307d5831ec301193d4201"
+  },
+  {
+    "source": "skills/defi-attack-patterns/SKILL.md",
+    "local": "references/upstream/skills/defi-attack-patterns/SKILL.md",
+    "bytes": 13289,
+    "sha256": "8b80984dea98a36548d1a7541263b5ba9dd0e32ebf37210c0ce304c31df8007c"
+  },
+  {
+    "source": "skills/dependency-confusion/SKILL.md",
+    "local": "references/upstream/skills/dependency-confusion/SKILL.md",
+    "bytes": 9723,
+    "sha256": "8da1209f3125552d89ca62eb2b15e4482a947faeedd618c7eadc19168d9610c4"
+  },
+  {
+    "source": "skills/deserialization-insecure/JAVA_GADGET_CHAINS.md",
+    "local": "references/upstream/skills/deserialization-insecure/JAVA_GADGET_CHAINS.md",
+    "bytes": 18010,
+    "sha256": "b4b4cf057d1a5672dc448dd7ff1cc7a9877822474be45d1c0dede07e6e8b328b"
+  },
+  {
+    "source": "skills/deserialization-insecure/SKILL.md",
+    "local": "references/upstream/skills/deserialization-insecure/SKILL.md",
+    "bytes": 24635,
+    "sha256": "4304aacd259c9debb48f8b88cd1d17c6eb686322636b669d11ccd53ee65c1039"
+  },
+  {
+    "source": "skills/dns-rebinding-attacks/SKILL.md",
+    "local": "references/upstream/skills/dns-rebinding-attacks/SKILL.md",
+    "bytes": 12364,
+    "sha256": "a02b851102116f4a6be63ee0b4283e91f8c22676ca38fd199b82bee6a970efe8"
+  },
+  {
+    "source": "skills/email-header-injection/SKILL.md",
+    "local": "references/upstream/skills/email-header-injection/SKILL.md",
+    "bytes": 10929,
+    "sha256": "4fb9f4621eb6de060b9f2fd101fc25421028c67f5188834a1fd1b82ec8b6b7d0"
+  },
+  {
+    "source": "skills/expression-language-injection/SKILL.md",
+    "local": "references/upstream/skills/expression-language-injection/SKILL.md",
+    "bytes": 8244,
+    "sha256": "dd96ba349b0809eb20db3bc6d5892efcc79e15d31fb15754c1fa429cf1926803"
+  },
+  {
+    "source": "skills/file-access-vuln/SKILL.md",
+    "local": "references/upstream/skills/file-access-vuln/SKILL.md",
+    "bytes": 1472,
+    "sha256": "ad0f1bfd9440fe798e755bb1c09714c6837e9aa19d2184c0b584bfc8a5f9bc65"
+  },
+  {
+    "source": "skills/format-string-exploitation/SKILL.md",
+    "local": "references/upstream/skills/format-string-exploitation/SKILL.md",
+    "bytes": 11243,
+    "sha256": "62893048bdbf7620ff89936f74dcb926db98d3637dfa7091c52af833dd301d3b"
+  },
+  {
+    "source": "skills/ghost-bits-cast-attack/PAYLOAD_COOKBOOK.md",
+    "local": "references/upstream/skills/ghost-bits-cast-attack/PAYLOAD_COOKBOOK.md",
+    "bytes": 24488,
+    "sha256": "25f8fe8914f931b1df3391f96de260122e4f362b6e7a87bbe717a44b72a06f6d"
+  },
+  {
+    "source": "skills/ghost-bits-cast-attack/SKILL.md",
+    "local": "references/upstream/skills/ghost-bits-cast-attack/SKILL.md",
+    "bytes": 30693,
+    "sha256": "d44fe2cace4e1fda858f91da8d619f734498b96336431df150224e85ac73f644"
+  },
+  {
+    "source": "skills/graphql-and-hidden-parameters/SKILL.md",
+    "local": "references/upstream/skills/graphql-and-hidden-parameters/SKILL.md",
+    "bytes": 1763,
+    "sha256": "a8669e7777393f24fd8106a339e5ee35e0f8335bd6dd7a5a3d5b137039949df2"
+  },
+  {
+    "source": "skills/hack/BLUE_TEAM.md",
+    "local": "references/upstream/skills/hack/BLUE_TEAM.md",
+    "bytes": 5680,
+    "sha256": "9556d19cf3a2c6297700c329998c2ed505236366802b7fbca934e1677c2b9fae"
+  },
+  {
+    "source": "skills/hack/CODE_AUDIT.md",
+    "local": "references/upstream/skills/hack/CODE_AUDIT.md",
+    "bytes": 5189,
+    "sha256": "94ca1dfd688a923f40a2954fab5fbf307112ba21519a0f3d9611e4c562a24136"
+  },
+  {
+    "source": "skills/hack/EVIDENCE_REPORT.md",
+    "local": "references/upstream/skills/hack/EVIDENCE_REPORT.md",
+    "bytes": 9332,
+    "sha256": "8b44b143c51d3feb70f12da5be43c17d13fb25cbd2a1f26378ace5594d2b0882"
+  },
+  {
+    "source": "skills/hack/RED_TEAM.md",
+    "local": "references/upstream/skills/hack/RED_TEAM.md",
+    "bytes": 7260,
+    "sha256": "f19ceb63c4ba35442b1082a0563e7b6d3e3a300910a46e4c0335355051c6cac7"
+  },
+  {
+    "source": "skills/hack/SKILL.md",
+    "local": "references/upstream/skills/hack/SKILL.md",
+    "bytes": 18804,
+    "sha256": "1c8f84aa236ee3e6e8cc45e9cd37f2473a0248cdf28f6c52561372c5ae6a1796"
+  },
+  {
+    "source": "skills/hack/SOURCE_LEAK.md",
+    "local": "references/upstream/skills/hack/SOURCE_LEAK.md",
+    "bytes": 3429,
+    "sha256": "753dde6426600a50acb7eb5fa9482ad186e32f132998eafd167beb2db61fd49a"
+  },
+  {
+    "source": "skills/hack/TEST_MATRIX.md",
+    "local": "references/upstream/skills/hack/TEST_MATRIX.md",
+    "bytes": 8233,
+    "sha256": "d4000e2ab464c81160e785d4652241308f8dba321bd8b0d747636152b594b806"
+  },
+  {
+    "source": "skills/hash-attack-techniques/SKILL.md",
+    "local": "references/upstream/skills/hash-attack-techniques/SKILL.md",
+    "bytes": 14491,
+    "sha256": "0a6177b6ab811f0fe7bc65d705e5836f7cf7438131d78df6324b4d04af06f9cd"
+  },
+  {
+    "source": "skills/heap-exploitation/HOUSE_OF_TECHNIQUES.md",
+    "local": "references/upstream/skills/heap-exploitation/HOUSE_OF_TECHNIQUES.md",
+    "bytes": 9245,
+    "sha256": "0da36822071653f8833f5f28efb57dd93b13f22aa1c6a32f2b309cd987650164"
+  },
+  {
+    "source": "skills/heap-exploitation/IO_FILE_EXPLOITATION.md",
+    "local": "references/upstream/skills/heap-exploitation/IO_FILE_EXPLOITATION.md",
+    "bytes": 8858,
+    "sha256": "1cb5eaef3e89c7594353d0b232fb99090352f7c9a4a66ef5c8c0125e1c841962"
+  },
+  {
+    "source": "skills/heap-exploitation/SKILL.md",
+    "local": "references/upstream/skills/heap-exploitation/SKILL.md",
+    "bytes": 9294,
+    "sha256": "aa73ba2c7b9fd6af67ed7651787852acae5886914271fcbf6e4e12894ed13180"
+  },
+  {
+    "source": "skills/http-host-header-attacks/SKILL.md",
+    "local": "references/upstream/skills/http-host-header-attacks/SKILL.md",
+    "bytes": 11759,
+    "sha256": "4c0e5b2b2e3aa47e1bb1b057cb7a1cd74c6944b926ec636c643d20c6bd5fe5dd"
+  },
+  {
+    "source": "skills/http-parameter-pollution/SKILL.md",
+    "local": "references/upstream/skills/http-parameter-pollution/SKILL.md",
+    "bytes": 6952,
+    "sha256": "d456fea84782bf66b6666078c785cf2c332592833fbd3d82f8ebb1addbb9dc29"
+  },
+  {
+    "source": "skills/http2-specific-attacks/SKILL.md",
+    "local": "references/upstream/skills/http2-specific-attacks/SKILL.md",
+    "bytes": 12049,
+    "sha256": "b02b678fe8e7941a558f6f1e73e153d56154dc66dd7e58d97036fea088ac6024"
+  },
+  {
+    "source": "skills/idor-broken-object-authorization/SKILL.md",
+    "local": "references/upstream/skills/idor-broken-object-authorization/SKILL.md",
+    "bytes": 10671,
+    "sha256": "8e9370bf70d064ab2dc275a84ed56770422ccb740c932a81855390ed0dfbc7b0"
+  },
+  {
+    "source": "skills/injection-checking/EXTRA_INJECTION_TYPES.md",
+    "local": "references/upstream/skills/injection-checking/EXTRA_INJECTION_TYPES.md",
+    "bytes": 11716,
+    "sha256": "5006eefced1cf8a02dcb48a2e6337294cb8f479ab3cf3bab64e6ea2601cba80e"
+  },
+  {
+    "source": "skills/injection-checking/SKILL.md",
+    "local": "references/upstream/skills/injection-checking/SKILL.md",
+    "bytes": 2277,
+    "sha256": "5a6d03027213b94e681d8017987a2717bd796c685cd159c0b941f771f1fdc775"
+  },
+  {
+    "source": "skills/insecure-source-code-management/SKILL.md",
+    "local": "references/upstream/skills/insecure-source-code-management/SKILL.md",
+    "bytes": 5282,
+    "sha256": "7e033f796ec82be1a62eab43506bb5ebb02f9dea1290711c64a3546b988fdcc6"
+  },
+  {
+    "source": "skills/ios-pentesting-tricks/IOS_RUNTIME_TRICKS.md",
+    "local": "references/upstream/skills/ios-pentesting-tricks/IOS_RUNTIME_TRICKS.md",
+    "bytes": 13035,
+    "sha256": "5eb8ce899992c6f95cb652c735412130b924cf5e0d317b76034a34943070d0d9"
+  },
+  {
+    "source": "skills/ios-pentesting-tricks/SKILL.md",
+    "local": "references/upstream/skills/ios-pentesting-tricks/SKILL.md",
+    "bytes": 14375,
+    "sha256": "4c13a666f3191b86fe66ccc0136809e0fbaaa800ce01fc0d1408e8d78333d742"
+  },
+  {
+    "source": "skills/jndi-injection/SKILL.md",
+    "local": "references/upstream/skills/jndi-injection/SKILL.md",
+    "bytes": 8195,
+    "sha256": "e392cd5b41d996f5ce188805786781b99cef74bdf56b9c4bb254d312048eb1b0"
+  },
+  {
+    "source": "skills/jwt-oauth-token-attacks/SKILL.md",
+    "local": "references/upstream/skills/jwt-oauth-token-attacks/SKILL.md",
+    "bytes": 9441,
+    "sha256": "2a420f0f789b8e20a94a5e9505c61b687e1826853ca77c89005dc602a5752983"
+  },
+  {
+    "source": "skills/kernel-exploitation/KERNEL_HEAP_TECHNIQUES.md",
+    "local": "references/upstream/skills/kernel-exploitation/KERNEL_HEAP_TECHNIQUES.md",
+    "bytes": 10434,
+    "sha256": "7fe2ae31d9aa092cfb3d2c16538aba6c7d9859681a0cfe7794aa5f6a3a0b8425"
+  },
+  {
+    "source": "skills/kernel-exploitation/KERNEL_MITIGATION_BYPASS.md",
+    "local": "references/upstream/skills/kernel-exploitation/KERNEL_MITIGATION_BYPASS.md",
+    "bytes": 8583,
+    "sha256": "9b114f7e92fcaeb25f85f99f156476b80bf1f02291338952da9c48d22b6dafda"
+  },
+  {
+    "source": "skills/kernel-exploitation/SKILL.md",
+    "local": "references/upstream/skills/kernel-exploitation/SKILL.md",
+    "bytes": 11595,
+    "sha256": "9f5deef00930f584530634caa62ed87eaf183334bc19783356cefab5c68a0ecb"
+  },
+  {
+    "source": "skills/kubernetes-pentesting/SKILL.md",
+    "local": "references/upstream/skills/kubernetes-pentesting/SKILL.md",
+    "bytes": 12617,
+    "sha256": "f3e32e45461101cd8d2f4ea81bc725fba924fb24cf24f2fcd77c79e8e8f7c0ce"
+  },
+  {
+    "source": "skills/lattice-crypto-attacks/SKILL.md",
+    "local": "references/upstream/skills/lattice-crypto-attacks/SKILL.md",
+    "bytes": 14232,
+    "sha256": "5d548bccb6d81b26ec93af2d5d2fcf566cb33971467fc3df1d8074030d3fcc5d"
+  },
+  {
+    "source": "skills/linux-lateral-movement/SKILL.md",
+    "local": "references/upstream/skills/linux-lateral-movement/SKILL.md",
+    "bytes": 11239,
+    "sha256": "24f79f9637f06dac6e99c0b78289ffb753224b0c47c38323af5dbb7db867cf1e"
+  },
+  {
+    "source": "skills/linux-privilege-escalation/KERNEL_EXPLOITS_CHECKLIST.md",
+    "local": "references/upstream/skills/linux-privilege-escalation/KERNEL_EXPLOITS_CHECKLIST.md",
+    "bytes": 9596,
+    "sha256": "b610759dedf3ab8c7b8c81d9e560870d5d71566c8886b1d67a8100411dced051"
+  },
+  {
+    "source": "skills/linux-privilege-escalation/SKILL.md",
+    "local": "references/upstream/skills/linux-privilege-escalation/SKILL.md",
+    "bytes": 10641,
+    "sha256": "dd8a2d397b5dc47f90204b4a816b97e817fa8f1dcfe508edfac0f6a63d033241"
+  },
+  {
+    "source": "skills/linux-privilege-escalation/SUID_CAPABILITIES_TRICKS.md",
+    "local": "references/upstream/skills/linux-privilege-escalation/SUID_CAPABILITIES_TRICKS.md",
+    "bytes": 9769,
+    "sha256": "1ca451e78adb46e94f182a444417efadd1fe410aa440076a1119b63db2c1ac28"
+  },
+  {
+    "source": "skills/linux-security-bypass/SKILL.md",
+    "local": "references/upstream/skills/linux-security-bypass/SKILL.md",
+    "bytes": 10739,
+    "sha256": "e74f4f5288328242052b813e430bac032643ff8276cb6898a7fdca12a463b6a1"
+  },
+  {
+    "source": "skills/llm-prompt-injection/JAILBREAK_PATTERNS.md",
+    "local": "references/upstream/skills/llm-prompt-injection/JAILBREAK_PATTERNS.md",
+    "bytes": 9883,
+    "sha256": "3713405029c3168d8b751ff8508050c1dc4d7b1d892a1031cfc25d520fcc4b11"
+  },
+  {
+    "source": "skills/llm-prompt-injection/SKILL.md",
+    "local": "references/upstream/skills/llm-prompt-injection/SKILL.md",
+    "bytes": 13052,
+    "sha256": "f145e6ba1d394c91f69d5ce0a23cf49617a9b5bdbee29ffde848b05a265abbad"
+  },
+  {
+    "source": "skills/macos-process-injection/DYLIB_XPC_TECHNIQUES.md",
+    "local": "references/upstream/skills/macos-process-injection/DYLIB_XPC_TECHNIQUES.md",
+    "bytes": 11316,
+    "sha256": "aeb2b82938b0bf42ef7a332d02e29ae17165cf737f890222ed138c0e4bb6073b"
+  },
+  {
+    "source": "skills/macos-process-injection/SKILL.md",
+    "local": "references/upstream/skills/macos-process-injection/SKILL.md",
+    "bytes": 13370,
+    "sha256": "117045a93bf2202a0383b0c718ed924d9118686eebdf371486d82e049d2211ed"
+  },
+  {
+    "source": "skills/macos-security-bypass/SKILL.md",
+    "local": "references/upstream/skills/macos-security-bypass/SKILL.md",
+    "bytes": 13579,
+    "sha256": "28b2f8334fd76e294783dc2e8c44603d1156c8d9519c2a7e86e0e8d03f8b88d7"
+  },
+  {
+    "source": "skills/macos-security-bypass/TCC_BYPASS_MATRIX.md",
+    "local": "references/upstream/skills/macos-security-bypass/TCC_BYPASS_MATRIX.md",
+    "bytes": 8415,
+    "sha256": "651d32cd5063e34e7129f02e9b8844bb715659491a171065dac9b198731cc313"
+  },
+  {
+    "source": "skills/memory-forensics-volatility/SKILL.md",
+    "local": "references/upstream/skills/memory-forensics-volatility/SKILL.md",
+    "bytes": 10168,
+    "sha256": "1a31f124ee8e2000105ffd53b66231c75d17cf2d4258ba44301d52377849e0d0"
+  },
+  {
+    "source": "skills/memory-forensics-volatility/VOLATILITY_CHEATSHEET.md",
+    "local": "references/upstream/skills/memory-forensics-volatility/VOLATILITY_CHEATSHEET.md",
+    "bytes": 6443,
+    "sha256": "3bb415c9a64ba04e6b90cffc1e17fdf89e8cc95173782d8172e0309a707675db"
+  },
+  {
+    "source": "skills/mobile-ssl-pinning-bypass/SKILL.md",
+    "local": "references/upstream/skills/mobile-ssl-pinning-bypass/SKILL.md",
+    "bytes": 18859,
+    "sha256": "fc6a154d40be0e64d82e6bd663aaed8a209ae0cca2f6f070d56fae00d1af2e06"
+  },
+  {
+    "source": "skills/network-protocol-attacks/NAME_RESOLUTION_POISONING.md",
+    "local": "references/upstream/skills/network-protocol-attacks/NAME_RESOLUTION_POISONING.md",
+    "bytes": 6431,
+    "sha256": "a18f634a9bf6664fc4d2b3e8afe8e398c0b366165d3e2e7487a6d43302ea105c"
+  },
+  {
+    "source": "skills/network-protocol-attacks/SKILL.md",
+    "local": "references/upstream/skills/network-protocol-attacks/SKILL.md",
+    "bytes": 9705,
+    "sha256": "332e60484c9b02b47006ef5ba325e4b2168a04c83006289b7421c8ab3eb15449"
+  },
+  {
+    "source": "skills/nosql-injection/SKILL.md",
+    "local": "references/upstream/skills/nosql-injection/SKILL.md",
+    "bytes": 9061,
+    "sha256": "8008a8e28dfe3f265513e7919f9c1fef4f38a7e13df750da95055d6f608ebe3d"
+  },
+  {
+    "source": "skills/ntlm-relay-coercion/COERCION_METHODS.md",
+    "local": "references/upstream/skills/ntlm-relay-coercion/COERCION_METHODS.md",
+    "bytes": 7546,
+    "sha256": "6a2528446d25d32390ed55416f58fbb1483e21df589920a012cd20ee4d577ac2"
+  },
+  {
+    "source": "skills/ntlm-relay-coercion/SKILL.md",
+    "local": "references/upstream/skills/ntlm-relay-coercion/SKILL.md",
+    "bytes": 8968,
+    "sha256": "ef1cddcca318f3a2439d97bdcd4429cc615287b4058ef8ba4513a7b6cb5aa919"
+  },
+  {
+    "source": "skills/oauth-oidc-misconfiguration/SKILL.md",
+    "local": "references/upstream/skills/oauth-oidc-misconfiguration/SKILL.md",
+    "bytes": 2322,
+    "sha256": "558df7a21e84a306940f577834314e49e13f7e31ba67ed4936e533007a0e53e8"
+  },
+  {
+    "source": "skills/open-redirect/SKILL.md",
+    "local": "references/upstream/skills/open-redirect/SKILL.md",
+    "bytes": 11522,
+    "sha256": "ff08ad872fa5d3ee6de92d53bfc5164769bbe8204aaafa3d6d9226288ef825bc"
+  },
+  {
+    "source": "skills/path-traversal-lfi/SKILL.md",
+    "local": "references/upstream/skills/path-traversal-lfi/SKILL.md",
+    "bytes": 24562,
+    "sha256": "bf001edf437e0435636fd358a3aca71c2b8e6805816f983b0aadba5fd68ce837"
+  },
+  {
+    "source": "skills/prototype-pollution-advanced/KNOWN_GADGETS.md",
+    "local": "references/upstream/skills/prototype-pollution-advanced/KNOWN_GADGETS.md",
+    "bytes": 9604,
+    "sha256": "18fb6cb4785c64ade1ebc54c71d765b32d2040b7097fe3d2a35c6fe501265d6f"
+  },
+  {
+    "source": "skills/prototype-pollution-advanced/SKILL.md",
+    "local": "references/upstream/skills/prototype-pollution-advanced/SKILL.md",
+    "bytes": 11531,
+    "sha256": "10b2f3c1981835627242d39d5128040c5923d5f9b86d621d5d71c8fc1a1a05a6"
+  },
+  {
+    "source": "skills/prototype-pollution/SKILL.md",
+    "local": "references/upstream/skills/prototype-pollution/SKILL.md",
+    "bytes": 8994,
+    "sha256": "6f003280f4c56da1ddd381a9ab9ad776dacc2c1bebd23565ed9c8fb77b34a5ec"
+  },
+  {
+    "source": "skills/race-condition/SKILL.md",
+    "local": "references/upstream/skills/race-condition/SKILL.md",
+    "bytes": 21618,
+    "sha256": "2fc1e1623968b1bf697c30007fcd4793ded8805b6af06b846ca616e897d616bd"
+  },
+  {
+    "source": "skills/recon-and-methodology/SKILL.md",
+    "local": "references/upstream/skills/recon-and-methodology/SKILL.md",
+    "bytes": 12225,
+    "sha256": "e2536d18ddb0aa50676e3c3c30722ad029807216305861ba7c8221454ac80f35"
+  },
+  {
+    "source": "skills/recon-for-sec/SKILL.md",
+    "local": "references/upstream/skills/recon-for-sec/SKILL.md",
+    "bytes": 1561,
+    "sha256": "1602ac0ff01f09ae8c4f0fabc60b41ccd9adc4da183de724b88feb8256d529af"
+  },
+  {
+    "source": "skills/request-smuggling/H2_SMUGGLING_VARIANTS.md",
+    "local": "references/upstream/skills/request-smuggling/H2_SMUGGLING_VARIANTS.md",
+    "bytes": 15513,
+    "sha256": "ce5f555d4a60d4275d46e575597ebbf300434ad54a1df978f832f94a320c754f"
+  },
+  {
+    "source": "skills/request-smuggling/SKILL.md",
+    "local": "references/upstream/skills/request-smuggling/SKILL.md",
+    "bytes": 14765,
+    "sha256": "6469b8e00d95f2dc4862d1d6def6276f5743f3ba99a46f777b856567e4550341"
+  },
+  {
+    "source": "skills/reverse-shell-techniques/SHELL_CHEATSHEET.md",
+    "local": "references/upstream/skills/reverse-shell-techniques/SHELL_CHEATSHEET.md",
+    "bytes": 6263,
+    "sha256": "7809ec19b60d4bae3d609ffabedebf8b58277ce27d159c9f862686ff9faf5942"
+  },
+  {
+    "source": "skills/reverse-shell-techniques/SKILL.md",
+    "local": "references/upstream/skills/reverse-shell-techniques/SKILL.md",
+    "bytes": 8997,
+    "sha256": "443ec805225a72efbbb55bdeaea7416a652394059bbf15c0b6994be53dfe2995"
+  },
+  {
+    "source": "skills/rsa-attack-techniques/RSA_ATTACK_CATALOG.md",
+    "local": "references/upstream/skills/rsa-attack-techniques/RSA_ATTACK_CATALOG.md",
+    "bytes": 10867,
+    "sha256": "3277cea958ced3051e1d7cfcf2ee8c232611d299b387a857d683510036d1515d"
+  },
+  {
+    "source": "skills/rsa-attack-techniques/SKILL.md",
+    "local": "references/upstream/skills/rsa-attack-techniques/SKILL.md",
+    "bytes": 12000,
+    "sha256": "33917f91cf9ae4f0893dd6b9b701e85a51cc29280b4ca8da92894cf4017f0992"
+  },
+  {
+    "source": "skills/saml-sso-assertion-attacks/SKILL.md",
+    "local": "references/upstream/skills/saml-sso-assertion-attacks/SKILL.md",
+    "bytes": 2000,
+    "sha256": "f8c00817762bdc9f4fc399ac20d263c6753ace147c37eb4513ca20c4203604df"
+  },
+  {
+    "source": "skills/sandbox-escape-techniques/PYTHON_SANDBOX_ESCAPE.md",
+    "local": "references/upstream/skills/sandbox-escape-techniques/PYTHON_SANDBOX_ESCAPE.md",
+    "bytes": 9952,
+    "sha256": "f00ec888833920e125133f45d5c4f6a1b696456afa8568b47157b1c020c32b20"
+  },
+  {
+    "source": "skills/sandbox-escape-techniques/SECCOMP_BYPASS.md",
+    "local": "references/upstream/skills/sandbox-escape-techniques/SECCOMP_BYPASS.md",
+    "bytes": 10036,
+    "sha256": "7b292b5006b1677cf31eaf3a34cff38455a7d88e951fb15b97c1bf7433e7275b"
+  },
+  {
+    "source": "skills/sandbox-escape-techniques/SKILL.md",
+    "local": "references/upstream/skills/sandbox-escape-techniques/SKILL.md",
+    "bytes": 9431,
+    "sha256": "ea0ddc8359cfbac302ae5df3dc4c49066e787783bce3a111326ef637abf08119"
+  },
+  {
+    "source": "skills/smart-contract-vulnerabilities/SKILL.md",
+    "local": "references/upstream/skills/smart-contract-vulnerabilities/SKILL.md",
+    "bytes": 12436,
+    "sha256": "58641f7bcd78263edc7892b2bc21c0199a9b4473953eee370c989c1b136568b0"
+  },
+  {
+    "source": "skills/smart-contract-vulnerabilities/SOLIDITY_VULN_PATTERNS.md",
+    "local": "references/upstream/skills/smart-contract-vulnerabilities/SOLIDITY_VULN_PATTERNS.md",
+    "bytes": 11693,
+    "sha256": "27061014c65693866241caf705c9ad69a05fe4c59b9a61d5c6987dc3a964d3ff"
+  },
+  {
+    "source": "skills/sqli-sql-injection/SCENARIOS.md",
+    "local": "references/upstream/skills/sqli-sql-injection/SCENARIOS.md",
+    "bytes": 14924,
+    "sha256": "b0c6d49a2398356f29f4a02441db4b326ce34ecb3470fa23e8b32ffce46ef630"
+  },
+  {
+    "source": "skills/sqli-sql-injection/SKILL.md",
+    "local": "references/upstream/skills/sqli-sql-injection/SKILL.md",
+    "bytes": 15455,
+    "sha256": "35e31bc52adebb1e9b42bdff0ed002703d2c6bfe30a560d833bea2191c2b570d"
+  },
+  {
+    "source": "skills/sqli-sql-injection/SQLMAP_ADVANCED.md",
+    "local": "references/upstream/skills/sqli-sql-injection/SQLMAP_ADVANCED.md",
+    "bytes": 17939,
+    "sha256": "9e37dc1a05528fdfd8070cbde8e17f79f701fa6d702c731ae5a2d305ded50da3"
+  },
+  {
+    "source": "skills/ssrf-server-side-request-forgery/SCENARIOS.md",
+    "local": "references/upstream/skills/ssrf-server-side-request-forgery/SCENARIOS.md",
+    "bytes": 7458,
+    "sha256": "97e1f727ca99be0f8b405e716b3779a190d215a87020bd226d7b782bb697176b"
+  },
+  {
+    "source": "skills/ssrf-server-side-request-forgery/SKILL.md",
+    "local": "references/upstream/skills/ssrf-server-side-request-forgery/SKILL.md",
+    "bytes": 11349,
+    "sha256": "c3502de5ddbe5dce06d8c78986667813aec2239158b94dea3195775427063c2f"
+  },
+  {
+    "source": "skills/ssrf-server-side-request-forgery/URL_PARSER_TRICKS.md",
+    "local": "references/upstream/skills/ssrf-server-side-request-forgery/URL_PARSER_TRICKS.md",
+    "bytes": 20891,
+    "sha256": "bcf54456238f45693a041cc84679667bc31cd44e18389f124901e3d7a146250e"
+  },
+  {
+    "source": "skills/ssti-server-side-template-injection/ENGINE_PAYLOADS.md",
+    "local": "references/upstream/skills/ssti-server-side-template-injection/ENGINE_PAYLOADS.md",
+    "bytes": 10457,
+    "sha256": "14bfd0c0a01a73a603ff962c44b9f17f75101dcb3dd2e330609b0ac51effa77b"
+  },
+  {
+    "source": "skills/ssti-server-side-template-injection/SCENARIOS.md",
+    "local": "references/upstream/skills/ssti-server-side-template-injection/SCENARIOS.md",
+    "bytes": 9291,
+    "sha256": "e53625cdf8992b36af65f1d3088e612dc4f11b626296e63c25f460bcebcffc56"
+  },
+  {
+    "source": "skills/ssti-server-side-template-injection/SKILL.md",
+    "local": "references/upstream/skills/ssti-server-side-template-injection/SKILL.md",
+    "bytes": 11672,
+    "sha256": "f03a7bd241d78029b1ac660513c72269141f4e8ecf97b8c534484b4fb266a789"
+  },
+  {
+    "source": "skills/stack-overflow-and-rop/ROP_ADVANCED_TECHNIQUES.md",
+    "local": "references/upstream/skills/stack-overflow-and-rop/ROP_ADVANCED_TECHNIQUES.md",
+    "bytes": 8963,
+    "sha256": "9a2c2fc6e54cd9b31ae7fb8c85db62cfaf7895f16d72f7a2e2054b65bd328258"
+  },
+  {
+    "source": "skills/stack-overflow-and-rop/SKILL.md",
+    "local": "references/upstream/skills/stack-overflow-and-rop/SKILL.md",
+    "bytes": 11185,
+    "sha256": "f915394bc7aa096771f2f6d91aef09f705414f3c6376a7e2083de38b6eead0c7"
+  },
+  {
+    "source": "skills/steganography-techniques/SKILL.md",
+    "local": "references/upstream/skills/steganography-techniques/SKILL.md",
+    "bytes": 11016,
+    "sha256": "6a12e4aa790c50ad4a2172e3de9666b25dc08395aec710cfade98a75af13d51f"
+  },
+  {
+    "source": "skills/steganography-techniques/STEGO_TOOLS_GUIDE.md",
+    "local": "references/upstream/skills/steganography-techniques/STEGO_TOOLS_GUIDE.md",
+    "bytes": 6646,
+    "sha256": "553a27fd9559248292650b4a71221cc33749af5cd83432681a20cbecbfb6d378"
+  },
+  {
+    "source": "skills/subdomain-takeover/SKILL.md",
+    "local": "references/upstream/skills/subdomain-takeover/SKILL.md",
+    "bytes": 10857,
+    "sha256": "cc79ff339a65b20a8c75dc6a18b8c0e5c4f807df338b9c06c7f928fa8f0a0ea3"
+  },
+  {
+    "source": "skills/symbolic-execution-tools/ANGR_COOKBOOK.md",
+    "local": "references/upstream/skills/symbolic-execution-tools/ANGR_COOKBOOK.md",
+    "bytes": 11155,
+    "sha256": "28462261af9f254f729ee469f8c3aab85417c5c10246a66922c8f18edb0d3cbd"
+  },
+  {
+    "source": "skills/symbolic-execution-tools/SKILL.md",
+    "local": "references/upstream/skills/symbolic-execution-tools/SKILL.md",
+    "bytes": 12398,
+    "sha256": "cc2de553d2f1037b5d096e7eb7ec0554b23f3cc5d493daf6a514ee53dfbab75b"
+  },
+  {
+    "source": "skills/symmetric-cipher-attacks/BLOCK_CIPHER_ATTACKS.md",
+    "local": "references/upstream/skills/symmetric-cipher-attacks/BLOCK_CIPHER_ATTACKS.md",
+    "bytes": 10785,
+    "sha256": "22d158af2feec0488bc5a32a5ba1d1716dd51447e44e38abbbe8c7d7de4cac46"
+  },
+  {
+    "source": "skills/symmetric-cipher-attacks/SKILL.md",
+    "local": "references/upstream/skills/symmetric-cipher-attacks/SKILL.md",
+    "bytes": 14622,
+    "sha256": "892f990cf51ff722dad68050219b55086a60e7085ff6d4ad191003f8fcc94d24"
+  },
+  {
+    "source": "skills/traffic-analysis-pcap/SKILL.md",
+    "local": "references/upstream/skills/traffic-analysis-pcap/SKILL.md",
+    "bytes": 11821,
+    "sha256": "2bc48c779df9e6173da753f9ed9d9251297bbf61d27cab8aa7792341c5b669c0"
+  },
+  {
+    "source": "skills/tunneling-and-pivoting/SKILL.md",
+    "local": "references/upstream/skills/tunneling-and-pivoting/SKILL.md",
+    "bytes": 9322,
+    "sha256": "d3e413765f2dac9f5d770f61ab3d5459746fa55660f8431497ab32b7ecd783e5"
+  },
+  {
+    "source": "skills/type-juggling/SKILL.md",
+    "local": "references/upstream/skills/type-juggling/SKILL.md",
+    "bytes": 11701,
+    "sha256": "b8da531733cb205c89b73599229c83ffa7f0aa4e49cd8a02347402e4f3962a18"
+  },
+  {
+    "source": "skills/unauthorized-access-common-services/PORT_SERVICE_MATRIX.md",
+    "local": "references/upstream/skills/unauthorized-access-common-services/PORT_SERVICE_MATRIX.md",
+    "bytes": 8315,
+    "sha256": "82973262a013ebbfebdbd8015516e7cd38ecf8faf84a7498f04fc48aee12d3b0"
+  },
+  {
+    "source": "skills/unauthorized-access-common-services/SKILL.md",
+    "local": "references/upstream/skills/unauthorized-access-common-services/SKILL.md",
+    "bytes": 10045,
+    "sha256": "cdfdc548c25709265857679d2f55aa003da426e186fe31a7652e394d77f43250"
+  },
+  {
+    "source": "skills/upload-insecure-files/SCENARIOS.md",
+    "local": "references/upstream/skills/upload-insecure-files/SCENARIOS.md",
+    "bytes": 4047,
+    "sha256": "14da1d123b8f39ec784612279594a25a04566bacd35c14bdbaebda0096bbdaa3"
+  },
+  {
+    "source": "skills/upload-insecure-files/SKILL.md",
+    "local": "references/upstream/skills/upload-insecure-files/SKILL.md",
+    "bytes": 18279,
+    "sha256": "543343d08d493ab33a3569fce20ff950ffaf8953e9cafd630a1ddf9fd01f78e8"
+  },
+  {
+    "source": "skills/vm-and-bytecode-reverse/SKILL.md",
+    "local": "references/upstream/skills/vm-and-bytecode-reverse/SKILL.md",
+    "bytes": 14951,
+    "sha256": "4da387769cea8a3c17ba2fa919771c24d122cc52eb58be3e95e666e4916886b1"
+  },
+  {
+    "source": "skills/waf-bypass-techniques/SKILL.md",
+    "local": "references/upstream/skills/waf-bypass-techniques/SKILL.md",
+    "bytes": 10828,
+    "sha256": "28544c354da1c57a059d67b18ca95585793506c3e85f98ab6d4694b78eb3d6fc"
+  },
+  {
+    "source": "skills/waf-bypass-techniques/WAF_PRODUCT_MATRIX.md",
+    "local": "references/upstream/skills/waf-bypass-techniques/WAF_PRODUCT_MATRIX.md",
+    "bytes": 9911,
+    "sha256": "cce78f77b2d642ff79d648a178cf9a4466003ef10881eee21fb999ea3abdf8e6"
+  },
+  {
+    "source": "skills/web-cache-deception/CACHE_POISONING_TECHNIQUES.md",
+    "local": "references/upstream/skills/web-cache-deception/CACHE_POISONING_TECHNIQUES.md",
+    "bytes": 18104,
+    "sha256": "7c1666b9211c94cb833ce20b38ea6f8395f0cad02e7bcc217b4e764fddec2ed3"
+  },
+  {
+    "source": "skills/web-cache-deception/SKILL.md",
+    "local": "references/upstream/skills/web-cache-deception/SKILL.md",
+    "bytes": 6693,
+    "sha256": "5fce05f5c8b8cc1047ef1563e86ca7c738007f183fb4d57475724de8ef3a48df"
+  },
+  {
+    "source": "skills/websocket-security/SKILL.md",
+    "local": "references/upstream/skills/websocket-security/SKILL.md",
+    "bytes": 14098,
+    "sha256": "bf3c69684d43b6d396c72aa7bcec9eb0fb3665efbdc7ddd6309f215602b66ff7"
+  },
+  {
+    "source": "skills/windows-av-evasion/AMSI_BYPASS_TECHNIQUES.md",
+    "local": "references/upstream/skills/windows-av-evasion/AMSI_BYPASS_TECHNIQUES.md",
+    "bytes": 8939,
+    "sha256": "7de126bf53814963a39ed3e3b754e39098072c5e30fea63c2b61dba1e883d4fc"
+  },
+  {
+    "source": "skills/windows-av-evasion/SKILL.md",
+    "local": "references/upstream/skills/windows-av-evasion/SKILL.md",
+    "bytes": 11832,
+    "sha256": "86506b6e5bf2b6d49b14e0b6c5804ab628fc56f153b12173e2993e5798402c97"
+  },
+  {
+    "source": "skills/windows-lateral-movement/CREDENTIAL_DUMPING.md",
+    "local": "references/upstream/skills/windows-lateral-movement/CREDENTIAL_DUMPING.md",
+    "bytes": 8751,
+    "sha256": "56d14fce3f86c32bd5b4391c4c8777a0184eaaa1969c60b457b74d6c9ac9a2b9"
+  },
+  {
+    "source": "skills/windows-lateral-movement/SKILL.md",
+    "local": "references/upstream/skills/windows-lateral-movement/SKILL.md",
+    "bytes": 10137,
+    "sha256": "44928f55a021dad2ffbf939695853b8f26ebdc7f7699924f35e7bd15fcb96c96"
+  },
+  {
+    "source": "skills/windows-privilege-escalation/SKILL.md",
+    "local": "references/upstream/skills/windows-privilege-escalation/SKILL.md",
+    "bytes": 10789,
+    "sha256": "f9a84405529a5921861e603c917dc079fa473af3ba113afbb6710c53d6b310ab"
+  },
+  {
+    "source": "skills/windows-privilege-escalation/TOKEN_POTATO_TRICKS.md",
+    "local": "references/upstream/skills/windows-privilege-escalation/TOKEN_POTATO_TRICKS.md",
+    "bytes": 7366,
+    "sha256": "1468247363b3b64f172ce8b3c9adb3f261c583130b92758214fdedc2c2a958e4"
+  },
+  {
+    "source": "skills/windows-privilege-escalation/UAC_BYPASS_METHODS.md",
+    "local": "references/upstream/skills/windows-privilege-escalation/UAC_BYPASS_METHODS.md",
+    "bytes": 8394,
+    "sha256": "97aec6e0a775fb7abd8897c3f7c089c63c9068ab306b2c0082821c7d8e3f720f"
+  },
+  {
+    "source": "skills/xslt-injection/SKILL.md",
+    "local": "references/upstream/skills/xslt-injection/SKILL.md",
+    "bytes": 10407,
+    "sha256": "97b26d8032a27c357e1cad6275d7bfa317b2f12e84cd7b5a18fb48245d52cda1"
+  },
+  {
+    "source": "skills/xss-cross-site-scripting/ADVANCED_XSS_TRICKS.md",
+    "local": "references/upstream/skills/xss-cross-site-scripting/ADVANCED_XSS_TRICKS.md",
+    "bytes": 8959,
+    "sha256": "d488362c98d410db05682b299bbb8e93a7631b9a25987633c72427b2edebcacb"
+  },
+  {
+    "source": "skills/xss-cross-site-scripting/SCENARIOS.md",
+    "local": "references/upstream/skills/xss-cross-site-scripting/SCENARIOS.md",
+    "bytes": 8736,
+    "sha256": "9b97464620321060d64149f434a9cbfa3823ed3b8a0855373ff71534ab47e774"
+  },
+  {
+    "source": "skills/xss-cross-site-scripting/SKILL.md",
+    "local": "references/upstream/skills/xss-cross-site-scripting/SKILL.md",
+    "bytes": 13420,
+    "sha256": "7ff26b11d7ef321d7f1863ce7c2d2cba90b1b43c09c9054916abcd2ae631aebe"
+  },
+  {
+    "source": "skills/xxe-xml-external-entity/SCENARIOS.md",
+    "local": "references/upstream/skills/xxe-xml-external-entity/SCENARIOS.md",
+    "bytes": 3046,
+    "sha256": "971911a3ff4fc29691c7eecb426a2bc81f0190071990402cc0c3636848d4538f"
+  },
+  {
+    "source": "skills/xxe-xml-external-entity/SKILL.md",
+    "local": "references/upstream/skills/xxe-xml-external-entity/SKILL.md",
+    "bytes": 16250,
+    "sha256": "3be824e642747875a04b24a6efb11f0f45f40900180ca80a30f9a7d831622cd7"
+  }
+]

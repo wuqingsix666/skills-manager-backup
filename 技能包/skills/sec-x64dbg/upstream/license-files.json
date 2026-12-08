@@ -1,0 +1,14 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 36298,
+    "sha256": "1791b618e0aab8312274d6d229e692a680cc633676cd7f87e189f79097951f92"
+  },
+  {
+    "source": "docs/licenses.md",
+    "local": "references/upstream/docs/licenses.md",
+    "bytes": 1149,
+    "sha256": "fee8060e66c2b814e7fac90facb46158894a7e79f8b7e30dd61043ff74fbdf56"
+  }
+]

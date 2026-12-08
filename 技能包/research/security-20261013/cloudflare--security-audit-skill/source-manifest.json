@@ -1,0 +1,101 @@
+{
+  "repo": "cloudflare/security-audit-skill",
+  "ref": "main",
+  "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+  "fetchedAtUTC": "2026-10-13T06:38:40.902939+00:00",
+  "selectionOnly": true,
+  "fileCount": 11,
+  "totalBytes": 183165,
+  "requestedPathsAbsentAtCommit": [],
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/README.md",
+      "bytes": 6950,
+      "gitBlobSha": "c80305c88cd5087db37f76a0d230c1fc092c864c",
+      "sha256": "55e793bbea3563f8246735997c07aaee360e043eeb626f0b56ea6161c8618ae7"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE",
+      "bytes": 1078,
+      "gitBlobSha": "6dbc9ecb3a5b9080e95b962869e8c7ab16cfdc20",
+      "sha256": "e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391"
+    },
+    {
+      "path": "skills/security-audit/SKILL.md",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/SKILL.md",
+      "bytes": 22026,
+      "gitBlobSha": "92178dad304d3f63e37582a297026a7874e12c62",
+      "sha256": "5e3e96a1e438d8f35fef0a1e38f02d4f00e2bdf910401b7dfe00e6779c6dac85"
+    },
+    {
+      "path": "skills/security-audit/RECONNAISSANCE.md",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/RECONNAISSANCE.md",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/RECONNAISSANCE.md",
+      "bytes": 15902,
+      "gitBlobSha": "1a170a93ab76b93dc5ac268a5b690beb423a8aa9",
+      "sha256": "02ca887aca84de8ae137f1891bd2f0a54f28d3fa6da92a27f54734382b3381a2"
+    },
+    {
+      "path": "skills/security-audit/HUNTING.md",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/HUNTING.md",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/HUNTING.md",
+      "bytes": 22446,
+      "gitBlobSha": "377d4dcfbe88a049379448cd7892717185401597",
+      "sha256": "71c121decea1322c47c718f6e110f1a892980bb4266bd7ac55ef043a213ade09"
+    },
+    {
+      "path": "skills/security-audit/VALIDATION-AND-REPORTING.md",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/VALIDATION-AND-REPORTING.md",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/VALIDATION-AND-REPORTING.md",
+      "bytes": 17843,
+      "gitBlobSha": "5e200d7387e665e53e0e4190fa4a5814c334c507",
+      "sha256": "b892470cb89bb31f33403e050d4bdfbe2cdaef940ade1496fa65e32b2e129449"
+    },
+    {
+      "path": "skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+      "bytes": 12300,
+      "gitBlobSha": "1a099fa575cf52a61e9a627f91b61015120fa517",
+      "sha256": "4f3066dffa23c5635859187be9b96c32f2aff29a688186b91ff0c63e47d62b5c"
+    },
+    {
+      "path": "skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+      "bytes": 7798,
+      "gitBlobSha": "0cba1fa463b62c9b0caba710a201e29c1eecd0ec",
+      "sha256": "307dcb3e24d292715c4a041190e7bb135646a37eb6187619ae01d000a634a4ad"
+    },
+    {
+      "path": "skills/security-audit/report-schema.json",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/report-schema.json",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/report-schema.json",
+      "bytes": 14494,
+      "gitBlobSha": "55815a3687a45fff63d8ebf20068611bd6ad6d9a",
+      "sha256": "6575c9de4a62255699ea052ebf9a49ebfb373a32891bcd89af6f55cc84b35519"
+    },
+    {
+      "path": "skills/security-audit/validate-findings.cjs",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/validate-findings.cjs",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs",
+      "bytes": 28806,
+      "gitBlobSha": "2843feceddb7e30bf10d6e4f7bbe6640e4c57799",
+      "sha256": "e85f232e36bfac0f866f244da50376692d6b45c690beadcb00608b0e6c8b5283"
+    },
+    {
+      "path": "skills/security-audit/validate-coverage-ledger.cjs",
+      "localPath": "research/security-20261013/cloudflare--security-audit-skill/upstream/skills/security-audit/validate-coverage-ledger.cjs",
+      "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-coverage-ledger.cjs",
+      "bytes": 33522,
+      "gitBlobSha": "0ef58657bef18b26a92321df6c8e3d31bc8e6659",
+      "sha256": "2eb280bd2e33c002916f86db9b29f9edfedb6454e5db973c766290465b868ac8"
+    }
+  ],
+  "upstreamCodeExecuted": false
+}

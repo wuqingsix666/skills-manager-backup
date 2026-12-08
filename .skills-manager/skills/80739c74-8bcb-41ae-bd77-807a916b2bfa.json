@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80739c74-8bcb-41ae-bd77-807a916b2bfa",
+  "path": "rev-symbol",
+  "path_key": "rev-symbol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

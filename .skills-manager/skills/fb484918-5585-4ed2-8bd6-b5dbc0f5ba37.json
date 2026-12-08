@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb484918-5585-4ed2-8bd6-b5dbc0f5ba37",
+  "path": "rev-struct",
+  "path_key": "rev-struct",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

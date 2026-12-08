@@ -1,0 +1,20 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 11357,
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "gradle/spotless/license.java",
+    "local": "references/upstream/gradle/spotless/license.java",
+    "bytes": 739,
+    "sha256": "696de0857d2356ece92e8fa2f38313b62ba5df3d1d34ba002ca57d4b13035bc2"
+  },
+  {
+    "source": "zap/src/main/dist/license/COPYING",
+    "local": "references/upstream/zap/src/main/dist/license/COPYING",
+    "bytes": 26992,
+    "sha256": "6d7965f34e8dcf5dd2edec4ee1119dfebeb6c15ce6d3f46f5aa00cf1a05310f9"
+  }
+]

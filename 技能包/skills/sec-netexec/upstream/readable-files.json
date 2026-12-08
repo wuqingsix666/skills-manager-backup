@@ -1,0 +1,92 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 1420,
+    "sha256": "0f6117039598c809f6e72665f6914df590d7cbf083345826296f9c3317d131ac"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 721,
+    "sha256": "23527998c4a1bf84df3ef68a250c44da75df264523911314eb787eca8a49ccfa"
+  },
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 2911,
+    "sha256": "86c6f30d498804ae7d5d8b9eb0bb799ba5e5719835eb55ecbadf02544436611d"
+  },
+  {
+    "source": "AGENTS.md",
+    "local": "references/upstream/AGENTS.md",
+    "bytes": 3798,
+    "sha256": "a1e195a9dda84f1747e946158887fde944bd0742fd3037ecb71e1ed941eb1a7d"
+  },
+  {
+    "source": "AI_POLICY.md",
+    "local": "references/upstream/AI_POLICY.md",
+    "bytes": 4063,
+    "sha256": "aa309cceaa53da3c29f2ef6c9851700d05cf5d43609e0824f5c516cc45c329e6"
+  },
+  {
+    "source": "CODE_OF_CONDUCT.md",
+    "local": "references/upstream/CODE_OF_CONDUCT.md",
+    "bytes": 5403,
+    "sha256": "12dceb169715ebd970f720d7da48ece2a393a95faedb1ab04b40781e295fde66"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 2503,
+    "sha256": "080a63fac1f0187f0441b0f056f7d62dd5303c8f4b528ba7272b11090537d9f5"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 1067,
+    "sha256": "269473792e0b7904b68c8427eb2e7b479d974515962a33c80d2c93bf744eed29"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 1365,
+    "sha256": "e3bf20cad32335082f5d536aed6aa4e50ebdeab93f7b2ffb814b2a4719d93182"
+  },
+  {
+    "source": "Makefile",
+    "local": "references/upstream/Makefile",
+    "bytes": 560,
+    "sha256": "fcd106bf2863e819154730a70d1352b5c82383eda3c92db0f9e9ae6ce6602453"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 4002,
+    "sha256": "136c27a0f9b8f9f215ed393082b22599147356d86c111d477b4310aebf3bf7e9"
+  },
+  {
+    "source": "build_collector.py",
+    "local": "references/upstream/build_collector.py",
+    "bytes": 2136,
+    "sha256": "afc4cfd54e0514aa75d03427aa2aabc949bae7f3b22c3156112e495af6c670dd"
+  },
+  {
+    "source": "nxc/cli.py",
+    "local": "references/upstream/nxc/cli.py",
+    "bytes": 9394,
+    "sha256": "5a9600a0b775bc001dce3740f23207b81e1440d76c05145f15ad5d101bb79909"
+  },
+  {
+    "source": "pyproject.toml",
+    "local": "references/upstream/pyproject.toml",
+    "bytes": 3725,
+    "sha256": "951560ee1fb0619529769d733f73fd5816835a480e3fd2ab0d2917a0ba1d5605"
+  },
+  {
+    "source": "tests/README.md",
+    "local": "references/upstream/tests/README.md",
+    "bytes": 640,
+    "sha256": "963f2bad2d5d56636b936cf33aedfff3618360cca3dd7b0775bfdf8d469d0b32"
+  }
+]

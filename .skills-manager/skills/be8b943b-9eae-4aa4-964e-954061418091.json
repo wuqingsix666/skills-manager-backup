@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be8b943b-9eae-4aa4-964e-954061418091",
+  "path": "xlsx",
+  "path_key": "xlsx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

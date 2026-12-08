@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c10253db-b54e-4a4a-bf6d-ed40b001a1e3",
+  "path": "dsh-skills",
+  "path_key": "dsh-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

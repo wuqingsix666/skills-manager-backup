@@ -1,0 +1,32 @@
+[
+  {
+    "source": "LICENSE.md",
+    "local": "references/upstream/LICENSE.md",
+    "bytes": 34283,
+    "sha256": "ad858d53cae05eed9531ecd4c467440803acffe34c69de7b88e03affc5b6a1bd"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/LicensePage.scss",
+    "local": "references/upstream/app/renderer/src/main/src/pages/LicensePage.scss",
+    "bytes": 58,
+    "sha256": "75edde3133d1a28eee460a2def5ea602b0d6ca4f24d819204a71cc9581c95240"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/LicensePage.tsx",
+    "local": "references/upstream/app/renderer/src/main/src/pages/LicensePage.tsx",
+    "bytes": 4190,
+    "sha256": "8e16b9b04af446c93dc97c5cab39120740e97db2af1f74af7172aef8e0438ac3"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.module.scss",
+    "local": "references/upstream/app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.module.scss",
+    "bytes": 1412,
+    "sha256": "65284cb82b385948e47de0d5fd4f38c8ba3e53bfe8828022c5182ee8254c8871"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.tsx",
+    "local": "references/upstream/app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.tsx",
+    "bytes": 23950,
+    "sha256": "df7d9e8478e39f5dd8dc55eb35a04fa96b2bd9cb7b2d5daaf6e3631ccae40dce"
+  }
+]

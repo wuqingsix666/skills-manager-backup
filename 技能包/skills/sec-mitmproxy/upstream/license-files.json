@@ -1,0 +1,32 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 1079,
+    "sha256": "cc4ab04ed7180af6c0ede7147f9ec2aa05212c088d7b3c8e38bbffe91c9c8f82"
+  },
+  {
+    "source": "mitmproxy/contrib/click/LICENSE.BSD-3",
+    "local": "references/upstream/mitmproxy/contrib/click/LICENSE.BSD-3",
+    "bytes": 1475,
+    "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+  },
+  {
+    "source": "mitmproxy/contrib/kaitaistruct/LICENSE",
+    "local": "references/upstream/mitmproxy/contrib/kaitaistruct/LICENSE",
+    "bytes": 79,
+    "sha256": "9ee5a050535fc34b0b9bf45231e50b29cec6fb4b011af255e1f2dfd161cebb55"
+  },
+  {
+    "source": "release/installbuilder/license.xml.enc",
+    "local": "references/upstream/release/installbuilder/license.xml.enc",
+    "bytes": 780,
+    "sha256": "55bdf365abd2f84acb3e03c6cd6c976f6cc33e3b5ad4b63635214649e31f389f"
+  },
+  {
+    "source": "test/wg-test-client/LICENSE",
+    "local": "references/upstream/test/wg-test-client/LICENSE",
+    "bytes": 3537,
+    "sha256": "3cae24aa4e2fa764f35b4554a108359e627905ddedbc3d662a90969a59643474"
+  }
+]

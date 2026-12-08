@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0126b9a2-2c27-45db-9552-03b001c59aa3",
+  "path": "pptx-generator",
+  "path_key": "pptx-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

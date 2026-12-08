@@ -1,0 +1,488 @@
+[
+  {
+    "source": ".air.debug.toml",
+    "local": "references/upstream/.air.debug.toml",
+    "bytes": 1594,
+    "sha256": "49da4af41210139f2d29c234d9d8f881aed2c30751e2bf8c5f8f5317e6003396"
+  },
+  {
+    "source": ".air.toml",
+    "local": "references/upstream/.air.toml",
+    "bytes": 1474,
+    "sha256": "71e85b06ff5a28ffb97ce9384f63e10a498f1c63d021153212bb5ae4a105c609"
+  },
+  {
+    "source": ".coderabbit.yaml",
+    "local": "references/upstream/.coderabbit.yaml",
+    "bytes": 1087,
+    "sha256": "7c7d89bc94cf5993b5e4f80fa521c94940f314c3a5bc7d56a5d4eb99b39a34f3"
+  },
+  {
+    "source": ".custom-gcl.yml",
+    "local": "references/upstream/.custom-gcl.yml",
+    "bytes": 848,
+    "sha256": "0aeda237c38c586f536710503d4f4af974eea4f04e981f1c93a4bf9da4a7ba36"
+  },
+  {
+    "source": ".devcontainer/docker-compose.yml",
+    "local": "references/upstream/.devcontainer/docker-compose.yml",
+    "bytes": 967,
+    "sha256": "c3a3cfd9a87bf779171874fa5329eb5f87e3f42d26cfbd56277a0ee9ea223179"
+  },
+  {
+    "source": ".dora.yaml",
+    "local": "references/upstream/.dora.yaml",
+    "bytes": 824,
+    "sha256": "1116119073848eed90ae9dbee329e4d263841b56f550b20f0cefe639b1c2a426"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug-report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug-report.md",
+    "bytes": 2218,
+    "sha256": "53ed2273df35d24e019e083e4666b06b35808203fe9929353ff43d346c4bc30d"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature-request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature-request.md",
+    "bytes": 934,
+    "sha256": "466085d30d4b85e7701b205caa7b099d32e0f8d69d790b120523ede7b3e9e6b9"
+  },
+  {
+    "source": ".github/pull_request_template.md",
+    "local": "references/upstream/.github/pull_request_template.md",
+    "bytes": 1720,
+    "sha256": "6dff8a493c329810e2c546e4fc422fdc55e0632d4fe5dc0651891ef0657c1eba"
+  },
+  {
+    "source": ".golangci.json",
+    "local": "references/upstream/.golangci.json",
+    "bytes": 2880,
+    "sha256": "c07acc4cb3d736a8d0342094bf9eae123babc2c812903988bd610aa257d454db"
+  },
+  {
+    "source": ".grype.yaml",
+    "local": "references/upstream/.grype.yaml",
+    "bytes": 746,
+    "sha256": "f4424cab7d6ccdd8231d04b4cddd041cf8fccaf23bf06dc663b9d712f23090f7"
+  },
+  {
+    "source": ".mockery.yml",
+    "local": "references/upstream/.mockery.yml",
+    "bytes": 1088,
+    "sha256": "fe02b45344bd29891ea1d193f66167b4c3185a1ce39ee3712b9f62ebcacd7954"
+  },
+  {
+    "source": ".yarnrc.yml",
+    "local": "references/upstream/.yarnrc.yml",
+    "bytes": 1557,
+    "sha256": "09c219fa43aed7535f1b1e606b08d4cc9811267f508054642bd6007f5a6b0dfe"
+  },
+  {
+    "source": "AGENTS.md",
+    "local": "references/upstream/AGENTS.md",
+    "bytes": 4303,
+    "sha256": "7932315ab97c385b919e7a0d14d90b3651ab15621c8a80fbf4bcc121d399fedf"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 289,
+    "sha256": "57212ae50ec2dc38e7e74f52feed9db764b20fdae923fa9b0de0b05003bd57f5"
+  },
+  {
+    "source": "CONTRIBUTORS.md",
+    "local": "references/upstream/CONTRIBUTORS.md",
+    "bytes": 7861,
+    "sha256": "aec0a993a5c4ca33a5fd671d40835e2aae8238e6c9613a596ca44cb6ceaa3540"
+  },
+  {
+    "source": "DEVREADME.md",
+    "local": "references/upstream/DEVREADME.md",
+    "bytes": 3717,
+    "sha256": "edcde60004217d299a021317def8b33c3e29b1ff28a73172960ecb333a03a9cd"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "LICENSE.go.header",
+    "local": "references/upstream/LICENSE.go.header",
+    "bytes": 619,
+    "sha256": "47ff1ba5512b3e9289990c4a33f5dd20009980a6f597e984af2a6d395faa4ae1"
+  },
+  {
+    "source": "LICENSE.header",
+    "local": "references/upstream/LICENSE.header",
+    "bytes": 577,
+    "sha256": "9e95a5ae7c9f9ce31b91babb097e76b27c9d6caabc648c4c6e63c810a34a5b9e"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 4091,
+    "sha256": "3ba7971d833fb40f79e839343f4d0a03f3891cd510696a4929927b76a2ea6e89"
+  },
+  {
+    "source": "cmd/api/src/api/tools/PG_MIGRATE.md",
+    "local": "references/upstream/cmd/api/src/api/tools/PG_MIGRATE.md",
+    "bytes": 1955,
+    "sha256": "1ef1b99a8c413e64746107b987ec4f0b0f9fb6bb3babb3c7c7506a3017f2248d"
+  },
+  {
+    "source": "cmd/api/src/database/migration/migration.md",
+    "local": "references/upstream/cmd/api/src/database/migration/migration.md",
+    "bytes": 6003,
+    "sha256": "b0f37333cd9a68a1347694d6efa08b2e1064c8b969c403aca4424c6cc3f82d93"
+  },
+  {
+    "source": "cmd/api/src/database/upsert_schema_architecture.md",
+    "local": "references/upstream/cmd/api/src/database/upsert_schema_architecture.md",
+    "bytes": 19325,
+    "sha256": "cbf1e97a2536946b764ab9123b17c495f26d5ceb97e6631ef6cf8f5f9b999afd"
+  },
+  {
+    "source": "cmd/api/src/services/entrypoint.go",
+    "local": "references/upstream/cmd/api/src/services/entrypoint.go",
+    "bytes": 11526,
+    "sha256": "b0d5dd359a11e0f5b06f43491fd8b85e2265e887cf64311f6c932025c739a58e"
+  },
+  {
+    "source": "cmd/api/src/services/entrypoint_test.go",
+    "local": "references/upstream/cmd/api/src/services/entrypoint_test.go",
+    "bytes": 3955,
+    "sha256": "0bf08e2c95371a942f2793d80d68e52ca096178bc791c3e0a09835ff46f7af84"
+  },
+  {
+    "source": "cmd/ui/README.md",
+    "local": "references/upstream/cmd/ui/README.md",
+    "bytes": 1643,
+    "sha256": "835c1e35bde40327aee550a879168cd90eee4091000b6e32831b41c246425aa8"
+  },
+  {
+    "source": "cmd/ui/package.json",
+    "local": "references/upstream/cmd/ui/package.json",
+    "bytes": 4901,
+    "sha256": "094c64077fc51aabd936c09c4dc9516a4075d94f005c92063268762f16418d05"
+  },
+  {
+    "source": "cmd/ui/src/rendering/RENDERING.md",
+    "local": "references/upstream/cmd/ui/src/rendering/RENDERING.md",
+    "bytes": 3369,
+    "sha256": "4dff545a8bb2e0c21776a0770f5bdaa664ed16dc1d6059970ddd8ae888ac5ac3"
+  },
+  {
+    "source": "cmd/ui/tests/README.md",
+    "local": "references/upstream/cmd/ui/tests/README.md",
+    "bytes": 10691,
+    "sha256": "05006d355dc32daf67a910ec214fa071cadf82c72452de011e022ade11b2025a"
+  },
+  {
+    "source": "debian/README.md",
+    "local": "references/upstream/debian/README.md",
+    "bytes": 548,
+    "sha256": "b168dff049641bfe75944d9f087de607d0f54f0bf253a73b690bd0ffb75cfb2d"
+  },
+  {
+    "source": "debian/copyright",
+    "local": "references/upstream/debian/copyright",
+    "bytes": 350,
+    "sha256": "9da090011e49898020c5396ad48e7e9360c21d30162e5df17debafd53e56d086"
+  },
+  {
+    "source": "docker-compose.dev.yml",
+    "local": "references/upstream/docker-compose.dev.yml",
+    "bytes": 10287,
+    "sha256": "308d8de4507e05348508c37dd9a4ac6f8f223ceaf37dda25b7f4ba9412684fc0"
+  },
+  {
+    "source": "docker-compose.testing.yml",
+    "local": "references/upstream/docker-compose.testing.yml",
+    "bytes": 1530,
+    "sha256": "b3f929cdb37317fdf52f06b8bc93dd2cf53d8bc1687b22ead3ce0ad95dd129ab"
+  },
+  {
+    "source": "docker-compose.watch.yml",
+    "local": "references/upstream/docker-compose.watch.yml",
+    "bytes": 1396,
+    "sha256": "1438f0f73991d1712686ec6fe168c566f1aca61126d5dc98e50e01383be17775"
+  },
+  {
+    "source": "docs/README.MD",
+    "local": "references/upstream/docs/README.MD",
+    "bytes": 553,
+    "sha256": "e52f419904d0f0af67fa2fc698f5a91c050294410aa3072aaaaca703b9f395c9"
+  },
+  {
+    "source": "examples/docker-compose/README.md",
+    "local": "references/upstream/examples/docker-compose/README.md",
+    "bytes": 10490,
+    "sha256": "a0f0a24c2ae20740bd2da7d0eaf76fe76afdf69b4245d8301ca8c45a05df6b54"
+  },
+  {
+    "source": "examples/docker-compose/docker-compose.yml",
+    "local": "references/upstream/examples/docker-compose/docker-compose.yml",
+    "bytes": 3902,
+    "sha256": "6622888d5d94cee46f208d48e83bfcf01461651f79f41efa74049c005b7ec668"
+  },
+  {
+    "source": "examples/helm/README.md",
+    "local": "references/upstream/examples/helm/README.md",
+    "bytes": 5374,
+    "sha256": "5445ee00c730a2a851bf8c07c69790067b10ac00917f338d48ce5071544e4ae5"
+  },
+  {
+    "source": "examples/sample-data/README.md",
+    "local": "references/upstream/examples/sample-data/README.md",
+    "bytes": 139,
+    "sha256": "51d7188f580b8bffc31c611d8d4f07765f886cc4e454a4b7ae170e68b11e92be"
+  },
+  {
+    "source": "go.mod",
+    "local": "references/upstream/go.mod",
+    "bytes": 19872,
+    "sha256": "25a697f34ea3c9cdcfc0105e2e209400fc31a14c0fe682c51a80a4bc9f914368"
+  },
+  {
+    "source": "local-harnesses/README.md",
+    "local": "references/upstream/local-harnesses/README.md",
+    "bytes": 829,
+    "sha256": "198e27ea15a4817e711051bbab35f938a8a3e0f88144703b51b0a6a835e8a3d3"
+  },
+  {
+    "source": "package.json",
+    "local": "references/upstream/package.json",
+    "bytes": 2403,
+    "sha256": "4467a56ce8e5bef3a26ce504303087429c8f50d5642162f5c2e8020266a97136"
+  },
+  {
+    "source": "packages/go/analysis/ad/CalculateCrossProductNodeSetsDoc.md",
+    "local": "references/upstream/packages/go/analysis/ad/CalculateCrossProductNodeSetsDoc.md",
+    "bytes": 2731,
+    "sha256": "a17e211094384c3b6f3fb6d7048568958459a684c9c4871babd17ad0f54acca7"
+  },
+  {
+    "source": "packages/go/ein/readme.md",
+    "local": "references/upstream/packages/go/ein/readme.md",
+    "bytes": 175,
+    "sha256": "9e0443d1775a125ff9022b1f59ea1e75289b7f45d77ac4903326cff408edd2aa"
+  },
+  {
+    "source": "packages/go/graphify/README.md",
+    "local": "references/upstream/packages/go/graphify/README.md",
+    "bytes": 881,
+    "sha256": "d56e9ec18b5b8a9c274c8fc7a4fc8e0d8553b0c7510d28ff61079d48187714d9"
+  },
+  {
+    "source": "packages/go/openapi/doc/openapi.json",
+    "local": "references/upstream/packages/go/openapi/doc/openapi.json",
+    "bytes": 884638,
+    "sha256": "bad1966504963eeac10fe1d4abe63b8bbc56f5293ee6b67842c9a42153ed3a79"
+  },
+  {
+    "source": "packages/go/openapi/src/paths/README.md",
+    "local": "references/upstream/packages/go/openapi/src/paths/README.md",
+    "bytes": 3020,
+    "sha256": "396dd5bb0192d7e1977d88f47683dea39650afcf0cd83d380e6cc82656385093"
+  },
+  {
+    "source": "packages/go/schemagen/README.md",
+    "local": "references/upstream/packages/go/schemagen/README.md",
+    "bytes": 979,
+    "sha256": "0b09963838ff263ce759deb3232b9bc2ad8f012037d628d904a8085dd24051ce"
+  },
+  {
+    "source": "packages/go/stbernard/README.md",
+    "local": "references/upstream/packages/go/stbernard/README.md",
+    "bytes": 4228,
+    "sha256": "079c7bcc1b2aa8df61e8fe9a2bb4d4782fa61420d937a24a87cbb97acea7d5da"
+  },
+  {
+    "source": "packages/go/stbernard/command/license/license.go",
+    "local": "references/upstream/packages/go/stbernard/command/license/license.go",
+    "bytes": 2454,
+    "sha256": "84065cc60caeb923fc530774fb5d0ff40fa4a0ca3c7a64a0791aa891c15b2feb"
+  },
+  {
+    "source": "packages/go/stbernard/dora/README.md",
+    "local": "references/upstream/packages/go/stbernard/dora/README.md",
+    "bytes": 1591,
+    "sha256": "ee713027b3ca48baf8013045f552fdb913ab0a9994f0934abe6786946a7ec02c"
+  },
+  {
+    "source": "packages/javascript/bh-playwright-testing/README.md",
+    "local": "references/upstream/packages/javascript/bh-playwright-testing/README.md",
+    "bytes": 9179,
+    "sha256": "3f4e801512fe4076f39ebb772f6c8a4292005adda97109fe2b354668d623c103"
+  },
+  {
+    "source": "packages/javascript/bh-playwright-testing/package.json",
+    "local": "references/upstream/packages/javascript/bh-playwright-testing/package.json",
+    "bytes": 1265,
+    "sha256": "213d69d4766707b5bba7feaa383a43aeac96ea2c927846c53e60f45d2e8cc28d"
+  },
+  {
+    "source": "packages/javascript/bh-shared-ui/README.md",
+    "local": "references/upstream/packages/javascript/bh-shared-ui/README.md",
+    "bytes": 15,
+    "sha256": "13a7a209a6c28f08c51b5b0bc7998c30d76083d10a41a64b94692f6ffc442f6a"
+  },
+  {
+    "source": "packages/javascript/bh-shared-ui/package.json",
+    "local": "references/upstream/packages/javascript/bh-shared-ui/package.json",
+    "bytes": 4750,
+    "sha256": "c252363f45ac576f48f83631eebd54816ac849959ba9f362a4aae34a2cbf9182"
+  },
+  {
+    "source": "packages/javascript/doodle-ui/README.md",
+    "local": "references/upstream/packages/javascript/doodle-ui/README.md",
+    "bytes": 7224,
+    "sha256": "aec77fae66e1840dcb3d285d8dd927e4ea47e82ee79c8a51f4da32d957370c44"
+  },
+  {
+    "source": "packages/javascript/doodle-ui/package.json",
+    "local": "references/upstream/packages/javascript/doodle-ui/package.json",
+    "bytes": 5179,
+    "sha256": "30d50156e6477e976c3785c6bd583fab31932bd9a30be2f64726a0e7b4b13167"
+  },
+  {
+    "source": "packages/javascript/doodle-ui/scripts/createComponent.ts",
+    "local": "references/upstream/packages/javascript/doodle-ui/scripts/createComponent.ts",
+    "bytes": 2812,
+    "sha256": "36cc9ab20bfe44d17d92d6e1061e9e8b03d4d41b1b2013b87044007749ebca02"
+  },
+  {
+    "source": "packages/javascript/doodle-ui/scripts/updateVersionBadge.ts",
+    "local": "references/upstream/packages/javascript/doodle-ui/scripts/updateVersionBadge.ts",
+    "bytes": 2000,
+    "sha256": "35e7c5f01c42ef968329cf55583ccc109ad85f416df47bd589659ce5751e029a"
+  },
+  {
+    "source": "packages/javascript/eslint-plugin-sx-props/package.json",
+    "local": "references/upstream/packages/javascript/eslint-plugin-sx-props/package.json",
+    "bytes": 557,
+    "sha256": "ac2bf67a83503488192f91fd99939c0e633eb5e9ee78f78a31ea553c023be795"
+  },
+  {
+    "source": "packages/javascript/js-client-library/README.md",
+    "local": "references/upstream/packages/javascript/js-client-library/README.md",
+    "bytes": 20,
+    "sha256": "31628a3d485f8de8de141d034cfe9872f7a460e5d23841ba86e78b3b8563292a"
+  },
+  {
+    "source": "packages/javascript/js-client-library/package.json",
+    "local": "references/upstream/packages/javascript/js-client-library/package.json",
+    "bytes": 1387,
+    "sha256": "38f0e6edb479612250015b90602c7df5bcfc51c9a3f3339221b4c2c55a9c898b"
+  },
+  {
+    "source": "parca.yaml",
+    "local": "references/upstream/parca.yaml",
+    "bytes": 1934,
+    "sha256": "36d79c442c8d519017c7062f41a4ad7588c5d0560e196ce7da0939163aa5d6b5"
+  },
+  {
+    "source": "pyproject.toml",
+    "local": "references/upstream/pyproject.toml",
+    "bytes": 640,
+    "sha256": "85972605b7d9cb50a7a0e638d288566c4ad43d6f54b5e99995576ad6dbe8f7ad"
+  },
+  {
+    "source": "rfc/bh-rfc-0.md",
+    "local": "references/upstream/rfc/bh-rfc-0.md",
+    "bytes": 14021,
+    "sha256": "2e5c21dc6c6d3aa44accc25835ccc03b12aab420b96ed289b6e34c03af1c6ca1"
+  },
+  {
+    "source": "rfc/bh-rfc-1.md",
+    "local": "references/upstream/rfc/bh-rfc-1.md",
+    "bytes": 8904,
+    "sha256": "596b101d2bae935acbe19c19d757ee2b23bc79e4f7af688d0d5f98a1798f940d"
+  },
+  {
+    "source": "rfc/bh-rfc-2.md",
+    "local": "references/upstream/rfc/bh-rfc-2.md",
+    "bytes": 8661,
+    "sha256": "2db1ae1e76c17760ea1e12a11fcafa6b332a05bc8d5c189a7ee89a5937c6986d"
+  },
+  {
+    "source": "rfc/bh-rfc-6.md",
+    "local": "references/upstream/rfc/bh-rfc-6.md",
+    "bytes": 5984,
+    "sha256": "3de78ed7a1e98edad58fe0afb5ea815a24fef27c919e08de4dfbe66ba65774d8"
+  },
+  {
+    "source": "rfc/bh-rfc-7.md",
+    "local": "references/upstream/rfc/bh-rfc-7.md",
+    "bytes": 35831,
+    "sha256": "aacb7df4c97eb49977385beb1a66e993221c924059ae63d12e61a3536ea135b7"
+  },
+  {
+    "source": "rfc/rfc-template.md",
+    "local": "references/upstream/rfc/rfc-template.md",
+    "bytes": 3532,
+    "sha256": "2f5a66c45b6f64189f84ca50be1cd4330be76d9a9d91983a30b5f9f16222f2c1"
+  },
+  {
+    "source": "schemas/README.md",
+    "local": "references/upstream/schemas/README.md",
+    "bytes": 149,
+    "sha256": "bba80bd90a939b20167e55c83f2c156cf8719fabe0278abe3e0e98df0e18790a"
+  },
+  {
+    "source": "server/README.md",
+    "local": "references/upstream/server/README.md",
+    "bytes": 17718,
+    "sha256": "d726d9e5f15d120cacdc38a4d763f6c8d61f832c2f4b6d0ca545782d1eef2825"
+  },
+  {
+    "source": "server/appcfg/README.md",
+    "local": "references/upstream/server/appcfg/README.md",
+    "bytes": 2787,
+    "sha256": "b0586b6a13943534f32784aef32f7c5695e0fee127ce2109b2b528ab5cb2c1d3"
+  },
+  {
+    "source": "server/appcfg/appcfg_migrations.md",
+    "local": "references/upstream/server/appcfg/appcfg_migrations.md",
+    "bytes": 2832,
+    "sha256": "af94e2f81a6c396ad6c14bb6bef4ea46e73b31c6b1bc6748395e23ab94e7e712"
+  },
+  {
+    "source": "server/docs/architecture/likec4.config.json",
+    "local": "references/upstream/server/docs/architecture/likec4.config.json",
+    "bytes": 148,
+    "sha256": "1713baebf05517363df03986b1de51ae7fb54d306abf18e15d1cd2fbccd6072d"
+  },
+  {
+    "source": "server/docs/design/audit/middleware-reference.md",
+    "local": "references/upstream/server/docs/design/audit/middleware-reference.md",
+    "bytes": 8342,
+    "sha256": "124cafeb4543391ed32f100317fa187c874c56b7350b910b4846ae0bb31470e7"
+  },
+  {
+    "source": "server/docs/design/audit/migration-procedure.md",
+    "local": "references/upstream/server/docs/design/audit/migration-procedure.md",
+    "bytes": 8008,
+    "sha256": "f90e36221e9f3b6de5a98bb5e7f0743f474336837919605ee855cf7f9d74e253"
+  },
+  {
+    "source": "server/docs/design/audit/module-structure.md",
+    "local": "references/upstream/server/docs/design/audit/module-structure.md",
+    "bytes": 7702,
+    "sha256": "d56d76b475e963eec6bccae963d171cf88f011e1a5ef9c6a9a3bbf7fe30e20df"
+  },
+  {
+    "source": "server/implementation_checklist.md",
+    "local": "references/upstream/server/implementation_checklist.md",
+    "bytes": 41488,
+    "sha256": "68f8f8f5a76d723266a51d11df2fcf03dc147d3d1768b89dfcf7a4e43cd51743"
+  },
+  {
+    "source": "yarn-workspaces.json",
+    "local": "references/upstream/yarn-workspaces.json",
+    "bytes": 308,
+    "sha256": "e875312d3f34dcd0007f9d37a88b5e4e3646095c164d4cf36ac2d702225afc6d"
+  }
+]

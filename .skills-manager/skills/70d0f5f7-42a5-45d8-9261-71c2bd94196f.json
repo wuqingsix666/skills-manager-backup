@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70d0f5f7-42a5-45d8-9261-71c2bd94196f",
+  "path": "src-hunter",
+  "path_key": "src-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

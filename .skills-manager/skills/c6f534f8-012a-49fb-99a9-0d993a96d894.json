@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6f534f8-012a-49fb-99a9-0d993a96d894",
+  "path": "agent-browser-core",
+  "path_key": "agent-browser-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

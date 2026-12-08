@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5f9e239-6c30-46dc-942b-d32d989b9e96",
+  "path": "seagull-reverse",
+  "path_key": "seagull-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

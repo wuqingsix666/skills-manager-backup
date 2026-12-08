@@ -1,0 +1,62 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 888,
+    "sha256": "a4aa97e6b933f08dcfdb1c60cd106ab3d5fca1ded8344082dd50d27d005691e9"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/issue-report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/issue-report.md",
+    "bytes": 1257,
+    "sha256": "021986cdd62e352977bc39cc17cf424662a07fa1f66eb9181af3be4bc40b4adc"
+  },
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 935,
+    "sha256": "eecc32f35eacf711f162a38554f380622d661faf98e394cb3ce7f49e924a9717"
+  },
+  {
+    "source": ".goreleaser.yml",
+    "local": "references/upstream/.goreleaser.yml",
+    "bytes": 1893,
+    "sha256": "e07f327b9c9815ee3a5765eb94e9d0defc614d2d482c31858fb3707ce8530bd3"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 586,
+    "sha256": "2e437c6f7527e49dfefc0b1bebfb16b534a95f2bcf2e7050de571cf276f14ef9"
+  },
+  {
+    "source": "LICENSE.md",
+    "local": "references/upstream/LICENSE.md",
+    "bytes": 1079,
+    "sha256": "cbcdaab87df3175107aa28915bd253cebdd618a49c9ac5d6c669c0b1cbebcacb"
+  },
+  {
+    "source": "Makefile",
+    "local": "references/upstream/Makefile",
+    "bytes": 350,
+    "sha256": "cd7fbab2899c380c794a818d9c614c5e8c119828188a3af7e9e093dc8043a57b"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 22815,
+    "sha256": "6a7c84186cab9a4f8de269e96afde36c00498f0d81555804b90a1c9e9c031655"
+  },
+  {
+    "source": "go.mod",
+    "local": "references/upstream/go.mod",
+    "bytes": 8026,
+    "sha256": "3f6ebce0b2985b56ca3b1c09021f92d0dd887a4d156365aa62a221ce83806439"
+  },
+  {
+    "source": "snapcraft.yaml",
+    "local": "references/upstream/snapcraft.yaml",
+    "bytes": 831,
+    "sha256": "36165d45947452bb45b1a23000e019c0d1b3d0814eeaeedca302ea939bcc31db"
+  }
+]

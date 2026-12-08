@@ -1,0 +1,8366 @@
+[
+  {
+    "path": ".github/DISCUSSION_TEMPLATE.md",
+    "bytes": 3341,
+    "crc32": "2264aefd",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug-report.yml",
+    "bytes": 3972,
+    "crc32": "7e78668b",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/config.yml",
+    "bytes": 900,
+    "crc32": "be5786d0",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/reference-templates/README.md",
+    "bytes": 2163,
+    "crc32": "7b88666e",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/reference-templates/feature-request-reference.yml",
+    "bytes": 1611,
+    "crc32": "97b514f4",
+    "symlink": false
+  },
+  {
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 936,
+    "crc32": "347530e1",
+    "symlink": false
+  },
+  {
+    "path": ".github/auto_assign.yml",
+    "bytes": 131,
+    "crc32": "1cb3a6e8",
+    "symlink": false
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 1133,
+    "crc32": "c916dd0c",
+    "symlink": false
+  },
+  {
+    "path": ".github/release.yml",
+    "bytes": 337,
+    "crc32": "d28745a8",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/auto-merge.yaml",
+    "bytes": 577,
+    "crc32": "b289cff6",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/compat-checks.yaml",
+    "bytes": 410,
+    "crc32": "cbffed53",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/flamegraph.yaml",
+    "bytes": 2280,
+    "crc32": "6dd8bedb",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/fuzz.yaml",
+    "bytes": 1590,
+    "crc32": "17e1609b",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/generate-docs.yaml",
+    "bytes": 764,
+    "crc32": "7d6a0798",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/generate-pgo.yaml",
+    "bytes": 1553,
+    "crc32": "37466e73",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/govulncheck.yaml",
+    "bytes": 860,
+    "crc32": "d70069f8",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/memogen.yaml",
+    "bytes": 877,
+    "crc32": "46191ff8",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/perf-regression.yaml",
+    "bytes": 1233,
+    "crc32": "6340922a",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/release.yaml",
+    "bytes": 1060,
+    "crc32": "a8b3f772",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/security-context.yml",
+    "bytes": 6004,
+    "crc32": "dccd7ca4",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/stale.yaml",
+    "bytes": 1589,
+    "crc32": "f5e00f72",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/tests.yaml",
+    "bytes": 7754,
+    "crc32": "97463794",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/typos.yaml",
+    "bytes": 397,
+    "crc32": "04674ad4",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 769,
+    "crc32": "9ee2ecb1",
+    "symlink": false
+  },
+  {
+    "path": ".goreleaser.yml",
+    "bytes": 4341,
+    "crc32": "37565f41",
+    "symlink": false
+  },
+  {
+    "path": ".run/UnitTests.run.xml",
+    "bytes": 462,
+    "crc32": "3c4c37f7",
+    "symlink": false
+  },
+  {
+    "path": ".sops.yaml",
+    "bytes": 190,
+    "crc32": "f84e523b",
+    "symlink": false
+  },
+  {
+    "path": "CLAUDE.md",
+    "bytes": 4224,
+    "crc32": "6d05f220",
+    "symlink": false
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 1628,
+    "crc32": "14e0fb5e",
+    "symlink": false
+  },
+  {
+    "path": "DEBUG.md",
+    "bytes": 2272,
+    "crc32": "76c61970",
+    "symlink": false
+  },
+  {
+    "path": "DESIGN.md",
+    "bytes": 25468,
+    "crc32": "4c5adda6",
+    "symlink": false
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 288,
+    "crc32": "e966deb9",
+    "symlink": false
+  },
+  {
+    "path": "Dockerfile.goreleaser",
+    "bytes": 715,
+    "crc32": "ce8475d5",
+    "symlink": false
+  },
+  {
+    "path": "FUZZING.md",
+    "bytes": 2920,
+    "crc32": "16d52706",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE.md",
+    "bytes": 1079,
+    "crc32": "acf1992c",
+    "symlink": false
+  },
+  {
+    "path": "Makefile",
+    "bytes": 10339,
+    "crc32": "117da129",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 61607,
+    "crc32": "1c704bd0",
+    "symlink": false
+  },
+  {
+    "path": "README_CN.md",
+    "bytes": 60928,
+    "crc32": "59da3501",
+    "symlink": false
+  },
+  {
+    "path": "README_ES.md",
+    "bytes": 62401,
+    "crc32": "b42e6727",
+    "symlink": false
+  },
+  {
+    "path": "README_ID.md",
+    "bytes": 62074,
+    "crc32": "94c69275",
+    "symlink": false
+  },
+  {
+    "path": "README_JP.md",
+    "bytes": 64206,
+    "crc32": "ea94497e",
+    "symlink": false
+  },
+  {
+    "path": "README_KR.md",
+    "bytes": 62677,
+    "crc32": "069cc6b2",
+    "symlink": false
+  },
+  {
+    "path": "README_PT-BR.md",
+    "bytes": 62203,
+    "crc32": "eea5758d",
+    "symlink": false
+  },
+  {
+    "path": "README_TR.md",
+    "bytes": 62520,
+    "crc32": "aac8663d",
+    "symlink": false
+  },
+  {
+    "path": "SECURITY_CONTEXT.md",
+    "bytes": 24629,
+    "crc32": "37d1756f",
+    "symlink": false
+  },
+  {
+    "path": "SYNTAX-REFERENCE.md",
+    "bytes": 70812,
+    "crc32": "c683f29c",
+    "symlink": false
+  },
+  {
+    "path": "THANKS.md",
+    "bytes": 1206,
+    "crc32": "d4c873c8",
+    "symlink": false
+  },
+  {
+    "path": "_typos.toml",
+    "bytes": 1696,
+    "crc32": "f3a7c82b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/docgen/docgen.go",
+    "bytes": 1475,
+    "crc32": "4f5f5fda",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate-checksum/main.go",
+    "bytes": 1218,
+    "crc32": "ce49aea4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/memogen/function.tpl",
+    "bytes": 833,
+    "crc32": "183c2c31",
+    "symlink": false
+  },
+  {
+    "path": "cmd/memogen/memogen.go",
+    "bytes": 1574,
+    "crc32": "d7e607f1",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/auth_test.go",
+    "bytes": 2263,
+    "crc32": "a758b390",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/issue-tracker-config.yaml",
+    "bytes": 8605,
+    "crc32": "0a4cbe33",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/main.go",
+    "bytes": 47306,
+    "crc32": "ff61c062",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/main_benchmark_test.go",
+    "bytes": 5660,
+    "crc32": "a5c7ea68",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/main_leak_test.go",
+    "bytes": 2960,
+    "crc32": "4bc92007",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/max_time_test.go",
+    "bytes": 694,
+    "crc32": "8f988dc4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/storage_test.go",
+    "bytes": 5603,
+    "crc32": "23db1d0c",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/testdata/benchmark/multiproto/basic-template-multiproto-mixed.yaml",
+    "bytes": 6053,
+    "crc32": "db79754d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/testdata/benchmark/multiproto/basic-template-multiproto-raw.yaml",
+    "bytes": 8930,
+    "crc32": "17b8354d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/testdata/benchmark/multiproto/basic-template-multiproto.yaml",
+    "bytes": 2670,
+    "crc32": "ba0efea8",
+    "symlink": false
+  },
+  {
+    "path": "cmd/nuclei/testdata/leaktest/basic-http.yaml",
+    "bytes": 222,
+    "crc32": "2935dec0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/scan-charts/main.go",
+    "bytes": 665,
+    "crc32": "a030736c",
+    "symlink": false
+  },
+  {
+    "path": "cmd/tmc/main.go",
+    "bytes": 14311,
+    "crc32": "b8c8a3f6",
+    "symlink": false
+  },
+  {
+    "path": "cmd/tmc/types.go",
+    "bytes": 3058,
+    "crc32": "3afec3c9",
+    "symlink": false
+  },
+  {
+    "path": "cmd/tools/fuzzplayground/main.go",
+    "bytes": 556,
+    "crc32": "df2dd651",
+    "symlink": false
+  },
+  {
+    "path": "cmd/tools/signer/main.go",
+    "bytes": 4477,
+    "crc32": "e82f5acf",
+    "symlink": false
+  },
+  {
+    "path": "examples/advanced/advanced.go",
+    "bytes": 1560,
+    "crc32": "a2174137",
+    "symlink": false
+  },
+  {
+    "path": "examples/simple/simple.go",
+    "bytes": 622,
+    "crc32": "c33c60b2",
+    "symlink": false
+  },
+  {
+    "path": "examples/with_speed_control/main.go",
+    "bytes": 3239,
+    "crc32": "6b1e3615",
+    "symlink": false
+  },
+  {
+    "path": "go.mod",
+    "bytes": 24189,
+    "crc32": "2a930e8e",
+    "symlink": false
+  },
+  {
+    "path": "go.sum",
+    "bytes": 169116,
+    "crc32": "6f1308d9",
+    "symlink": false
+  },
+  {
+    "path": "go.tool.mod",
+    "bytes": 618,
+    "crc32": "979e75bb",
+    "symlink": false
+  },
+  {
+    "path": "go.tool.sum",
+    "bytes": 2197,
+    "crc32": "17143edd",
+    "symlink": false
+  },
+  {
+    "path": "helm/Chart.yaml",
+    "bytes": 118,
+    "crc32": "ca20ee7b",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/NOTES.txt",
+    "bytes": 1820,
+    "crc32": "59b0c007",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/_helpers.tpl",
+    "bytes": 1772,
+    "crc32": "e4326d6e",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/hpa.yaml",
+    "bytes": 924,
+    "crc32": "9137ff8c",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/interactsh-deployment.yaml",
+    "bytes": 1988,
+    "crc32": "9a22f3ea",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/interactsh-ingress.yaml",
+    "bytes": 2259,
+    "crc32": "a8415d30",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/interactsh-service.yaml",
+    "bytes": 384,
+    "crc32": "278e080d",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/nuclei-configmap.yaml",
+    "bytes": 273,
+    "crc32": "82ed7b7e",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/nuclei-cron.yaml",
+    "bytes": 1079,
+    "crc32": "e439c0d9",
+    "symlink": false
+  },
+  {
+    "path": "helm/templates/serviceaccount.yaml",
+    "bytes": 318,
+    "crc32": "b77a1eef",
+    "symlink": false
+  },
+  {
+    "path": "helm/values.yaml",
+    "bytes": 2906,
+    "crc32": "09f484c1",
+    "symlink": false
+  },
+  {
+    "path": "internal/colorizer/colorizer.go",
+    "bytes": 918,
+    "crc32": "c1208834",
+    "symlink": false
+  },
+  {
+    "path": "internal/configuration/flags.go",
+    "bytes": 5159,
+    "crc32": "91b8515f",
+    "symlink": false
+  },
+  {
+    "path": "internal/configuration/flags_test.go",
+    "bytes": 16629,
+    "crc32": "4fe87e48",
+    "symlink": false
+  },
+  {
+    "path": "internal/configuration/paths_test.go",
+    "bytes": 2474,
+    "crc32": "3c223c12",
+    "symlink": false
+  },
+  {
+    "path": "internal/configuration/profile.go",
+    "bytes": 5010,
+    "crc32": "f0d36cf6",
+    "symlink": false
+  },
+  {
+    "path": "internal/configuration/profile_test.go",
+    "bytes": 10915,
+    "crc32": "4a6ee126",
+    "symlink": false
+  },
+  {
+    "path": "internal/fuzzplayground/db.go",
+    "bytes": 3520,
+    "crc32": "3e57e93f",
+    "symlink": false
+  },
+  {
+    "path": "internal/fuzzplayground/server.go",
+    "bytes": 9368,
+    "crc32": "437afbbb",
+    "symlink": false
+  },
+  {
+    "path": "internal/fuzzplayground/sqli_test.go",
+    "bytes": 2755,
+    "crc32": "63968862",
+    "symlink": false
+  },
+  {
+    "path": "internal/httpapi/apiendpoint.go",
+    "bytes": 3583,
+    "crc32": "13848c4f",
+    "symlink": false
+  },
+  {
+    "path": "internal/pdcp/utils.go",
+    "bytes": 565,
+    "crc32": "880c7a69",
+    "symlink": false
+  },
+  {
+    "path": "internal/pdcp/writer.go",
+    "bytes": 7682,
+    "crc32": "8b0d8896",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/banner.go",
+    "bytes": 1008,
+    "crc32": "a5d475f5",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/directories.go",
+    "bytes": 1335,
+    "crc32": "2fbf49e3",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/directories_test.go",
+    "bytes": 1631,
+    "crc32": "25540899",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/healthcheck.go",
+    "bytes": 2422,
+    "crc32": "1c24ad85",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/ignorefile_test.go",
+    "bytes": 2274,
+    "crc32": "859c9752",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/inputs.go",
+    "bytes": 2787,
+    "crc32": "cba5b6df",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/lazy.go",
+    "bytes": 6123,
+    "crc32": "ee5c32d3",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/lazy_test.go",
+    "bytes": 5103,
+    "crc32": "608b661e",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/llm.go",
+    "bytes": 1789,
+    "crc32": "e896007e",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/options.go",
+    "bytes": 19223,
+    "crc32": "04ef30a2",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/options_test.go",
+    "bytes": 1191,
+    "crc32": "0024c88a",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/preflight_portscan.go",
+    "bytes": 17462,
+    "crc32": "36d48e2a",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/proxy.go",
+    "bytes": 1670,
+    "crc32": "f75da4dc",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/runner.go",
+    "bytes": 42008,
+    "crc32": "4aa73fac",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/runner_test.go",
+    "bytes": 3501,
+    "crc32": "652709a4",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/target_profiles.go",
+    "bytes": 448,
+    "crc32": "bf4c410a",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/templates.go",
+    "bytes": 3870,
+    "crc32": "9642c39d",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/testdata/test-issue-tracker-config1.yaml",
+    "bytes": 2481,
+    "crc32": "19b37ccf",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/testdata/test-issue-tracker-config2.yaml",
+    "bytes": 2600,
+    "crc32": "62f58965",
+    "symlink": false
+  },
+  {
+    "path": "internal/runner/version_info_test.go",
+    "bytes": 1419,
+    "crc32": "48a3c5c2",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/dedupe.go",
+    "bytes": 2618,
+    "crc32": "beb82a48",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/nuclei_sdk.go",
+    "bytes": 6966,
+    "crc32": "03421077",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/proxy/ca.go",
+    "bytes": 6353,
+    "crc32": "a296e2c4",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/proxy/ca_test.go",
+    "bytes": 2740,
+    "crc32": "c3ad740d",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/proxy/proxy.go",
+    "bytes": 14300,
+    "crc32": "8c0bf084",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/proxy/proxy_test.go",
+    "bytes": 12223,
+    "crc32": "46cae89b",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/requests_worker.go",
+    "bytes": 1704,
+    "crc32": "229a458a",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/scope/extensions.go",
+    "bytes": 1359,
+    "crc32": "8df42625",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/scope/scope.go",
+    "bytes": 2053,
+    "crc32": "9bad8a41",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/scope/scope_test.go",
+    "bytes": 1404,
+    "crc32": "3462edfc",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/server.go",
+    "bytes": 17828,
+    "crc32": "41858f62",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/server_test.go",
+    "bytes": 4769,
+    "crc32": "9f9151a0",
+    "symlink": false
+  },
+  {
+    "path": "internal/server/templates/index.html",
+    "bytes": 13303,
+    "crc32": "deaf26f9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/functional/functional_test.go",
+    "bytes": 14486,
+    "crc32": "d360bd35",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/functional/testdata/targets-1000.txt",
+    "bytes": 24893,
+    "crc32": "8b8dfd24",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/functional/testdata/targets-150.txt",
+    "bytes": 3641,
+    "crc32": "6d122c23",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/functional/testdata/targets-250.txt",
+    "bytes": 6142,
+    "crc32": "c3ac60d7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/functional/testdata/targets.txt",
+    "bytes": 51,
+    "crc32": "81ef4f11",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/functional/testdata/testcases.txt",
+    "bytes": 3888,
+    "crc32": "53e75d83",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/code_test.go",
+    "bytes": 7487,
+    "crc32": "bf6ddf78",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/config_and_templates_test.go",
+    "bytes": 5107,
+    "crc32": "e1cc7ede",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/dns_test.go",
+    "bytes": 4817,
+    "crc32": "ee111d18",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/dsl_test.go",
+    "bytes": 1573,
+    "crc32": "90556964",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/duration_test.go",
+    "bytes": 243,
+    "crc32": "6b4d0e46",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/exporters_test.go",
+    "bytes": 3732,
+    "crc32": "19e9043a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/file_test.go",
+    "bytes": 1628,
+    "crc32": "7590dc3a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/flow_test.go",
+    "bytes": 3161,
+    "crc32": "abd95a37",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/fuzz_test.go",
+    "bytes": 9071,
+    "crc32": "7c04974d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/generic_test.go",
+    "bytes": 4821,
+    "crc32": "382bb5e7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/goexec_samba_local_test.go",
+    "bytes": 752,
+    "crc32": "16f11359",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/headless_test.go",
+    "bytes": 8007,
+    "crc32": "68208d4c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/http_test.go",
+    "bytes": 60915,
+    "crc32": "c6ca5b73",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/integration_test.go",
+    "bytes": 8387,
+    "crc32": "5805e897",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/interactsh_test.go",
+    "bytes": 937,
+    "crc32": "438520f9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/javascript_grpc_test.go",
+    "bytes": 1817,
+    "crc32": "3d89ab84",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/javascript_http_test.go",
+    "bytes": 2499,
+    "crc32": "d04100bf",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/javascript_krbroast_test.go",
+    "bytes": 6522,
+    "crc32": "82cfe436",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/javascript_mssql_test.go",
+    "bytes": 1420,
+    "crc32": "9a299b61",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/javascript_test.go",
+    "bytes": 22609,
+    "crc32": "4de03b90",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/javascript_websocket_test.go",
+    "bytes": 2103,
+    "crc32": "562460b0",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/library_test.go",
+    "bytes": 5267,
+    "crc32": "0a2488e5",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/loader_test.go",
+    "bytes": 5055,
+    "crc32": "3f8fcebb",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/matcher-status_test.go",
+    "bytes": 4849,
+    "crc32": "8a60919f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/multi_test.go",
+    "bytes": 839,
+    "crc32": "27f08848",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/network_test.go",
+    "bytes": 9186,
+    "crc32": "36bf7b2d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/offline-http_test.go",
+    "bytes": 1603,
+    "crc32": "969a779c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/profile-loader_test.go",
+    "bytes": 1734,
+    "crc32": "1a2d5b26",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/runner_test.go",
+    "bytes": 8796,
+    "crc32": "d855b36e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/ssl_test.go",
+    "bytes": 3300,
+    "crc32": "833fecc5",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/template-path_test.go",
+    "bytes": 2296,
+    "crc32": "ab41503b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/dsl/hide-version-warning.yaml",
+    "bytes": 322,
+    "crc32": "a21943ba",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/dsl/show-version-warning.yaml",
+    "bytes": 331,
+    "crc32": "5d16812b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/flow/conditional-flow-negative.yaml",
+    "bytes": 382,
+    "crc32": "515e9714",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/flow/conditional-flow.yaml",
+    "bytes": 386,
+    "crc32": "fae18a44",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/flow/dns-ns-probe.yaml",
+    "bytes": 770,
+    "crc32": "33873bb5",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/flow/flow-hide-matcher.yaml",
+    "bytes": 483,
+    "crc32": "3b16fdd1",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/flow/iterate-one-value-flow.yaml",
+    "bytes": 781,
+    "crc32": "ac22d322",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/flow/iterate-values-flow.yaml",
+    "bytes": 648,
+    "crc32": "713cf745",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-body-generic-sqli.yaml",
+    "bytes": 905,
+    "crc32": "d65286aa",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-body-json-sqli.yaml",
+    "bytes": 1005,
+    "crc32": "1245e8fe",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-body-multipart-form-sqli.yaml",
+    "bytes": 1164,
+    "crc32": "290cbaef",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-body-params-sqli.yaml",
+    "bytes": 1146,
+    "crc32": "0da0f0f3",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-body-xml-sqli.yaml",
+    "bytes": 1000,
+    "crc32": "5a5d9d28",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-body.yaml",
+    "bytes": 829,
+    "crc32": "c352e8a9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-cookie-error-sqli.yaml",
+    "bytes": 1304,
+    "crc32": "5a096345",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-headless.yaml",
+    "bytes": 509,
+    "crc32": "bb242d83",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-host-header-injection.yaml",
+    "bytes": 983,
+    "crc32": "c4c975ab",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-mode.yaml",
+    "bytes": 473,
+    "crc32": "ef11b6f4",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-multi-mode.yaml",
+    "bytes": 468,
+    "crc32": "9bf130cc",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-path-sqli.yaml",
+    "bytes": 955,
+    "crc32": "29b59330",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-query-num-replace.yaml",
+    "bytes": 718,
+    "crc32": "e4def2cb",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-query.yaml",
+    "bytes": 464,
+    "crc32": "b9b7dd47",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-raw-http-input.yaml",
+    "bytes": 738,
+    "crc32": "a8ebb15a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/fuzz-type.yaml",
+    "bytes": 463,
+    "crc32": "1756c183",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/fuzz/testData/ginandjuice.proxify.yaml",
+    "bytes": 25575,
+    "crc32": "b56ba3ef",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/generic/auth/certificate/assets/client.crt",
+    "bytes": 1127,
+    "crc32": "fca8e01d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/generic/auth/certificate/assets/client.key",
+    "bytes": 1704,
+    "crc32": "596bf3ef",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/generic/auth/certificate/assets/server.crt",
+    "bytes": 1127,
+    "crc32": "465c002a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/generic/auth/certificate/http-get.yaml",
+    "bytes": 215,
+    "crc32": "9edae30c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/library/test.json",
+    "bytes": 449,
+    "crc32": "2704b18a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/library/test.yaml",
+    "bytes": 281,
+    "crc32": "f4c24c85",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/loader/basic.yaml",
+    "bytes": 176,
+    "crc32": "e9ba7748",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/loader/condition-matched.yaml",
+    "bytes": 212,
+    "crc32": "4cd384a2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/loader/excluded-template.yaml",
+    "bytes": 250,
+    "crc32": "a9e8b70e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/loader/get-headers.yaml",
+    "bytes": 279,
+    "crc32": "3f5eacaa",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/loader/get.yaml",
+    "bytes": 223,
+    "crc32": "68d9b627",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/loader/template-list.yaml",
+    "bytes": 40,
+    "crc32": "1c5b8bb3",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/loader/workflow-list.yaml",
+    "bytes": 48,
+    "crc32": "fea2e1d4",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/profile-loader/basic.yml",
+    "bytes": 13,
+    "crc32": "3c9c8c58",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/dast-unsigned.yaml",
+    "bytes": 559,
+    "crc32": "461b201a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/pre-condition.yaml",
+    "bytes": 530,
+    "crc32": "eb1d1333",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/ps1-snippet.yaml",
+    "bytes": 478,
+    "crc32": "560b580a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/pwsh-echo.yaml",
+    "bytes": 486,
+    "crc32": "f86eaa71",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/py-env-var.yaml",
+    "bytes": 569,
+    "crc32": "89775024",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/py-file.yaml",
+    "bytes": 471,
+    "crc32": "854f1f76",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/py-interactsh.yaml",
+    "bytes": 646,
+    "crc32": "3d754bd9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/py-nosig.yaml",
+    "bytes": 310,
+    "crc32": "5adabee3",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/py-snippet.yaml",
+    "bytes": 552,
+    "crc32": "fa4851de",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/py-virtual.yaml",
+    "bytes": 513,
+    "crc32": "05e02a3a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/pyfile.py",
+    "bytes": 50,
+    "crc32": "0088ec4e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/sh-virtual.yaml",
+    "bytes": 624,
+    "crc32": "47f3f2e9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/code/unsigned.yaml",
+    "bytes": 322,
+    "crc32": "4608185f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/a.yaml",
+    "bytes": 259,
+    "crc32": "6b27f9b1",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/aaaa.yaml",
+    "bytes": 281,
+    "crc32": "a61d7e2c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/caa.yaml",
+    "bytes": 312,
+    "crc32": "3e855fcd",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/cname-fingerprint.yaml",
+    "bytes": 319,
+    "crc32": "c9b9eb34",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/cname.yaml",
+    "bytes": 287,
+    "crc32": "388926ce",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/dsl-matcher-variable.yaml",
+    "bytes": 313,
+    "crc32": "584147db",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/duration.yaml",
+    "bytes": 447,
+    "crc32": "5b20a305",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/ns.yaml",
+    "bytes": 275,
+    "crc32": "ddeec464",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/payload.yaml",
+    "bytes": 420,
+    "crc32": "cf0573c9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/ptr.yaml",
+    "bytes": 309,
+    "crc32": "36a5fab2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/srv.yaml",
+    "bytes": 277,
+    "crc32": "16991a90",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/tlsa.yaml",
+    "bytes": 318,
+    "crc32": "7c57c4b3",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/txt.yaml",
+    "bytes": 279,
+    "crc32": "72ca3c39",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/dns/variables.yaml",
+    "bytes": 270,
+    "crc32": "13788f57",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/file/data/test1.txt",
+    "bytes": 7,
+    "crc32": "98b9bd72",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/file/data/test2.txt",
+    "bytes": 7,
+    "crc32": "839a2031",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/file/data/test3.txt",
+    "bytes": 17,
+    "crc32": "a0a1ff5e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/file/extract.yaml",
+    "bytes": 221,
+    "crc32": "38c2224f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/file/matcher-with-and.yaml",
+    "bytes": 291,
+    "crc32": "9d12e1fd",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/file/matcher-with-nested-and.yaml",
+    "bytes": 266,
+    "crc32": "8837e7b1",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/file/matcher-with-or.yaml",
+    "bytes": 259,
+    "crc32": "51beead7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/file-upload-negative.yaml",
+    "bytes": 589,
+    "crc32": "cc2a57cd",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/file-upload.yaml",
+    "bytes": 548,
+    "crc32": "15dda29f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-basic.yaml",
+    "bytes": 292,
+    "crc32": "a8797735",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-dsl.yaml",
+    "bytes": 329,
+    "crc32": "0790a26b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-duration.yaml",
+    "bytes": 1028,
+    "crc32": "b8c24fd7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-extract-values.yaml",
+    "bytes": 703,
+    "crc32": "04dfe6a5",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-header-action.yaml",
+    "bytes": 407,
+    "crc32": "57d82755",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-header-status-test.yaml",
+    "bytes": 401,
+    "crc32": "3ec9024b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-local.yaml",
+    "bytes": 210,
+    "crc32": "a39ea7c1",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-payloads.yaml",
+    "bytes": 425,
+    "crc32": "b3947b16",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-self-contained.yaml",
+    "bytes": 367,
+    "crc32": "9ac5f8c1",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/headless-waitevent.yaml",
+    "bytes": 454,
+    "crc32": "800f848a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/headless/variables.yaml",
+    "bytes": 312,
+    "crc32": "af6f11a7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/annotation-timeout.yaml",
+    "bytes": 290,
+    "crc32": "2373143b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/cl-body-with-header.yaml",
+    "bytes": 259,
+    "crc32": "afcaf86d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/cl-body-without-header.yaml",
+    "bytes": 245,
+    "crc32": "caaf4a6b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/cli-with-constants.yaml",
+    "bytes": 276,
+    "crc32": "7daa0f92",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/constants-with-threads.yaml",
+    "bytes": 505,
+    "crc32": "6802bc90",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/custom-attack-type.yaml",
+    "bytes": 390,
+    "crc32": "91fd3c97",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/default-matcher-condition.yaml",
+    "bytes": 375,
+    "crc32": "1ecf71a3",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/disable-cookie-reuse.yaml",
+    "bytes": 409,
+    "crc32": "f271ac4d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/disable-http-cache.yaml",
+    "bytes": 441,
+    "crc32": "662067ea",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/disable-path-automerge.yaml",
+    "bytes": 319,
+    "crc32": "41f7818e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/disable-redirects.yaml",
+    "bytes": 307,
+    "crc32": "3f34eea5",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/dsl-functions.yaml",
+    "bytes": 4216,
+    "crc32": "e3699867",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/dsl-matcher-variable.yaml",
+    "bytes": 345,
+    "crc32": "a3af7a4f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-all-ips.yaml",
+    "bytes": 213,
+    "crc32": "e2cc8951",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-case-insensitive.yaml",
+    "bytes": 272,
+    "crc32": "fc03b934",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-headers.yaml",
+    "bytes": 279,
+    "crc32": "3f5eacaa",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-host-redirects.yaml",
+    "bytes": 287,
+    "crc32": "f686e145",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-override-sni.yaml",
+    "bytes": 266,
+    "crc32": "92eeda41",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-query-string.yaml",
+    "bytes": 271,
+    "crc32": "203ff854",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-redirects-chain-headers.yaml",
+    "bytes": 417,
+    "crc32": "b83f9fdb",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-redirects.yaml",
+    "bytes": 294,
+    "crc32": "6c68763a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-sni-unsafe.yaml",
+    "bytes": 272,
+    "crc32": "d34ef783",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-sni.yaml",
+    "bytes": 222,
+    "crc32": "6b98aab0",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get-without-scheme.yaml",
+    "bytes": 224,
+    "crc32": "7a4de0e9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/get.yaml",
+    "bytes": 223,
+    "crc32": "68d9b627",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/http-cache.yaml",
+    "bytes": 429,
+    "crc32": "e76d1d3b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/http-matcher-extractor-dy-extractor.yaml",
+    "bytes": 816,
+    "crc32": "97f6b556",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/http-paths.yaml",
+    "bytes": 3222,
+    "crc32": "58f3c631",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/http-preprocessor.yaml",
+    "bytes": 254,
+    "crc32": "0fe73f6f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/interactsh-requests-mc-and.yaml",
+    "bytes": 517,
+    "crc32": "deebc62b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/interactsh-stop-at-first-match.yaml",
+    "bytes": 632,
+    "crc32": "42407f12",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/interactsh-with-payloads.yaml",
+    "bytes": 413,
+    "crc32": "0ede8eee",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/interactsh.yaml",
+    "bytes": 348,
+    "crc32": "fea71235",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/matcher-status-and-cluster.yaml",
+    "bytes": 399,
+    "crc32": "ec4c9d28",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/matcher-status-and.yaml",
+    "bytes": 387,
+    "crc32": "11c2a784",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/matcher-status.yaml",
+    "bytes": 726,
+    "crc32": "5e8bc59a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/multi-http-var-sharing.yaml",
+    "bytes": 642,
+    "crc32": "51836a15",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/multi-request.yaml",
+    "bytes": 562,
+    "crc32": "81eab2de",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/post-body.yaml",
+    "bytes": 442,
+    "crc32": "d348d68e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/post-json-body.yaml",
+    "bytes": 388,
+    "crc32": "3c39a529",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/post-multipart-body.yaml",
+    "bytes": 836,
+    "crc32": "672258b1",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/race-condition-with-delay.yaml",
+    "bytes": 498,
+    "crc32": "ee2dfbce",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/race-multiple.yaml",
+    "bytes": 612,
+    "crc32": "61e2d886",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/race-simple.yaml",
+    "bytes": 318,
+    "crc32": "2e6703c9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/race-with-variables.yaml",
+    "bytes": 529,
+    "crc32": "660f9124",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-cookie-reuse.yaml",
+    "bytes": 1068,
+    "crc32": "c9c9c14c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-dynamic-extractor.yaml",
+    "bytes": 1272,
+    "crc32": "1b9198a1",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-get-query.yaml",
+    "bytes": 322,
+    "crc32": "4cad6a68",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-get.yaml",
+    "bytes": 298,
+    "crc32": "fddccef2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-path-single-slash.yaml",
+    "bytes": 223,
+    "crc32": "3a8afb5d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-path-trailing-slash.yaml",
+    "bytes": 236,
+    "crc32": "e99a807d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-payload.yaml",
+    "bytes": 666,
+    "crc32": "6a40f7f8",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-post-body.yaml",
+    "bytes": 431,
+    "crc32": "0a3f3dea",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-unsafe-path-single-slash.yaml",
+    "bytes": 260,
+    "crc32": "e19dbdc6",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-unsafe-path.yaml",
+    "bytes": 1777,
+    "crc32": "99a81d30",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-unsafe-request.yaml",
+    "bytes": 355,
+    "crc32": "5ecbf617",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-unsafe-with-params.yaml",
+    "bytes": 426,
+    "crc32": "c7f015e7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/raw-with-params.yaml",
+    "bytes": 426,
+    "crc32": "efc23005",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/redirect-match-url.yaml",
+    "bytes": 383,
+    "crc32": "5dd23be6",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/request-condition-new.yaml",
+    "bytes": 324,
+    "crc32": "c6468878",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/request-condition.yaml",
+    "bytes": 275,
+    "crc32": "099d1329",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/response-data-literal-reuse.yaml",
+    "bytes": 631,
+    "crc32": "564429ee",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/self-contained-file-input.yaml",
+    "bytes": 507,
+    "crc32": "b32a6bf2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/self-contained-with-params.yaml",
+    "bytes": 343,
+    "crc32": "79f4c787",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/self-contained-with-path.yaml",
+    "bytes": 295,
+    "crc32": "47192684",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/self-contained.yaml",
+    "bytes": 316,
+    "crc32": "56b91ec7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/stop-at-first-match-with-extractors.yaml",
+    "bytes": 336,
+    "crc32": "3987896d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/stop-at-first-match.yaml",
+    "bytes": 290,
+    "crc32": "46a1ac12",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/tls-metadata.yaml",
+    "bytes": 469,
+    "crc32": "2f34eef6",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/variable-dsl-function.yaml",
+    "bytes": 292,
+    "crc32": "774b5bcf",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/variables-threads-previous.yaml",
+    "bytes": 762,
+    "crc32": "38a2d7e3",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/http/variables.yaml",
+    "bytes": 572,
+    "crc32": "e31b8e5e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/asrep-roast.yaml",
+    "bytes": 1367,
+    "crc32": "5a7dbd4d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/goexec-modules.yaml",
+    "bytes": 1389,
+    "crc32": "6214b2cc",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/goexec-redaction.yaml",
+    "bytes": 1055,
+    "crc32": "70efa76f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/goexec-samba-ntlm.yaml",
+    "bytes": 1425,
+    "crc32": "7612d633",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/grpc-denied.yaml",
+    "bytes": 988,
+    "crc32": "5ea191a6",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/grpc-health.yaml",
+    "bytes": 850,
+    "crc32": "63b22dee",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/http-client-flow.yaml",
+    "bytes": 888,
+    "crc32": "8934e156",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/http-denied.yaml",
+    "bytes": 761,
+    "crc32": "fa658e5e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/http-get.yaml",
+    "bytes": 830,
+    "crc32": "f7d31b75",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/mssql-fingerprint.yaml",
+    "bytes": 1236,
+    "crc32": "35d5cac4",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/multi-ports.yaml",
+    "bytes": 588,
+    "crc32": "7e602c27",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/mysql-connect.yaml",
+    "bytes": 473,
+    "crc32": "2aaadfde",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/mysql-fingerprint.yaml",
+    "bytes": 1381,
+    "crc32": "63dfa011",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/net-https.yaml",
+    "bytes": 510,
+    "crc32": "59b7a6d7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/net-multi-step.yaml",
+    "bytes": 758,
+    "crc32": "2d86b3b3",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/no-port-args.yaml",
+    "bytes": 544,
+    "crc32": "1aea9d07",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/postgres-pass-brute.yaml",
+    "bytes": 1010,
+    "crc32": "06324ce0",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/redis-lua-script.yaml",
+    "bytes": 1055,
+    "crc32": "0a68afab",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/redis-pass-brute.yaml",
+    "bytes": 887,
+    "crc32": "54fc990e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/rsync-test.yaml",
+    "bytes": 316,
+    "crc32": "410aa6ee",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/ssh-server-fingerprint.yaml",
+    "bytes": 510,
+    "crc32": "29272bc0",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/telnet-auth-test.yaml",
+    "bytes": 506,
+    "crc32": "5b6f43c0",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/vnc-pass-brute.yaml",
+    "bytes": 778,
+    "crc32": "7755d50e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/websocket-denied.yaml",
+    "bytes": 771,
+    "crc32": "42833ed5",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/websocket-echo.yaml",
+    "bytes": 962,
+    "crc32": "337a6169",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/javascript/wmi-command.yaml",
+    "bytes": 940,
+    "crc32": "20e9bebb",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/keys/README.md",
+    "bytes": 184,
+    "crc32": "9b623f3f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/keys/ci-private-key.pem",
+    "bytes": 251,
+    "crc32": "3f417d55",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/keys/ci.crt",
+    "bytes": 523,
+    "crc32": "afdc59b2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/multi/dynamic-values.yaml",
+    "bytes": 604,
+    "crc32": "353cba6b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/multi/evaluate-variables.yaml",
+    "bytes": 663,
+    "crc32": "822701c7",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/multi/exported-response-vars.yaml",
+    "bytes": 609,
+    "crc32": "b125181f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/basic.yaml",
+    "bytes": 280,
+    "crc32": "2aace89d",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/duration.yaml",
+    "bytes": 1233,
+    "crc32": "0de13666",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/hex.yaml",
+    "bytes": 327,
+    "crc32": "8140e32f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/multi-step.yaml",
+    "bytes": 548,
+    "crc32": "9f06a866",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/net-https-timeout.yaml",
+    "bytes": 983,
+    "crc32": "214bdf44",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/net-https.yaml",
+    "bytes": 410,
+    "crc32": "a7a2464b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/network-port.yaml",
+    "bytes": 417,
+    "crc32": "72be96f4",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/same-address.yaml",
+    "bytes": 644,
+    "crc32": "d85be78e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/self-contained.yaml",
+    "bytes": 260,
+    "crc32": "32fc91dd",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/network/variables.yaml",
+    "bytes": 325,
+    "crc32": "768ff464",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/offlinehttp/data/req-resp-with-http-keywords.txt",
+    "bytes": 603,
+    "crc32": "1f68cb21",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/offlinehttp/offline-allowed-paths.yaml",
+    "bytes": 275,
+    "crc32": "85b16602",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/offlinehttp/offline-raw.yaml",
+    "bytes": 241,
+    "crc32": "83400b4b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/offlinehttp/rfc-req-resp.yaml",
+    "bytes": 243,
+    "crc32": "09c5bce4",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/ssl/basic-ztls.yaml",
+    "bytes": 266,
+    "crc32": "1322ea1e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/ssl/basic.yaml",
+    "bytes": 201,
+    "crc32": "36790e0f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/ssl/custom-cipher.yaml",
+    "bytes": 284,
+    "crc32": "0e8f031c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/ssl/custom-version.yaml",
+    "bytes": 264,
+    "crc32": "f181804b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/ssl/duration.yaml",
+    "bytes": 431,
+    "crc32": "f0e8a600",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/ssl/multi-req.yaml",
+    "bytes": 555,
+    "crc32": "ef6386d2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/ssl/ssl-with-vars.yaml",
+    "bytes": 214,
+    "crc32": "2f8dd22e",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/websocket/basic.yaml",
+    "bytes": 254,
+    "crc32": "d8d7da2c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/websocket/cswsh.yaml",
+    "bytes": 278,
+    "crc32": "ed86b711",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/websocket/duration.yaml",
+    "bytes": 999,
+    "crc32": "fbcbac24",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/websocket/no-cswsh.yaml",
+    "bytes": 295,
+    "crc32": "e6833e5f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/websocket/path.yaml",
+    "bytes": 264,
+    "crc32": "25c21960",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/whois/basic.yaml",
+    "bytes": 229,
+    "crc32": "826fc059",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/protocols/whois/duration.yaml",
+    "bytes": 403,
+    "crc32": "0b5f3d05",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/subdomains.txt",
+    "bytes": 19,
+    "crc32": "1c7dcfea",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/test-issue-tracker-config1.yaml",
+    "bytes": 2482,
+    "crc32": "39156ace",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/test-issue-tracker-config2.yaml",
+    "bytes": 2600,
+    "crc32": "62f58965",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/basic.yaml",
+    "bytes": 176,
+    "crc32": "e9ba7748",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/code-template-1.yaml",
+    "bytes": 518,
+    "crc32": "c77cb929",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/code-template-2.yaml",
+    "bytes": 511,
+    "crc32": "184cba1b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/code-value-share-workflow.yaml",
+    "bytes": 244,
+    "crc32": "9e922e1f",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/complex-conditions.yaml",
+    "bytes": 693,
+    "crc32": "74140ee9",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/condition-matched.yaml",
+    "bytes": 212,
+    "crc32": "4cd384a2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/condition-unmatched.yaml",
+    "bytes": 218,
+    "crc32": "dc60028a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/dns-value-share-template-1.yaml",
+    "bytes": 266,
+    "crc32": "9b5d62cc",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/dns-value-share-template-2.yaml",
+    "bytes": 154,
+    "crc32": "ac89e8f4",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/dns-value-share-template-3.yaml",
+    "bytes": 273,
+    "crc32": "c6d03a99",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/dns-value-share-workflow.yaml",
+    "bytes": 304,
+    "crc32": "2d3d6eed",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/headless-1.yaml",
+    "bytes": 229,
+    "crc32": "92258a00",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/http-1.yaml",
+    "bytes": 125,
+    "crc32": "1a94788b",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/http-2.yaml",
+    "bytes": 125,
+    "crc32": "a3c3ab7a",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/http-3.yaml",
+    "bytes": 125,
+    "crc32": "cb0ee5d5",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/http-value-share-template-1.yaml",
+    "bytes": 282,
+    "crc32": "e67e95a2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/http-value-share-template-2.yaml",
+    "bytes": 286,
+    "crc32": "cb297798",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/http-value-share-workflow.yaml",
+    "bytes": 249,
+    "crc32": "b37e4b63",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/match-1.yaml",
+    "bytes": 223,
+    "crc32": "68d9b627",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/match-2.yaml",
+    "bytes": 266,
+    "crc32": "ca8ca4a2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/match-3.yaml",
+    "bytes": 263,
+    "crc32": "cfeb90de",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/matcher-name.yaml",
+    "bytes": 252,
+    "crc32": "12f75699",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/multimatch-value-share-template.yaml",
+    "bytes": 452,
+    "crc32": "047fcc28",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/multimatch-value-share-workflow.yaml",
+    "bytes": 715,
+    "crc32": "9577ef17",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/multiprotocol-value-share-template.yaml",
+    "bytes": 416,
+    "crc32": "41426f83",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/multiprotocol-value-share-workflow.yaml",
+    "bytes": 280,
+    "crc32": "fa7ee6fc",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/nomatch-1.yaml",
+    "bytes": 220,
+    "crc32": "b700c109",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/race-context-share-template-1.yaml",
+    "bytes": 269,
+    "crc32": "9b4f215c",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/race-context-share-template-2.yaml",
+    "bytes": 471,
+    "crc32": "a0840aef",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/race-context-share-workflow.yaml",
+    "bytes": 257,
+    "crc32": "33a18fa8",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/testdata/workflow/shared-cookie.yaml",
+    "bytes": 415,
+    "crc32": "9aa9e3d2",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/websocket_test.go",
+    "bytes": 3439,
+    "crc32": "3f9c54b8",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/whois_test.go",
+    "bytes": 641,
+    "crc32": "35d06c95",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/integration/workflow_test.go",
+    "bytes": 11102,
+    "crc32": "f7b2fa36",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/testheadless/headless_local.go",
+    "bytes": 153,
+    "crc32": "244cd458",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/testheadless/headless_runtime.go",
+    "bytes": 156,
+    "crc32": "2d379316",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/testutils/integration.go",
+    "bytes": 15078,
+    "crc32": "c977f738",
+    "symlink": false
+  },
+  {
+    "path": "internal/tests/testutils/testutils.go",
+    "bytes": 8794,
+    "crc32": "960341e2",
+    "symlink": false
+  },
+  {
+    "path": "lib/README.md",
+    "bytes": 2639,
+    "crc32": "a51e1435",
+    "symlink": false
+  },
+  {
+    "path": "lib/config.go",
+    "bytes": 26393,
+    "crc32": "0aa1bbf9",
+    "symlink": false
+  },
+  {
+    "path": "lib/config_test.go",
+    "bytes": 2954,
+    "crc32": "f4a2c7e3",
+    "symlink": false
+  },
+  {
+    "path": "lib/example_test.go",
+    "bytes": 3284,
+    "crc32": "7dc7baa2",
+    "symlink": false
+  },
+  {
+    "path": "lib/helper.go",
+    "bytes": 1471,
+    "crc32": "2c9e0d43",
+    "symlink": false
+  },
+  {
+    "path": "lib/ignorefile_test.go",
+    "bytes": 728,
+    "crc32": "8f1af158",
+    "symlink": false
+  },
+  {
+    "path": "lib/internal_test.go",
+    "bytes": 310,
+    "crc32": "6a0e6b71",
+    "symlink": false
+  },
+  {
+    "path": "lib/multi.go",
+    "bytes": 10011,
+    "crc32": "522bb4f1",
+    "symlink": false
+  },
+  {
+    "path": "lib/multi_bench_test.go",
+    "bytes": 1758,
+    "crc32": "7f336d3c",
+    "symlink": false
+  },
+  {
+    "path": "lib/multi_filters_test.go",
+    "bytes": 5846,
+    "crc32": "4a5bd1bc",
+    "symlink": false
+  },
+  {
+    "path": "lib/multi_internal_test.go",
+    "bytes": 2445,
+    "crc32": "f79db3d1",
+    "symlink": false
+  },
+  {
+    "path": "lib/parser_lifecycle_test.go",
+    "bytes": 2059,
+    "crc32": "be56e21a",
+    "symlink": false
+  },
+  {
+    "path": "lib/result_callback_test.go",
+    "bytes": 4709,
+    "crc32": "a33ce126",
+    "symlink": false
+  },
+  {
+    "path": "lib/sdk.go",
+    "bytes": 12975,
+    "crc32": "beb9aab4",
+    "symlink": false
+  },
+  {
+    "path": "lib/sdk_private.go",
+    "bytes": 12419,
+    "crc32": "784420e3",
+    "symlink": false
+  },
+  {
+    "path": "lib/sdk_test.go",
+    "bytes": 5160,
+    "crc32": "50ffbc4d",
+    "symlink": false
+  },
+  {
+    "path": "lib/tests/scale_regression_test.go",
+    "bytes": 8693,
+    "crc32": "756ecbe2",
+    "symlink": false
+  },
+  {
+    "path": "lib/tests/sdk_test.go",
+    "bytes": 6760,
+    "crc32": "4c51c89d",
+    "symlink": false
+  },
+  {
+    "path": "nuclei-jsonschema.json",
+    "bytes": 65519,
+    "crc32": "0134abef",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/basic_auth.go",
+    "bytes": 754,
+    "crc32": "1a0d08b3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/bearer_auth.go",
+    "bytes": 846,
+    "crc32": "ba2836a2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/cookie_context.go",
+    "bytes": 1439,
+    "crc32": "6e5372c4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/cookie_context_test.go",
+    "bytes": 1938,
+    "crc32": "c058a9e9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/cookies_auth.go",
+    "bytes": 1521,
+    "crc32": "59236354",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/dynamic.go",
+    "bytes": 8513,
+    "crc32": "4fe76f4a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/dynamic_test.go",
+    "bytes": 21754,
+    "crc32": "eff1d20c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/file.go",
+    "bytes": 7847,
+    "crc32": "1346a813",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/file_test.go",
+    "bytes": 2869,
+    "crc32": "e4bb9619",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/headers_auth.go",
+    "bytes": 1455,
+    "crc32": "12223fa4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/query_auth.go",
+    "bytes": 1023,
+    "crc32": "5cb46a95",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/strategy.go",
+    "bytes": 1078,
+    "crc32": "d9141639",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/authx/testData/example-auth.yaml",
+    "bytes": 1704,
+    "crc32": "fa7c5abd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/file.go",
+    "bytes": 5574,
+    "crc32": "765b4a27",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/file_test.go",
+    "bytes": 1943,
+    "crc32": "46fbf78b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/interface.go",
+    "bytes": 1988,
+    "crc32": "4141372e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/authprovider/multi.go",
+    "bytes": 1645,
+    "crc32": "a659c252",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/aws/catalog.go",
+    "bytes": 4705,
+    "crc32": "01814225",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/aws/catalog_test.go",
+    "bytes": 5385,
+    "crc32": "293044d5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/catalog.go",
+    "bytes": 1054,
+    "crc32": "a767b9a2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/constants.go",
+    "bytes": 2966,
+    "crc32": "b3be92c0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/ignorefile.go",
+    "bytes": 4759,
+    "crc32": "fd0dc156",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/ignorefile_test.go",
+    "bytes": 6834,
+    "crc32": "4aa1f411",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/nucleiconfig.go",
+    "bytes": 15113,
+    "crc32": "e6d5f8ff",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/nucleiconfig_replace.go",
+    "bytes": 179,
+    "crc32": "7fbd030f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/nucleiconfig_replace_windows.go",
+    "bytes": 946,
+    "crc32": "596302c7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/nucleiconfig_replace_windows_test.go",
+    "bytes": 921,
+    "crc32": "3552f332",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/nucleiconfig_test.go",
+    "bytes": 4031,
+    "crc32": "4ea37e82",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/paths.go",
+    "bytes": 1360,
+    "crc32": "c9b1ee1a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/paths_test.go",
+    "bytes": 2604,
+    "crc32": "0468148f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/state.go",
+    "bytes": 5091,
+    "crc32": "daa8f8aa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/state_test.go",
+    "bytes": 7880,
+    "crc32": "f6aebcd7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/template.go",
+    "bytes": 5932,
+    "crc32": "a30583bf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/template_test.go",
+    "bytes": 3716,
+    "crc32": "ef843ae9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/config/templates_path.go",
+    "bytes": 1672,
+    "crc32": "a0c029b2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/disk/catalog.go",
+    "bytes": 1335,
+    "crc32": "e4b86de4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/disk/errors.go",
+    "bytes": 95,
+    "crc32": "23da28ab",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/disk/find.go",
+    "bytes": 8160,
+    "crc32": "bb55c58f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/disk/find_test.go",
+    "bytes": 2293,
+    "crc32": "875737df",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/disk/known-files.go",
+    "bytes": 104,
+    "crc32": "54c85eb1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/disk/path.go",
+    "bytes": 2018,
+    "crc32": "964b1944",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/index/filter.go",
+    "bytes": 10069,
+    "crc32": "6b6df9c8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/index/filter_bench_test.go",
+    "bytes": 1433,
+    "crc32": "a977a536",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/index/filter_test.go",
+    "bytes": 14804,
+    "crc32": "6584f910",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/index/index.go",
+    "bytes": 8202,
+    "crc32": "dfa666ca",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/index/index_test.go",
+    "bytes": 27866,
+    "crc32": "27927493",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/index/metadata.go",
+    "bytes": 4999,
+    "crc32": "e7a9fdfb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/loader/ai_loader.go",
+    "bytes": 4376,
+    "crc32": "2ddb84f8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/loader/filter/path_filter.go",
+    "bytes": 1616,
+    "crc32": "e7d27255",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/loader/loader.go",
+    "bytes": 34633,
+    "crc32": "68825cff",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/loader/loader_bench_test.go",
+    "bytes": 6452,
+    "crc32": "3a98ab9a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/loader/loader_test.go",
+    "bytes": 22493,
+    "crc32": "da328571",
+    "symlink": false
+  },
+  {
+    "path": "pkg/catalog/loader/remote_loader.go",
+    "bytes": 3527,
+    "crc32": "d5e97eba",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/engine.go",
+    "bytes": 4074,
+    "crc32": "163cb363",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/engine_test.go",
+    "bytes": 13,
+    "crc32": "bbaf6fe4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/execute_options.go",
+    "bytes": 7755,
+    "crc32": "1f2d9d6d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/executors.go",
+    "bytes": 12125,
+    "crc32": "798371bd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/executors_test.go",
+    "bytes": 20638,
+    "crc32": "f5a4e961",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/target_scope_test.go",
+    "bytes": 3767,
+    "crc32": "c0058d8d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/workflow_execute.go",
+    "bytes": 6294,
+    "crc32": "a2f98725",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/workflow_execute_test.go",
+    "bytes": 14795,
+    "crc32": "aa29764e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/core/workpool.go",
+    "bytes": 2957,
+    "crc32": "8c90015a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/azure_blob.go",
+    "bytes": 5945,
+    "crc32": "14400c32",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/azure_blob_test.go",
+    "bytes": 1843,
+    "crc32": "a7ad7edd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/github.go",
+    "bytes": 7663,
+    "crc32": "8b2c4789",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/github_test.go",
+    "bytes": 1410,
+    "crc32": "9f53e29f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/gitlab.go",
+    "bytes": 8017,
+    "crc32": "9c22aca1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/gitlab_test.go",
+    "bytes": 2088,
+    "crc32": "d4032188",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/s3.go",
+    "bytes": 4850,
+    "crc32": "cd05390d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/s3_test.go",
+    "bytes": 8292,
+    "crc32": "d3a62074",
+    "symlink": false
+  },
+  {
+    "path": "pkg/external/customtemplates/templates_provider.go",
+    "bytes": 2145,
+    "crc32": "6c08a9d2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/analyzers/analyzers.go",
+    "bytes": 2737,
+    "crc32": "05c9716f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/analyzers/time/analyzer.go",
+    "bytes": 6083,
+    "crc32": "9bc1e1fc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/analyzers/time/time_delay.go",
+    "bytes": 6634,
+    "crc32": "950c073c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/analyzers/time/time_delay_test.go",
+    "bytes": 17701,
+    "crc32": "d34f4553",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/analyzers/xss/analyzer.go",
+    "bytes": 12037,
+    "crc32": "7a2bac9d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/analyzers/xss/analyzer_test.go",
+    "bytes": 13883,
+    "crc32": "a091668c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/analyzers/xss/context.go",
+    "bytes": 1654,
+    "crc32": "73e54065",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/body.go",
+    "bytes": 3901,
+    "crc32": "bd7a4310",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/body_test.go",
+    "bytes": 6411,
+    "crc32": "c89cf61a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/component.go",
+    "bytes": 2705,
+    "crc32": "c6846a2f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/cookie.go",
+    "bytes": 2741,
+    "crc32": "8124b81a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/cookie_test.go",
+    "bytes": 3620,
+    "crc32": "a2ce8557",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/headers.go",
+    "bytes": 6108,
+    "crc32": "4d7ac75e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/headers_test.go",
+    "bytes": 1098,
+    "crc32": "e04796ea",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/path.go",
+    "bytes": 4119,
+    "crc32": "dd1a5b6c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/path_test.go",
+    "bytes": 4542,
+    "crc32": "cc9a4033",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/query.go",
+    "bytes": 2342,
+    "crc32": "f45ee09f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/query_test.go",
+    "bytes": 1570,
+    "crc32": "beff7860",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/value.go",
+    "bytes": 4563,
+    "crc32": "188033ef",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/component/value_test.go",
+    "bytes": 1046,
+    "crc32": "828c5e50",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/dataformat.go",
+    "bytes": 2412,
+    "crc32": "dfe9e1ef",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/dataformat_test.go",
+    "bytes": 1223,
+    "crc32": "3eceaf2f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/form.go",
+    "bytes": 4726,
+    "crc32": "3c364f07",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/form_test.go",
+    "bytes": 732,
+    "crc32": "5a1ee855",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/json.go",
+    "bytes": 1081,
+    "crc32": "3cf67227",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/kv.go",
+    "bytes": 2928,
+    "crc32": "a031765e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/multipart.go",
+    "bytes": 5224,
+    "crc32": "5108888f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/multipart_test.go",
+    "bytes": 11790,
+    "crc32": "5be1abd8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/raw.go",
+    "bytes": 640,
+    "crc32": "43bef03b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/dataformat/xml.go",
+    "bytes": 1318,
+    "crc32": "482362dd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/doc.go",
+    "bytes": 139,
+    "crc32": "10555389",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/execute.go",
+    "bytes": 16818,
+    "crc32": "9dff89ec",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/execute_race_test.go",
+    "bytes": 1169,
+    "crc32": "8cf8f13a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/frequency/tracker.go",
+    "bytes": 4229,
+    "crc32": "014a1fec",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/fuzz.go",
+    "bytes": 5834,
+    "crc32": "e59cb0d0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/fuzz_test.go",
+    "bytes": 8145,
+    "crc32": "983205fc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/parts.go",
+    "bytes": 9309,
+    "crc32": "e439ae62",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/parts_frequency_test.go",
+    "bytes": 2178,
+    "crc32": "35504c8f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/parts_test.go",
+    "bytes": 8997,
+    "crc32": "ae311669",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/stats/db.go",
+    "bytes": 244,
+    "crc32": "3652ad3d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/stats/db_test.go",
+    "bytes": 475,
+    "crc32": "29c09e1a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/stats/simple.go",
+    "bytes": 4476,
+    "crc32": "775a42f7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/stats/stats.go",
+    "bytes": 2210,
+    "crc32": "e93d89c7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/type.go",
+    "bytes": 2675,
+    "crc32": "9951e02a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/fuzz/type_test.go",
+    "bytes": 948,
+    "crc32": "94fffbf1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/README.md",
+    "bytes": 4337,
+    "crc32": "46ff8a33",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/README.md",
+    "bytes": 4510,
+    "crc32": "cf11e6a9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/burp/burp.go",
+    "bytes": 1791,
+    "crc32": "ea747923",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/burp/burp_test.go",
+    "bytes": 1732,
+    "crc32": "ef2e5efa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/formats.go",
+    "bytes": 3891,
+    "crc32": "481613cb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/json/json.go",
+    "bytes": 2561,
+    "crc32": "b87711ca",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/json/json_test.go",
+    "bytes": 2541,
+    "crc32": "241bad9b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/openapi/downloader.go",
+    "bytes": 3886,
+    "crc32": "88cedcce",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/openapi/downloader_test.go",
+    "bytes": 8078,
+    "crc32": "b3f3ac67",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/openapi/examples.go",
+    "bytes": 7847,
+    "crc32": "e667c40f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/openapi/generator.go",
+    "bytes": 17030,
+    "crc32": "f166376d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/openapi/openapi.go",
+    "bytes": 1053,
+    "crc32": "008dbd4e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/openapi/openapi_test.go",
+    "bytes": 1682,
+    "crc32": "1625eed0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/raw/raw.go",
+    "bytes": 3161,
+    "crc32": "4d507ee5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/raw/raw_test.go",
+    "bytes": 3866,
+    "crc32": "ab2a1abd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/swagger/downloader.go",
+    "bytes": 4297,
+    "crc32": "cf4150eb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/swagger/downloader_test.go",
+    "bytes": 10316,
+    "crc32": "3a1f6e61",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/swagger/swagger.go",
+    "bytes": 2748,
+    "crc32": "e3994a11",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/swagger/swagger_test.go",
+    "bytes": 942,
+    "crc32": "ca1ab4a7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/burp.xml",
+    "bytes": 3700,
+    "crc32": "3a411588",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/ginandjuice.proxify.json",
+    "bytes": 238802,
+    "crc32": "10755164",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/ginandjuice.proxify.yaml",
+    "bytes": 17242,
+    "crc32": "8a090ab8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/openapi.yaml",
+    "bytes": 17532,
+    "crc32": "d60a189d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/postman.json",
+    "bytes": 3902,
+    "crc32": "8ea5472f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/swagger.yaml",
+    "bytes": 815,
+    "crc32": "b3452568",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/ytt/ginandjuice.ytt.yaml",
+    "bytes": 819,
+    "crc32": "b19387b8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/ytt/ytt-profile.yaml",
+    "bytes": 282,
+    "crc32": "7b0fdda0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/testdata/ytt/ytt-vars.yaml",
+    "bytes": 31,
+    "crc32": "3298568c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/yaml/multidoc.go",
+    "bytes": 3062,
+    "crc32": "326125d2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/yaml/multidoc_test.go",
+    "bytes": 2992,
+    "crc32": "3beb2a46",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/formats/yaml/ytt.go",
+    "bytes": 2004,
+    "crc32": "7cb277d8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/normalize/fingerprint.go",
+    "bytes": 6048,
+    "crc32": "fe400dfe",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/normalize/fingerprint_test.go",
+    "bytes": 4159,
+    "crc32": "03398d66",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/normalize/normalize.go",
+    "bytes": 4790,
+    "crc32": "93f7b881",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/normalize/normalize_test.go",
+    "bytes": 3415,
+    "crc32": "ddf1e67c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/chunked.go",
+    "bytes": 1124,
+    "crc32": "70d1ac60",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/http/multiformat.go",
+    "bytes": 4733,
+    "crc32": "f1b1a494",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/interface.go",
+    "bytes": 6222,
+    "crc32": "81e3d738",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/list/hmap.go",
+    "bytes": 21299,
+    "crc32": "c889c6fd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/list/hmap_test.go",
+    "bytes": 8130,
+    "crc32": "46c27f87",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/list/target_profiles_test.go",
+    "bytes": 1424,
+    "crc32": "8b5f33ae",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/list/tests/AS134029.txt",
+    "bytes": 7459,
+    "crc32": "6ecf35fb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/list/tests/AS14421.txt",
+    "bytes": 3729,
+    "crc32": "282a1c12",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/list/utils.go",
+    "bytes": 91,
+    "crc32": "91edcdd3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/provider/simple.go",
+    "bytes": 2337,
+    "crc32": "c6d1885c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/targetprofile/registry.go",
+    "bytes": 6584,
+    "crc32": "ce6c314f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/targetprofile/registry_test.go",
+    "bytes": 8401,
+    "crc32": "5a642f6c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/targetprofile/rule.go",
+    "bytes": 5326,
+    "crc32": "5c881e61",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/targetprofile/selector.go",
+    "bytes": 5802,
+    "crc32": "5eb713d7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/transform.go",
+    "bytes": 3904,
+    "crc32": "30f75f48",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/transform_test.go",
+    "bytes": 2463,
+    "crc32": "0d48eec1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/fuzz.go",
+    "bytes": 301,
+    "crc32": "8df1be8b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/fuzz_harness.go",
+    "bytes": 6710,
+    "crc32": "cea65375",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/fuzz_harness_test.go",
+    "bytes": 1363,
+    "crc32": "8c5b354a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/http.go",
+    "bytes": 9214,
+    "crc32": "eae3a24f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/http_test.go",
+    "bytes": 9091,
+    "crc32": "79f3876b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/probe.go",
+    "bytes": 282,
+    "crc32": "50b996dc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/testdata/gofuzz-corpus/burp-post.seed",
+    "bytes": 181,
+    "crc32": "c0643335",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/testdata/gofuzz-corpus/get.seed",
+    "bytes": 84,
+    "crc32": "50900ea3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/testdata/gofuzz-corpus/json-body.seed",
+    "bytes": 129,
+    "crc32": "448d1ae7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/input/types/testdata/gofuzz-corpus/url-override.seed",
+    "bytes": 135,
+    "crc32": "5ef16235",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/doc.go",
+    "bytes": 273,
+    "crc32": "9208453b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/lifecycle_test.go",
+    "bytes": 1800,
+    "crc32": "2d3c72f4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/release.go",
+    "bytes": 1045,
+    "crc32": "04a3d2a1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/release_test.go",
+    "bytes": 1437,
+    "crc32": "f397da17",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template.go",
+    "bytes": 30323,
+    "crc32": "40a64a94",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_output_unix_test.go",
+    "bytes": 1263,
+    "crc32": "ccd8b6c4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership.go",
+    "bytes": 46711,
+    "crc32": "7d42d89d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_publish_darwin.go",
+    "bytes": 981,
+    "crc32": "7e26f2b9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_publish_linux.go",
+    "bytes": 986,
+    "crc32": "d2d0c3b0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_publish_linux_test.go",
+    "bytes": 2370,
+    "crc32": "338a9c91",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_publish_other.go",
+    "bytes": 190,
+    "crc32": "0e2ac8a0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_publish_windows.go",
+    "bytes": 2204,
+    "crc32": "abb01c10",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_state_unix_test.go",
+    "bytes": 693,
+    "crc32": "f3540b41",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_sync.go",
+    "bytes": 604,
+    "crc32": "771c5a8c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_sync_windows.go",
+    "bytes": 952,
+    "crc32": "7aac99df",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_sync_windows_test.go",
+    "bytes": 3077,
+    "crc32": "09d6be5f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_ownership_test.go",
+    "bytes": 52815,
+    "crc32": "fe6b9f39",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/template_test.go",
+    "bytes": 30404,
+    "crc32": "f4ac0a51",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/update_lock.go",
+    "bytes": 1669,
+    "crc32": "e7c1f5fa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/update_lock_test.go",
+    "bytes": 2212,
+    "crc32": "a9fd082f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/util.go",
+    "bytes": 2638,
+    "crc32": "9581fc85",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/versioncheck.go",
+    "bytes": 3784,
+    "crc32": "86604add",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/versioncheck_test.go",
+    "bytes": 3400,
+    "crc32": "d6dc32df",
+    "symlink": false
+  },
+  {
+    "path": "pkg/installer/zipslip_unix_test.go",
+    "bytes": 4511,
+    "crc32": "35736b73",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/CONTRIBUTE.md",
+    "bytes": 5271,
+    "crc32": "60ce956c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/DESIGN.md",
+    "bytes": 2378,
+    "crc32": "c1bfaeaf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/THANKS.md",
+    "bytes": 613,
+    "crc32": "2bce5537",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/compiler.go",
+    "bytes": 5289,
+    "crc32": "32f15147",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/compiler_test.go",
+    "bytes": 23131,
+    "crc32": "ad26cc20",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/grpc_integration_test.go",
+    "bytes": 1868,
+    "crc32": "3acd445f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/init.go",
+    "bytes": 529,
+    "crc32": "6b2f6d09",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/non-pool.go",
+    "bytes": 1004,
+    "crc32": "14afe8a4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/pool.go",
+    "bytes": 10694,
+    "crc32": "4bc3f489",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/pool_test.go",
+    "bytes": 998,
+    "crc32": "0126ec95",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/session.go",
+    "bytes": 6421,
+    "crc32": "4782a0ad",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/compiler/session_test.go",
+    "bytes": 3406,
+    "crc32": "981a42e1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/README.md",
+    "bytes": 1014,
+    "crc32": "2b5ed5d2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/INSTALL.md",
+    "bytes": 113,
+    "crc32": "a31b3e5c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/README.md",
+    "bytes": 822,
+    "crc32": "f33af69b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/cmd/bindgen/main.go",
+    "bytes": 2274,
+    "crc32": "6a19e573",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/generator.go",
+    "bytes": 13647,
+    "crc32": "5c686ce1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/output.go",
+    "bytes": 4430,
+    "crc32": "c9776846",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/templates/go_class.tmpl",
+    "bytes": 994,
+    "crc32": "5d4249d0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/templates/js_class.tmpl",
+    "bytes": 1009,
+    "crc32": "a1534afe",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/bindgen/templates/markdown_class.tmpl",
+    "bytes": 1826,
+    "crc32": "6baf0c1b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/scrapefuncs/README.md",
+    "bytes": 3623,
+    "crc32": "a3bc2a4f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/scrapefuncs/main.go",
+    "bytes": 4376,
+    "crc32": "ee91da05",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/tsgen/README.md",
+    "bytes": 259,
+    "crc32": "43534e16",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/tsgen/astutil.go",
+    "bytes": 2373,
+    "crc32": "90d2c334",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/tsgen/cmd/tsgen/main.go",
+    "bytes": 3096,
+    "crc32": "fb18f447",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/tsgen/cmd/tsgen/tsmodule.go.tmpl",
+    "bytes": 2000,
+    "crc32": "85fc86cb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/tsgen/parser.go",
+    "bytes": 16626,
+    "crc32": "07931d66",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/tsgen/scrape.go",
+    "bytes": 5842,
+    "crc32": "d3c10055",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/devtools/tsgen/types.go",
+    "bytes": 1639,
+    "crc32": "ce566c6b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/README.md",
+    "bytes": 167,
+    "crc32": "953b4d21",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libbytes/bytes.go",
+    "bytes": 502,
+    "crc32": "166a69a9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libdcerpc/dcerpc.go",
+    "bytes": 1156,
+    "crc32": "37d1a61e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libdcom/dcom.go",
+    "bytes": 522,
+    "crc32": "59151d3a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libfs/fs.go",
+    "bytes": 595,
+    "crc32": "1ed761cc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libgoconsole/goconsole.go",
+    "bytes": 624,
+    "crc32": "7531c9d9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libgrpc/grpc.go",
+    "bytes": 576,
+    "crc32": "e9d31166",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libhttp/http.go",
+    "bytes": 973,
+    "crc32": "9b3e4407",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libikev2/ikev2.go",
+    "bytes": 1295,
+    "crc32": "c356a2c3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libkerberos/kerberos.go",
+    "bytes": 1210,
+    "crc32": "09239d91",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libkrbforge/krbforge.go",
+    "bytes": 755,
+    "crc32": "ae2ca1f6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libkrbroast/krbroast.go",
+    "bytes": 878,
+    "crc32": "7b7aa690",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libldap/ldap.go",
+    "bytes": 3245,
+    "crc32": "dad69cf5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libmssql/mssql.go",
+    "bytes": 613,
+    "crc32": "ca766302",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libmysql/mysql.go",
+    "bytes": 848,
+    "crc32": "18cabff6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libnet/net.go",
+    "bytes": 559,
+    "crc32": "96338ec2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/liboracle/oracle.go",
+    "bytes": 647,
+    "crc32": "fd2f8df8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libpop3/pop3.go",
+    "bytes": 557,
+    "crc32": "153fcc98",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libpostgres/postgres.go",
+    "bytes": 533,
+    "crc32": "1640248a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/librdp/rdp.go",
+    "bytes": 1599,
+    "crc32": "dc880939",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libredis/redis.go",
+    "bytes": 676,
+    "crc32": "7cada8f5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/librsync/rsync.go",
+    "bytes": 781,
+    "crc32": "d72cd81a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libscmr/scmr.go",
+    "bytes": 522,
+    "crc32": "91b8ebef",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libsecretsdump/secretsdump.go",
+    "bytes": 585,
+    "crc32": "62471eb5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libsmb/smb.go",
+    "bytes": 506,
+    "crc32": "92d09230",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libsmtp/smtp.go",
+    "bytes": 700,
+    "crc32": "62cfe5c2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libssh/ssh.go",
+    "bytes": 506,
+    "crc32": "a6c2d85b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libstructs/structs.go",
+    "bytes": 573,
+    "crc32": "c8432f1a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libtelnet/telnet.go",
+    "bytes": 1313,
+    "crc32": "d374d1d6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libtsch/tsch.go",
+    "bytes": 522,
+    "crc32": "5d9d0fcc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libvnc/vnc.go",
+    "bytes": 632,
+    "crc32": "a2fea948",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libwebsocket/websocket.go",
+    "bytes": 616,
+    "crc32": "6eb7f111",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/go/libwmi/wmi.go",
+    "bytes": 515,
+    "crc32": "ff99a43e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/bytes.ts",
+    "bytes": 3107,
+    "crc32": "876e8dad",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/dcerpc.ts",
+    "bytes": 11482,
+    "crc32": "e58ec064",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/dcom.ts",
+    "bytes": 1491,
+    "crc32": "51b69cf8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/fs.ts",
+    "bytes": 1958,
+    "crc32": "7d0ffeb3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/goconsole.ts",
+    "bytes": 543,
+    "crc32": "2ac485cc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/grpc.ts",
+    "bytes": 4172,
+    "crc32": "5b2cdacc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/http.ts",
+    "bytes": 6733,
+    "crc32": "4114ed65",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/ikev2.ts",
+    "bytes": 2454,
+    "crc32": "415e8dff",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/index.ts",
+    "bytes": 1104,
+    "crc32": "87562621",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/kerberos.ts",
+    "bytes": 8150,
+    "crc32": "6e8fe1ff",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/krbforge.ts",
+    "bytes": 2356,
+    "crc32": "d885559b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/krbroast.ts",
+    "bytes": 2134,
+    "crc32": "96200215",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/ldap.ts",
+    "bytes": 19756,
+    "crc32": "2a4f13c2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/mssql.ts",
+    "bytes": 3532,
+    "crc32": "4c78dfc1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/mysql.ts",
+    "bytes": 6072,
+    "crc32": "1250dcf3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/net.ts",
+    "bytes": 5802,
+    "crc32": "9f81fd1f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/oracle.ts",
+    "bytes": 3114,
+    "crc32": "238ebec0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/pop3.ts",
+    "bytes": 655,
+    "crc32": "cb5e047f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/postgres.ts",
+    "bytes": 2777,
+    "crc32": "6bcefb4d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/rdp.ts",
+    "bytes": 3095,
+    "crc32": "454f9d45",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/redis.ts",
+    "bytes": 1920,
+    "crc32": "9430799f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/rsync.ts",
+    "bytes": 2478,
+    "crc32": "2247d675",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/scmr.ts",
+    "bytes": 1547,
+    "crc32": "98c8e849",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/secretsdump.ts",
+    "bytes": 1851,
+    "crc32": "ad4dd6fb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/smb.ts",
+    "bytes": 8379,
+    "crc32": "56d1100e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/smtp.ts",
+    "bytes": 4506,
+    "crc32": "e4c8c401",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/ssh.ts",
+    "bytes": 4908,
+    "crc32": "feb0e395",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/structs.ts",
+    "bytes": 1370,
+    "crc32": "8b830020",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/telnet.ts",
+    "bytes": 4386,
+    "crc32": "59d35a1a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/tsch.ts",
+    "bytes": 1787,
+    "crc32": "ff2691fa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/vnc.ts",
+    "bytes": 1555,
+    "crc32": "2a2cc87b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/websocket.ts",
+    "bytes": 3359,
+    "crc32": "95634c59",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/generated/ts/wmi.ts",
+    "bytes": 2196,
+    "crc32": "2ef494b4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/global/exports.js",
+    "bytes": 199,
+    "crc32": "b5d0a883",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/global/helpers.go",
+    "bytes": 1934,
+    "crc32": "c37db6ef",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/global/js/active_directory.js",
+    "bytes": 1398,
+    "crc32": "b07f7009",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/global/js/dump.js",
+    "bytes": 636,
+    "crc32": "7c261d54",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/global/scripts.go",
+    "bytes": 7776,
+    "crc32": "f5c1fd3b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/global/scripts_test.go",
+    "bytes": 532,
+    "crc32": "191e21ae",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/gojs/gojs.go",
+    "bytes": 3283,
+    "crc32": "67ef9342",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/gojs/set.go",
+    "bytes": 2656,
+    "crc32": "d20197c6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/LICENSE.md",
+    "bytes": 11483,
+    "crc32": "173a7249",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/bytes/buffer.go",
+    "bytes": 3552,
+    "crc32": "528a5810",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/dcerpc/dcerpc.go",
+    "bytes": 16446,
+    "crc32": "eb91993d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/dcerpc/enum.go",
+    "bytes": 7656,
+    "crc32": "d5172fba",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/dcerpc/enum_policy_test.go",
+    "bytes": 1659,
+    "crc32": "ba45e778",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/dcerpc/enum_test.go",
+    "bytes": 2604,
+    "crc32": "e5c892e5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/dcerpc/transport_init.go",
+    "bytes": 458,
+    "crc32": "c574ff19",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/dcerpc/wmiexec.go",
+    "bytes": 3019,
+    "crc32": "5b3150b8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/dcom/dcom.go",
+    "bytes": 2709,
+    "crc32": "5e1e030d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/fs/fs.go",
+    "bytes": 3089,
+    "crc32": "266d4ab0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goconsole/log.go",
+    "bytes": 635,
+    "crc32": "ffabb5f0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/.nuclei-jsgen-ignore",
+    "bytes": 55,
+    "crc32": "2cac170d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/adapter.go",
+    "bytes": 2742,
+    "crc32": "85084934",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/adapter_goexec.go",
+    "bytes": 11252,
+    "crc32": "c20001ba",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/adapter_test.go",
+    "bytes": 4046,
+    "crc32": "808a820e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/auth.go",
+    "bytes": 4849,
+    "crc32": "9b3f34ea",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/auth_test.go",
+    "bytes": 1741,
+    "crc32": "ab9bcc5e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/errors.go",
+    "bytes": 1122,
+    "crc32": "8075f94a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/options.go",
+    "bytes": 5612,
+    "crc32": "f03155e6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/options_test.go",
+    "bytes": 3494,
+    "crc32": "a582a94d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/redact.go",
+    "bytes": 972,
+    "crc32": "7f5b8837",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/redact_test.go",
+    "bytes": 845,
+    "crc32": "140998bc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/result.go",
+    "bytes": 2256,
+    "crc32": "8b336a35",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/result_test.go",
+    "bytes": 996,
+    "crc32": "4e88708a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/target.go",
+    "bytes": 935,
+    "crc32": "62a96239",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/goexec/target_test.go",
+    "bytes": 819,
+    "crc32": "7dc03460",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/gptransport/dialer.go",
+    "bytes": 2436,
+    "crc32": "5e7ac3cb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/gptransport/dialer_test.go",
+    "bytes": 1111,
+    "crc32": "94b16f55",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/grpc/grpc.go",
+    "bytes": 8284,
+    "crc32": "13fcf040",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/grpc/grpc_methods_test.go",
+    "bytes": 9486,
+    "crc32": "c0c75328",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/grpc/grpc_test.go",
+    "bytes": 8752,
+    "crc32": "239266f1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/grpc/invoke.go",
+    "bytes": 5916,
+    "crc32": "031175fa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/http/http.go",
+    "bytes": 12963,
+    "crc32": "b5c9a6ab",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/http/http_test.go",
+    "bytes": 15427,
+    "crc32": "bc10648d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/http/ntlm.go",
+    "bytes": 5888,
+    "crc32": "bcbdf304",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/http/ntlm_test.go",
+    "bytes": 7992,
+    "crc32": "8e451fac",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/http/response.go",
+    "bytes": 1095,
+    "crc32": "81b631ce",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/ikev2/ikev2.go",
+    "bytes": 3618,
+    "crc32": "1bd078b1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/kerberos/kerberosx.go",
+    "bytes": 11220,
+    "crc32": "b0aa62c4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/kerberos/sendtokdc.go",
+    "bytes": 7195,
+    "crc32": "c3f7ceaa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/krbforge/krbforge.go",
+    "bytes": 6898,
+    "crc32": "7ebe256a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/krbforge/krbforge_test.go",
+    "bytes": 6440,
+    "crc32": "5b3e783f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/krbroast/krbroast.go",
+    "bytes": 5657,
+    "crc32": "122b0880",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/ldap/adenum.go",
+    "bytes": 11915,
+    "crc32": "b70ee551",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/ldap/ldap.go",
+    "bytes": 12022,
+    "crc32": "db0e648c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/ldap/ldap_test.go",
+    "bytes": 2908,
+    "crc32": "e398d51a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/ldap/utils.go",
+    "bytes": 8808,
+    "crc32": "0556e246",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mssql/fingerprint.go",
+    "bytes": 8106,
+    "crc32": "7079df23",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mssql/fingerprint_test.go",
+    "bytes": 4470,
+    "crc32": "ed888bcf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mssql/memo.fingerprint.go",
+    "bytes": 708,
+    "crc32": "5f668834",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mssql/memo.mssql.go",
+    "bytes": 1349,
+    "crc32": "70368e1f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mssql/mssql.go",
+    "bytes": 6023,
+    "crc32": "ca13db4b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mssql/mssql_test.go",
+    "bytes": 1206,
+    "crc32": "ecd7aa7f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/fingerprint.go",
+    "bytes": 12928,
+    "crc32": "4e33a1b8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/fingerprint_test.go",
+    "bytes": 17099,
+    "crc32": "14f1cf86",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/memo.mysql.go",
+    "bytes": 1197,
+    "crc32": "b8bbd48d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/memo.mysql_private.go",
+    "bytes": 635,
+    "crc32": "bd8ad2cf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/mysql.go",
+    "bytes": 9282,
+    "crc32": "1a4ec3bc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/mysql_fingerprint_client_test.go",
+    "bytes": 5915,
+    "crc32": "36bad21c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/mysql_private.go",
+    "bytes": 3805,
+    "crc32": "8fc64c1d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/mysql/mysql_private_test.go",
+    "bytes": 1123,
+    "crc32": "68c946d0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/net/net.go",
+    "bytes": 13778,
+    "crc32": "bbfcc1ae",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/net/net_test.go",
+    "bytes": 10662,
+    "crc32": "1efd961d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/oracle/memo.oracle.go",
+    "bytes": 712,
+    "crc32": "cf67a9a3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/oracle/oracle.go",
+    "bytes": 6768,
+    "crc32": "2f08cdab",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/oracle/oracle_test.go",
+    "bytes": 3281,
+    "crc32": "929a046d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/oracle/oracledialer.go",
+    "bytes": 1455,
+    "crc32": "058ad4c3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/pop3/memo.pop3.go",
+    "bytes": 696,
+    "crc32": "10353b56",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/pop3/pop3.go",
+    "bytes": 1778,
+    "crc32": "3a17a833",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/postgres/memo.postgres.go",
+    "bytes": 2117,
+    "crc32": "4f7ffcdf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/postgres/postgres.go",
+    "bytes": 7369,
+    "crc32": "ebeb9d47",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/postgres/postgres_test.go",
+    "bytes": 2229,
+    "crc32": "536f1a3e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/rdp/memo.rdp.go",
+    "bytes": 1852,
+    "crc32": "95984e30",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/rdp/rdp.go",
+    "bytes": 9794,
+    "crc32": "f7e23aee",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/redis/memo.redis.go",
+    "bytes": 2308,
+    "crc32": "89cf4d04",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/redis/redis.go",
+    "bytes": 7846,
+    "crc32": "b0403f91",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/rsync/memo.rsync.go",
+    "bytes": 704,
+    "crc32": "ddc3e848",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/rsync/rsync.go",
+    "bytes": 6249,
+    "crc32": "6f6dcf2a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/scmr/scmr.go",
+    "bytes": 2915,
+    "crc32": "62e662bc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/secretsdump/secretsdump.go",
+    "bytes": 6663,
+    "crc32": "77b76f6f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/memo.smb.go",
+    "bytes": 738,
+    "crc32": "eb9b77f0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/memo.smb_private.go",
+    "bytes": 845,
+    "crc32": "60334604",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/memo.smb_share.go",
+    "bytes": 2903,
+    "crc32": "91f49795",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/memo.smbghost.go",
+    "bytes": 678,
+    "crc32": "9269f9cf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/memo_key.go",
+    "bytes": 715,
+    "crc32": "df4a16bd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/memo_key_test.go",
+    "bytes": 485,
+    "crc32": "0e97652f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb.go",
+    "bytes": 11368,
+    "crc32": "0b02f7ff",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb_auth_test.go",
+    "bytes": 8596,
+    "crc32": "21e3ec8e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb_path.go",
+    "bytes": 375,
+    "crc32": "43b2ab06",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb_policy_test.go",
+    "bytes": 3413,
+    "crc32": "360a3515",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb_private.go",
+    "bytes": 1841,
+    "crc32": "74d47f82",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb_share.go",
+    "bytes": 1990,
+    "crc32": "a367f476",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb_share_test.go",
+    "bytes": 1272,
+    "crc32": "50f383d0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smb_test.go",
+    "bytes": 1943,
+    "crc32": "fd982d2c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smb/smbghost.go",
+    "bytes": 2908,
+    "crc32": "6a10cfb3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smbsession/path.go",
+    "bytes": 1658,
+    "crc32": "a3c97a0e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smbsession/path_test.go",
+    "bytes": 894,
+    "crc32": "b3637d6b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smbsession/session.go",
+    "bytes": 8113,
+    "crc32": "7d5cb59a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smbsession/session_test.go",
+    "bytes": 7198,
+    "crc32": "04e7281d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smtp/msg.go",
+    "bytes": 2554,
+    "crc32": "57c5dad1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/smtp/smtp.go",
+    "bytes": 5718,
+    "crc32": "2bcc8c06",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/ssh/memo.ssh.go",
+    "bytes": 611,
+    "crc32": "e0f56793",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/ssh/ssh.go",
+    "bytes": 7620,
+    "crc32": "d8117db0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/structs/smbexploit.js",
+    "bytes": 4745,
+    "crc32": "c6bb8ea9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/structs/structs.go",
+    "bytes": 2335,
+    "crc32": "36a622c6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/telnet/memo.telnet.go",
+    "bytes": 712,
+    "crc32": "93bb7c0e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/telnet/telnet.go",
+    "bytes": 8443,
+    "crc32": "5c7cd177",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/tsch/tsch.go",
+    "bytes": 3927,
+    "crc32": "ddba6145",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/vnc/memo.vnc.go",
+    "bytes": 688,
+    "crc32": "f765d0af",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/vnc/vnc.go",
+    "bytes": 4439,
+    "crc32": "396979a7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/websocket/websocket.go",
+    "bytes": 8888,
+    "crc32": "36b7389b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/websocket/websocket_test.go",
+    "bytes": 8257,
+    "crc32": "b63f73a7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/wmi/wmi.go",
+    "bytes": 4524,
+    "crc32": "7c586105",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/libs/wmi/wmi_test.go",
+    "bytes": 1500,
+    "crc32": "f5231a9e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/utils/nucleijs.go",
+    "bytes": 4658,
+    "crc32": "2c213183",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/utils/nucleijs_test.go",
+    "bytes": 919,
+    "crc32": "b445f424",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/utils/pgwrap/pgwrap.go",
+    "bytes": 2790,
+    "crc32": "81ba15ba",
+    "symlink": false
+  },
+  {
+    "path": "pkg/js/utils/util.go",
+    "bytes": 2380,
+    "crc32": "55ef97b7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/keys/key.go",
+    "bytes": 276,
+    "crc32": "6892f944",
+    "symlink": false
+  },
+  {
+    "path": "pkg/keys/nuclei.crt",
+    "bytes": 612,
+    "crc32": "40e1fab4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/loader/parser/parser.go",
+    "bytes": 364,
+    "crc32": "1174aebc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/loader/workflow/workflow_loader.go",
+    "bytes": 4344,
+    "crc32": "dbbbeeae",
+    "symlink": false
+  },
+  {
+    "path": "pkg/loader/workflow/workflow_loader_test.go",
+    "bytes": 2438,
+    "crc32": "4819d3e3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/model.go",
+    "bytes": 8249,
+    "crc32": "60ba8b84",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/model_test.go",
+    "bytes": 4240,
+    "crc32": "da762520",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/types/severity/severities.go",
+    "bytes": 2805,
+    "crc32": "21a24452",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/types/severity/severity.go",
+    "bytes": 2745,
+    "crc32": "92dfc49c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/types/severity/severity_test.go",
+    "bytes": 2382,
+    "crc32": "70e7d648",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/types/stringslice/stringslice.go",
+    "bytes": 3491,
+    "crc32": "56e8fbc0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/types/stringslice/stringslice_raw.go",
+    "bytes": 610,
+    "crc32": "51ba9558",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/types/userAgent/user_agent.go",
+    "bytes": 2497,
+    "crc32": "4d040bad",
+    "symlink": false
+  },
+  {
+    "path": "pkg/model/workflow_loader.go",
+    "bytes": 484,
+    "crc32": "503e3504",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/cache/cache.go",
+    "bytes": 1332,
+    "crc32": "570ce5e3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/cache/cache_test.go",
+    "bytes": 2801,
+    "crc32": "0836beac",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/dsl/dsl.go",
+    "bytes": 2465,
+    "crc32": "00d753b5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/dsl/dsl_test.go",
+    "bytes": 2295,
+    "crc32": "039034df",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/dsl/network.go",
+    "bytes": 10040,
+    "crc32": "5004392a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/dsl/network_policy_test.go",
+    "bytes": 12781,
+    "crc32": "349417b8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/dsl/network_test.go",
+    "bytes": 1936,
+    "crc32": "61b53dee",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/dsl/public_ip_test.go",
+    "bytes": 4734,
+    "crc32": "ead33fda",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/llm/frame_test.go",
+    "bytes": 1405,
+    "crc32": "d4655d73",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/common/llm/llm.go",
+    "bytes": 2802,
+    "crc32": "55c2e20c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/compile.go",
+    "bytes": 2910,
+    "crc32": "5abdac5f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/compile_test.go",
+    "bytes": 1472,
+    "crc32": "b6707472",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/doc.go",
+    "bytes": 100,
+    "crc32": "75e0e6be",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/extract.go",
+    "bytes": 5209,
+    "crc32": "fb00ec7a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/extract_llm.go",
+    "bytes": 3635,
+    "crc32": "eb328c95",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/extract_llm_test.go",
+    "bytes": 2957,
+    "crc32": "23e98e3b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/extract_test.go",
+    "bytes": 3661,
+    "crc32": "5cc2a447",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/extractor_types.go",
+    "bytes": 2910,
+    "crc32": "7cfed69c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/extractors.go",
+    "bytes": 6715,
+    "crc32": "f31c2a9f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/fuzz.go",
+    "bytes": 562,
+    "crc32": "358315d4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/fuzz_harness.go",
+    "bytes": 12510,
+    "crc32": "0512b61e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/fuzz_harness_test.go",
+    "bytes": 1628,
+    "crc32": "bcd390b6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/testdata/gofuzz-corpus/dsl.seed",
+    "bytes": 78,
+    "crc32": "b5462ea3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/testdata/gofuzz-corpus/json.seed",
+    "bytes": 52,
+    "crc32": "7b780c94",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/testdata/gofuzz-corpus/kval.seed",
+    "bytes": 63,
+    "crc32": "16229306",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/testdata/gofuzz-corpus/regex.seed",
+    "bytes": 68,
+    "crc32": "71b8254d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/testdata/gofuzz-corpus/xpath-attribute.seed",
+    "bytes": 66,
+    "crc32": "8c56daf4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/testdata/gofuzz-corpus/xpath-text.seed",
+    "bytes": 41,
+    "crc32": "a9869ac8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/extractors/util.go",
+    "bytes": 233,
+    "crc32": "5a5845e1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/llm_ordering_test.go",
+    "bytes": 7254,
+    "crc32": "7f55178c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/compile.go",
+    "bytes": 3251,
+    "crc32": "c7bce069",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/compile_test.go",
+    "bytes": 1503,
+    "crc32": "e6d8b7a8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/doc.go",
+    "bytes": 103,
+    "crc32": "bc447171",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/dsl_string_markers.go",
+    "bytes": 4350,
+    "crc32": "77b8d49c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/fuzz.go",
+    "bytes": 501,
+    "crc32": "0a70f995",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/fuzz_harness.go",
+    "bytes": 9771,
+    "crc32": "1d2da178",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/fuzz_harness_test.go",
+    "bytes": 877,
+    "crc32": "93d6fb54",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/llm_audit.go",
+    "bytes": 1648,
+    "crc32": "4988e1fb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/match.go",
+    "bytes": 10016,
+    "crc32": "da457482",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/match_llm.go",
+    "bytes": 6930,
+    "crc32": "5883aa54",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/match_llm_test.go",
+    "bytes": 9469,
+    "crc32": "f29227d1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/match_test.go",
+    "bytes": 14065,
+    "crc32": "d6f834be",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/matchers.go",
+    "bytes": 11458,
+    "crc32": "9009acac",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/matchers_types.go",
+    "bytes": 2999,
+    "crc32": "0316d8bf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/testdata/gofuzz-corpus/binary.seed",
+    "bytes": 62,
+    "crc32": "3d1ffbc8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/testdata/gofuzz-corpus/dsl.seed",
+    "bytes": 97,
+    "crc32": "682cf2bb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/testdata/gofuzz-corpus/regex.seed",
+    "bytes": 64,
+    "crc32": "ca38d407",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/testdata/gofuzz-corpus/size.seed",
+    "bytes": 32,
+    "crc32": "37ba3d99",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/testdata/gofuzz-corpus/status.seed",
+    "bytes": 36,
+    "crc32": "dc2de43e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/testdata/gofuzz-corpus/word-hex.seed",
+    "bytes": 62,
+    "crc32": "a79deb99",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/testdata/gofuzz-corpus/xpath.seed",
+    "bytes": 105,
+    "crc32": "c37e23ee",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/validate.go",
+    "bytes": 5226,
+    "crc32": "096b339d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/matchers/validate_test.go",
+    "bytes": 1628,
+    "crc32": "a74c652b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/operators.go",
+    "bytes": 16085,
+    "crc32": "2127bf11",
+    "symlink": false
+  },
+  {
+    "path": "pkg/operators/operators_test.go",
+    "bytes": 1285,
+    "crc32": "b1a56b9f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/doc.go",
+    "bytes": 82,
+    "crc32": "1e7eaade",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/file_output_writer.go",
+    "bytes": 1108,
+    "crc32": "1fe8310d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/format_json.go",
+    "bytes": 370,
+    "crc32": "86f6d122",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/format_screen.go",
+    "bytes": 3463,
+    "crc32": "c10d4f53",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/multi_writer.go",
+    "bytes": 1717,
+    "crc32": "0c6073ea",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/output.go",
+    "bytes": 23169,
+    "crc32": "509cf456",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/output_stats.go",
+    "bytes": 1394,
+    "crc32": "47cdc9c9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/output_test.go",
+    "bytes": 1822,
+    "crc32": "5bc57002",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/standard_writer.go",
+    "bytes": 3111,
+    "crc32": "5906935e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/stats/stats.go",
+    "bytes": 5992,
+    "crc32": "45d3d7c4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/stats/stats_test.go",
+    "bytes": 2736,
+    "crc32": "170d87b1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/stats/waf/literal_matcher.go",
+    "bytes": 4028,
+    "crc32": "d7d3318b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/stats/waf/regexes.json",
+    "bytes": 59828,
+    "crc32": "bfd8ff44",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/stats/waf/waf.go",
+    "bytes": 10182,
+    "crc32": "60514775",
+    "symlink": false
+  },
+  {
+    "path": "pkg/output/stats/waf/waf_test.go",
+    "bytes": 10722,
+    "crc32": "06618e5f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/progress/doc.go",
+    "bytes": 140,
+    "crc32": "ae2b9243",
+    "symlink": false
+  },
+  {
+    "path": "pkg/progress/progress.go",
+    "bytes": 8634,
+    "crc32": "156fe662",
+    "symlink": false
+  },
+  {
+    "path": "pkg/progress/progress_test.go",
+    "bytes": 3080,
+    "crc32": "ffd4df82",
+    "symlink": false
+  },
+  {
+    "path": "pkg/projectfile/httputil.go",
+    "bytes": 2169,
+    "crc32": "dcd70c7f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/projectfile/project.go",
+    "bytes": 1818,
+    "crc32": "314a9460",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/code/code.go",
+    "bytes": 21143,
+    "crc32": "2abc9109",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/code/code_test.go",
+    "bytes": 6394,
+    "crc32": "7bb678d4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/code/helpers.go",
+    "bytes": 6375,
+    "crc32": "a6faa8f6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/automaticscan/automaticscan.go",
+    "bytes": 10916,
+    "crc32": "d607c279",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/automaticscan/automaticscan_test.go",
+    "bytes": 350,
+    "crc32": "63e05b80",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/automaticscan/doc.go",
+    "bytes": 775,
+    "crc32": "df6f39bb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/automaticscan/util.go",
+    "bytes": 3169,
+    "crc32": "915c3f49",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/contextargs/contextargs.go",
+    "bytes": 7855,
+    "crc32": "f5c4d428",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/contextargs/contextargs_test.go",
+    "bytes": 9007,
+    "crc32": "114ded0c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/contextargs/doc.go",
+    "bytes": 211,
+    "crc32": "a5e4d07e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/contextargs/metainput.go",
+    "bytes": 5137,
+    "crc32": "707cf8d8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/contextargs/metainput_test.go",
+    "bytes": 574,
+    "crc32": "8d61d113",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/contextargs/variables.go",
+    "bytes": 205,
+    "crc32": "3ad04d1d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/expressions/expressions.go",
+    "bytes": 9266,
+    "crc32": "5e145175",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/expressions/expressions_bench_test.go",
+    "bytes": 733,
+    "crc32": "94984740",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/expressions/expressions_test.go",
+    "bytes": 7876,
+    "crc32": "65b1c3b7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/expressions/variables.go",
+    "bytes": 3633,
+    "crc32": "e7bd49d1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/expressions/variables_test.go",
+    "bytes": 1501,
+    "crc32": "783ee7e5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/attack_types.go",
+    "bytes": 2557,
+    "crc32": "23b9301f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/attack_types_test.go",
+    "bytes": 747,
+    "crc32": "dc56042f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/env.go",
+    "bytes": 631,
+    "crc32": "2c2fa55a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/env_test.go",
+    "bytes": 907,
+    "crc32": "23899e6c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/generators.go",
+    "bytes": 8111,
+    "crc32": "3bc7cddd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/generators_test.go",
+    "bytes": 4028,
+    "crc32": "8ed75000",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/load.go",
+    "bytes": 2131,
+    "crc32": "cae1c479",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/load_test.go",
+    "bytes": 3062,
+    "crc32": "4a2ea1d7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/maps.go",
+    "bytes": 2189,
+    "crc32": "241f13e2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/maps_bench_test.go",
+    "bytes": 1957,
+    "crc32": "36488917",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/maps_test.go",
+    "bytes": 1245,
+    "crc32": "2b4cece9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/options.go",
+    "bytes": 1609,
+    "crc32": "f1198661",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/options_bench_test.go",
+    "bytes": 943,
+    "crc32": "df121fa8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/options_test.go",
+    "bytes": 2154,
+    "crc32": "991c9b87",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/slice.go",
+    "bytes": 469,
+    "crc32": "368ec944",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/generators/validate.go",
+    "bytes": 2611,
+    "crc32": "b5459bc6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/globalmatchers/globalmatchers.go",
+    "bytes": 2142,
+    "crc32": "24c33602",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/deserialization/deserialization.go",
+    "bytes": 108,
+    "crc32": "4476db36",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/deserialization/helpers.go",
+    "bytes": 342,
+    "crc32": "9dccec27",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/deserialization/java.go",
+    "bytes": 31561,
+    "crc32": "e67a0df1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/deserialization/testdata/Deserialize.java",
+    "bytes": 696,
+    "crc32": "e74f4aa2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/deserialization/testdata/README.md",
+    "bytes": 243,
+    "crc32": "7fdd49e4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/deserialization/testdata/ValueObject.java",
+    "bytes": 315,
+    "crc32": "210e0e90",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/eventcreator/eventcreator.go",
+    "bytes": 2640,
+    "crc32": "ce56d816",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/responsehighlighter/hexdump.go",
+    "bytes": 4273,
+    "crc32": "7af9a398",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/responsehighlighter/response_highlighter.go",
+    "bytes": 1661,
+    "crc32": "05a5030d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/responsehighlighter/response_highlighter_test.go",
+    "bytes": 11418,
+    "crc32": "a1966ba3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/helpers/writer/writer.go",
+    "bytes": 1303,
+    "crc32": "b62a4893",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/honeypotdetector/honeypotdetector.go",
+    "bytes": 4143,
+    "crc32": "a466ccca",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/honeypotdetector/honeypotdetector_test.go",
+    "bytes": 3017,
+    "crc32": "41be89be",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/hosterrorscache/hosterrorscache.go",
+    "bytes": 12521,
+    "crc32": "22804995",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/hosterrorscache/hosterrorscache_test.go",
+    "bytes": 9649,
+    "crc32": "11d26f0b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/interactsh/const.go",
+    "bytes": 336,
+    "crc32": "1ceb2197",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/interactsh/interactsh.go",
+    "bytes": 21002,
+    "crc32": "2ca25765",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/interactsh/interactsh_test.go",
+    "bytes": 11122,
+    "crc32": "aadf2b57",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/interactsh/options.go",
+    "bytes": 2588,
+    "crc32": "d04e4915",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/marker/marker.go",
+    "bytes": 3008,
+    "crc32": "89ac2a81",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/marker/marker_test.go",
+    "bytes": 972,
+    "crc32": "224e8e7c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/portutil/portutil.go",
+    "bytes": 1184,
+    "crc32": "11047e12",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/portutil/portutil_test.go",
+    "bytes": 1038,
+    "crc32": "b76c3c02",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolinit/init.go",
+    "bytes": 1157,
+    "crc32": "ba01790e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/context.go",
+    "bytes": 1348,
+    "crc32": "b132f88c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/dialers.go",
+    "bytes": 751,
+    "crc32": "f6bb1c45",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/file.go",
+    "bytes": 2613,
+    "crc32": "57195abc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/headless.go",
+    "bytes": 4466,
+    "crc32": "0bc75be8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/httppool.go",
+    "bytes": 7021,
+    "crc32": "21ee90c2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/httppool_test.go",
+    "bytes": 6053,
+    "crc32": "ab609ed8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/js.go",
+    "bytes": 542,
+    "crc32": "a434e5ae",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/memguardian.go",
+    "bytes": 2678,
+    "crc32": "584cad57",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/memguardian_test.go",
+    "bytes": 4358,
+    "crc32": "dd910162",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/memoizer.go",
+    "bytes": 232,
+    "crc32": "1c64268b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/protocolstate/state.go",
+    "bytes": 9882,
+    "crc32": "edb177cc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/randomip/randomip.go",
+    "bytes": 1550,
+    "crc32": "b7580e26",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/randomip/randomip_test.go",
+    "bytes": 2899,
+    "crc32": "111ab050",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/render/render.go",
+    "bytes": 4451,
+    "crc32": "0101cff5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/render/render_test.go",
+    "bytes": 8834,
+    "crc32": "25d5280f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/replacer/replacer.go",
+    "bytes": 1303,
+    "crc32": "fb71d7cc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/replacer/replacer_test.go",
+    "bytes": 3835,
+    "crc32": "7947324e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/uncover/uncover.go",
+    "bytes": 4347,
+    "crc32": "434ef9ef",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/utils/excludematchers/excludematchers.go",
+    "bytes": 2002,
+    "crc32": "41bebe1c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/utils/excludematchers/excludematchers_test.go",
+    "bytes": 760,
+    "crc32": "2fedce1b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/utils/vardump/dump.go",
+    "bytes": 1686,
+    "crc32": "8a1f0695",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/utils/vardump/dump_test.go",
+    "bytes": 1102,
+    "crc32": "2e53504b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/utils/vardump/vars.go",
+    "bytes": 171,
+    "crc32": "9a40dd8c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/variables/doc.go",
+    "bytes": 1337,
+    "crc32": "d8531692",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/variables/scope.go",
+    "bytes": 2596,
+    "crc32": "3ceb01a5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/variables/variables.go",
+    "bytes": 9003,
+    "crc32": "26b9e893",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/variables/variables_bench_test.go",
+    "bytes": 1952,
+    "crc32": "55aa6a94",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/common/variables/variables_test.go",
+    "bytes": 18828,
+    "crc32": "61a61f4b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/cluster.go",
+    "bytes": 658,
+    "crc32": "4e24b016",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/dns.go",
+    "bytes": 14046,
+    "crc32": "346a23b9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/dns_test.go",
+    "bytes": 5331,
+    "crc32": "d374a3d1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/dns_types.go",
+    "bytes": 3338,
+    "crc32": "5fcfe85f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/dns_types_test.go",
+    "bytes": 2374,
+    "crc32": "20646118",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/dnsclientpool/clientpool.go",
+    "bytes": 2870,
+    "crc32": "7ed65bbc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/operators.go",
+    "bytes": 6836,
+    "crc32": "3ed356c5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/operators_test.go",
+    "bytes": 12059,
+    "crc32": "b9faaa1a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/request.go",
+    "bytes": 10216,
+    "crc32": "fe35a0c7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/dns/request_test.go",
+    "bytes": 2877,
+    "crc32": "3bb39887",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/file.go",
+    "bytes": 9612,
+    "crc32": "4efef041",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/find.go",
+    "bytes": 6832,
+    "crc32": "4468da3b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/find_test.go",
+    "bytes": 2200,
+    "crc32": "9eba874a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/operators.go",
+    "bytes": 4906,
+    "crc32": "7303741a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/operators_test.go",
+    "bytes": 10393,
+    "crc32": "28c35aec",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/request.go",
+    "bytes": 14478,
+    "crc32": "2347b37d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/request_test.go",
+    "bytes": 6488,
+    "crc32": "0978ead0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/smb_bridge.go",
+    "bytes": 3700,
+    "crc32": "ed1ff90d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/smb_bridge_test.go",
+    "bytes": 3659,
+    "crc32": "6c0f7e53",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/smb_path.go",
+    "bytes": 3951,
+    "crc32": "23e84bdc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/file/smb_path_test.go",
+    "bytes": 3039,
+    "crc32": "626efcb4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/action.go",
+    "bytes": 3104,
+    "crc32": "66cb4bb7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/action_types.go",
+    "bytes": 7453,
+    "crc32": "b160a8ec",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/engine.go",
+    "bytes": 4982,
+    "crc32": "2f16b5d7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/hijack.go",
+    "bytes": 1946,
+    "crc32": "ed849afb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/http_client.go",
+    "bytes": 3708,
+    "crc32": "8fb41d11",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/instance.go",
+    "bytes": 2253,
+    "crc32": "8e23bb94",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/page.go",
+    "bytes": 10304,
+    "crc32": "24eb9271",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/page_actions.go",
+    "bytes": 27702,
+    "crc32": "e98a950d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/page_actions_test.go",
+    "bytes": 43453,
+    "crc32": "1c9c5a6d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/rules.go",
+    "bytes": 5009,
+    "crc32": "d4445063",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/engine/util.go",
+    "bytes": 692,
+    "crc32": "3ade245a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/headless.go",
+    "bytes": 8441,
+    "crc32": "0029c4fe",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/operators.go",
+    "bytes": 5976,
+    "crc32": "0f113a28",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/operators_test.go",
+    "bytes": 16147,
+    "crc32": "4d116aac",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/request.go",
+    "bytes": 12641,
+    "crc32": "04e0f8f4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/headless/request_test.go",
+    "bytes": 733,
+    "crc32": "3e52136b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/build_request.go",
+    "bytes": 23075,
+    "crc32": "77279598",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/build_request_test.go",
+    "bytes": 18393,
+    "crc32": "f852ae0c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/cluster.go",
+    "bytes": 855,
+    "crc32": "c38de178",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/cluster_test.go",
+    "bytes": 7647,
+    "crc32": "f8293acb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/fuzz_cookiejar.go",
+    "bytes": 7291,
+    "crc32": "3ad0dc5c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/fuzz_cookiejar_test.go",
+    "bytes": 11500,
+    "crc32": "a9240900",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/http.go",
+    "bytes": 36411,
+    "crc32": "d929d822",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/http_method_types.go",
+    "bytes": 3112,
+    "crc32": "f1f5391a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/http_test.go",
+    "bytes": 3778,
+    "crc32": "5639b5df",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpcache/httpcache.go",
+    "bytes": 5341,
+    "crc32": "eb65be2c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpcache/httpcache_test.go",
+    "bytes": 4344,
+    "crc32": "e785bfc3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/clientpool.go",
+    "bytes": 27759,
+    "crc32": "aed51d7d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/clientpool_benchmark_test.go",
+    "bytes": 17408,
+    "crc32": "fe7efab0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/clientpool_cookie_test.go",
+    "bytes": 11203,
+    "crc32": "fc40a6e7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/clientpool_get_test.go",
+    "bytes": 7885,
+    "crc32": "ed9bc3d4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/clientpool_idleconn_test.go",
+    "bytes": 11420,
+    "crc32": "620a07a8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/clientpool_pr_perf_test.go",
+    "bytes": 6083,
+    "crc32": "47bc4b75",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/clientpool_test.go",
+    "bytes": 11581,
+    "crc32": "eddd2d31",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/errors.go",
+    "bytes": 110,
+    "crc32": "58e01abe",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/host_normalize.go",
+    "bytes": 2493,
+    "crc32": "ed9aeaf3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/http_to_https_tracker.go",
+    "bytes": 5750,
+    "crc32": "6ccef225",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/http_to_https_tracker_test.go",
+    "bytes": 6007,
+    "crc32": "c66b76c5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/options.go",
+    "bytes": 2379,
+    "crc32": "c391e8bc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/perhost_ratelimit_pool.go",
+    "bytes": 11555,
+    "crc32": "8cb7fad4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httpclientpool/perhost_ratelimit_pool_close_test.go",
+    "bytes": 2915,
+    "crc32": "9665de49",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httputils/misc.go",
+    "bytes": 648,
+    "crc32": "c6ba1ec4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/httputils/spm.go",
+    "bytes": 4966,
+    "crc32": "4e293c68",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/network_dsl_test.go",
+    "bytes": 2685,
+    "crc32": "444113e3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/operators.go",
+    "bytes": 8505,
+    "crc32": "9be6fe6e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/operators_test.go",
+    "bytes": 15291,
+    "crc32": "a2bf1515",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/origin_scope_test.go",
+    "bytes": 1502,
+    "crc32": "bc1c6c1a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/proxy_keepalive_test.go",
+    "bytes": 835,
+    "crc32": "380e18cb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/race/syncedreadcloser.go",
+    "bytes": 2799,
+    "crc32": "b230fce5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/doc.go",
+    "bytes": 83,
+    "crc32": "99a92401",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/fuzz.go",
+    "bytes": 326,
+    "crc32": "1212761e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/fuzz_harness.go",
+    "bytes": 8999,
+    "crc32": "c17c684b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/fuzz_harness_test.go",
+    "bytes": 1673,
+    "crc32": "12e4b68f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/raw.go",
+    "bytes": 11177,
+    "crc32": "a45d4b1f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/raw_test.go",
+    "bytes": 18418,
+    "crc32": "0ab06770",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/testdata/gofuzz-corpus/empty-path.seed",
+    "bytes": 137,
+    "crc32": "222fc6a4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/testdata/gofuzz-corpus/host-reconstruct.seed",
+    "bytes": 168,
+    "crc32": "ba1dd10e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/testdata/gofuzz-corpus/path-automerge.seed",
+    "bytes": 203,
+    "crc32": "17fcf11b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/testdata/gofuzz-corpus/unsafe-full-url.seed",
+    "bytes": 165,
+    "crc32": "193dbac4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/raw/testdata/gofuzz-corpus/unsafe-relative-query.seed",
+    "bytes": 128,
+    "crc32": "1e81004f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request.go",
+    "bytes": 56034,
+    "crc32": "0a166ae4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_annotations.go",
+    "bytes": 6201,
+    "crc32": "f0a011df",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_annotations_test.go",
+    "bytes": 7943,
+    "crc32": "69e838e1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_condition.go",
+    "bytes": 1064,
+    "crc32": "600a5f09",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_condition_test.go",
+    "bytes": 3325,
+    "crc32": "56217f8a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_fuzz.go",
+    "bytes": 12556,
+    "crc32": "cfd73832",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_fuzz_cookie_test.go",
+    "bytes": 21464,
+    "crc32": "e806b23d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_fuzz_test.go",
+    "bytes": 2731,
+    "crc32": "34174051",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_generator.go",
+    "bytes": 5954,
+    "crc32": "3744206b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_generator_test.go",
+    "bytes": 2414,
+    "crc32": "69af38fc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/request_test.go",
+    "bytes": 25785,
+    "crc32": "15476530",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/signature.go",
+    "bytes": 2948,
+    "crc32": "784419e3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/signer/aws-sign.go",
+    "bytes": 3553,
+    "crc32": "a0370500",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/signer/signer.go",
+    "bytes": 1247,
+    "crc32": "6a947cca",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/signerpool/signerpool.go",
+    "bytes": 1383,
+    "crc32": "58b74dc9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/tls_metadata.go",
+    "bytes": 2835,
+    "crc32": "1bf43986",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/tls_metadata_test.go",
+    "bytes": 4440,
+    "crc32": "d2455f7e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/utils.go",
+    "bytes": 1592,
+    "crc32": "27f09d73",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/utils_test.go",
+    "bytes": 559,
+    "crc32": "7de8a5a8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/validate.go",
+    "bytes": 699,
+    "crc32": "cb96cd77",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/http/validate_test.go",
+    "bytes": 2547,
+    "crc32": "ebc25bc3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/javascript/js.go",
+    "bytes": 36247,
+    "crc32": "d6d67a2c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/javascript/js_oast_test.go",
+    "bytes": 2540,
+    "crc32": "50e77419",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/javascript/js_test.go",
+    "bytes": 8211,
+    "crc32": "7aaf08ba",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/javascript/testcases/ms-sql-detect.yaml",
+    "bytes": 525,
+    "crc32": "5673b6c0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/javascript/testcases/oracle-auth-test.yaml",
+    "bytes": 588,
+    "crc32": "5549d5e3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/javascript/testcases/redis-pass-brute.yaml",
+    "bytes": 887,
+    "crc32": "54fc990e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/javascript/testcases/ssh-server-fingerprint.yaml",
+    "bytes": 472,
+    "crc32": "e73ce331",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/llm.go",
+    "bytes": 7787,
+    "crc32": "ae539a5b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/llm_audit_test.go",
+    "bytes": 2638,
+    "crc32": "081cf0c6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/llm_test.go",
+    "bytes": 7426,
+    "crc32": "35ed8e34",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/network.go",
+    "bytes": 13114,
+    "crc32": "db105bb3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/network_input_types.go",
+    "bytes": 2874,
+    "crc32": "a7becb9c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/network_test.go",
+    "bytes": 5160,
+    "crc32": "153d871b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/networkclientpool/clientpool.go",
+    "bytes": 1110,
+    "crc32": "be17b3cd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/operators.go",
+    "bytes": 5080,
+    "crc32": "fee13446",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/operators_test.go",
+    "bytes": 8456,
+    "crc32": "e9d7991e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/request.go",
+    "bytes": 21230,
+    "crc32": "866d408c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/request_duration_test.go",
+    "bytes": 3658,
+    "crc32": "a89694f7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/network/request_test.go",
+    "bytes": 11045,
+    "crc32": "6d02651a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/find.go",
+    "bytes": 2837,
+    "crc32": "438faaec",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/find_test.go",
+    "bytes": 2081,
+    "crc32": "43c33cee",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/offlinehttp.go",
+    "bytes": 2483,
+    "crc32": "e970a752",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/operators.go",
+    "bytes": 6242,
+    "crc32": "2af31a65",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/operators_test.go",
+    "bytes": 10919,
+    "crc32": "58b819a2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/read_response.go",
+    "bytes": 1520,
+    "crc32": "4861eae4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/read_response_test.go",
+    "bytes": 4499,
+    "crc32": "fe2e3572",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/request.go",
+    "bytes": 5520,
+    "crc32": "64e2ee92",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/offlinehttp/request_export_test.go",
+    "bytes": 3549,
+    "crc32": "231f3da4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/protocols.go",
+    "bytes": 25982,
+    "crc32": "b68cfe16",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/protocols_test.go",
+    "bytes": 1101,
+    "crc32": "c4d29806",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/ssl/ssl.go",
+    "bytes": 19749,
+    "crc32": "e5b0a058",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/ssl/ssl_test.go",
+    "bytes": 2222,
+    "crc32": "8269bf0b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/fields.go",
+    "bytes": 2309,
+    "crc32": "ce1bf0ee",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/fields_test.go",
+    "bytes": 2888,
+    "crc32": "9abddadc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/http/cookies.go",
+    "bytes": 1680,
+    "crc32": "7928bbf4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/http/requtils.go",
+    "bytes": 1323,
+    "crc32": "0a79fb49",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/http/requtils_test.go",
+    "bytes": 1710,
+    "crc32": "3feb20f0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/utils.go",
+    "bytes": 2161,
+    "crc32": "e4234ec9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/utils_test.go",
+    "bytes": 690,
+    "crc32": "b262b2f0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/variables.go",
+    "bytes": 5222,
+    "crc32": "7d2490ec",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/utils/variables_test.go",
+    "bytes": 6932,
+    "crc32": "69f25e03",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/websocket/websocket.go",
+    "bytes": 19344,
+    "crc32": "86f7644f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/websocket/websocket_test.go",
+    "bytes": 14924,
+    "crc32": "5f4a1b1f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/whois/rdapclientpool/clientpool.go",
+    "bytes": 1214,
+    "crc32": "5d6ca86f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/whois/whois.go",
+    "bytes": 10100,
+    "crc32": "a4e0dbfa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/protocols/whois/whois_test.go",
+    "bytes": 4155,
+    "crc32": "a2911813",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/client.go",
+    "bytes": 376,
+    "crc32": "523e8453",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/dedupe/dedupe.go",
+    "bytes": 3318,
+    "crc32": "b9a120c1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/dedupe/dedupe_test.go",
+    "bytes": 7623,
+    "crc32": "682953e9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/es/elasticsearch.go",
+    "bytes": 4338,
+    "crc32": "ed6489b6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/es/elasticsearch_test.go",
+    "bytes": 2678,
+    "crc32": "9f5d4ce8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/jsonexporter/jsonexporter.go",
+    "bytes": 1748,
+    "crc32": "c6bb1394",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/jsonl/jsonl.go",
+    "bytes": 3668,
+    "crc32": "927898ec",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/markdown/markdown.go",
+    "bytes": 5074,
+    "crc32": "afbe4b87",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/markdown/markdown_test.go",
+    "bytes": 5857,
+    "crc32": "ab398ff9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/markdown/util/markdown_formatter.go",
+    "bytes": 1313,
+    "crc32": "191b3c22",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/markdown/util/markdown_utils.go",
+    "bytes": 1489,
+    "crc32": "53eb15db",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/markdown/util/markdown_utils_test.go",
+    "bytes": 3143,
+    "crc32": "4f5782f8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/mongo/mongo.go",
+    "bytes": 4711,
+    "crc32": "19126ecf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/pdf/pdf.go",
+    "bytes": 6494,
+    "crc32": "30f089d7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/pdf/pdf_test.go",
+    "bytes": 3063,
+    "crc32": "8c04da52",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/sarif/sarif.go",
+    "bytes": 16353,
+    "crc32": "b66db849",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/sarif/sarif_test.go",
+    "bytes": 15131,
+    "crc32": "5b5f734b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/exporters/splunk/splunkhec.go",
+    "bytes": 3752,
+    "crc32": "0ff1b820",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/format/format.go",
+    "bytes": 292,
+    "crc32": "2a61ac8c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/format/format_utils.go",
+    "bytes": 8416,
+    "crc32": "9a6c7d7b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/format/format_utils_test.go",
+    "bytes": 3082,
+    "crc32": "6231dabf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/options.go",
+    "bytes": 3283,
+    "crc32": "040d6733",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/reporting.go",
+    "bytes": 11693,
+    "crc32": "918ba4b7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/reporting_test.go",
+    "bytes": 4172,
+    "crc32": "9dd712b9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/filters/filters.go",
+    "bytes": 1464,
+    "crc32": "5508d009",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/gitea/gitea.go",
+    "bytes": 6843,
+    "crc32": "75d13e5b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/github/github.go",
+    "bytes": 6762,
+    "crc32": "6331b149",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/gitlab/gitlab.go",
+    "bytes": 6301,
+    "crc32": "4f798555",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/jira/jira.go",
+    "bytes": 17289,
+    "crc32": "3a505248",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/jira/jira_test.go",
+    "bytes": 9785,
+    "crc32": "567ae350",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/linear/jsonutil/jsonutil.go",
+    "bytes": 9042,
+    "crc32": "c3f06df5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/reporting/trackers/linear/linear.go",
+    "bytes": 10833,
+    "crc32": "e6fc02b6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/scan/charts/charts.go",
+    "bytes": 2441,
+    "crc32": "55245d9b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/scan/charts/echarts.go",
+    "bytes": 13883,
+    "crc32": "029e7790",
+    "symlink": false
+  },
+  {
+    "path": "pkg/scan/events/scan_noop.go",
+    "bytes": 196,
+    "crc32": "d34e2167",
+    "symlink": false
+  },
+  {
+    "path": "pkg/scan/events/stats_build.go",
+    "bytes": 2171,
+    "crc32": "5b96e3f9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/scan/events/utils.go",
+    "bytes": 1484,
+    "crc32": "a7f3ec72",
+    "symlink": false
+  },
+  {
+    "path": "pkg/scan/scan_context.go",
+    "bytes": 2681,
+    "crc32": "690ca79c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/cache.go",
+    "bytes": 2377,
+    "crc32": "53123bc7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/cache_test.go",
+    "bytes": 5036,
+    "crc32": "78315e13",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/capability.go",
+    "bytes": 8292,
+    "crc32": "85dc095d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/clone.go",
+    "bytes": 3366,
+    "crc32": "80297cc6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/clone_test.go",
+    "bytes": 3260,
+    "crc32": "a48b277e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/cluster.go",
+    "bytes": 14402,
+    "crc32": "4f7f6547",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/cluster_scope_test.go",
+    "bytes": 1717,
+    "crc32": "f5f29c09",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/cluster_test.go",
+    "bytes": 2174,
+    "crc32": "eb9f996f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/compile.go",
+    "bytes": 26505,
+    "crc32": "9b4e1c3d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/compile_bench_test.go",
+    "bytes": 2726,
+    "crc32": "e21a483a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/compile_test.go",
+    "bytes": 25109,
+    "crc32": "787355be",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/doc.go",
+    "bytes": 90,
+    "crc32": "e7b174d8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/extensions/extensions.go",
+    "bytes": 77,
+    "crc32": "408b96fa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/fuzz.go",
+    "bytes": 350,
+    "crc32": "0850a8b6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/fuzz_harness.go",
+    "bytes": 11208,
+    "crc32": "7567ac3f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/fuzz_harness_test.go",
+    "bytes": 1263,
+    "crc32": "464217e2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/llm_validate.go",
+    "bytes": 1463,
+    "crc32": "ebf77d97",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/llm_validate_test.go",
+    "bytes": 1590,
+    "crc32": "3af8c489",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/log.go",
+    "bytes": 2400,
+    "crc32": "72181682",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/log_test.go",
+    "bytes": 604,
+    "crc32": "34b3f8db",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/network_dsl_test.go",
+    "bytes": 4000,
+    "crc32": "2cd97406",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/operators_validation_test.go",
+    "bytes": 1390,
+    "crc32": "de90b3b0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/origin_scope_test.go",
+    "bytes": 1320,
+    "crc32": "bbbb3e6b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/parser.go",
+    "bytes": 7967,
+    "crc32": "e5020afe",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/parser_config.go",
+    "bytes": 116,
+    "crc32": "82d3556e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/parser_error.go",
+    "bytes": 433,
+    "crc32": "bdbb607a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/parser_stats.go",
+    "bytes": 2567,
+    "crc32": "5184642a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/parser_test.go",
+    "bytes": 15609,
+    "crc32": "bb9b4483",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/parser_validate.go",
+    "bytes": 1919,
+    "crc32": "f033785b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/preprocessors.go",
+    "bytes": 2114,
+    "crc32": "db49ac2b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/.nuclei-config/nuclei/.templates-config.json",
+    "bytes": 416,
+    "crc32": "1539f2dd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/default.go",
+    "bytes": 1245,
+    "crc32": "e059e3e6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/handler.go",
+    "bytes": 8751,
+    "crc32": "9348324c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/handler_test.go",
+    "bytes": 1432,
+    "crc32": "95b998ef",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/testdata/ci-private-key.pem",
+    "bytes": 250,
+    "crc32": "fb11f88a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/testdata/ci.crt",
+    "bytes": 522,
+    "crc32": "d9288e85",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/tmpl_signer.go",
+    "bytes": 9654,
+    "crc32": "40cf815f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/signer/tmpl_signer_test.go",
+    "bytes": 7168,
+    "crc32": "76121fb1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/stats.go",
+    "bytes": 2826,
+    "crc32": "c0d031bf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tag_filter.go",
+    "bytes": 15143,
+    "crc32": "d398b3e8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tag_filter_test.go",
+    "bytes": 13623,
+    "crc32": "2047162c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/template_sign.go",
+    "bytes": 3528,
+    "crc32": "ede18f2d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/template_sign_test.go",
+    "bytes": 906,
+    "crc32": "190c6118",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/templates.go",
+    "bytes": 27815,
+    "crc32": "cd2c31c4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/templates_doc.go",
+    "bytes": 120310,
+    "crc32": "cfd0159a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/templates_doc_examples.go",
+    "bytes": 3167,
+    "crc32": "6177adff",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/templates_test.go",
+    "bytes": 8370,
+    "crc32": "01444b02",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/templates_utils.go",
+    "bytes": 5330,
+    "crc32": "f3612792",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/testdata/gofuzz-corpus/http-json.seed",
+    "bytes": 131,
+    "crc32": "213c87b2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/testdata/gofuzz-corpus/http-yaml.seed",
+    "bytes": 119,
+    "crc32": "231c7509",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/testdata/gofuzz-corpus/raw-http.seed",
+    "bytes": 125,
+    "crc32": "18dbfe98",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/testdata/gofuzz-corpus/template-path-vars.seed",
+    "bytes": 134,
+    "crc32": "04f05eff",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/global-matcher.yaml",
+    "bytes": 269,
+    "crc32": "d82bd2fc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/json-template.json",
+    "bytes": 449,
+    "crc32": "2704b18a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/match-1.yaml",
+    "bytes": 228,
+    "crc32": "ccde62de",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/multiproto.json",
+    "bytes": 773,
+    "crc32": "93a598bf",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/multiproto.yaml",
+    "bytes": 701,
+    "crc32": "659309d1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/no-author.yaml",
+    "bytes": 211,
+    "crc32": "18959c00",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/no-req.yaml",
+    "bytes": 93,
+    "crc32": "2320c2c6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/workflow-capability-gates.yaml",
+    "bytes": 245,
+    "crc32": "51d1ffb7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/workflow-file-template.yaml",
+    "bytes": 208,
+    "crc32": "d22a7a20",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/workflow-global-matchers.yaml",
+    "bytes": 193,
+    "crc32": "3e0c37d4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/workflow-invalid.yaml",
+    "bytes": 285,
+    "crc32": "7c997eeb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/workflow-self-contained-template.yaml",
+    "bytes": 271,
+    "crc32": "0581b4be",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/tests/workflow.yaml",
+    "bytes": 171,
+    "crc32": "391f8cd8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/types/cluster_mappings.go",
+    "bytes": 1170,
+    "crc32": "359bbf83",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/types/types.go",
+    "bytes": 4977,
+    "crc32": "ef8d29a7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/validator_singleton.go",
+    "bytes": 116,
+    "crc32": "e450b1be",
+    "symlink": false
+  },
+  {
+    "path": "pkg/templates/workflows.go",
+    "bytes": 4945,
+    "crc32": "61d69b5b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/README.md",
+    "bytes": 1077,
+    "crc32": "d9dc25cc",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/doc.go",
+    "bytes": 162,
+    "crc32": "1c3c4091",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/exec.go",
+    "bytes": 11200,
+    "crc32": "fbea2f80",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/README.md",
+    "bytes": 12938,
+    "crc32": "609e424a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/builtin/dedupe.go",
+    "bytes": 1516,
+    "crc32": "77f41b75",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/doc.go",
+    "bytes": 13,
+    "crc32": "0df00f8a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/flow_executor.go",
+    "bytes": 12561,
+    "crc32": "dd1d8ffa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/flow_executor_test.go",
+    "bytes": 15906,
+    "crc32": "df5e1c2e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/flow_internal.go",
+    "bytes": 6336,
+    "crc32": "c13d79c0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/condition-flow-extractors.yaml",
+    "bytes": 398,
+    "crc32": "ab2a2c93",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/condition-flow-no-operators.yaml",
+    "bytes": 316,
+    "crc32": "4be1bb92",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/condition-flow.yaml",
+    "bytes": 381,
+    "crc32": "49194950",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/flow-multi-payload-iteration.yaml",
+    "bytes": 898,
+    "crc32": "f5b5114a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/flow-request-condition-payloads.yaml",
+    "bytes": 955,
+    "crc32": "41d70af1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/flow-request-condition.yaml",
+    "bytes": 804,
+    "crc32": "1b421c85",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/noflow-request-condition-payloads.yaml",
+    "bytes": 946,
+    "crc32": "ea048dd9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/noflow-request-condition.yaml",
+    "bytes": 795,
+    "crc32": "fc471ad4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/nuclei-flow-dns-id.yaml",
+    "bytes": 757,
+    "crc32": "85ebc53a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/nuclei-flow-dns-prefix.yaml",
+    "bytes": 729,
+    "crc32": "dfc1d0af",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/testcases/nuclei-flow-dns.yaml",
+    "bytes": 703,
+    "crc32": "a29a15bd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/util.go",
+    "bytes": 736,
+    "crc32": "7db85bfb",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/util_test.go",
+    "bytes": 1028,
+    "crc32": "e5dae153",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/flow/vm.go",
+    "bytes": 3662,
+    "crc32": "5ec54784",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/generic/exec.go",
+    "bytes": 3226,
+    "crc32": "720e2c64",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/interface.go",
+    "bytes": 2295,
+    "crc32": "30d58187",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/multiproto/README.md",
+    "bytes": 2431,
+    "crc32": "b802cb0e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/multiproto/doc.go",
+    "bytes": 129,
+    "crc32": "790765a3",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/multiproto/multi.go",
+    "bytes": 6759,
+    "crc32": "8f225af5",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/multiproto/multi_internal_test.go",
+    "bytes": 1467,
+    "crc32": "44caf3be",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/multiproto/multi_test.go",
+    "bytes": 2882,
+    "crc32": "730a050e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/multiproto/testcases/multiprotodynamic.yaml",
+    "bytes": 438,
+    "crc32": "22a8fcf8",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/multiproto/testcases/multiprotowithprefix.yaml",
+    "bytes": 603,
+    "crc32": "53f1edf1",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/utils/utils.go",
+    "bytes": 1436,
+    "crc32": "2d024bee",
+    "symlink": false
+  },
+  {
+    "path": "pkg/tmplexec/utils/utils_test.go",
+    "bytes": 897,
+    "crc32": "d04eb16f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/types/interfaces.go",
+    "bytes": 3638,
+    "crc32": "a247966d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/types/nucleierr/kinds.go",
+    "bytes": 808,
+    "crc32": "f840a887",
+    "symlink": false
+  },
+  {
+    "path": "pkg/types/resume.go",
+    "bytes": 3869,
+    "crc32": "a2b28950",
+    "symlink": false
+  },
+  {
+    "path": "pkg/types/resume_test.go",
+    "bytes": 793,
+    "crc32": "5fca5955",
+    "symlink": false
+  },
+  {
+    "path": "pkg/types/scanstrategy/scan_strategy.go",
+    "bytes": 543,
+    "crc32": "8e79955d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/types/types.go",
+    "bytes": 48948,
+    "crc32": "8384490e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/types/types_test.go",
+    "bytes": 8009,
+    "crc32": "3e9afa4b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/capture_writer.go",
+    "bytes": 275,
+    "crc32": "4f827f8e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/expand/expand.go",
+    "bytes": 507,
+    "crc32": "f534a62f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/filepath/doc.go",
+    "bytes": 516,
+    "crc32": "7f7edc96",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/filepath/filepath.go",
+    "bytes": 2607,
+    "crc32": "a0063840",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/filepath/filepath_test.go",
+    "bytes": 7682,
+    "crc32": "f18ea058",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/filepath/hardlink_unix.go",
+    "bytes": 407,
+    "crc32": "092e698b",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/filepath/hardlink_windows.go",
+    "bytes": 1515,
+    "crc32": "65a7a948",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/http_probe.go",
+    "bytes": 2758,
+    "crc32": "5e124b1c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/http_probe_test.go",
+    "bytes": 2412,
+    "crc32": "f77dbd80",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/index.go",
+    "bytes": 389,
+    "crc32": "60ad2ca2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/insertion_ordered_map.go",
+    "bytes": 3076,
+    "crc32": "8c1105c0",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/insertion_ordered_map_test.go",
+    "bytes": 560,
+    "crc32": "3aa10a0f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/json/doc.go",
+    "bytes": 940,
+    "crc32": "9be7118a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/json/json.go",
+    "bytes": 1016,
+    "crc32": "1222ccfa",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/json/json_fallback.go",
+    "bytes": 480,
+    "crc32": "80e165f7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/json/json_test.go",
+    "bytes": 1913,
+    "crc32": "e67d632e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/json/jsoncodec.go",
+    "bytes": 811,
+    "crc32": "9b00a47d",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/json/message.go",
+    "bytes": 945,
+    "crc32": "999603dd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/monitor/monitor.go",
+    "bytes": 4366,
+    "crc32": "084fa4d6",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/monitor/monitor_test.go",
+    "bytes": 882,
+    "crc32": "318f4276",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/stats/doc.go",
+    "bytes": 140,
+    "crc32": "2deb2031",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/stats/stats.go",
+    "bytes": 2888,
+    "crc32": "d16917db",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/telnetmini/doc.go",
+    "bytes": 389,
+    "crc32": "2e2272b7",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/telnetmini/ntlm.go",
+    "bytes": 8164,
+    "crc32": "f8109f6c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/telnetmini/ntlm_test.go",
+    "bytes": 3649,
+    "crc32": "7ebe4b85",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/telnetmini/smb.go",
+    "bytes": 22699,
+    "crc32": "147af5da",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/telnetmini/telnet.go",
+    "bytes": 9908,
+    "crc32": "0c6d85d4",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/template_path.go",
+    "bytes": 921,
+    "crc32": "b5bbe167",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/template_path_test.go",
+    "bytes": 833,
+    "crc32": "1335a68f",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/utils.go",
+    "bytes": 2098,
+    "crc32": "6cab7d6a",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/utils_test.go",
+    "bytes": 456,
+    "crc32": "4cca30d2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/yaml/preprocess.go",
+    "bytes": 6268,
+    "crc32": "636ae70e",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/yaml/preprocess_test.go",
+    "bytes": 5296,
+    "crc32": "b9bee2fd",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/yaml/yaml_decode_wrapper.go",
+    "bytes": 7643,
+    "crc32": "ac4ba261",
+    "symlink": false
+  },
+  {
+    "path": "pkg/utils/yaml/yaml_decode_wrapper_test.go",
+    "bytes": 1974,
+    "crc32": "01ac8e6c",
+    "symlink": false
+  },
+  {
+    "path": "pkg/workflows/doc.go",
+    "bytes": 62,
+    "crc32": "7f2d5fd9",
+    "symlink": false
+  },
+  {
+    "path": "pkg/workflows/workflows.go",
+    "bytes": 4720,
+    "crc32": "6ed183f2",
+    "symlink": false
+  },
+  {
+    "path": "pkg/workflows/workflows_test.go",
+    "bytes": 2257,
+    "crc32": "a1b0e2e7",
+    "symlink": false
+  },
+  {
+    "path": "static/Join-Discord.png",
+    "bytes": 95194,
+    "crc32": "f8c47a38",
+    "symlink": false
+  },
+  {
+    "path": "static/check-nuclei-documentation.png",
+    "bytes": 49412,
+    "crc32": "949d8b84",
+    "symlink": false
+  },
+  {
+    "path": "static/learn-more-button.png",
+    "bytes": 44133,
+    "crc32": "9cca721c",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-cover-image.png",
+    "bytes": 818033,
+    "crc32": "47929f25",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-cover.png",
+    "bytes": 818033,
+    "crc32": "47929f25",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-flow.jpg",
+    "bytes": 1224331,
+    "crc32": "94189225",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-getting-started.png",
+    "bytes": 45304,
+    "crc32": "1d570977",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-logo.png",
+    "bytes": 7441,
+    "crc32": "ec016f28",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-template-example.png",
+    "bytes": 2155430,
+    "crc32": "41fa20ee",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-templates-teamcity-example.png",
+    "bytes": 1162315,
+    "crc32": "b4248a5e",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-templates-teamcity.png",
+    "bytes": 1538352,
+    "crc32": "892180d3",
+    "symlink": false
+  },
+  {
+    "path": "static/nuclei-write-your-first-template.png",
+    "bytes": 47472,
+    "crc32": "e05f8620",
+    "symlink": false
+  },
+  {
+    "path": "static/projectdiscovery-browse-results.gif",
+    "bytes": 2862660,
+    "crc32": "70877fac",
+    "symlink": false
+  },
+  {
+    "path": "static/regression-with-nuclei.jpg",
+    "bytes": 429674,
+    "crc32": "323fa299",
+    "symlink": false
+  },
+  {
+    "path": "static/teamcity-example.png",
+    "bytes": 1098783,
+    "crc32": "70078fb6",
+    "symlink": false
+  }
+]

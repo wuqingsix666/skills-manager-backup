@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79ffdb79-fa48-4d7f-8009-3f3b491fcac2",
+  "path": "cr-reverse-skill-2",
+  "path_key": "cr-reverse-skill-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

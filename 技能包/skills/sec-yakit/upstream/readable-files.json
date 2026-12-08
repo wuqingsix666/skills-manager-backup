@@ -1,0 +1,368 @@
+[
+  {
+    "source": ".agents/skills/code-review/SKILL.md",
+    "local": "references/upstream/.agents/skills/code-review/SKILL.md.source.md",
+    "bytes": 9829,
+    "sha256": "feb82a191ddffe102a21df46a79eacb11fb9f0c58211dbc26d6d513250021a2a"
+  },
+  {
+    "source": ".agents/skills/code-review/references/check-dimensions.md",
+    "local": "references/upstream/.agents/skills/code-review/references/check-dimensions.md",
+    "bytes": 6276,
+    "sha256": "938bc88f896b8e0d8d412acb75c403b011c7fd1f520e8393ec5e9d19427c416a"
+  },
+  {
+    "source": ".agents/skills/commit-msg/SKILL.md",
+    "local": "references/upstream/.agents/skills/commit-msg/SKILL.md.source.md",
+    "bytes": 4521,
+    "sha256": "ad1b0bb115ee59af2e21adde58dbed9fc94cf3bbde9a801a0d0dcbc22268d642"
+  },
+  {
+    "source": ".agents/skills/create-pr/SKILL.md",
+    "local": "references/upstream/.agents/skills/create-pr/SKILL.md.source.md",
+    "bytes": 11637,
+    "sha256": "1bc0787bf49a62f05b443d66bdac53e5a9f64c468f4154b8dd62a486e1e8deb0"
+  },
+  {
+    "source": ".agents/skills/create-pr/references/pr-examples.md",
+    "local": "references/upstream/.agents/skills/create-pr/references/pr-examples.md",
+    "bytes": 13741,
+    "sha256": "c438a56ca29f067e5c603a52c3b9ee82016a56528ec280f8a23fdb6e39045560"
+  },
+  {
+    "source": ".agents/skills/react-bits-pro/SKILL.md",
+    "local": "references/upstream/.agents/skills/react-bits-pro/SKILL.md.source.md",
+    "bytes": 91799,
+    "sha256": "32ce13a85cd667cc9ea58eaa42cc6637fec7b6f3bf78d63486b4b2c8ac01eebd"
+  },
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 622,
+    "sha256": "67ddf49afe91388860dc47b1363e84871de5504b0ab0566311ac05aa98d51f94"
+  },
+  {
+    "source": ".github/agents/yakit-frontend-maintainer.agent.md",
+    "local": "references/upstream/.github/agents/yakit-frontend-maintainer.agent.md",
+    "bytes": 1856,
+    "sha256": "94c09e54824b54177aef884ff5d05d7cd85b12a0ed1bf0e807d20c7e1c9071e6"
+  },
+  {
+    "source": ".github/copilot-instructions.md",
+    "local": "references/upstream/.github/copilot-instructions.md",
+    "bytes": 1002,
+    "sha256": "fe4374051b1a366e4657585bc89b8b41ff7032d7839af8b3c18afff01a59d870"
+  },
+  {
+    "source": ".lintstagedrc.json",
+    "local": "references/upstream/.lintstagedrc.json",
+    "bytes": 65,
+    "sha256": "7c354b3df39a63bcae943f2f0f6a0f13767d00aace046b34e384f01bf0becc37"
+  },
+  {
+    "source": ".prettierrc.js",
+    "local": "references/upstream/.prettierrc.js",
+    "bytes": 1362,
+    "sha256": "9b45590605cfe469ced9ab1e363c12e273ce0924fb90a3c30f78b0cd894e909f"
+  },
+  {
+    "source": "AGENTS.md",
+    "local": "references/upstream/AGENTS.md",
+    "bytes": 15362,
+    "sha256": "5be3d8013a9ce2cd3a5cca153ffafdfd151f7d423b96d0a36ef1a9a1111fcc8a"
+  },
+  {
+    "source": "ELECTRON_GUIDE.md",
+    "local": "references/upstream/ELECTRON_GUIDE.md",
+    "bytes": 829,
+    "sha256": "ca2e01f6ff23a7bf8f58e6969fd69df1da6b8677b2f4a8becfa39f0b5d86975a"
+  },
+  {
+    "source": "LICENSE.md",
+    "local": "references/upstream/LICENSE.md",
+    "bytes": 34283,
+    "sha256": "ad858d53cae05eed9531ecd4c467440803acffe34c69de7b88e03affc5b6a1bd"
+  },
+  {
+    "source": "README-EN.md",
+    "local": "references/upstream/README-EN.md",
+    "bytes": 14213,
+    "sha256": "475ed2d1f7c11a7e2f4303044d878430492cbf5dcfb86da22bde83983bf599db"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 11169,
+    "sha256": "a4d812cff2094e080a142ba58dfd96dd7810e9bad7e06de5aacb4bfe6a8d89e3"
+  },
+  {
+    "source": "README_LEGACY.md",
+    "local": "references/upstream/README_LEGACY.md",
+    "bytes": 5761,
+    "sha256": "49c8fc5b7f3d78f3da271f0379c129a7cf3e3a6f60812f82d50c93d6db9be8f2"
+  },
+  {
+    "source": "app/main/handlers/mcpServere.js",
+    "local": "references/upstream/app/main/handlers/mcpServere.js",
+    "bytes": 4262,
+    "sha256": "4e90693d67f602c796210de03e91939b906d838ce6fdd6a303ce23fc74399c1f"
+  },
+  {
+    "source": "app/renderer/engine-link-startup/README.md",
+    "local": "references/upstream/app/renderer/engine-link-startup/README.md",
+    "bytes": 2555,
+    "sha256": "f58b5b17f83db63c09a9f2c059ec435ac8a3feb66f9337391ed5f3f62cff4e63"
+  },
+  {
+    "source": "app/renderer/engine-link-startup/package.json",
+    "local": "references/upstream/app/renderer/engine-link-startup/package.json",
+    "bytes": 2416,
+    "sha256": "b5fdf1ac6c81a2d41f2b18091384de8175ec91b1fde7ea752d2aa21c63df078b"
+  },
+  {
+    "source": "app/renderer/engine-link-startup/src/components/yakitUI/YakitMenu/index.md",
+    "local": "references/upstream/app/renderer/engine-link-startup/src/components/yakitUI/YakitMenu/index.md",
+    "bytes": 2137,
+    "sha256": "24b2b6bcc6ff0dfe58b5a146c7993c9fa45fd721639acc399b83fc70f2b85533"
+  },
+  {
+    "source": "app/renderer/engine-link-startup/src/components/yakitUI/YakitSelect/index.md",
+    "local": "references/upstream/app/renderer/engine-link-startup/src/components/yakitUI/YakitSelect/index.md",
+    "bytes": 1720,
+    "sha256": "ae9d3f38b7176d7c0fb156ab9751ab82ecc9b23584512e29b84bae513c71e369"
+  },
+  {
+    "source": "app/renderer/engine-link-startup/src/utils/eventBus/index.md",
+    "local": "references/upstream/app/renderer/engine-link-startup/src/utils/eventBus/index.md",
+    "bytes": 1249,
+    "sha256": "3140132fd009a865217350fb8b787684badac13cb3a7ac6eb8fc96b226b40c7e"
+  },
+  {
+    "source": "app/renderer/src/main/README.md",
+    "local": "references/upstream/app/renderer/src/main/README.md",
+    "bytes": 2113,
+    "sha256": "ecc8a45573bc97a7eaa8284e18d34152ede8ab06e231629c307dfd869f477405"
+  },
+  {
+    "source": "app/renderer/src/main/package.json",
+    "local": "references/upstream/app/renderer/src/main/package.json",
+    "bytes": 5177,
+    "sha256": "4a0efd480f1fd12fac4f34695509626a796be1dfd91f72889b0c79a404dd19bc"
+  },
+  {
+    "source": "app/renderer/src/main/scripts/cli.js",
+    "local": "references/upstream/app/renderer/src/main/scripts/cli.js",
+    "bytes": 827,
+    "sha256": "b659725d1e5e7fd941050b127dc1d0b31b39ff8f0396946f83fe1f634bb850c5"
+  },
+  {
+    "source": "app/renderer/src/main/scripts/release-render.js",
+    "local": "references/upstream/app/renderer/src/main/scripts/release-render.js",
+    "bytes": 1755,
+    "sha256": "4a46486919d6ee24cddc1ed627231a83734d1b557416d6fbcdf87440711e8345"
+  },
+  {
+    "source": "app/renderer/src/main/src/alibaba/ali-react-table-dist/package.json",
+    "local": "references/upstream/app/renderer/src/main/src/alibaba/ali-react-table-dist/package.json",
+    "bytes": 1573,
+    "sha256": "6dd31a6d71462cacfe6185afe73db0b9e3f9185eadf8f84b798e9adb41680964"
+  },
+  {
+    "source": "app/renderer/src/main/src/alibaba/ali-react-table-dist/pivot/package.json",
+    "local": "references/upstream/app/renderer/src/main/src/alibaba/ali-react-table-dist/pivot/package.json",
+    "bytes": 249,
+    "sha256": "03897e6da27df38d87be8b1b2679898e83f3f9cef6c259a14752523f0762ccd9"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/layout/hooks/useMcp/useMcp.ts",
+    "local": "references/upstream/app/renderer/src/main/src/components/layout/hooks/useMcp/useMcp.ts",
+    "bytes": 7783,
+    "sha256": "762ca1ac74746abd038fdea519c98d0ba6827c5c03e5c71790181b94c4f68e5e"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/playground/entityRepository/README.md",
+    "local": "references/upstream/app/renderer/src/main/src/components/playground/entityRepository/README.md",
+    "bytes": 2926,
+    "sha256": "829e8a3e04dfaa4b29d3e149de01d6ba15bce7d462cab9ff3e4379253694b48c"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/playground/knowlegeBase/README.md",
+    "local": "references/upstream/app/renderer/src/main/src/components/playground/knowlegeBase/README.md",
+    "bytes": 4441,
+    "sha256": "0c112c7a5d31e9467e26168bf2ff6951d7dd162cb94d59891177791d26d4195d"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/yakitUI/YakitAutoComplete/index.md",
+    "local": "references/upstream/app/renderer/src/main/src/components/yakitUI/YakitAutoComplete/index.md",
+    "bytes": 1411,
+    "sha256": "318f9d40a819acfa43a9bfa98cb9e74b14dd3cc7fa0b8b84600d3807cbd7f4bb"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/yakitUI/YakitButton/index.md",
+    "local": "references/upstream/app/renderer/src/main/src/components/yakitUI/YakitButton/index.md",
+    "bytes": 1277,
+    "sha256": "b6f89c55414401ffb2c5dfa6ee98cf36bbef825bcdb9b677fb8f382814829989"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/yakitUI/YakitEditor/DECORATIONS.md",
+    "local": "references/upstream/app/renderer/src/main/src/components/yakitUI/YakitEditor/DECORATIONS.md",
+    "bytes": 9925,
+    "sha256": "4408c6c11bf70997993579e33293a27bc504deb397421d72592aafc70a8c88ac"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/yakitUI/YakitMenu/index.md",
+    "local": "references/upstream/app/renderer/src/main/src/components/yakitUI/YakitMenu/index.md",
+    "bytes": 2137,
+    "sha256": "24b2b6bcc6ff0dfe58b5a146c7993c9fa45fd721639acc399b83fc70f2b85533"
+  },
+  {
+    "source": "app/renderer/src/main/src/components/yakitUI/YakitSelect/index.md",
+    "local": "references/upstream/app/renderer/src/main/src/components/yakitUI/YakitSelect/index.md",
+    "bytes": 1720,
+    "sha256": "ae9d3f38b7176d7c0fb156ab9751ab82ecc9b23584512e29b84bae513c71e369"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/LicensePage.scss",
+    "local": "references/upstream/app/renderer/src/main/src/pages/LicensePage.scss",
+    "bytes": 58,
+    "sha256": "75edde3133d1a28eee460a2def5ea602b0d6ca4f24d819204a71cc9581c95240"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/LicensePage.tsx",
+    "local": "references/upstream/app/renderer/src/main/src/pages/LicensePage.tsx",
+    "bytes": 4190,
+    "sha256": "8e16b9b04af446c93dc97c5cab39120740e97db2af1f74af7172aef8e0438ac3"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/ai-agent/aiMCP/aiMCPForm/type.ts",
+    "local": "references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/aiMCPForm/type.ts",
+    "bytes": 164,
+    "sha256": "cf4d56d295e03d4e9146a740e64dd875773a14d56ae825c29d65a61b89e76b66"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/ai-agent/aiMCP/mcpToolNormalize.ts",
+    "local": "references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/mcpToolNormalize.ts",
+    "bytes": 2963,
+    "sha256": "ae4c7e9f0627635abbb63625bef0a5d65b9d778cc85eb5cc4d00730178ce480d"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/ai-agent/aiMCP/type.d.ts",
+    "local": "references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/type.d.ts",
+    "bytes": 567,
+    "sha256": "13947fbad6a1c3f9d4962e7cc440863596c3ddee44a6466eff4e6f1b378fd790"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/ai-agent/aiMCP/utils.ts",
+    "local": "references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/utils.ts",
+    "bytes": 5357,
+    "sha256": "24428b78a796b0ee17283853d830d8f5913dfd194b3577df5eabd119e0b34ea7"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/ai-agent/type/aiMCP.ts",
+    "local": "references/upstream/app/renderer/src/main/src/pages/ai-agent/type/aiMCP.ts",
+    "bytes": 4451,
+    "sha256": "b802fd938c36758d85bda465fb08067ec8b9baf2b699c0b0c27a110da11c358d"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/fuzzer/mcpWebFuzzerExecutionSlot.ts",
+    "local": "references/upstream/app/renderer/src/main/src/pages/fuzzer/mcpWebFuzzerExecutionSlot.ts",
+    "bytes": 1296,
+    "sha256": "0be1d1a55915fe6e2f56f936cf5b8e4c99098b54e95ad4743d5adb85d7f36397"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.module.scss",
+    "local": "references/upstream/app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.module.scss",
+    "bytes": 1412,
+    "sha256": "65284cb82b385948e47de0d5fd4f38c8ba3e53bfe8828022c5182ee8254c8871"
+  },
+  {
+    "source": "app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.tsx",
+    "local": "references/upstream/app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.tsx",
+    "bytes": 23950,
+    "sha256": "df7d9e8478e39f5dd8dc55eb35a04fa96b2bd9cb7b2d5daaf6e3631ccae40dce"
+  },
+  {
+    "source": "app/renderer/src/main/src/store/yakMcpStream.ts",
+    "local": "references/upstream/app/renderer/src/main/src/store/yakMcpStream.ts",
+    "bytes": 1317,
+    "sha256": "ee359b792970e83a501757de1317fd9ee1796546741289abbb18243ef058e4a0"
+  },
+  {
+    "source": "app/renderer/src/main/src/utils/eventBus/index.md",
+    "local": "references/upstream/app/renderer/src/main/src/utils/eventBus/index.md",
+    "bytes": 1249,
+    "sha256": "3140132fd009a865217350fb8b787684badac13cb3a7ac6eb8fc96b226b40c7e"
+  },
+  {
+    "source": "backups/README.md",
+    "local": "references/upstream/backups/README.md",
+    "bytes": 3758,
+    "sha256": "a990ed7f43b5e61b9635c4d4be81389d848aacdd046222b7c56fe91480204fb4"
+  },
+  {
+    "source": "cli/README.md",
+    "local": "references/upstream/cli/README.md",
+    "bytes": 6652,
+    "sha256": "9629efdd19252103686b848077f8a5350e1d1119d4f23882392b1c7831996438"
+  },
+  {
+    "source": "cli/package.json",
+    "local": "references/upstream/cli/package.json",
+    "bytes": 196,
+    "sha256": "107a6615edff1211fec745b35cc23a293fc7399e552e76ce15c893a6ac61d4de"
+  },
+  {
+    "source": "docs/electron-e2e-automation-roadmap.md",
+    "local": "references/upstream/docs/electron-e2e-automation-roadmap.md",
+    "bytes": 210136,
+    "sha256": "c110b0c833dd5792c76379bd7dd1809ca175a2ce22b59d6ed025d0bebf431fd3"
+  },
+  {
+    "source": "docs/ipc-startup-acceptance-0911.md",
+    "local": "references/upstream/docs/ipc-startup-acceptance-0911.md",
+    "bytes": 3619,
+    "sha256": "7ee7bde378c4e7a9a59a9bc5bc7448c41b45e92a35b26ddc42e52aabd38c8ff4"
+  },
+  {
+    "source": "docs/renderer-crash-recovery.md",
+    "local": "references/upstream/docs/renderer-crash-recovery.md",
+    "bytes": 15233,
+    "sha256": "7e7a6c9dad34a39eac4cda40ad2d4168393899f92a55ede5d40454c021ace6a7"
+  },
+  {
+    "source": "docs/yakit-ui-icons-retained-local-icons.md",
+    "local": "references/upstream/docs/yakit-ui-icons-retained-local-icons.md",
+    "bytes": 16110,
+    "sha256": "ad4979d9abb1ceb733cf6288611af5b473b83f034925794bae617ae9447c19bd"
+  },
+  {
+    "source": "e2e/README.md",
+    "local": "references/upstream/e2e/README.md",
+    "bytes": 33687,
+    "sha256": "dfece7f0c6c7d4477756ecc997e38198406c34e0b625969456d183286b421e14"
+  },
+  {
+    "source": "e2e/fixtures/mcp/web-fuzzer-agent-calls.json",
+    "local": "references/upstream/e2e/fixtures/mcp/web-fuzzer-agent-calls.json",
+    "bytes": 15227,
+    "sha256": "0b7bfd5fb6416f5977bb301c0112af28a9372f7c9a35b40b6077d32ff1dadfd7"
+  },
+  {
+    "source": "package.json",
+    "local": "references/upstream/package.json",
+    "bytes": 6715,
+    "sha256": "757e895707610d5a54a49ca26d0e44cc9d5f8d34561e6b1fbce1b3bafbe9bc39"
+  },
+  {
+    "source": "scripts/engine-startup/README.md",
+    "local": "references/upstream/scripts/engine-startup/README.md",
+    "bytes": 12239,
+    "sha256": "421de096f2359ba59014d4f1efd6eada2e3a3c05ea8791b51872257d866fa5e7"
+  },
+  {
+    "source": "vitest.config.ts",
+    "local": "references/upstream/vitest.config.ts",
+    "bytes": 5993,
+    "sha256": "8fab4c2db080da0911496f7dccd27cf595d6a91d8739c280ddb6511a67ed3f72"
+  }
+]

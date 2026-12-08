@@ -1,0 +1,2726 @@
+[
+  {
+    "path": ".github/CODEOWNERS",
+    "bytes": 480,
+    "crc32": "0ce258e0",
+    "symlink": false
+  },
+  {
+    "path": ".github/FUNDING.yml",
+    "bytes": 69,
+    "crc32": "a6d4c023",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 681,
+    "crc32": "36cb8474",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 621,
+    "crc32": "16413ffa",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/maintenance.md",
+    "bytes": 327,
+    "crc32": "ed5f4d7c",
+    "symlink": false
+  },
+  {
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 206,
+    "crc32": "61749f20",
+    "symlink": false
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 334,
+    "crc32": "5473cf86",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/gitleaks.yml",
+    "bytes": 504,
+    "crc32": "3b7f9515",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/release.yml",
+    "bytes": 1764,
+    "crc32": "0fab332b",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/test.yml",
+    "bytes": 794,
+    "crc32": "78dd32f8",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 252,
+    "crc32": "beb13429",
+    "symlink": false
+  },
+  {
+    "path": ".gitleaks.toml",
+    "bytes": 434,
+    "crc32": "8545e630",
+    "symlink": false
+  },
+  {
+    "path": ".gitleaksignore",
+    "bytes": 91123,
+    "crc32": "75067fb5",
+    "symlink": false
+  },
+  {
+    "path": ".golangci.yaml",
+    "bytes": 1757,
+    "crc32": "9fa3da8d",
+    "symlink": false
+  },
+  {
+    "path": ".goreleaser.yml",
+    "bytes": 525,
+    "crc32": "b3f80d17",
+    "symlink": false
+  },
+  {
+    "path": ".pre-commit-hooks.yaml",
+    "bytes": 635,
+    "crc32": "06f096ea",
+    "symlink": false
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 4505,
+    "crc32": "d9b94edd",
+    "symlink": false
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 463,
+    "crc32": "2b03e40f",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1069,
+    "crc32": "1960c523",
+    "symlink": false
+  },
+  {
+    "path": "Makefile",
+    "bytes": 831,
+    "crc32": "91ff844c",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 29328,
+    "crc32": "3374dcb5",
+    "symlink": false
+  },
+  {
+    "path": "SECURITY.md",
+    "bytes": 735,
+    "crc32": "34c09b3f",
+    "symlink": false
+  },
+  {
+    "path": "USERS.md",
+    "bytes": 982,
+    "crc32": "cf12916a",
+    "symlink": false
+  },
+  {
+    "path": "cmd/detect.go",
+    "bytes": 4132,
+    "crc32": "86f75e43",
+    "symlink": false
+  },
+  {
+    "path": "cmd/diagnostics.go",
+    "bytes": 6159,
+    "crc32": "e1a58d6b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/directory.go",
+    "bytes": 1640,
+    "crc32": "4abc40a2",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/base/config.go",
+    "bytes": 5530,
+    "crc32": "584b9dbc",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/base/config_test.go",
+    "bytes": 5622,
+    "crc32": "3a31f13d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/main.go",
+    "bytes": 8360,
+    "crc32": "918091ac",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/1password.go",
+    "bytes": 6001,
+    "crc32": "b46d530d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/adafruit.go",
+    "bytes": 763,
+    "crc32": "e8765ae0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/adobe.go",
+    "bytes": 1266,
+    "crc32": "17838c56",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/age.go",
+    "bytes": 763,
+    "crc32": "b9760675",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/airtable.go",
+    "bytes": 1320,
+    "crc32": "b54a92d6",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/algolia.go",
+    "bytes": 714,
+    "crc32": "925703b9",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/alibaba.go",
+    "bytes": 1296,
+    "crc32": "ebe56086",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/anthropic.go",
+    "bytes": 2643,
+    "crc32": "86462461",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/artifactory.go",
+    "bytes": 2071,
+    "crc32": "19b14b3f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/asana.go",
+    "bytes": 1231,
+    "crc32": "91e3417c",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/atlassian.go",
+    "bytes": 1658,
+    "crc32": "de9a49f2",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/authress.go",
+    "bytes": 1350,
+    "crc32": "79c6b7b9",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/aws.go",
+    "bytes": 7520,
+    "crc32": "06faaf82",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/azure.go",
+    "bytes": 5345,
+    "crc32": "65a5c541",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/beamer.go",
+    "bytes": 851,
+    "crc32": "f8dd6bf5",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/bitbucket.go",
+    "bytes": 1286,
+    "crc32": "d4288e03",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/bittrex.go",
+    "bytes": 1254,
+    "crc32": "d26e49e0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/clickhouse.go",
+    "bytes": 1115,
+    "crc32": "1ca53672",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/clojars.go",
+    "bytes": 757,
+    "crc32": "de4cbea8",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/cloudflare.go",
+    "bytes": 3333,
+    "crc32": "33bceffa",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/codecov.go",
+    "bytes": 749,
+    "crc32": "3b74f666",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/cohere.go",
+    "bytes": 1020,
+    "crc32": "ee5974ae",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/coinbase.go",
+    "bytes": 770,
+    "crc32": "9f954cf8",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/config.tmpl",
+    "bytes": 3353,
+    "crc32": "2bdb7b5f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/confluent.go",
+    "bytes": 1292,
+    "crc32": "0fb57ef9",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/contentful.go",
+    "bytes": 731,
+    "crc32": "c826d458",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/curl.go",
+    "bytes": 12256,
+    "crc32": "cc7b84a4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/databricks.go",
+    "bytes": 884,
+    "crc32": "286c2ac3",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/datadog.go",
+    "bytes": 728,
+    "crc32": "79654019",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/definednetworking.go",
+    "bytes": 1047,
+    "crc32": "2ea263c2",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/digitalocean.go",
+    "bytes": 1663,
+    "crc32": "7d9c9b7f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/discord.go",
+    "bytes": 1995,
+    "crc32": "b9d276ba",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/doppler.go",
+    "bytes": 823,
+    "crc32": "9e51e874",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/droneci.go",
+    "bytes": 724,
+    "crc32": "05b54074",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/dropbox.go",
+    "bytes": 1615,
+    "crc32": "4d17066d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/duffel.go",
+    "bytes": 769,
+    "crc32": "b4fffec3",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/dynatrace.go",
+    "bytes": 807,
+    "crc32": "3b2001c0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/easypost.go",
+    "bytes": 1938,
+    "crc32": "dec7e220",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/etsy.go",
+    "bytes": 2596,
+    "crc32": "1ca0a540",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/facebook.go",
+    "bytes": 3612,
+    "crc32": "0b167efe",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/fastly.go",
+    "bytes": 741,
+    "crc32": "783a308c",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/finicity.go",
+    "bytes": 1243,
+    "crc32": "fbcfcbd4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/finnhub.go",
+    "bytes": 715,
+    "crc32": "0eb931ee",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/flickr.go",
+    "bytes": 721,
+    "crc32": "c7436f37",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/flutterwave.go",
+    "bytes": 1861,
+    "crc32": "e8bcae17",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/flyio.go",
+    "bytes": 5542,
+    "crc32": "8bcb8718",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/frameio.go",
+    "bytes": 720,
+    "crc32": "9cdcd178",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/freemius.go",
+    "bytes": 1483,
+    "crc32": "7b825546",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/freshbooks.go",
+    "bytes": 753,
+    "crc32": "4870a003",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/gcp.go",
+    "bytes": 3897,
+    "crc32": "8d69ba14",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/generic.go",
+    "bytes": 11854,
+    "crc32": "80a92c3b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/github.go",
+    "bytes": 3622,
+    "crc32": "395f41c0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/gitlab.go",
+    "bytes": 8492,
+    "crc32": "e91e8d5b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/gitter.go",
+    "bytes": 742,
+    "crc32": "139bf5a4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/gocardless.go",
+    "bytes": 776,
+    "crc32": "db4b72f7",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/grafana.go",
+    "bytes": 3119,
+    "crc32": "227e1a4e",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/harness.go",
+    "bytes": 1191,
+    "crc32": "c9b44a8e",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/hashicorp.go",
+    "bytes": 2299,
+    "crc32": "8f264673",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/hashicorp_vault.go",
+    "bytes": 2800,
+    "crc32": "de383e45",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/heroku.go",
+    "bytes": 1586,
+    "crc32": "21b36564",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/hubspot.go",
+    "bytes": 830,
+    "crc32": "e50b3b06",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/huggingface.go",
+    "bytes": 6518,
+    "crc32": "7f3e856b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/infracost.go",
+    "bytes": 1503,
+    "crc32": "b14744ab",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/intercom.go",
+    "bytes": 721,
+    "crc32": "98fa84d7",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/intra42.go",
+    "bytes": 1054,
+    "crc32": "1520bedd",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/jfrog.go",
+    "bytes": 2342,
+    "crc32": "7fbeb1cc",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/jwt.go",
+    "bytes": 29937,
+    "crc32": "6901af66",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/kraken.go",
+    "bytes": 754,
+    "crc32": "2ee409a4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/kubernetes.go",
+    "bytes": 14909,
+    "crc32": "374359d7",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/kucoin.go",
+    "bytes": 1232,
+    "crc32": "e393e539",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/launchdarkly.go",
+    "bytes": 777,
+    "crc32": "51cb83f6",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/linear.go",
+    "bytes": 1263,
+    "crc32": "a9730c2d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/linkedin.go",
+    "bytes": 1376,
+    "crc32": "0c58e41f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/lob.go",
+    "bytes": 1255,
+    "crc32": "77ba957a",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/looker.go",
+    "bytes": 1224,
+    "crc32": "228927d5",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/mailchimp.go",
+    "bytes": 1058,
+    "crc32": "c99689ef",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/mailgun.go",
+    "bytes": 1797,
+    "crc32": "d9bb4b51",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/mapbox.go",
+    "bytes": 756,
+    "crc32": "ff5ef8b0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/mattermost.go",
+    "bytes": 737,
+    "crc32": "8f18b246",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/maxmind.go",
+    "bytes": 618,
+    "crc32": "ac0f707b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/meraki.go",
+    "bytes": 1259,
+    "crc32": "a33881e4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/messagebird.go",
+    "bytes": 1716,
+    "crc32": "512ecefd",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/netlify.go",
+    "bytes": 736,
+    "crc32": "ef817a5f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/newrelic.go",
+    "bytes": 2489,
+    "crc32": "04f4c185",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/notion.go",
+    "bytes": 963,
+    "crc32": "b3c2690b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/npm.go",
+    "bytes": 702,
+    "crc32": "de96e1eb",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/nuget.go",
+    "bytes": 2142,
+    "crc32": "b6405747",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/nytimes.go",
+    "bytes": 807,
+    "crc32": "4ecbedeb",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/octopusdeploy.go",
+    "bytes": 1187,
+    "crc32": "d625ae7f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/okta.go",
+    "bytes": 1133,
+    "crc32": "9f567ef0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/openai.go",
+    "bytes": 2382,
+    "crc32": "5c070869",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/openshift.go",
+    "bytes": 1843,
+    "crc32": "fd182c8e",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/perplexity.go",
+    "bytes": 799,
+    "crc32": "3e6073fd",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/plaid.go",
+    "bytes": 1853,
+    "crc32": "196f34ff",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/planetscale.go",
+    "bytes": 2683,
+    "crc32": "cb6b0b37",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/postman.go",
+    "bytes": 755,
+    "crc32": "71d99648",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/prefect.go",
+    "bytes": 796,
+    "crc32": "1a400b9c",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/privateai.go",
+    "bytes": 934,
+    "crc32": "2c55879c",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/privatekey.go",
+    "bytes": 1950,
+    "crc32": "6fe095d4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/pulumi.go",
+    "bytes": 894,
+    "crc32": "bc9ee449",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/pypi.go",
+    "bytes": 816,
+    "crc32": "ce0b4908",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/rapidapi.go",
+    "bytes": 755,
+    "crc32": "eb033260",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/readme.go",
+    "bytes": 820,
+    "crc32": "a3cc04bd",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/rubygems.go",
+    "bytes": 730,
+    "crc32": "91c797ae",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/scalingo.go",
+    "bytes": 849,
+    "crc32": "21921d13",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sendbird.go",
+    "bytes": 1234,
+    "crc32": "75cd0dda",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sendgrid.go",
+    "bytes": 737,
+    "crc32": "e5cfe656",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sendinblue.go",
+    "bytes": 794,
+    "crc32": "76deee20",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sentry.go",
+    "bytes": 4166,
+    "crc32": "8c461807",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/settlemint.go",
+    "bytes": 2276,
+    "crc32": "14a4af50",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/shippo.go",
+    "bytes": 836,
+    "crc32": "2907276e",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/shopify.go",
+    "bytes": 2310,
+    "crc32": "e6722e6e",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sidekiq.go",
+    "bytes": 2865,
+    "crc32": "df8eec31",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/slack.go",
+    "bytes": 17829,
+    "crc32": "ecf9be89",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/snyk.go",
+    "bytes": 1408,
+    "crc32": "afff2729",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sonar.go",
+    "bytes": 1441,
+    "crc32": "bdd1164a",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sourcegraph.go",
+    "bytes": 1305,
+    "crc32": "038a4e58",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/square.go",
+    "bytes": 1578,
+    "crc32": "a6658001",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/squarespace.go",
+    "bytes": 746,
+    "crc32": "6974abe0",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/stopwords.go",
+    "bytes": 16180,
+    "crc32": "73f0cec4",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/stripe.go",
+    "bytes": 1328,
+    "crc32": "b6a11540",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/sumologic.go",
+    "bytes": 3062,
+    "crc32": "c0334d29",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/teams.go",
+    "bytes": 1150,
+    "crc32": "d66492e6",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/telegram.go",
+    "bytes": 4424,
+    "crc32": "dcd0bbdc",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/travisci.go",
+    "bytes": 733,
+    "crc32": "586ccd3d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/trello.go",
+    "bytes": 620,
+    "crc32": "6f69b2da",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/twilio.go",
+    "bytes": 707,
+    "crc32": "12f92933",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/twitch.go",
+    "bytes": 704,
+    "crc32": "46cb3a5f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/twitter.go",
+    "bytes": 2827,
+    "crc32": "b9977940",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/typeform.go",
+    "bytes": 727,
+    "crc32": "9d3a2952",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/yandex.go",
+    "bytes": 1826,
+    "crc32": "54c8ac9f",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/rules/zendesk.go",
+    "bytes": 730,
+    "crc32": "b7dd333b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/utils/generate.go",
+    "bytes": 6123,
+    "crc32": "97305d6b",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/utils/generate_test.go",
+    "bytes": 7499,
+    "crc32": "46ad9a43",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/utils/patterns.go",
+    "bytes": 852,
+    "crc32": "eb7fdbeb",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/config/utils/validate.go",
+    "bytes": 2698,
+    "crc32": "df78aa22",
+    "symlink": false
+  },
+  {
+    "path": "cmd/generate/secrets/regen.go",
+    "bytes": 332,
+    "crc32": "2dee653d",
+    "symlink": false
+  },
+  {
+    "path": "cmd/git.go",
+    "bytes": 2543,
+    "crc32": "659c0dcc",
+    "symlink": false
+  },
+  {
+    "path": "cmd/protect.go",
+    "bytes": 1674,
+    "crc32": "1244560e",
+    "symlink": false
+  },
+  {
+    "path": "cmd/root.go",
+    "bytes": 17157,
+    "crc32": "06323000",
+    "symlink": false
+  },
+  {
+    "path": "cmd/scm/scm.go",
+    "bytes": 932,
+    "crc32": "4a3c4f45",
+    "symlink": false
+  },
+  {
+    "path": "cmd/stdin.go",
+    "bytes": 1064,
+    "crc32": "2ce2ea50",
+    "symlink": false
+  },
+  {
+    "path": "cmd/version.go",
+    "bytes": 350,
+    "crc32": "7e3e2776",
+    "symlink": false
+  },
+  {
+    "path": "config/allowlist.go",
+    "bytes": 4512,
+    "crc32": "a01c5343",
+    "symlink": false
+  },
+  {
+    "path": "config/allowlist_test.go",
+    "bytes": 13098,
+    "crc32": "cefa1a4e",
+    "symlink": false
+  },
+  {
+    "path": "config/config.go",
+    "bytes": 13432,
+    "crc32": "ef0a4b1d",
+    "symlink": false
+  },
+  {
+    "path": "config/config_test.go",
+    "bytes": 19222,
+    "crc32": "300754de",
+    "symlink": false
+  },
+  {
+    "path": "config/gitleaks.toml",
+    "bytes": 97731,
+    "crc32": "04dcf740",
+    "symlink": false
+  },
+  {
+    "path": "config/rule.go",
+    "bytes": 2872,
+    "crc32": "67d405e3",
+    "symlink": false
+  },
+  {
+    "path": "config/utils.go",
+    "bytes": 752,
+    "crc32": "e89a8e03",
+    "symlink": false
+  },
+  {
+    "path": "detect/baseline.go",
+    "bytes": 2122,
+    "crc32": "cbc514db",
+    "symlink": false
+  },
+  {
+    "path": "detect/baseline_test.go",
+    "bytes": 9360,
+    "crc32": "c2874fb6",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/ascii.go",
+    "bytes": 683,
+    "crc32": "b85c7c13",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/base64.go",
+    "bytes": 1085,
+    "crc32": "733c9121",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/decoder.go",
+    "bytes": 2771,
+    "crc32": "f39e7e94",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/decoder_test.go",
+    "bytes": 4284,
+    "crc32": "d6cadb09",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/encodings.go",
+    "bytes": 4052,
+    "crc32": "0c269bb1",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/hex.go",
+    "bytes": 2138,
+    "crc32": "475fd5a2",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/percent.go",
+    "bytes": 731,
+    "crc32": "8f148a5c",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/segment.go",
+    "bytes": 4502,
+    "crc32": "2c4a498b",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/start_end.go",
+    "bytes": 1329,
+    "crc32": "6718f910",
+    "symlink": false
+  },
+  {
+    "path": "detect/codec/unicode.go",
+    "bytes": 8022,
+    "crc32": "41b686fa",
+    "symlink": false
+  },
+  {
+    "path": "detect/detect.go",
+    "bytes": 27506,
+    "crc32": "eba57dfb",
+    "symlink": false
+  },
+  {
+    "path": "detect/detect_test.go",
+    "bytes": 95196,
+    "crc32": "80896f28",
+    "symlink": false
+  },
+  {
+    "path": "detect/files.go",
+    "bytes": 2074,
+    "crc32": "309fa64d",
+    "symlink": false
+  },
+  {
+    "path": "detect/git.go",
+    "bytes": 1027,
+    "crc32": "244cc5ff",
+    "symlink": false
+  },
+  {
+    "path": "detect/location.go",
+    "bytes": 2028,
+    "crc32": "c4425b0f",
+    "symlink": false
+  },
+  {
+    "path": "detect/location_test.go",
+    "bytes": 985,
+    "crc32": "714b1a20",
+    "symlink": false
+  },
+  {
+    "path": "detect/reader.go",
+    "bytes": 3313,
+    "crc32": "a375bae2",
+    "symlink": false
+  },
+  {
+    "path": "detect/reader_test.go",
+    "bytes": 3643,
+    "crc32": "c3fa4eea",
+    "symlink": false
+  },
+  {
+    "path": "detect/utils.go",
+    "bytes": 7466,
+    "crc32": "7e49d100",
+    "symlink": false
+  },
+  {
+    "path": "detect/utils_test.go",
+    "bytes": 7291,
+    "crc32": "5cff46a9",
+    "symlink": false
+  },
+  {
+    "path": "go.mod",
+    "bytes": 3543,
+    "crc32": "8f0ec72c",
+    "symlink": false
+  },
+  {
+    "path": "go.sum",
+    "bytes": 40562,
+    "crc32": "20efe6fb",
+    "symlink": false
+  },
+  {
+    "path": "logging/log.go",
+    "bytes": 757,
+    "crc32": "74ccfa9c",
+    "symlink": false
+  },
+  {
+    "path": "main.go",
+    "bytes": 514,
+    "crc32": "637333af",
+    "symlink": false
+  },
+  {
+    "path": "regexp/stdlib_regex.go",
+    "bytes": 188,
+    "crc32": "1f53a8d7",
+    "symlink": false
+  },
+  {
+    "path": "regexp/wasilibs_regex.go",
+    "bytes": 227,
+    "crc32": "a2e17440",
+    "symlink": false
+  },
+  {
+    "path": "report/constants.go",
+    "bytes": 67,
+    "crc32": "16665539",
+    "symlink": false
+  },
+  {
+    "path": "report/csv.go",
+    "bytes": 1229,
+    "crc32": "e0b61705",
+    "symlink": false
+  },
+  {
+    "path": "report/csv_test.go",
+    "bytes": 1842,
+    "crc32": "01096dae",
+    "symlink": false
+  },
+  {
+    "path": "report/finding.go",
+    "bytes": 2883,
+    "crc32": "27b6a1d5",
+    "symlink": false
+  },
+  {
+    "path": "report/finding_test.go",
+    "bytes": 1912,
+    "crc32": "42040642",
+    "symlink": false
+  },
+  {
+    "path": "report/json.go",
+    "bytes": 289,
+    "crc32": "b10ffc02",
+    "symlink": false
+  },
+  {
+    "path": "report/json_test.go",
+    "bytes": 1744,
+    "crc32": "2ac9f84c",
+    "symlink": false
+  },
+  {
+    "path": "report/junit.go",
+    "bytes": 2407,
+    "crc32": "d40e991d",
+    "symlink": false
+  },
+  {
+    "path": "report/junit_test.go",
+    "bytes": 2102,
+    "crc32": "cbdd069f",
+    "symlink": false
+  },
+  {
+    "path": "report/report.go",
+    "bytes": 282,
+    "crc32": "933eb780",
+    "symlink": false
+  },
+  {
+    "path": "report/report_test.go",
+    "bytes": 793,
+    "crc32": "ba84dc6d",
+    "symlink": false
+  },
+  {
+    "path": "report/sarif.go",
+    "bytes": 4652,
+    "crc32": "acad2afa",
+    "symlink": false
+  },
+  {
+    "path": "report/sarif_test.go",
+    "bytes": 1960,
+    "crc32": "866930b3",
+    "symlink": false
+  },
+  {
+    "path": "report/template.go",
+    "bytes": 1234,
+    "crc32": "608a4f19",
+    "symlink": false
+  },
+  {
+    "path": "report/template_test.go",
+    "bytes": 3616,
+    "crc32": "11fcc1f7",
+    "symlink": false
+  },
+  {
+    "path": "report_templates/README.md",
+    "bytes": 1386,
+    "crc32": "cc842223",
+    "symlink": false
+  },
+  {
+    "path": "report_templates/basic.tmpl",
+    "bytes": 26121,
+    "crc32": "de0a67f2",
+    "symlink": false
+  },
+  {
+    "path": "report_templates/leet.tmpl",
+    "bytes": 29911,
+    "crc32": "30242d00",
+    "symlink": false
+  },
+  {
+    "path": "report_templates/myspace.tmpl",
+    "bytes": 27635,
+    "crc32": "087526d8",
+    "symlink": false
+  },
+  {
+    "path": "report_templates/w98.tmpl",
+    "bytes": 24859,
+    "crc32": "111fd8b8",
+    "symlink": false
+  },
+  {
+    "path": "report_templates/wxp.tmpl",
+    "bytes": 25946,
+    "crc32": "d4db1c95",
+    "symlink": false
+  },
+  {
+    "path": "scripts/pre-commit.py",
+    "bytes": 769,
+    "crc32": "7e55ae2d",
+    "symlink": false
+  },
+  {
+    "path": "scripts/profile.sh",
+    "bytes": 2496,
+    "crc32": "03f14dcc",
+    "symlink": false
+  },
+  {
+    "path": "sources/common.go",
+    "bytes": 3214,
+    "crc32": "a7b3577e",
+    "symlink": false
+  },
+  {
+    "path": "sources/common_test.go",
+    "bytes": 1714,
+    "crc32": "6ca6d97b",
+    "symlink": false
+  },
+  {
+    "path": "sources/file.go",
+    "bytes": 7246,
+    "crc32": "e7d5a3a8",
+    "symlink": false
+  },
+  {
+    "path": "sources/files.go",
+    "bytes": 4642,
+    "crc32": "506a099d",
+    "symlink": false
+  },
+  {
+    "path": "sources/fragment.go",
+    "bytes": 939,
+    "crc32": "12265ef4",
+    "symlink": false
+  },
+  {
+    "path": "sources/git.go",
+    "bytes": 14837,
+    "crc32": "f9bc6e4b",
+    "symlink": false
+  },
+  {
+    "path": "sources/git_test.go",
+    "bytes": 4087,
+    "crc32": "12d09167",
+    "symlink": false
+  },
+  {
+    "path": "sources/source.go",
+    "bytes": 425,
+    "crc32": "0f16cc90",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files.7z",
+    "bytes": 559,
+    "crc32": "331d44db",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files.tar",
+    "bytes": 10240,
+    "crc32": "53c218e4",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files.tar.xz",
+    "bytes": 572,
+    "crc32": "662eab43",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files.tar.zst",
+    "bytes": 501,
+    "crc32": "bfb11ee6",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files.zip",
+    "bytes": 1315,
+    "crc32": "672e913e",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files/.env.prod",
+    "bytes": 115,
+    "crc32": "61310edf",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files/.gitleaksignore",
+    "bytes": 49,
+    "crc32": "4557d074",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files/api.go",
+    "bytes": 285,
+    "crc32": "1d8e80ca",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files/main.go",
+    "bytes": 285,
+    "crc32": "1d8e80ca",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files/main.go.gz",
+    "bytes": 209,
+    "crc32": "d0bdfdbe",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files/main.go.xz",
+    "bytes": 264,
+    "crc32": "841e584c",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/files/main.go.zst",
+    "bytes": 201,
+    "crc32": "ebabf03a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/archives/nested.tar.gz",
+    "bytes": 3675,
+    "crc32": "4efdb230",
+    "symlink": false
+  },
+  {
+    "path": "testdata/baseline/baseline.csv",
+    "bytes": 139,
+    "crc32": "1f2b5f20",
+    "symlink": false
+  },
+  {
+    "path": "testdata/baseline/baseline.json",
+    "bytes": 1351,
+    "crc32": "72ae8dfc",
+    "symlink": false
+  },
+  {
+    "path": "testdata/baseline/baseline.sarif",
+    "bytes": 100,
+    "crc32": "21a1e467",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/archives.toml",
+    "bytes": 518,
+    "crc32": "05a943f8",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/composite.toml",
+    "bytes": 289,
+    "crc32": "dfb1f183",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/encoded.toml",
+    "bytes": 3775,
+    "crc32": "2529161f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/generic.toml",
+    "bytes": 432,
+    "crc32": "cbba933b",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/generic_with_py_path.toml",
+    "bytes": 726,
+    "crc32": "66499315",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/allowlist_global_empty.toml",
+    "bytes": 16,
+    "crc32": "da2b69bd",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/allowlist_global_old_and_new.toml",
+    "bytes": 71,
+    "crc32": "56d74e12",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/allowlist_global_regextarget.toml",
+    "bytes": 59,
+    "crc32": "c6fc22d5",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/allowlist_global_target_rule_id.toml",
+    "bytes": 168,
+    "crc32": "a9f75052",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/allowlist_rule_empty.toml",
+    "bytes": 75,
+    "crc32": "92679f16",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/allowlist_rule_old_and_new.toml",
+    "bytes": 149,
+    "crc32": "746e03ac",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/allowlist_rule_regextarget.toml",
+    "bytes": 127,
+    "crc32": "7699753c",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/extend_invalid_base.toml",
+    "bytes": 258,
+    "crc32": "28a3c588",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/extend_invalid_ruleid.toml",
+    "bytes": 93,
+    "crc32": "30c62568",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/rule_bad_entropy_group.toml",
+    "bytes": 222,
+    "crc32": "e48d5aa9",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/rule_missing_id.toml",
+    "bytes": 199,
+    "crc32": "a4f48afe",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/invalid/rule_no_regex_or_path.toml",
+    "bytes": 92,
+    "crc32": "82bdd6f2",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/simple.toml",
+    "bytes": 6543,
+    "crc32": "71cbd7a0",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_global_multiple.toml",
+    "bytes": 175,
+    "crc32": "a1f69cdc",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_global_old_compat.toml",
+    "bytes": 65,
+    "crc32": "16a6b92f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_global_regex.toml",
+    "bytes": 55,
+    "crc32": "a29d725b",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_global_target_rules.toml",
+    "bytes": 374,
+    "crc32": "9587e0e1",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_rule_commit.toml",
+    "bytes": 292,
+    "crc32": "f6720286",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_rule_extend_default.toml",
+    "bytes": 257,
+    "crc32": "1882ab35",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_rule_old_compat.toml",
+    "bytes": 110,
+    "crc32": "9d01a6e1",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_rule_path.toml",
+    "bytes": 270,
+    "crc32": "146470f0",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/allowlist_rule_regex.toml",
+    "bytes": 283,
+    "crc32": "3b2bda1a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend.toml",
+    "bytes": 220,
+    "crc32": "24c4c070",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_base_1.toml",
+    "bytes": 255,
+    "crc32": "8f6cf217",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_base_2.toml",
+    "bytes": 246,
+    "crc32": "199641d5",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_base_3.toml",
+    "bytes": 281,
+    "crc32": "12bf9ed9",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_base_rule_including_keywords_with_attribute.toml",
+    "bytes": 190,
+    "crc32": "ecb695fc",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_disabled.toml",
+    "bytes": 237,
+    "crc32": "eec852c8",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_disabled_base.toml",
+    "bytes": 200,
+    "crc32": "bf8874c1",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_allowlist_and.toml",
+    "bytes": 348,
+    "crc32": "976f9848",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_allowlist_base.toml",
+    "bytes": 327,
+    "crc32": "13ec8593",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_allowlist_or.toml",
+    "bytes": 326,
+    "crc32": "37838be8",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_keywords_base.toml",
+    "bytes": 350,
+    "crc32": "6140b84f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_new.toml",
+    "bytes": 177,
+    "crc32": "221c38fa",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_no_regexpath.toml",
+    "bytes": 248,
+    "crc32": "c865de7f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_override_description.toml",
+    "bytes": 160,
+    "crc32": "b7b67a05",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_override_entropy.toml",
+    "bytes": 142,
+    "crc32": "d7e7d467",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_override_keywords.toml",
+    "bytes": 150,
+    "crc32": "4c53e9db",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_override_path.toml",
+    "bytes": 148,
+    "crc32": "d62c8925",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_override_regex.toml",
+    "bytes": 146,
+    "crc32": "af8e2d97",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_override_secret_group.toml",
+    "bytes": 169,
+    "crc32": "ff04e362",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/extend_rule_override_tags.toml",
+    "bytes": 142,
+    "crc32": "d1146cbe",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/rule_entropy_group.toml",
+    "bytes": 195,
+    "crc32": "430ec14f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/rule_path_only.toml",
+    "bytes": 81,
+    "crc32": "f1448d2f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/config/valid/rule_regex_escaped_character_group.toml",
+    "bytes": 166,
+    "crc32": "451f5e38",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/git/small-branch-foo.txt",
+    "bytes": 216,
+    "crc32": "61356c5a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/git/small.txt",
+    "bytes": 907,
+    "crc32": "5b780b74",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/csv_simple.csv",
+    "bytes": 273,
+    "crc32": "e626395b",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/empty.json",
+    "bytes": 3,
+    "crc32": "7068d244",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/json_simple.json",
+    "bytes": 414,
+    "crc32": "53548278",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/junit_empty.xml",
+    "bytes": 137,
+    "crc32": "e67dfb98",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/junit_simple.xml",
+    "bytes": 2198,
+    "crc32": "ab47f4e3",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/sarif_simple.sarif",
+    "bytes": 1338,
+    "crc32": "bbb58cff",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/template_jsonextra.json",
+    "bytes": 607,
+    "crc32": "7b8ad6d4",
+    "symlink": false
+  },
+  {
+    "path": "testdata/expected/report/template_markdown.md",
+    "bytes": 79,
+    "crc32": "60b70d80",
+    "symlink": false
+  },
+  {
+    "path": "testdata/gitleaksignore/.windowspaths",
+    "bytes": 226,
+    "crc32": "ca845bf2",
+    "symlink": false
+  },
+  {
+    "path": "testdata/report/jsonextra.tmpl",
+    "bytes": 1009,
+    "crc32": "cf29dcab",
+    "symlink": false
+  },
+  {
+    "path": "testdata/report/markdown.tmpl",
+    "bytes": 133,
+    "crc32": "0c3018c0",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/.gitleaksignore",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/README.md",
+    "bytes": 188,
+    "crc32": "f6796704",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/HEAD",
+    "bytes": 21,
+    "crc32": "576463b5",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/ORIG_HEAD",
+    "bytes": 41,
+    "crc32": "ad5b60ba",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/config",
+    "bytes": 283,
+    "crc32": "eb582464",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/description",
+    "bytes": 73,
+    "crc32": "1f078b37",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/index",
+    "bytes": 297,
+    "crc32": "1a0472e4",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/info/exclude",
+    "bytes": 240,
+    "crc32": "21cd3d77",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/info/refs",
+    "bytes": 57,
+    "crc32": "ff36c613",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/objects/info/commit-graph",
+    "bytes": 1472,
+    "crc32": "6aa4dbaf",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/objects/info/packs",
+    "bytes": 54,
+    "crc32": "09d6f9ca",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/objects/pack/pack-9d774732f0e985d717a26e126e6574d089375b0d.idx",
+    "bytes": 1576,
+    "crc32": "a7471907",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/objects/pack/pack-9d774732f0e985d717a26e126e6574d089375b0d.pack",
+    "bytes": 7889,
+    "crc32": "a5b7e0cb",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/objects/pack/pack-9d774732f0e985d717a26e126e6574d089375b0d.rev",
+    "bytes": 124,
+    "crc32": "e34992de",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/packed-refs",
+    "bytes": 103,
+    "crc32": "3105cb32",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/dotGit/refs/.gitkeep",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/archives/main.go.zst",
+    "bytes": 201,
+    "crc32": "ebabf03a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/nogit/.env.prod",
+    "bytes": 115,
+    "crc32": "61310edf",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/nogit/.gitleaksignore",
+    "bytes": 49,
+    "crc32": "4557d074",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/nogit/api.go",
+    "bytes": 285,
+    "crc32": "1d8e80ca",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/nogit/main.go",
+    "bytes": 285,
+    "crc32": "1d8e80ca",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/.gitleaksignore",
+    "bytes": 132,
+    "crc32": "87ca443c",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/README.md",
+    "bytes": 48,
+    "crc32": "8b347d24",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/api/api.go",
+    "bytes": 71,
+    "crc32": "78791224",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/api/ignoreCommit.go",
+    "bytes": 285,
+    "crc32": "1d8e80ca",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/api/ignoreGlobal.go",
+    "bytes": 285,
+    "crc32": "1d8e80ca",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/COMMIT_EDITMSG",
+    "bytes": 31,
+    "crc32": "0acbdac0",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/FETCH_HEAD",
+    "bytes": 84,
+    "crc32": "eb0d24e1",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/HEAD",
+    "bytes": 21,
+    "crc32": "576463b5",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/ORIG_HEAD",
+    "bytes": 41,
+    "crc32": "978d992c",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/config",
+    "bytes": 298,
+    "crc32": "c2fe7767",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/description",
+    "bytes": 73,
+    "crc32": "1f078b37",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/index",
+    "bytes": 493,
+    "crc32": "f0ff7b94",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/info/exclude",
+    "bytes": 240,
+    "crc32": "21cd3d77",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/HEAD",
+    "bytes": 2883,
+    "crc32": "bc6472aa",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/heads/api-pkg",
+    "bytes": 159,
+    "crc32": "8277c76c",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/heads/foo",
+    "bytes": 505,
+    "crc32": "4cc9ed95",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/heads/main",
+    "bytes": 1018,
+    "crc32": "8d39a986",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/heads/remove-secrets",
+    "bytes": 480,
+    "crc32": "8eba65ed",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/remotes/origin/HEAD",
+    "bytes": 174,
+    "crc32": "a12576e6",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/remotes/origin/api-pkg",
+    "bytes": 148,
+    "crc32": "a0bf7e10",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/remotes/origin/foo",
+    "bytes": 148,
+    "crc32": "52b4d0ad",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/logs/refs/remotes/origin/main",
+    "bytes": 164,
+    "crc32": "aa54fd06",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/02/d85657604c34e7b7fbb324a0c6c8b13c2c3760",
+    "bytes": 143,
+    "crc32": "9498aa5d",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/15/2888a42422b2ff5868b8d003d626120a9cb738",
+    "bytes": 86,
+    "crc32": "d4e03591",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/2e/1db472eeba53f06c4026ae4566ea022e36598e",
+    "bytes": 618,
+    "crc32": "60e4dfd4",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/32/bfaec6697c1a693f71b183d3389ad2547bbb3c",
+    "bytes": 155,
+    "crc32": "9cf6511f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/49/1504d5a31946ce75e22554cc34203d8e5ff3ca",
+    "bytes": 175,
+    "crc32": "0f250504",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/4f/77f1b3cc39d4b17e4cf4ba0a38f5daed9875b4",
+    "bytes": 173,
+    "crc32": "8289e8d8",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/53/cd7a3c6eb4937f413e3c25e4a9f39289afa69e",
+    "bytes": 176,
+    "crc32": "e2f00787",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/5c/547e4215d9594c3935bdfefdf4f500016a4112",
+    "bytes": 51,
+    "crc32": "bbeb3d06",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/78/9ba677976d5db481de55c799d67acbf8e3f16a",
+    "bytes": 51,
+    "crc32": "8589b0ce",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/8d/c20a62e189d3446cfb6ec328dbd379d64feb20",
+    "bytes": 82,
+    "crc32": "c39c2cba",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/90/6335481df9a4b48906c90318b4fac76b67fe73",
+    "bytes": 170,
+    "crc32": "a66d368a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/98/1ab8417104c91bb9a4657f5d436c760c0aff50",
+    "bytes": 65,
+    "crc32": "2edd17e0",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/9a/932e37eaa9fb64b09e47e5e859c9b2c8cb47ad",
+    "bytes": 196,
+    "crc32": "35e4e5a5",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/a1/22b33c6bad3ee54724f52f2caad385ab1982ab",
+    "bytes": 163,
+    "crc32": "b3f04d6b",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/a5/caae6d742e49a33982f1fdc608ce861ea59be5",
+    "bytes": 134,
+    "crc32": "43cd83f3",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/a9/aa0c942dcef669a94f207a77426106b25efd1a",
+    "bytes": 143,
+    "crc32": "03cb9937",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/ac/bef43fdb053ec01e8e16697536d47853460cbc",
+    "bytes": 202,
+    "crc32": "68d02f2e",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/bc/f47ef84f29bb7ed6e653d61fccd30d0ecce886",
+    "bytes": 116,
+    "crc32": "60f2c079",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/ca/da78a9bf157ec05573f19e682d211f811c2e2d",
+    "bytes": 178,
+    "crc32": "2f714794",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/d8/32479114dc6be7207edc7c37ce91dd11b93161",
+    "bytes": 80,
+    "crc32": "7792d505",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/da/2622b4d97e32c5801511244b809144b6b3ea78",
+    "bytes": 51,
+    "crc32": "35174dcc",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/da/eb160a13200a3422e73296a6892784a113e0d6",
+    "bytes": 155,
+    "crc32": "9c7459d3",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/df/7eaa59fc89b3e7258167605db2e582f1a78e6f",
+    "bytes": 99,
+    "crc32": "9784d965",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/e5/c0849a65c586eab87dcfc31fec74f0fd7c62cb",
+    "bytes": 143,
+    "crc32": "92890e92",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/f1/b58b97808f8e744f6a23c693859df5b5968901",
+    "bytes": 176,
+    "crc32": "7249beb8",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/fa/468655086f149d41a8e7db14ed054bebec7687",
+    "bytes": 116,
+    "crc32": "bf4ce643",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/pack/pack-2cdc2976b84768d0829c75cc8d8fc4d849be62cd.idx",
+    "bytes": 1324,
+    "crc32": "08010ea9",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/objects/pack/pack-2cdc2976b84768d0829c75cc8d8fc4d849be62cd.pack",
+    "bytes": 2116,
+    "crc32": "7c61b65b",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/packed-refs",
+    "bytes": 112,
+    "crc32": "928476a9",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/heads/api-pkg",
+    "bytes": 41,
+    "crc32": "49600352",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/heads/foo",
+    "bytes": 41,
+    "crc32": "f3520d97",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/heads/main",
+    "bytes": 41,
+    "crc32": "5a53d382",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/heads/remove-secrets",
+    "bytes": 41,
+    "crc32": "49600352",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/remotes/origin/HEAD",
+    "bytes": 30,
+    "crc32": "6542ed44",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/remotes/origin/api-pkg",
+    "bytes": 41,
+    "crc32": "49600352",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/remotes/origin/foo",
+    "bytes": 41,
+    "crc32": "f3520d97",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/dotGit/refs/remotes/origin/main",
+    "bytes": 41,
+    "crc32": "b3c8d43d",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/small/main.go",
+    "bytes": 283,
+    "crc32": "1fc01ff3",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/.gitleaksignore",
+    "bytes": 27,
+    "crc32": "ab8f2381",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/README.md",
+    "bytes": 48,
+    "crc32": "8b347d24",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/api/api.go",
+    "bytes": 251,
+    "crc32": "32d5856a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/COMMIT_EDITMSG",
+    "bytes": 25,
+    "crc32": "476db81f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/FETCH_HEAD",
+    "bytes": 84,
+    "crc32": "eb0d24e1",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/HEAD",
+    "bytes": 21,
+    "crc32": "576463b5",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/ORIG_HEAD",
+    "bytes": 41,
+    "crc32": "292aaae7",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/config",
+    "bytes": 298,
+    "crc32": "c2fe7767",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/description",
+    "bytes": 73,
+    "crc32": "1f078b37",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/index",
+    "bytes": 359,
+    "crc32": "ff856681",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/info/exclude",
+    "bytes": 240,
+    "crc32": "21cd3d77",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/HEAD",
+    "bytes": 2379,
+    "crc32": "475be44a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/heads/api-pkg",
+    "bytes": 159,
+    "crc32": "8277c76c",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/heads/foo",
+    "bytes": 505,
+    "crc32": "4cc9ed95",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/heads/main",
+    "bytes": 514,
+    "crc32": "9ba27845",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/heads/remove-secrets",
+    "bytes": 480,
+    "crc32": "8eba65ed",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/remotes/origin/HEAD",
+    "bytes": 174,
+    "crc32": "a12576e6",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/remotes/origin/api-pkg",
+    "bytes": 148,
+    "crc32": "a0bf7e10",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/remotes/origin/foo",
+    "bytes": 148,
+    "crc32": "52b4d0ad",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/logs/refs/remotes/origin/main",
+    "bytes": 164,
+    "crc32": "aa54fd06",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/02/d85657604c34e7b7fbb324a0c6c8b13c2c3760",
+    "bytes": 143,
+    "crc32": "9498aa5d",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/15/2888a42422b2ff5868b8d003d626120a9cb738",
+    "bytes": 86,
+    "crc32": "d4e03591",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/2e/1db472eeba53f06c4026ae4566ea022e36598e",
+    "bytes": 618,
+    "crc32": "60e4dfd4",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/46/18d7e4512b6b0b1dab85cf846d9f43474ec8be",
+    "bytes": 44,
+    "crc32": "f397758d",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/49/1504d5a31946ce75e22554cc34203d8e5ff3ca",
+    "bytes": 175,
+    "crc32": "0f250504",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/5c/547e4215d9594c3935bdfefdf4f500016a4112",
+    "bytes": 51,
+    "crc32": "bbeb3d06",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/65/83d6db4a57bbeda62d50fc91649036d499418d",
+    "bytes": 116,
+    "crc32": "15322b7f",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/66/bc70d0c0bfbb6468b3f90c3f1e9f2ddba02b43",
+    "bytes": 155,
+    "crc32": "5067abaa",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/78/9ba677976d5db481de55c799d67acbf8e3f16a",
+    "bytes": 51,
+    "crc32": "8589b0ce",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/90/6335481df9a4b48906c90318b4fac76b67fe73",
+    "bytes": 170,
+    "crc32": "a66d368a",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/9a/932e37eaa9fb64b09e47e5e859c9b2c8cb47ad",
+    "bytes": 196,
+    "crc32": "35e4e5a5",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/a1/22b33c6bad3ee54724f52f2caad385ab1982ab",
+    "bytes": 163,
+    "crc32": "b3f04d6b",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/a5/caae6d742e49a33982f1fdc608ce861ea59be5",
+    "bytes": 134,
+    "crc32": "43cd83f3",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/a9/aa0c942dcef669a94f207a77426106b25efd1a",
+    "bytes": 143,
+    "crc32": "03cb9937",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/b1/6d768dd595a59f947abe087901183d219d7e54",
+    "bytes": 182,
+    "crc32": "5c1f0ce8",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/bc/f47ef84f29bb7ed6e653d61fccd30d0ecce886",
+    "bytes": 116,
+    "crc32": "60f2c079",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/bf/3f24164d7256b4021575cbdb2f97b98e6f057e",
+    "bytes": 175,
+    "crc32": "d527f8f3",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/d8/32479114dc6be7207edc7c37ce91dd11b93161",
+    "bytes": 80,
+    "crc32": "7792d505",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/da/2622b4d97e32c5801511244b809144b6b3ea78",
+    "bytes": 51,
+    "crc32": "35174dcc",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/e5/c0849a65c586eab87dcfc31fec74f0fd7c62cb",
+    "bytes": 143,
+    "crc32": "92890e92",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/f1/b58b97808f8e744f6a23c693859df5b5968901",
+    "bytes": 176,
+    "crc32": "7249beb8",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/pack/pack-2cdc2976b84768d0829c75cc8d8fc4d849be62cd.idx",
+    "bytes": 1324,
+    "crc32": "08010ea9",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/objects/pack/pack-2cdc2976b84768d0829c75cc8d8fc4d849be62cd.pack",
+    "bytes": 2116,
+    "crc32": "7c61b65b",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/packed-refs",
+    "bytes": 112,
+    "crc32": "928476a9",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/heads/api-pkg",
+    "bytes": 41,
+    "crc32": "49600352",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/heads/foo",
+    "bytes": 41,
+    "crc32": "f3520d97",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/heads/main",
+    "bytes": 41,
+    "crc32": "e6a19762",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/heads/remove-secrets",
+    "bytes": 41,
+    "crc32": "49600352",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/remotes/origin/HEAD",
+    "bytes": 30,
+    "crc32": "6542ed44",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/remotes/origin/api-pkg",
+    "bytes": 41,
+    "crc32": "49600352",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/remotes/origin/foo",
+    "bytes": 41,
+    "crc32": "f3520d97",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/dotGit/refs/remotes/origin/main",
+    "bytes": 41,
+    "crc32": "b3c8d43d",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/staged/main.go",
+    "bytes": 283,
+    "crc32": "1fc01ff3",
+    "symlink": false
+  },
+  {
+    "path": "testdata/repos/symlinks/file_symlink/symlinked_id_ed25519",
+    "bytes": 25,
+    "crc32": "1138fddc",
+    "symlink": true
+  },
+  {
+    "path": "testdata/repos/symlinks/source_file/id_ed25519",
+    "bytes": 399,
+    "crc32": "bd263350",
+    "symlink": false
+  },
+  {
+    "path": "version/version.go",
+    "bytes": 147,
+    "crc32": "588cfb0d",
+    "symlink": false
+  }
+]

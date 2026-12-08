@@ -1,0 +1,326 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wireshark · 独立 Skill</title><style>body{font-family:Segoe UI,Microsoft YaHei,sans-serif;background:#f3f5f8;color:#172337;margin:0}main{max-width:1240px;margin:auto;padding:36px 24px}h1{font-size:32px;margin:0 0 12px}p{line-height:1.75}a{color:#155acc;text-decoration:none}a:hover{text-decoration:underline}.lead{color:#526174}.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}input,select{font:inherit;padding:12px 14px;border:1px solid #ccd5e2;border-radius:8px}input{flex:1;min-width:240px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}.card{background:#fff;border:1px solid #dbe2ed;border-radius:12px;padding:22px}.card h2{font-size:21px;margin:6px 0 12px}.meta{font-size:13px;color:#62718a}.badge{display:inline-block;background:#eaf1ff;color:#224e94;padding:4px 9px;border-radius:16px;font-size:12px}.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.tabs button{font:inherit;border:1px solid #ccd5e2;background:white;padding:10px 15px;border-radius:8px;cursor:pointer}.tabs button.active{color:white;background:#155acc;border-color:#155acc}.panel{display:none;background:white;border:1px solid #dbe2ed;border-radius:12px;padding:24px}.panel.active{display:block}.text{font-family:Segoe UI,Microsoft YaHei,monospace;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;font-size:15px;margin:0}.note{background:#eaf1ff;border-radius:10px;padding:14px 18px}.footer{color:#62718a;font-size:13px;margin-top:28px}</style><main><a href="../../00-打开总览.html">← 返回 55 项总览</a><h1>21 · Wireshark</h1><p class="lead">渗透与资产流量 · <a href="https://github.com/wireshark/wireshark">wireshark/wireshark</a> · 固定提交 3184f8909009</p><div class="note">上游档案 83.1 MB · 7,829 个原始文件 · 167 个已展开资料文件。此包未安装或执行上游工具。</div><div class="tabs"><button class="active" onclick="tab(0)">Skill 入口</button><button class="" onclick="tab(1)">项目分析</button><button class="" onclick="tab(2)">核心知识库</button><button class="" onclick="tab(3)">工具调用</button><button class="" onclick="tab(4)">上游离线资料</button></div><section class="panel active" data-panel="0"><pre class="text">---
+name: sec-wireshark
+description: &quot;离线分析 Wireshark/TShark PCAP、协议字段、过滤器和时序证据；用于流量诊断、网络取证与采集配置审阅。&quot;
+---
+
+# Wireshark
+
+本技能适配 <a href="https://github.com/wireshark/wireshark">wireshark/wireshark</a>，依据固定提交 `3184f8909009b27579f3c2e2601e26049e113362`（2026-10-09 快照）。
+
+Wireshark 协议解析与离线取证适配，保留 GUI、TShark、dumpcap、capinfos、editcap、mergecap、text2pcap 的接口入口。优先处理已有 PCAP/PCAPNG。
+
+## 工作流
+
+1. 记录捕获文件哈希、时间范围、链路类型、接口/采集点和 snaplen；先用 capinfos 评估文件完整性。
+2. 区分 capture filter 与 display filter，按会话/流追踪请求响应、重传、DNS/TLS/HTTP 等证据。
+3. 用 TShark 导出必要字段，保留 frame.number、时间与 stream ID，将异常与采集丢包/卸载效应区分。
+4. 形成协议行为时间线与诊断结论，明确加密、截断、缺包及时间同步限制。
+
+## 按需读取
+
+- 理解架构、适用范围与依赖时读 <a href="references/analysis.md">analysis.md</a>。
+- 做结果判断、选项取舍与误报复核时读 <a href="references/knowledge.md">knowledge.md</a>。
+- 对接实际 CLI/API 时读 <a href="references/tool-calls.md">tool-calls.md</a>，逐项核对接口证据。
+- 完整上游文件导航见 <a href="references/upstream-index.md">upstream-index.md</a>；离线检索用 `scripts/read_upstream.py`。
+- 固定源码归档与校验信息见 <a href="upstream/provenance.json">provenance.json</a>；本包没有安装或实际运行上游安全工具。
+
+交付应保留输入来源、版本、证据位置、观察与推断、未覆盖项。TLS 密文不因读取 PCAP 自动变成明文。checksum 错误、重传、乱序可能由采集点/网卡卸载引起；缺少包不能直接推断攻击。不要自动加载不可信 Lua 插件或导出的可执行内容。
+</pre></section><section class="panel " data-panel="1"><pre class="text"># Wireshark：项目分析
+
+## 定位与能力范围
+
+Wireshark 协议解析与离线取证适配，保留 GUI、TShark、dumpcap、capinfos、editcap、mergecap、text2pcap 的接口入口。优先处理已有 PCAP/PCAPNG。
+
+## 架构与核心流程
+
+捕获层与解析层分离：dumpcap 负责采集，epan dissectors 解释协议，Wireshark/TShark 展示或导出字段；wiretap 负责多种捕获文件读写。GitHub 是官方 GitLab 的只读镜像。
+
+## 输入与输出
+
+| 项目 | 内容 |
+|---|---|
+| 输入 | 用户提供 PCAP/PCAPNG、必要的合法解密材料、过滤条件、采集位置和问题时间窗。 |
+| 输出 | 包编号可追溯的协议证据、会话时间线、字段 CSV/JSON、过滤表达式及覆盖/采集限制。 |
+
+## 依赖与适配
+
+平台发行版与协议解析库；实时采集另需捕获驱动与权限。已有 PCAP 离线分析通常无需提升权限或启动 capture。
+
+## 适用与限制
+
+TLS 密文不因读取 PCAP 自动变成明文。checksum 错误、重传、乱序可能由采集点/网卡卸载引起；缺少包不能直接推断攻击。不要自动加载不可信 Lua 插件或导出的可执行内容。
+
+完整能力以未改写的上游源码归档为准；这里是经过归纳的任务适配层，不声称对每个模块做过实机验证。外部 wiki、独立仓库、子模块、Git LFS 对象与发布二进制不因主仓库 ZIP 自动包含。
+
+## 已审阅的固定来源
+
+- <a href="references/evidence/README.md">README.md</a>（259 行）：<a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/README.md">固定提交原文</a>。
+
+归档文件表与依赖边界另见 <a href="references/upstream-index.md">upstream-index.md</a> 和 <a href="references/../upstream/provenance.json">provenance.json</a>。
+
+- 补充核对 <a href="references/evidence/doc/man_pages/tshark.adoc">doc/man_pages/tshark.adoc</a>（2603 行）：<a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/doc/man_pages/tshark.adoc">固定上游</a>。
+
+- 补充核对 <a href="references/evidence/doc/man_pages/capinfos.adoc">doc/man_pages/capinfos.adoc</a>（388 行）：<a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/doc/man_pages/capinfos.adoc">固定上游</a>。
+</pre></section><section class="panel " data-panel="2"><pre class="text"># Wireshark：知识与判断
+
+## 1. capture filter 是 BPF 风格并在采集前筛包，display filter 在解析后按协议字段筛选
+
+capture filter 是 BPF 风格并在采集前筛包，display filter 在解析后按协议字段筛选；两种语法不互换。
+
+## 2. PCAPNG 可保存多个接口和额外元信息
+
+PCAPNG 可保存多个接口和额外元信息；合并时必须保留接口/时间来源。
+
+## 3. frame.number 是定位证据的稳定锚点之一
+
+frame.number 是定位证据的稳定锚点之一；展示过滤后的行号不等于包编号。
+
+## 4. TCP retransmission/duplicate ACK 是解析器推断，需结合序列号、方向、采集丢包和时钟判断
+
+TCP retransmission/duplicate ACK 是解析器推断，需结合序列号、方向、采集丢包和时钟判断。
+
+## 5. DNS 查询/响应、TLS SNI/证书、HTTP 主机与路径可关联，但缓存、复用和加密会造成可见性差异
+
+DNS 查询/响应、TLS SNI/证书、HTTP 主机与路径可关联，但缓存、复用和加密会造成可见性差异。
+
+## 6. 输出字段缺失可能是未解码、未包含该协议或包被截断
+
+输出字段缺失可能是未解码、未包含该协议或包被截断；必要时审阅 Decode As 与重组设置，不能填造字段。
+
+## 使用知识时的证据顺序
+
+本地固定源码/配置定义 → 对应版本帮助或 schema → 用户实际输出 → 对结论的复核。宣传描述、工具成功退出与发现计数不能单独证明风险。补充依据见 <a href="references/analysis.md#已审阅的固定来源">项目分析的来源表</a>。
+</pre></section><section class="panel " data-panel="3"><pre class="text"># Wireshark：工具调用接口
+
+本文件记录真实上游接口，供后续有明确任务时选择。示例只查询帮助或处理用户提供的本地资料；编写本包时没有执行这些上游工具。
+
+## 接口表
+
+| 接口/选项 | 输入 → 输出 | 语义与调用边界 | 定义依据 |
+|---|---|---|---|
+| tshark -h / -v | 无文件 → 帮助/版本 | 离线元信息 | <a href="references/evidence/doc/man_pages/tshark.adoc">源码</a> |
+| tshark -r / -n / -Y | 捕获文件、禁用名称解析、display filter → 已解析包 | -n 防止分析时名称解析联网 | <a href="references/evidence/doc/man_pages/tshark.adoc">源码</a> |
+| tshark -T fields -e / -T json | 字段名/格式 → TSV/JSON 等结果 | 用 -G fields 核对实际字段名 | <a href="references/evidence/doc/man_pages/tshark.adoc">源码</a> |
+| tshark -G fields / -G protocols | 无目标 → 字段/协议清单 | 当前版本的字段注册表 | <a href="references/evidence/doc/man_pages/tshark.adoc">源码</a> |
+| capinfos | 本地捕获文件 → 包数、时间、封装等元信息 | 先评估采集质量 | <a href="references/evidence/doc/man_pages/capinfos.adoc">源码</a> |
+| dumpcap / editcap / mergecap / text2pcap | 采集或转换入口 | dumpcap 会采集；转换会写新文件，避免覆盖原件 | <a href="references/evidence/README.md">源码</a> |
+
+## 本地示例
+
+只读本地捕获文件，禁止名称解析：
+```sh
+tshark -h
+capinfos saved-capture.pcapng
+tshark -n -r saved-capture.pcapng -Y dns -T fields -e frame.number -e dns.qry.name
+```
+文件名是用户已有样本；这些示例不启动实时抓包。
+
+## 固定源码定位
+
+### README.md
+
+- <a href="references/evidence/README.md#L9">L9</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/README.md#L9">上游 L9</a>：`The Wireshark distribution also comes with TShark, which is a`
+- <a href="references/evidence/README.md#L71">L71</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/README.md#L71">上游 L71</a>：`make the Wireshark and TShark executables setuid root, or to run them as`
+- <a href="references/evidence/README.md#L182">L182</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/README.md#L182">上游 L182</a>：`Wireshark bugs and the output of ʼtshark -vʼ for TShark bugs;`
+- <a href="references/evidence/README.md#L188">L188</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/README.md#L188">上游 L188</a>：`Wireshark from the command line, or TShark, if you ran`
+- <a href="references/evidence/README.md#L189">L189</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/README.md#L189">上游 L189</a>：`TShark, and the sequence of operations you performed that`
+- <a href="references/evidence/README.md#L214">L214</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/README.md#L214">上游 L214</a>：`TShark rather than Wireshark, use &quot;tshark&quot; as the first argument to`
+
+
+## 完整接口保留与离线检索
+
+从技能目录运行以下本包只读辅助器；它读取归档文件，不安装或调用安全工具：
+```sh
+python scripts/read_upstream.py list --glob &quot;*.md&quot; --limit 100
+python scripts/read_upstream.py read README.md --max-chars 20000
+```
+本表是常用入口映射；所有保存在主仓库中的其余接口与实现仍在完整固定 ZIP 内，可按 <a href="references/upstream-index.md">文件索引</a> 继续读取。
+
+### 已核对的 doc/man_pages/tshark.adoc
+
+- <a href="references/evidence/doc/man_pages/tshark.adoc#L109">L109</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/doc/man_pages/tshark.adoc#L109">固定上游</a>：`*-r* option was specified).`
+- <a href="references/evidence/doc/man_pages/tshark.adoc#L1720">L1720</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/doc/man_pages/tshark.adoc#L1720">固定上游</a>：`*-n* option.`
+
+### 已核对的 doc/man_pages/capinfos.adoc
+
+- <a href="references/evidence/doc/man_pages/capinfos.adoc#L2">L2</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/doc/man_pages/capinfos.adoc#L2">固定上游</a>：`= capinfos(1)`
+- <a href="references/evidence/doc/man_pages/capinfos.adoc#L10">L10</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/doc/man_pages/capinfos.adoc#L10">固定上游</a>：`capinfos - Prints information about capture files`
+- <a href="references/evidence/doc/man_pages/capinfos.adoc#L12">L12</a> / <a href="https://github.com/wireshark/wireshark/blob/3184f8909009b27579f3c2e2601e26049e113362/doc/man_pages/capinfos.adoc#L12">固定上游</a>：`== SYNOPSIS`
+</pre></section><section class="panel " data-panel="4"><pre class="text"># 上游离线知识库索引
+
+来源：https://github.com/wireshark/wireshark；固定提交：`3184f8909009b27579f3c2e2601e26049e113362`。
+
+完整源码档案：<a href="references/../upstream/source-3184f8909009.zip">source-3184f8909009.zip</a>；共 7829 个文件。
+已展开 167 个文档、技能、许可证或调用接口文件，均保留原始内容。
+
+全部路径及映射见 <a href="references/../upstream/readable-files.json">readable-files.json</a>，完整仓库文件列表见 <a href="references/../upstream/file-inventory.json">file-inventory.json</a>。
+
+## 快速入口
+
+- <a href="references/../references/upstream/README.DECT">README.DECT</a>
+- <a href="references/../references/upstream/README.bsd">README.bsd</a>
+- <a href="references/../references/upstream/README.linux">README.linux</a>
+- <a href="references/../references/upstream/README.macos">README.macos</a>
+- <a href="references/../references/upstream/README.md">README.md</a>
+- <a href="references/../references/upstream/README.msys2">README.msys2</a>
+- <a href="references/../references/upstream/.gitlab-ci.yml">.gitlab-ci.yml</a>
+- <a href="references/../references/upstream/.gitlab/issue_templates/Bug.md">.gitlab/issue_templates/Bug.md</a>
+- <a href="references/../references/upstream/.gitlab/issue_templates/FeatureRequest.md">.gitlab/issue_templates/FeatureRequest.md</a>
+- <a href="references/../references/upstream/.gitlab/issue_templates/Websites.md">.gitlab/issue_templates/Websites.md</a>
+- <a href="references/../references/upstream/CMakeLists.txt">CMakeLists.txt</a>
+- <a href="references/../references/upstream/CMakeOptions.txt">CMakeOptions.txt</a>
+- <a href="references/../references/upstream/CMakePresets.json">CMakePresets.json</a>
+- <a href="references/../references/upstream/CODE_OF_CONDUCT.adoc">CODE_OF_CONDUCT.adoc</a>
+- <a href="references/../references/upstream/CONTRIBUTING.md">CONTRIBUTING.md</a>
+- <a href="references/../references/upstream/COPYING">COPYING</a>
+- <a href="references/../references/upstream/SECURITY.md">SECURITY.md</a>
+- <a href="references/../references/upstream/appveyor.yml">appveyor.yml</a>
+- <a href="references/../references/upstream/cmake/modules/COPYING-CMAKE-SCRIPTS">cmake/modules/COPYING-CMAKE-SCRIPTS</a>
+- <a href="references/../references/upstream/cmake/modules/LICENSE.txt">cmake/modules/LICENSE.txt</a>
+- <a href="references/../references/upstream/doc/README.capture">doc/README.capture</a>
+- <a href="references/../references/upstream/doc/README.design">doc/README.design</a>
+- <a href="references/../references/upstream/doc/README.developer">doc/README.developer</a>
+- <a href="references/../references/upstream/doc/README.display_filter">doc/README.display_filter</a>
+- <a href="references/../references/upstream/doc/README.dissector">doc/README.dissector</a>
+- <a href="references/../references/upstream/doc/README.documentation.adoc">doc/README.documentation.adoc</a>
+- <a href="references/../references/upstream/doc/README.heuristic">doc/README.heuristic</a>
+- <a href="references/../references/upstream/doc/README.idl2wrs">doc/README.idl2wrs</a>
+- <a href="references/../references/upstream/doc/README.json_files">doc/README.json_files</a>
+- <a href="references/../references/upstream/doc/README.regression">doc/README.regression</a>
+- <a href="references/../references/upstream/doc/README.request_response_tracking">doc/README.request_response_tracking</a>
+- <a href="references/../references/upstream/doc/README.slides">doc/README.slides</a>
+- <a href="references/../references/upstream/doc/README.stats_tree">doc/README.stats_tree</a>
+- <a href="references/../references/upstream/doc/README.tapping">doc/README.tapping</a>
+- <a href="references/../references/upstream/doc/README.vagrant">doc/README.vagrant</a>
+- <a href="references/../references/upstream/doc/README.wmem">doc/README.wmem</a>
+- <a href="references/../references/upstream/doc/README.wslua">doc/README.wslua</a>
+- <a href="references/../references/upstream/doc/README.xml-output">doc/README.xml-output</a>
+- <a href="references/../references/upstream/doc/Stratoshark_Release_Notes.adoc">doc/Stratoshark_Release_Notes.adoc</a>
+- <a href="references/../references/upstream/doc/Wireshark_Release_Notes.adoc">doc/Wireshark_Release_Notes.adoc</a>
+- <a href="references/../references/upstream/doc/asciidoctor-macros/README.adoc">doc/asciidoctor-macros/README.adoc</a>
+- <a href="references/../references/upstream/doc/asciidoctor-macros/commaize-block/sample.adoc">doc/asciidoctor-macros/commaize-block/sample.adoc</a>
+- <a href="references/../references/upstream/doc/asciidoctor-macros/manarg-block/sample.adoc">doc/asciidoctor-macros/manarg-block/sample.adoc</a>
+- <a href="references/../references/upstream/doc/attributes.adoc">doc/attributes.adoc</a>
+- <a href="references/../references/upstream/doc/common_src/gpl_appendix.adoc">doc/common_src/gpl_appendix.adoc</a>
+- <a href="references/../references/upstream/doc/common_src/typographic_conventions.adoc">doc/common_src/typographic_conventions.adoc</a>
+- <a href="references/../references/upstream/doc/http3.md">doc/http3.md</a>
+- <a href="references/../references/upstream/doc/man_pages/androiddump.adoc">doc/man_pages/androiddump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/asn2deb.adoc">doc/man_pages/asn2deb.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/capinfos.adoc">doc/man_pages/capinfos.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/captype.adoc">doc/man_pages/captype.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/ciscodump.adoc">doc/man_pages/ciscodump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/diagnostic-options.adoc">doc/man_pages/diagnostic-options.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/dissection-options.adoc">doc/man_pages/dissection-options.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/dpauxmon.adoc">doc/man_pages/dpauxmon.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/dumpcalls.adoc">doc/man_pages/dumpcalls.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/dumpcap.adoc">doc/man_pages/dumpcap.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/editcap.adoc">doc/man_pages/editcap.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/etwdump.adoc">doc/man_pages/etwdump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/extcap.adoc">doc/man_pages/extcap.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/falcodump.adoc">doc/man_pages/falcodump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/files.adoc">doc/man_pages/files.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/idl2deb.adoc">doc/man_pages/idl2deb.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/idl2wrs.adoc">doc/man_pages/idl2wrs.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/mergecap.adoc">doc/man_pages/mergecap.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/mmdbresolve.adoc">doc/man_pages/mmdbresolve.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/randpkt.adoc">doc/man_pages/randpkt.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/randpktdump.adoc">doc/man_pages/randpktdump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/rawshark.adoc">doc/man_pages/rawshark.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/reordercap.adoc">doc/man_pages/reordercap.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/sdjournal.adoc">doc/man_pages/sdjournal.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/sharkd.adoc">doc/man_pages/sharkd.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/sshdig.adoc">doc/man_pages/sshdig.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/sshdump.adoc">doc/man_pages/sshdump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/strato.adoc">doc/man_pages/strato.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/stratoshark.adoc">doc/man_pages/stratoshark.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/text2pcap.adoc">doc/man_pages/text2pcap.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/tshark.adoc">doc/man_pages/tshark.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/udpdump.adoc">doc/man_pages/udpdump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/wifidump.adoc">doc/man_pages/wifidump.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/wireshark-filter.adoc">doc/man_pages/wireshark-filter.adoc</a>
+- <a href="references/../references/upstream/doc/man_pages/wireshark.adoc">doc/man_pages/wireshark.adoc</a>
+- <a href="references/../references/upstream/doc/plugins.example/README">doc/plugins.example/README</a>
+- <a href="references/../references/upstream/doc/stratoshark-quick-start.adoc">doc/stratoshark-quick-start.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/developer-guide.adoc">doc/wsdg_src/developer-guide.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_asn2wrs.adoc">doc/wsdg_src/wsdg_asn2wrs.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_build_intro.adoc">doc/wsdg_src/wsdg_build_intro.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_capture.adoc">doc/wsdg_src/wsdg_capture.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_dissection.adoc">doc/wsdg_src/wsdg_dissection.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_env_intro.adoc">doc/wsdg_src/wsdg_env_intro.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_libraries.adoc">doc/wsdg_src/wsdg_libraries.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_lua_debugger.adoc">doc/wsdg_src/wsdg_lua_debugger.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_lua_support.adoc">doc/wsdg_src/wsdg_lua_support.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_plugins.adoc">doc/wsdg_src/wsdg_plugins.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_preface.adoc">doc/wsdg_src/wsdg_preface.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_quick_setup.adoc">doc/wsdg_src/wsdg_quick_setup.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_sources.adoc">doc/wsdg_src/wsdg_sources.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_tests.adoc">doc/wsdg_src/wsdg_tests.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_tools.adoc">doc/wsdg_src/wsdg_tools.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_userinterface.adoc">doc/wsdg_src/wsdg_userinterface.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_wiretap.adoc">doc/wsdg_src/wsdg_wiretap.adoc</a>
+- <a href="references/../references/upstream/doc/wsdg_src/wsdg_works.adoc">doc/wsdg_src/wsdg_works.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/user-guide.adoc">doc/wsug_src/user-guide.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_advanced.adoc">doc/wsug_src/wsug_advanced.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_build_install.adoc">doc/wsug_src/wsug_build_install.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_capture.adoc">doc/wsug_src/wsug_capture.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_customize.adoc">doc/wsug_src/wsug_customize.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_files.adoc">doc/wsug_src/wsug_files.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_howitworks.adoc">doc/wsug_src/wsug_howitworks.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_introduction.adoc">doc/wsug_src/wsug_introduction.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_io.adoc">doc/wsug_src/wsug_io.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_mate.adoc">doc/wsug_src/wsug_mate.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_messages.adoc">doc/wsug_src/wsug_messages.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_preface.adoc">doc/wsug_src/wsug_preface.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_protocols.adoc">doc/wsug_src/wsug_protocols.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_statistics.adoc">doc/wsug_src/wsug_statistics.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_telephony.adoc">doc/wsug_src/wsug_telephony.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_tools.adoc">doc/wsug_src/wsug_tools.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_troubleshoot.adoc">doc/wsug_src/wsug_troubleshoot.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_use.adoc">doc/wsug_src/wsug_use.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_wireless.adoc">doc/wsug_src/wsug_wireless.adoc</a>
+- <a href="references/../references/upstream/doc/wsug_src/wsug_work.adoc">doc/wsug_src/wsug_work.adoc</a>
+- <a href="references/../references/upstream/epan/dissectors/README.X11">epan/dissectors/README.X11</a>
+- <a href="references/../references/upstream/epan/dissectors/corba-idl/gias/README.gias">epan/dissectors/corba-idl/gias/README.gias</a>
+- <a href="references/../references/upstream/epan/dissectors/corba-idl/parlay/README.parlay">epan/dissectors/corba-idl/parlay/README.parlay</a>
+- <a href="references/../references/upstream/epan/dissectors/eti/README">epan/dissectors/eti/README</a>
+- <a href="references/../references/upstream/epan/dissectors/pidl/README">epan/dissectors/pidl/README</a>
+- <a href="references/../references/upstream/epan/dissectors/pidl/nspi/README">epan/dissectors/pidl/nspi/README</a>
+- <a href="references/../references/upstream/epan/dissectors/pidl/nspi/README.ws">epan/dissectors/pidl/nspi/README.ws</a>
+- <a href="references/../references/upstream/epan/wslua/lrexlib/LICENSE">epan/wslua/lrexlib/LICENSE</a>
+- <a href="references/../references/upstream/epan/wslua/lrexlib/README.rst">epan/wslua/lrexlib/README.rst</a>
+- <a href="references/../references/upstream/fix/README">fix/README</a>
+- <a href="references/../references/upstream/packaging/debian/README.Debian">packaging/debian/README.Debian</a>
+- <a href="references/../references/upstream/packaging/debian/README.Debian.security">packaging/debian/README.Debian.security</a>
+- <a href="references/../references/upstream/packaging/debian/copyright">packaging/debian/copyright</a>
+- <a href="references/../references/upstream/packaging/macosx/Donate_to_the_Wireshark_Foundation.adoc">packaging/macosx/Donate_to_the_Wireshark_Foundation.adoc</a>
+- <a href="references/../references/upstream/packaging/macosx/Stratoshark_dsym_installation.adoc">packaging/macosx/Stratoshark_dsym_installation.adoc</a>
+- <a href="references/../references/upstream/packaging/macosx/Stratoshark_read_me_first.adoc">packaging/macosx/Stratoshark_read_me_first.adoc</a>
+- <a href="references/../references/upstream/packaging/macosx/Wireshark_dsym_installation.adoc">packaging/macosx/Wireshark_dsym_installation.adoc</a>
+- <a href="references/../references/upstream/packaging/macosx/Wireshark_read_me_first.adoc">packaging/macosx/Wireshark_read_me_first.adoc</a>
+- <a href="references/../references/upstream/packaging/portableapps/readme.txt">packaging/portableapps/readme.txt</a>
+- <a href="references/../references/upstream/packaging/wix/COPYING.rtf">packaging/wix/COPYING.rtf</a>
+- <a href="references/../references/upstream/packaging/wix/README.adoc">packaging/wix/README.adoc</a>
+- <a href="references/../references/upstream/plugins/codecs/l16_mono/README">plugins/codecs/l16_mono/README</a>
+- <a href="references/../references/upstream/plugins/codecs/l24/README">plugins/codecs/l24/README</a>
+- <a href="references/../references/upstream/plugins/epan/falco_events/README.md">plugins/epan/falco_events/README.md</a>
+- <a href="references/../references/upstream/plugins/epan/gryphon/README">plugins/epan/gryphon/README</a>
+- <a href="references/../references/upstream/plugins/epan/opcua/README">plugins/epan/opcua/README</a>
+- <a href="references/../references/upstream/plugins/epan/transum/README">plugins/epan/transum/README</a>
+- <a href="references/../references/upstream/plugins/epan/wimax/README.wimax">plugins/epan/wimax/README.wimax</a>
+- <a href="references/../references/upstream/plugins/ui/pluginifdemo/README">plugins/ui/pluginifdemo/README</a>
+- <a href="references/../references/upstream/plugins/wiretap/usbdump/README">plugins/wiretap/usbdump/README</a>
+- <a href="references/../references/upstream/pytest.ini">pytest.ini</a>
+- <a href="references/../references/upstream/resources/Acknowledgements.md">resources/Acknowledgements.md</a>
+- <a href="references/../references/upstream/resources/README.adoc">resources/README.adoc</a>
+- <a href="references/../references/upstream/resources/protocols/json/README.txt">resources/protocols/json/README.txt</a>
+- <a href="references/../references/upstream/resources/protocols/radius/README.radius_dictionary">resources/protocols/radius/README.radius_dictionary</a>
+- <a href="references/../references/upstream/resources/svg_icons/README.adoc">resources/svg_icons/README.adoc</a>
+- <a href="references/../references/upstream/resources/themes/README.md">resources/themes/README.md</a>
+- <a href="references/../references/upstream/test/README.test">test/README.test</a>
+
+本页列出前 160 个入口，其余 7 个可查完整路径映射。
+
+## 完整性与边界
+
+源码 ZIP 是本项目完整仓库快照；未展开的源码、字典、规则、测试样本仍在其中。外部网站、子模块、Git LFS 实体与发行版二进制不等同于本仓库快照，入口及指针已原样保留。此包未安装或执行上游工具。
+</pre></section><p class="footer"><a href="upstream/provenance.json">版本与 SHA-256</a> · <a href="upstream/readable-files.json">完整资料映射</a> · <a href="upstream/file-inventory.json">源码文件清单</a> · <a href="upstream/source-3184f8909009.zip">完整上游 ZIP</a></p></main><script>function tab(n){document.querySelectorAll('.panel').forEach((p,i)=>p.classList.toggle('active',i===n));document.querySelectorAll('.tabs button').forEach((p,i)=>p.classList.toggle('active',i===n));}</script></html>

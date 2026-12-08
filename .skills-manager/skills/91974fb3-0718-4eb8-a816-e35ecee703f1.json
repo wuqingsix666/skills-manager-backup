@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91974fb3-0718-4eb8-a816-e35ecee703f1",
+  "path": "seagull-game-hack",
+  "path_key": "seagull-game-hack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

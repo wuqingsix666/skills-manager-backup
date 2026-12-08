@@ -1,0 +1,53 @@
+{
+  "repo": "openai/plugins",
+  "ref": "main",
+  "commit": "0722921d5542fc593105c27bd52630babd8b8c2a",
+  "fetchedAtUTC": "2026-10-13T07:20:10.428263+00:00",
+  "selectionOnly": true,
+  "upstreamCodeExecuted": false,
+  "requestedPathsAbsentAtCommit": [],
+  "fileCount": 5,
+  "totalBytes": 12148,
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/general-skills-20261013/openai--plugins/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/openai/plugins/0722921d5542fc593105c27bd52630babd8b8c2a/README.md",
+      "bytes": 1283,
+      "gitBlobSha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
+      "sha256": "b3681ebd15797bdee1d638c6520c7ba10a36e676760ea5c251530f53f843c852"
+    },
+    {
+      "path": "plugins/notion/skills/notion-knowledge-capture/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--plugins/upstream/plugins/notion/skills/notion-knowledge-capture/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/plugins/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/notion/skills/notion-knowledge-capture/LICENSE.txt",
+      "bytes": 1057,
+      "gitBlobSha": "08717083b66cc66a7d45267fd9a6998e79bddf04",
+      "sha256": "0f377d9b2a1db642e4b0531ffa126e96d9bc6c085f8d9441f220fb25f723c6f8"
+    },
+    {
+      "path": "plugins/notion/skills/notion-knowledge-capture/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--plugins/upstream/plugins/notion/skills/notion-knowledge-capture/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/plugins/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/notion/skills/notion-knowledge-capture/SKILL.md",
+      "bytes": 4498,
+      "gitBlobSha": "9393646083f064bc0ceff0b135a0e12ac780ed3b",
+      "sha256": "ade7d8902823500f6af26bdf290f2a88e35b34ce9668739eb8807b773648e333"
+    },
+    {
+      "path": "plugins/notion/skills/notion-research-documentation/LICENSE.txt",
+      "localPath": "research/general-skills-20261013/openai--plugins/upstream/plugins/notion/skills/notion-research-documentation/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/plugins/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/notion/skills/notion-research-documentation/LICENSE.txt",
+      "bytes": 1057,
+      "gitBlobSha": "08717083b66cc66a7d45267fd9a6998e79bddf04",
+      "sha256": "0f377d9b2a1db642e4b0531ffa126e96d9bc6c085f8d9441f220fb25f723c6f8"
+    },
+    {
+      "path": "plugins/notion/skills/notion-research-documentation/SKILL.md",
+      "localPath": "research/general-skills-20261013/openai--plugins/upstream/plugins/notion/skills/notion-research-documentation/SKILL.md",
+      "url": "https://raw.githubusercontent.com/openai/plugins/0722921d5542fc593105c27bd52630babd8b8c2a/plugins/notion/skills/notion-research-documentation/SKILL.md",
+      "bytes": 4253,
+      "gitBlobSha": "68c265a0b49c962ca140b62d22d6ceb8acd6b6a4",
+      "sha256": "8ca523535915c1b9016202fa24d120545c60caea5c5545d74bfdec195f0a039a"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "ref": "main",
+  "commit": "9ff0c99108b36d3b886defd825d8ac1f47dba374",
+  "fetchedAtUTC": "2026-10-13T07:20:16.678950+00:00",
+  "selectionOnly": true,
+  "upstreamCodeExecuted": false,
+  "requestedPathsAbsentAtCommit": [],
+  "fileCount": 9,
+  "totalBytes": 139075,
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/README.md",
+      "bytes": 24668,
+      "gitBlobSha": "fb93738758427603aec5a6dcfb05f0845eb53f53",
+      "sha256": "bd550f19c97d539f6de2af09583edcf56a91b91a6893292d5ef55212beac5a4f"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/LICENSE",
+      "bytes": 1103,
+      "gitBlobSha": "387dad51962f18a262524740e762deb62844d817",
+      "sha256": "65bc33b0759a48b980962833b12bcb820404da9f5256bff39c00e89471bcf209"
+    },
+    {
+      "path": "skills/context-compression/SKILL.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/skills/context-compression/SKILL.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/skills/context-compression/SKILL.md",
+      "bytes": 18507,
+      "gitBlobSha": "44b78abf987b07ee5c63bc325a5ced366ffd7d15",
+      "sha256": "ab4fd1e1046db339d83ead5089d4cb9d9c487232945d4ff6be90e08a03f6cfea"
+    },
+    {
+      "path": "skills/context-compression/references/evaluation-framework.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/skills/context-compression/references/evaluation-framework.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/skills/context-compression/references/evaluation-framework.md",
+      "bytes": 8449,
+      "gitBlobSha": "eac3e0572c8f50a7bdee5e04817d9d1a389a93fe",
+      "sha256": "2584d5ab6c1322c0df7a581a6f5354be052bae077e16f76ef7c772f750ef81d2"
+    },
+    {
+      "path": "skills/memory-systems/SKILL.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/skills/memory-systems/SKILL.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/skills/memory-systems/SKILL.md",
+      "bytes": 16554,
+      "gitBlobSha": "5c42112555148f9dd3913e093eb4a8427c1a974a",
+      "sha256": "9e2b38ffe9474ba19c93b3d75c80e683705d82e8a4b59af16d603d133bab8d2f"
+    },
+    {
+      "path": "skills/memory-systems/references/implementation.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/skills/memory-systems/references/implementation.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/skills/memory-systems/references/implementation.md",
+      "bytes": 18178,
+      "gitBlobSha": "8c248456f965d9eda5986b26dae2f340fda543f8",
+      "sha256": "3bd3fa6464a42624f09a31ee262e2e76a4b1c4d10a8e677f398fd08f7b3fccc8"
+    },
+    {
+      "path": "skills/filesystem-context/SKILL.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/skills/filesystem-context/SKILL.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/skills/filesystem-context/SKILL.md",
+      "bytes": 16138,
+      "gitBlobSha": "d80eec51832f6d7fb784839251a211ca84522239",
+      "sha256": "91cd7f071e38dbeee15dbebd9dd549c9116affae939702f05409ed1952355f50"
+    },
+    {
+      "path": "skills/multi-agent-patterns/SKILL.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/skills/multi-agent-patterns/SKILL.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/skills/multi-agent-patterns/SKILL.md",
+      "bytes": 18649,
+      "gitBlobSha": "4503f154de049d92e2ec5f169c67fd6094c50892",
+      "sha256": "786ff9345eb49f1d8e1bc5183e437a6d882f15b50bdb2ce0055a9d54390a3ce2"
+    },
+    {
+      "path": "skills/evaluation/SKILL.md",
+      "localPath": "research/general-skills-20261013/muratcankoylan--Agent-Skills-for-Context-Engineering/upstream/skills/evaluation/SKILL.md",
+      "url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/9ff0c99108b36d3b886defd825d8ac1f47dba374/skills/evaluation/SKILL.md",
+      "bytes": 16829,
+      "gitBlobSha": "4ad49d771c9ea97162ce3a1fa9a75e415ebcb63b",
+      "sha256": "1f31cda0910dfd48d928e1485b303b739608ceeb0babca0e9a6f821cbf4320ff"
+    }
+  ]
+}

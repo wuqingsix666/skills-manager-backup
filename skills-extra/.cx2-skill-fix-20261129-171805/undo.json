@@ -1,0 +1,50 @@
+[
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\csm-web3-frontend-wallet\\SKILL.md",
+  "before": "csm-blockchain-web3-security-web3",
+  "after": "csm-web3-frontend-wallet"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\game-engine\\SKILL.md",
+  "before": "game-engine-resources",
+  "after": "game-engine"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\game-hacking\\SKILL.md",
+  "before": "game-hacking-techniques",
+  "after": "game-hacking"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\graphics-api\\SKILL.md",
+  "before": "graphics-api-hooking",
+  "after": "graphics-api"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\memory-forensics-volatility-walkthrough\\SKILL.md",
+  "before": "conducting-memory-forensics-with-volatility",
+  "after": "memory-forensics-volatility-walkthrough"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\pentest-tool-matrix\\SKILL.md",
+  "before": "pentest-tools",
+  "after": "pentest-tool-matrix"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\research-rigor\\SKILL.md",
+  "before": "game-security-research-rigor",
+  "after": "research-rigor"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\reverse_flow_skill\\SKILL.md",
+  "before": "reverse-flow",
+  "after": "reverse_flow_skill"
+ }
+]

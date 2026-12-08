@@ -1,0 +1,2108 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 881,
+    "sha256": "a6ccda3fc90324370b3a660aac57ab23fa655bcf910bffa3affc46e2fb047600"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 604,
+    "sha256": "72a5f467b083c24507b1e848bbb958800f783fe1d313a8ca017f2a2673acad47"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/question.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/question.md",
+    "bytes": 102,
+    "sha256": "4aef3d7597f580ff0798cfd19230b60f8d8aa85180a56883453aec8dcb955989"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 9702,
+    "sha256": "793cb06be83928d1e06a531c51ff40efd4b7dfcbb3ee8f766af0eecbf680eccf"
+  },
+  {
+    "source": "DISCLAIMER.md",
+    "local": "references/upstream/DISCLAIMER.md",
+    "bytes": 1792,
+    "sha256": "324f4544abe620362f7bc66fbd8ec3c90e62e1aeac249fb850aef67e71c8b24d"
+  },
+  {
+    "source": "DevGuide.md",
+    "local": "references/upstream/DevGuide.md",
+    "bytes": 21911,
+    "sha256": "364a67904febc7a6a2527b4a2ed86d84f5901c74626be2e4574023771af29495"
+  },
+  {
+    "source": "GPL/DMG/README.md",
+    "local": "references/upstream/GPL/DMG/README.md",
+    "bytes": 6,
+    "sha256": "524a02661cf7faed481cd7684f4e948528955bf4bb1893314f04a3e4a79c9c30"
+  },
+  {
+    "source": "GPL/DemanglerGnu/README.md",
+    "local": "references/upstream/GPL/DemanglerGnu/README.md",
+    "bytes": 15,
+    "sha256": "3f5eb39362ba4000922be31a2fdb8939394241675114ca592a09be4b78e1f014"
+  },
+  {
+    "source": "GPL/DemanglerGnu/src/demangler_gnu_v2_24/README.txt",
+    "local": "references/upstream/GPL/DemanglerGnu/src/demangler_gnu_v2_24/README.txt",
+    "bytes": 3379,
+    "sha256": "32a8ecac0599a7f3632994cca4efd9132346cd36a5299732e5406f5008bf9ede"
+  },
+  {
+    "source": "GPL/GnuDisassembler/README.md",
+    "local": "references/upstream/GPL/GnuDisassembler/README.md",
+    "bytes": 1137,
+    "sha256": "fa07971ec823a1a2d87b8542415c272d300b3ce98032834be8202aba6e702a7b"
+  },
+  {
+    "source": "Ghidra/Configurations/Public_Release/README.md",
+    "local": "references/upstream/Ghidra/Configurations/Public_Release/README.md",
+    "bytes": 17,
+    "sha256": "edd0ae1e2cc41c1f2d1842ef9069daad7b36d9ca3f2905a7e5584e649a7c3487"
+  },
+  {
+    "source": "Ghidra/Configurations/Public_Release/src/global/docs/ChangeHistory.md",
+    "local": "references/upstream/Ghidra/Configurations/Public_Release/src/global/docs/ChangeHistory.md",
+    "bytes": 518996,
+    "sha256": "60d9ebacd3d794d798e84450c25cdcd78d34787ba79d55108729b87c0f2a678b"
+  },
+  {
+    "source": "Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md",
+    "local": "references/upstream/Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md",
+    "bytes": 16004,
+    "sha256": "736eac0ef767b2ec0b8862f72d67d7d253c0d5d7ff4e597420535ff553adf009"
+  },
+  {
+    "source": "Ghidra/Debug/AnnotationValidator/README.md",
+    "local": "references/upstream/Ghidra/Debug/AnnotationValidator/README.md",
+    "bytes": 22,
+    "sha256": "6b563015d05389e386ec3b11f75a2dadc20eeaa37df6132a9565b3aacf3b1fb6"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-dbgeng/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-dbgeng/README.md",
+    "bytes": 24,
+    "sha256": "3755fd9e05efc9f1f5393236198759666f142ecded7cd4bb58332decaa1296b8"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-dbgeng/src/main/py/LICENSE",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-dbgeng/src/main/py/LICENSE",
+    "bytes": 525,
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-dbgeng/src/main/py/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-dbgeng/src/main/py/README.md",
+    "bytes": 76,
+    "sha256": "73046094081930a1c0856a7232bfbac0b8d6d1c874b71b18b053a50d5578fa75"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-dbgeng/src/main/py/pyproject.toml",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-dbgeng/src/main/py/pyproject.toml",
+    "bytes": 762,
+    "sha256": "5f0482393e3ac5eb8f440992e6e3876d148a78048fd2c11f76b4e44a81e5a1de"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-drgn/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-drgn/README.md",
+    "bytes": 22,
+    "sha256": "02420e7b6ed784a4913b5e706fc3e1e4e09b8bf29beea9ea06ba1cf6ff539600"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-drgn/src/main/py/LICENSE",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-drgn/src/main/py/LICENSE",
+    "bytes": 525,
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-drgn/src/main/py/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-drgn/src/main/py/README.md",
+    "bytes": 82,
+    "sha256": "af7287abd973a606f4fc7d754174c4070003b0f61d939dc86f77d2cda658b5df"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-drgn/src/main/py/pyproject.toml",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-drgn/src/main/py/pyproject.toml",
+    "bytes": 628,
+    "sha256": "ae8436ed45af716a006dab7664f846921ccfbf46a2fb3852f17553a169786836"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-gdb/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-gdb/README.md",
+    "bytes": 21,
+    "sha256": "82a716168367440c73208a44555a86007bbc260127f979b81983a6f37804e6d2"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-gdb/data/scripts/remote-proc-mappings.py",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-gdb/data/scripts/remote-proc-mappings.py",
+    "bytes": 2855,
+    "sha256": "413e529d607f4d48028ef43c70081fc5853b742d65fa7bfbb56b5917a59954e7"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-gdb/data/scripts/winedbg-proc-mappings.py",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-gdb/data/scripts/winedbg-proc-mappings.py",
+    "bytes": 1869,
+    "sha256": "e91fa6cefcc0324e609333a227f3349096e71ecdd09bc9c0c5ba832680ad3012"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-gdb/src/main/py/LICENSE",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-gdb/src/main/py/LICENSE",
+    "bytes": 525,
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-gdb/src/main/py/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-gdb/src/main/py/README.md",
+    "bytes": 71,
+    "sha256": "73c0cd0eef4ea9c387eafb9a0f30dc44b007951cf3b2c98dc29130c9c3e12e2b"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-gdb/src/main/py/pyproject.toml",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-gdb/src/main/py/pyproject.toml",
+    "bytes": 683,
+    "sha256": "729e335c86f1ee667855d51f32bddff86a73f82d1e62bc1ec916040ae732e792"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-lldb/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-lldb/README.md",
+    "bytes": 22,
+    "sha256": "49fb7cddbe7a2324b83dc2313935d9a20672e03e2912fb5a9913fca1deb4593e"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-lldb/src/main/py/LICENSE",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-lldb/src/main/py/LICENSE",
+    "bytes": 525,
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-lldb/src/main/py/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-lldb/src/main/py/README.md",
+    "bytes": 72,
+    "sha256": "c7b19d2ca8cf9d27598ecc2c70572da4bd96ad8ba6f105b4d011c6d37f26366c"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-lldb/src/main/py/pyproject.toml",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-lldb/src/main/py/pyproject.toml",
+    "bytes": 686,
+    "sha256": "3222f136fbb91b951879855e311af351b172a61d90a8bec8bc32bd8080aa885a"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-x64dbg/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-x64dbg/README.md",
+    "bytes": 24,
+    "sha256": "35942baf243ccfda92ac3fdad2d7143ee4991a9e4457823319e787f25eb074e9"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-x64dbg/src/main/py/LICENSE",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-x64dbg/src/main/py/LICENSE",
+    "bytes": 525,
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-x64dbg/src/main/py/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-x64dbg/src/main/py/README.md",
+    "bytes": 76,
+    "sha256": "a68d8765e0fd712452119d20df08819492b33e694470e0b3354a6441572f19f6"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-agent-x64dbg/src/main/py/pyproject.toml",
+    "local": "references/upstream/Ghidra/Debug/Debugger-agent-x64dbg/src/main/py/pyproject.toml",
+    "bytes": 772,
+    "sha256": "fb1dc8a971eb1f9eed0398e9ae1e73ceb620e07e1743a10e1918c054fcb1f74b"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-api/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-api/README.md",
+    "bytes": 15,
+    "sha256": "a39737de856a78df2a74292fc7968bbef344b995487c4deadfe7ff3d297be54d"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-dap/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-dap/README.md",
+    "bytes": 72,
+    "sha256": "b0531de531f289b847bf24ac4b69afbc7840e528a8495b3d34d823f3c09461ea"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-importers/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-importers/README.md",
+    "bytes": 21,
+    "sha256": "5dcca9d1436585d74dc6dc6999d2a5fd7a6c154abb814d6b063211861c54b8a6"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-importers/data/TenetPlusPlus_PinTool/Makefile",
+    "local": "references/upstream/Ghidra/Debug/Debugger-importers/data/TenetPlusPlus_PinTool/Makefile",
+    "bytes": 363,
+    "sha256": "e4089a237bab44f416000af562b415f8ce715714f58c5bc995b0618b5467f87e"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-importers/data/TenetPlusPlus_PinTool/Readme.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-importers/data/TenetPlusPlus_PinTool/Readme.md",
+    "bytes": 6775,
+    "sha256": "cd2c3df109f2f0e1bbb63dcc81cd42bfdca567e83e4673b53748f867440c30e8"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-isf/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-isf/README.md",
+    "bytes": 15,
+    "sha256": "7cccf63b115ae3651da70d782efc81b2f5724eaf4ca20726cc3045ca72354836"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-jpda/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-jpda/README.md",
+    "bytes": 16,
+    "sha256": "258fb35c977ffa8c3e63bd141b42ef3462f1a2674d259b7c13da272244f8ddbc"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-rmi-trace/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-rmi-trace/README.md",
+    "bytes": 21,
+    "sha256": "05809a197adb76a5825d95e23cfdc2926d3d33d502a217c879942cae483c6eae"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-rmi-trace/src/main/py/LICENSE",
+    "local": "references/upstream/Ghidra/Debug/Debugger-rmi-trace/src/main/py/LICENSE",
+    "bytes": 525,
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-rmi-trace/src/main/py/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger-rmi-trace/src/main/py/README.md",
+    "bytes": 61,
+    "sha256": "7941659d81da11e39f334fb6e6bcae5f1c1ee9ae00aa2d15e03084ecf8403ebc"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger-rmi-trace/src/main/py/pyproject.toml",
+    "local": "references/upstream/Ghidra/Debug/Debugger-rmi-trace/src/main/py/pyproject.toml",
+    "bytes": 692,
+    "sha256": "6f19b56799818067817a4c5c307591c23ee5e9a690458f18177746f6c6e910e1"
+  },
+  {
+    "source": "Ghidra/Debug/Debugger/README.md",
+    "local": "references/upstream/Ghidra/Debug/Debugger/README.md",
+    "bytes": 11,
+    "sha256": "97fb1f6f141af0739078ad025569e164e891aa0c2b912d9a8f709a59b5f304bc"
+  },
+  {
+    "source": "Ghidra/Debug/Framework-TraceModeling/README.md",
+    "local": "references/upstream/Ghidra/Debug/Framework-TraceModeling/README.md",
+    "bytes": 26,
+    "sha256": "88ca495b5bcb8db1a4a15a091d64bd35e2265f36d46003871786ea10e69a1a5a"
+  },
+  {
+    "source": "Ghidra/Debug/ProposedUtils/README.md",
+    "local": "references/upstream/Ghidra/Debug/ProposedUtils/README.md",
+    "bytes": 16,
+    "sha256": "c797262716cda93cdb912c62d1066d99b5a9cf76f3930a6ca06f5c8de48927ee"
+  },
+  {
+    "source": "Ghidra/Debug/TaintAnalysis/README.md",
+    "local": "references/upstream/Ghidra/Debug/TaintAnalysis/README.md",
+    "bytes": 219,
+    "sha256": "c95d28a57ec3c12cac1b8ff5a2f5a12d666b9f33faf0af63f0c3edac7f56ad65"
+  },
+  {
+    "source": "Ghidra/Extensions/BSimElasticPlugin/README.md",
+    "local": "references/upstream/Ghidra/Extensions/BSimElasticPlugin/README.md",
+    "bytes": 4417,
+    "sha256": "64c026ee34f072a28de7def5c0bc7b9cee4cb053ccb9457f9c295e2264f99426"
+  },
+  {
+    "source": "Ghidra/Extensions/Jython/README.md",
+    "local": "references/upstream/Ghidra/Extensions/Jython/README.md",
+    "bytes": 9,
+    "sha256": "3d7642cec27b7eb812baa0937438473bd9ad1d9dec1f1d8050553183a579ebe1"
+  },
+  {
+    "source": "Ghidra/Extensions/Lisa/src/main/java/ghidra/lisa/pcode/analyses/README.md",
+    "local": "references/upstream/Ghidra/Extensions/Lisa/src/main/java/ghidra/lisa/pcode/analyses/README.md",
+    "bytes": 200,
+    "sha256": "319cf38d3e12a55affba2899c65adc103969612f20f9acd208dcb254a7dc91ff"
+  },
+  {
+    "source": "Ghidra/Extensions/MachineLearning/README.md",
+    "local": "references/upstream/Ghidra/Extensions/MachineLearning/README.md",
+    "bytes": 18,
+    "sha256": "94a88e4f5581d5192faafc2ff076bbfcde67bba8792072ed2d68e17449008915"
+  },
+  {
+    "source": "Ghidra/Extensions/MachineLearning/src/main/resources/images/README.txt",
+    "local": "references/upstream/Ghidra/Extensions/MachineLearning/src/main/resources/images/README.txt",
+    "bytes": 100,
+    "sha256": "20146b9cd35046f7b7bd2e6b0fec71ac4e5a9f970566ace5b4e5ff2936436b80"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/README.md",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/README.md",
+    "bytes": 20,
+    "sha256": "db0933bd48d2350fb55bee02f2ddbcd9a033a0eaffd5307556c768d850d04231"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/BasicBlockCounterFunctionAlgorithm.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/BasicBlockCounterFunctionAlgorithm.java",
+    "bytes": 1817,
+    "sha256": "ee2e59bb29696f38f7b38227d4d2af4d74f79a38bf81838aab00fffaff84a777"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/FunctionAlgorithm.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/FunctionAlgorithm.java",
+    "bytes": 985,
+    "sha256": "d38da7673726e087cc5ae6054c55b05c8563f4f1d1813e6973b718c1b485ffbc"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/FunctionStatsRowObject.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/FunctionStatsRowObject.java",
+    "bytes": 1275,
+    "sha256": "5596cea9f3bc22cab0ce78504dc95f88b809e24b03fe32f15be80516192dc28f"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/ReferenceFunctionAlgorithm.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/ReferenceFunctionAlgorithm.java",
+    "bytes": 1998,
+    "sha256": "4a78c0612cfa0f8d55b747444f25c57901ecd1978015d3c8c973f73641c612f4"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SampleTableModel.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SampleTableModel.java",
+    "bytes": 4565,
+    "sha256": "74c986d2089cfa96978515bf579e8f364687ba227291644fe64d659c107595c6"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SampleTablePlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SampleTablePlugin.java",
+    "bytes": 2349,
+    "sha256": "4c3acfce856d68f8a33c0d4ca62d82aa00559cb52354ac38c1b8398d3062bd8d"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SampleTableProvider.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SampleTableProvider.java",
+    "bytes": 7657,
+    "sha256": "cb4bbc8c7a1e55ca2d6c46e78d30d0f35dd97cc60eafc08036c5a4e32bd7d83e"
+  },
+  {
+    "source": "Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SizeFunctionAlgorithm.java",
+    "local": "references/upstream/Ghidra/Extensions/SampleTablePlugin/src/main/java/ghidra/examples/SizeFunctionAlgorithm.java",
+    "bytes": 1043,
+    "sha256": "5395ee9279217f3397dde8f2954b15928d4565cf19b3854a966d5b7375eed37f"
+  },
+  {
+    "source": "Ghidra/Extensions/SleighDevTools/README.md",
+    "local": "references/upstream/Ghidra/Extensions/SleighDevTools/README.md",
+    "bytes": 17,
+    "sha256": "c71ba4c2e9c1fc99d833a6afa8322b9edf64555132c0af487e819a8018cc711d"
+  },
+  {
+    "source": "Ghidra/Extensions/SleighDevTools/pcodetest/README.txt",
+    "local": "references/upstream/Ghidra/Extensions/SleighDevTools/pcodetest/README.txt",
+    "bytes": 976,
+    "sha256": "6216ccace1187625dfdb4df97d2e31e8c8aa803551515e84c69b6c03987d7a6f"
+  },
+  {
+    "source": "Ghidra/Extensions/SymbolicSummaryZ3/README.md",
+    "local": "references/upstream/Ghidra/Extensions/SymbolicSummaryZ3/README.md",
+    "bytes": 379,
+    "sha256": "591a169c41fb46fa7fc201f4dfd441d3549b29c883e7b7df1197d1e9454c162c"
+  },
+  {
+    "source": "Ghidra/Extensions/bundle_examples/README.md",
+    "local": "references/upstream/Ghidra/Extensions/bundle_examples/README.md",
+    "bytes": 18,
+    "sha256": "23b6b139fb85685b56fa5d53b105a0143ed83719d0f2a80b33baab7f7eec74d8"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/README.md",
+    "local": "references/upstream/Ghidra/Extensions/sample/README.md",
+    "bytes": 9,
+    "sha256": "0350c39f4851ff2ddde02e010f53048a4c1dd68dd0c94b7d9e418a60176079fc"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/data/README.txt",
+    "local": "references/upstream/Ghidra/Extensions/sample/data/README.txt",
+    "bytes": 63,
+    "sha256": "a798f513a88aa73002e92e0b978cd9466b603a320d811299aeefc14d8588c0e7"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/EntropyFieldFactory.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/EntropyFieldFactory.java",
+    "bytes": 5183,
+    "sha256": "84509f12416a3c1abdcd039f0407f6f29e3e33947c4e5daf129924d0ad63cea9"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/EntropyFieldLocation.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/EntropyFieldLocation.java",
+    "bytes": 1427,
+    "sha256": "9ee391f5731c5c12b1de772ce70eef446f45881fddbdaccc9d522613b29b8d2a"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloProgramPlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloProgramPlugin.java",
+    "bytes": 3491,
+    "sha256": "14a407c683f4cea4950f3862e23be756060704b223895efeba5baf03c345f043"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldComponentPlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldComponentPlugin.java",
+    "bytes": 1720,
+    "sha256": "3550917563155f1337731109e2d8f379f38398477e730a64f0fc62211442d37a"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldComponentProvider.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldComponentProvider.java",
+    "bytes": 4796,
+    "sha256": "200adfde36857bc0cb4c139ff106088f6a9873a5fb9df13593208a42392e262d"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldPlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldPlugin.java",
+    "bytes": 2152,
+    "sha256": "817427f47bd12f21f2d6fd2c0ff16ca98a038f2e37684ec4a9eba47ed0da9eb7"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldService.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/HelloWorldService.java",
+    "bytes": 781,
+    "sha256": "81b52fef75f2de7f12eb6b343cf31f8d362de77ae16924dfca7e106d24b3df27"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/KitchenSinkPlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/KitchenSinkPlugin.java",
+    "bytes": 5184,
+    "sha256": "3ba24744b0fadfdbc490680842d34b65cc344e3568d289e3c56e2367faee9605"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/SampleProgramTreePlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/SampleProgramTreePlugin.java",
+    "bytes": 5863,
+    "sha256": "76ffa0584e709ff2fc9b058f059f7b6b9de57e73824c33c912a9231cb3567ee4"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/SampleStringTranslationPlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/SampleStringTranslationPlugin.java",
+    "bytes": 3138,
+    "sha256": "27d12ba5620e5638e3d121ca503b03a199c4b334aba5eeacd18324c48ba847c9"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/ShowInfoComponentProvider.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/ShowInfoComponentProvider.java",
+    "bytes": 3275,
+    "sha256": "60be164d071be0fb8e6fe2ed1c95931d8e3d86d59c0802c83999336cf39f8519"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/ShowInfoPlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/ShowInfoPlugin.java",
+    "bytes": 1813,
+    "sha256": "894b97b014a85effe887a2201610704edeadb28ef4162b00ba20ecbe95c4b834"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleEdge.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleEdge.java",
+    "bytes": 1104,
+    "sha256": "72b80e7cb0178bf6a17011f344214bf0352d0b1b0bda7e77f2b0f76d2c9303c5"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleGraph.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleGraph.java",
+    "bytes": 1395,
+    "sha256": "dd610afc6f12be0a1349e6f8f3d83681d1987a6b0ea71567c9a3f4155ffbd1e2"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleGraphPlugin.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleGraphPlugin.java",
+    "bytes": 2577,
+    "sha256": "d29ddb1d18f9b00c7ba19a6c4349a9b556e49fe050746956cc05facd5ef378bb"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleGraphProvider.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleGraphProvider.java",
+    "bytes": 12570,
+    "sha256": "fbe68da930636a6f6232bad93748d4b74b349fbc1a16b62cebee4bb44c8986e1"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleVertex.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/SampleVertex.java",
+    "bytes": 841,
+    "sha256": "6bb494c03f539ca91aeac927da3e87dc50fe9639b10e7d1bf9c72cb4eff35f12"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphJungLayout.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphJungLayout.java",
+    "bytes": 1436,
+    "sha256": "55c3ceea4fd9febf89515f3274bc452175eba300841b4c9df45e60d467f5dfac"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphJungLayoutProvider.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphJungLayoutProvider.java",
+    "bytes": 1315,
+    "sha256": "0deb9c0b45c66ff727ec57cdf33a2125b5e3234e2f02d79025dc0f7ccf4ae25e"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphLayout.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphLayout.java",
+    "bytes": 1424,
+    "sha256": "3fb07fc86ebe2decda56f74fcf9978d24ff698baeb28e8fe5836da0af7d41f9e"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphLayoutProvider.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphLayoutProvider.java",
+    "bytes": 1904,
+    "sha256": "542879b7329e912e55986af3da634ab895c7272d58b27d9a00b33ca180759541"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphPluginDependencyLayout.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphPluginDependencyLayout.java",
+    "bytes": 4910,
+    "sha256": "f507e37956d166c7986d65acd389c534a6b32ee82b067837853a1ea0bae29dbe"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphPluginDependencyLayoutProvider.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/main/java/ghidra/examples/graph/layout/SampleGraphPluginDependencyLayoutProvider.java",
+    "bytes": 1819,
+    "sha256": "7c0b86c32077741989fe53128baa74fe9375268c0e701c4bbe5a1ef0700c3e54"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/test.slow/java/ghidra/examples/graph/SampleGraphPluginTest.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/test.slow/java/ghidra/examples/graph/SampleGraphPluginTest.java",
+    "bytes": 5896,
+    "sha256": "fd626a0cd7651c9c10b956b66e578a338a470012e6268446d1ce202ef385401c"
+  },
+  {
+    "source": "Ghidra/Extensions/sample/src/test/java/ghidra/examples/HelloTest.java",
+    "local": "references/upstream/Ghidra/Extensions/sample/src/test/java/ghidra/examples/HelloTest.java",
+    "bytes": 740,
+    "sha256": "208965c5c18b5c25ff85687a32e9ca8ca624435f7a2f7993857249b0d883d51e"
+  },
+  {
+    "source": "Ghidra/Features/BSim/README.md",
+    "local": "references/upstream/Ghidra/Features/BSim/README.md",
+    "bytes": 7,
+    "sha256": "58f9bd0b65c00a68a307df7af9aebd36b959f3f3240f018990a422841a496bb5"
+  },
+  {
+    "source": "Ghidra/Features/BSimFeatureVisualizer/README.md",
+    "local": "references/upstream/Ghidra/Features/BSimFeatureVisualizer/README.md",
+    "bytes": 24,
+    "sha256": "41cfe516854671f59b22f00f22d164706c83da9d6a5cf913b6f84f6ecc63330e"
+  },
+  {
+    "source": "Ghidra/Features/Base/README.md",
+    "local": "references/upstream/Ghidra/Features/Base/README.md",
+    "bytes": 7,
+    "sha256": "a35e972177595b0735e0231799361624bdff74ee9393efed07c65c8f9cad31f7"
+  },
+  {
+    "source": "Ghidra/Features/Base/data/symbols/README.txt",
+    "local": "references/upstream/Ghidra/Features/Base/data/symbols/README.txt",
+    "bytes": 1554,
+    "sha256": "2c0b6565203aff5713b6a2452fba6bbc4880c17b05c8c2f7c0b0f729952d41ed"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/plugin/core/disassembler/EntryPointAnalyzer.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/plugin/core/disassembler/EntryPointAnalyzer.java",
+    "bytes": 17176,
+    "sha256": "ed99103b593e59417005a87674dcd3f5dc80cb4fcb072d0a70a63bfbbd9bc6a4"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/BuildVersionCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/BuildVersionCommand.java",
+    "bytes": 3169,
+    "sha256": "f8e52198059592776f93e46db99880b33231d1f57023aec6d8c411986b133af8"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/CodeSignatureCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/CodeSignatureCommand.java",
+    "bytes": 2860,
+    "sha256": "ff32b955e5b9c7f620ad11ed786398d7570b6965c3b224b8ee3b98632a965ecb"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/CorruptLoadCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/CorruptLoadCommand.java",
+    "bytes": 1506,
+    "sha256": "d219851ea1fbb233e9da5b8f677a967c5ba2bff6c6365b3d8eab7db9b939f5ad"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DataInCodeCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DataInCodeCommand.java",
+    "bytes": 2844,
+    "sha256": "7199eb35ae80a021577a908ffa0da80be2f9b32bc2645dc32c73ab0039ad6c64"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DataInCodeEntry.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DataInCodeEntry.java",
+    "bytes": 2609,
+    "sha256": "dc70d17ae594113a2ccadcdf9a20558a49da9b90bffde7ca43e34991230cfcc0"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldChainedFixupsCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldChainedFixupsCommand.java",
+    "bytes": 6881,
+    "sha256": "9c6c269905f1a6ac1bc1b22624f1b2ddcea263ea3bd5a5b83f5c14e71e102722"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldExportsTrieCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldExportsTrieCommand.java",
+    "bytes": 2842,
+    "sha256": "f0c33b920962eefb06b4eb87a9d7183311ac15643f62b177cc12498f15940b2a"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldInfoCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldInfoCommand.java",
+    "bytes": 12112,
+    "sha256": "5f2d2e508968d07a7d6e95a63a15052013a8c56843ae2abe4d18f83e649885e8"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldInfoCommandConstants.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DyldInfoCommandConstants.java",
+    "bytes": 4453,
+    "sha256": "b119fa579abc2d446d5e5886a16d4b36cbb9781b6621a37b70913e6032408c2e"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibrary.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibrary.java",
+    "bytes": 2279,
+    "sha256": "c1c78abb86c889c826bc111f0b89fcf8c477a670e339fe495272627f997abb1c"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibraryCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibraryCommand.java",
+    "bytes": 2713,
+    "sha256": "6e3c6add388fdadeff1b48496dc641fd07d4ae6c48e9b83bef89878bda5e60ba"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibraryModule.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibraryModule.java",
+    "bytes": 6197,
+    "sha256": "f51a6ea39dec2c9687ee6befb57fee04c84f7505c6f1046d737b803b236b0b9e"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibraryReference.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLibraryReference.java",
+    "bytes": 1889,
+    "sha256": "1a50e8dbcbab3704b164284f5730a1615ff60ef09100521c1ab42c3e8334f03e"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLinkerCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicLinkerCommand.java",
+    "bytes": 2462,
+    "sha256": "2eca872904d489e1f7f41e95d148c6526842e810d453d406b01319bb46c6875a"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicSymbolTableCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicSymbolTableCommand.java",
+    "bytes": 19360,
+    "sha256": "701719dccf176aac4329e848876fed39cb7663f89f86302995232e996643dd0f"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicSymbolTableConstants.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/DynamicSymbolTableConstants.java",
+    "bytes": 814,
+    "sha256": "4ae0ce9ccd9b9a0a3bfee845860435d0b96aa657cde164e1c481ebfd20ce3c4e"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/EncryptedInformationCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/EncryptedInformationCommand.java",
+    "bytes": 2079,
+    "sha256": "23f7d7220063a58ccecf1b1e4af5f5e23f8e0b9fdd138acfeacf7a5792ebd950"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/EntryPointCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/EntryPointCommand.java",
+    "bytes": 1988,
+    "sha256": "12a3b5430a1b95edb43912479b8d4fe3fcceffe47ffbabbf4cb451aee399db25"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/ExportTrie.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/ExportTrie.java",
+    "bytes": 6538,
+    "sha256": "c6801e92f05ed789db150d1f84c6281cdcc888e423e4cbba143939f37d41184f"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FileSetEntryCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FileSetEntryCommand.java",
+    "bytes": 2797,
+    "sha256": "1320cef7e2f3e46bcd869a9172ab59e2ee12e3492e58c797066b2d6b363cd1ce"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FixedVirtualMemoryFileCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FixedVirtualMemoryFileCommand.java",
+    "bytes": 2748,
+    "sha256": "12e9c916da5ad5c9422b42e221b43674ac21aae87f1aa1354c582c8400e5bc48"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FixedVirtualMemorySharedLibraryCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FixedVirtualMemorySharedLibraryCommand.java",
+    "bytes": 1228,
+    "sha256": "ef10e284cbd836d8db9ee274751cb4fa1906fc4fec33c942e1661e6f00ea2e34"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FunctionStartsCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/FunctionStartsCommand.java",
+    "bytes": 4038,
+    "sha256": "3a07318786079f6ab3014304f596bb3e71c58bf8197a692a30f0e9a825cb20db"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/IdentCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/IdentCommand.java",
+    "bytes": 1174,
+    "sha256": "11dbdb691be2e75c530b71e851a461997d7be4cbb10be075e1135d72c517293c"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LinkEditDataCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LinkEditDataCommand.java",
+    "bytes": 3670,
+    "sha256": "1a7a64bac1e7e320b2248538da6f8e189cf3540555bd2936df6a5d3831fc88c8"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LinkerOptionCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LinkerOptionCommand.java",
+    "bytes": 1997,
+    "sha256": "1ff7bab4d479db7439e91c52111ef74c8ce7b025b16815532debb00073e1ae74"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommand.java",
+    "bytes": 9431,
+    "sha256": "10d20b6af07a2cd921e3a10c6890c66783f238ce0d451e23a071fc8a31c2342c"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommandFactory.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommandFactory.java",
+    "bytes": 8077,
+    "sha256": "d684b8c7cec5a575beab4c6817a9eb12076a3cef7d793d98f9731fcb234fd8aa"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommandString.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommandString.java",
+    "bytes": 1699,
+    "sha256": "739bc49f78bfde76e9757182263f408a9e23f89e421505856ea77aef5f1fbb95"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommandTypes.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/LoadCommandTypes.java",
+    "bytes": 7645,
+    "sha256": "44d679acb3c587c4acc9c064bce3ed3ced8ca1b93f48a4866380e39d3af1a049"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/NList.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/NList.java",
+    "bytes": 6153,
+    "sha256": "d3cc2ea357a385734718127a0b8771eb6d7f4ba1a3447f9e2e4d1ce3aca468f0"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/NListConstants.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/NListConstants.java",
+    "bytes": 6275,
+    "sha256": "20fd4b0bb90479a06efd87f332aff7ad06e3ffd5af126f28204ccc78f97d9437"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/ObsoleteCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/ObsoleteCommand.java",
+    "bytes": 1528,
+    "sha256": "2ef5c36f2036a612df2bbf8d8f890d883c34ebcd7735c6617131302f160261c0"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/PrebindChecksumCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/PrebindChecksumCommand.java",
+    "bytes": 1685,
+    "sha256": "61c2261dea598a623cb6483a25d458013a921bb45369991ea67670caf4b7da57"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/PreboundDynamicLibraryCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/PreboundDynamicLibraryCommand.java",
+    "bytes": 3216,
+    "sha256": "8136e73316a752c8beef6d5a081b47a040db338cd7b93ae97ac3bd510f2f3cb7"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/RoutinesCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/RoutinesCommand.java",
+    "bytes": 3994,
+    "sha256": "83ce3838550014070b4d55eb2a6b059183c03ab60aa7998889944abc8c08e516"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/RunPathCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/RunPathCommand.java",
+    "bytes": 2431,
+    "sha256": "f95f75735eb46bbde5e983269f4b611fbadc98906c6c933af14c2742f2a82739"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SegmentCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SegmentCommand.java",
+    "bytes": 11440,
+    "sha256": "cfac9246f4538e33b411d5ce5e4800344758ae8106d8ed270febdd4ac7d880fa"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SegmentConstants.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SegmentConstants.java",
+    "bytes": 1052,
+    "sha256": "b9d9fa669fac0dbcbbb80e5b8ec1905b6b6642f5ee8e13737bdc4c1e7284d869"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SegmentNames.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SegmentNames.java",
+    "bytes": 2029,
+    "sha256": "427a15c0b177347f213acf442231c80eabae2a263cf461638d9ee55737a2cf73"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SourceVersionCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SourceVersionCommand.java",
+    "bytes": 1756,
+    "sha256": "a0d3bd31600f78844370dedf3d3174c3bae217f6867221ccc88ad46096de405f"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubClientCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubClientCommand.java",
+    "bytes": 2581,
+    "sha256": "44ac5b8af8c61ad3c1b10865894374c9d027b17c2891f8dbd9fe027c0bdda790"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubFrameworkCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubFrameworkCommand.java",
+    "bytes": 2552,
+    "sha256": "31585098ca079d12527ac801f886784a07517faeeeb65654967d147261aa2427"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubLibraryCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubLibraryCommand.java",
+    "bytes": 2558,
+    "sha256": "fe01539bb4b4503102d53f2ca5849c2ec237402e6ff70268da86255509e5ff74"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubUmbrellaCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SubUmbrellaCommand.java",
+    "bytes": 2579,
+    "sha256": "05ba02da4edbcb29a980c56e6444a277f26b1364f406f5180814df4ec1408a4e"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SymbolCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SymbolCommand.java",
+    "bytes": 1313,
+    "sha256": "bfdbc3609ed229e33a67c772cadf77a796f7ab22cd36d74212257775847d851c"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SymbolTableCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/SymbolTableCommand.java",
+    "bytes": 8923,
+    "sha256": "2be26fb7f52757d0024b6e59940b32156671696f748023d26d68cc9a10a1258c"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/TableOfContents.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/TableOfContents.java",
+    "bytes": 2144,
+    "sha256": "754678c8f946a591154553b087f7c3907e18ba9fcafb35f83073d47f375457f8"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/TwoLevelHint.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/TwoLevelHint.java",
+    "bytes": 2042,
+    "sha256": "ac8abf980b156ec8cc32874b5df5459b850927645dd1cb7d8460a43349ebe83d"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/TwoLevelHintsCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/TwoLevelHintsCommand.java",
+    "bytes": 3778,
+    "sha256": "ad2ced35f95da71da065d89ffdef6bfecec83e717da03673a49565c38ba4a7b2"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/UnsupportedLoadCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/UnsupportedLoadCommand.java",
+    "bytes": 1412,
+    "sha256": "907a91c54e4bc77e983b98d8d709132056403c14668b223c185d0b3c70cfd3ec"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/UuidCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/UuidCommand.java",
+    "bytes": 1762,
+    "sha256": "617ce7f01dd6b8a9276544cfd1f48023998f31601f878471a5177e53890f4e90"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/VersionMinCommand.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/VersionMinCommand.java",
+    "bytes": 1725,
+    "sha256": "f186c7402bf21bd6c372b823852ef935d75c5af4476db9c3b82a7193d8176051"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedFixupHeader.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedFixupHeader.java",
+    "bytes": 6195,
+    "sha256": "6246a2e5d42f6964de6342099672f3982c4254e111618c39d105b16b73a16ebf"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedFixups.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedFixups.java",
+    "bytes": 10300,
+    "sha256": "76d1b1a71bd7bdd40898ea0959d9c5d27608fa11d2d5e36a0325d370eecf9db4"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedImport.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedImport.java",
+    "bytes": 4580,
+    "sha256": "8d256f304ea7ad6cc4ceaafc198b17b1cddb927d0cbbe0dc98f5035ed582a2fe"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedImports.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedImports.java",
+    "bytes": 2663,
+    "sha256": "43d2eeb4741bc872b145c4e8c203328402bf4fb0172b887afd98fbfefef6ccc6"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedStartsInImage.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedStartsInImage.java",
+    "bytes": 4468,
+    "sha256": "3e4c486bbfb80d0c31d0cc53d14215159acfaeab9c418ba62e93d769fd0f6e50"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedStartsInSegment.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedStartsInSegment.java",
+    "bytes": 4217,
+    "sha256": "b73a9e0e96784be2bf33c9092a0dbfde460541f8049e7dfa62f832bb3faad7aa"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedStartsOffsets.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/chained/DyldChainedStartsOffsets.java",
+    "bytes": 2725,
+    "sha256": "ee7f72f8b291200a744d171995102e72142901d3dce78129849c17e805e4f193"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureBlobIndex.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureBlobIndex.java",
+    "bytes": 2084,
+    "sha256": "7b2a542a3ebcdb6f5dc8b87a75b7ee0da32dde977c67f7c6797b8958139e2352"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureBlobParser.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureBlobParser.java",
+    "bytes": 1555,
+    "sha256": "81f31b0df063d762d090fdf302c361535710631bd2727278c3b4cf88657b987b"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureCodeDirectory.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureCodeDirectory.java",
+    "bytes": 7331,
+    "sha256": "b710fea0476287a64c892ad1e70609d7fe9fb8e399ce585157ea143155c57851"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureConstants.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureConstants.java",
+    "bytes": 1514,
+    "sha256": "08a0c3f6f3417e3c0918a57c977612c226fe9eb488f7dbb0cfa6b380ca4785c6"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureGenericBlob.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureGenericBlob.java",
+    "bytes": 3507,
+    "sha256": "d7419910b0736a84418d335075e40bc6fcd73aa71cfcf3cf4c6aa5e802fcfec5"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureSuperBlob.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/codesignature/CodeSignatureSuperBlob.java",
+    "bytes": 4003,
+    "sha256": "49b756c73accb7d437fc0ceaeb6023f153cdc5694fb0598f7734a5bb8e33e8b7"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/AbstractClassicProcessor.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/AbstractClassicProcessor.java",
+    "bytes": 7405,
+    "sha256": "12e7bb444d784a755d4b0d0c76ef1408ecb585d1d2ba0295576d89745f12d432"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/BindOpcode.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/BindOpcode.java",
+    "bytes": 2610,
+    "sha256": "414a3ac6213dc595ba67b14819fe57d9e7cb41345640ff4c27aad9247c192c59"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/BindingTable.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/BindingTable.java",
+    "bytes": 8514,
+    "sha256": "5568bfe02725cb438434d2b6e5b8cad25e16d78cf9a10b82232e2cd39acb2cc8"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/ClassicBindProcessor.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/ClassicBindProcessor.java",
+    "bytes": 3634,
+    "sha256": "1ac40d156714ccd56e993fd35d30a3ccd87d10055d81a775a234ceddc7fd5282"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/ClassicLazyBindProcessor.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/ClassicLazyBindProcessor.java",
+    "bytes": 3484,
+    "sha256": "f0a39a9b8f729bed39fce87181e7dc2f279be3a789e933a332fbe963c517160b"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/OpcodeTable.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/OpcodeTable.java",
+    "bytes": 1862,
+    "sha256": "e447494e5c85b84438211bfcf4d38f319c3afe6e6e711fc229fd6df51175efc7"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/RebaseOpcode.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/RebaseOpcode.java",
+    "bytes": 2473,
+    "sha256": "14d1558a15a6befcaeab6cad84998a0915c01af52af3b65183b01e687becaf2e"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/RebaseTable.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/macho/commands/dyld/RebaseTable.java",
+    "bytes": 6105,
+    "sha256": "18a04eab2a7aabffc862606bc36e10e0e1fd0462faa44ef471416d03b6c33cc1"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/ne/EntryPoint.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/ne/EntryPoint.java",
+    "bytes": 2441,
+    "sha256": "222823e4d670f10dfe0fa2d86f84f34441740697ab705a131de5dbd096a2cd1d"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/pe/chpe/ImageArm64ecCodeRangeEntryPoint.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/bin/format/pe/chpe/ImageArm64ecCodeRangeEntryPoint.java",
+    "bytes": 2918,
+    "sha256": "80d33e5f0a948aaf1b245fee8c1ef7e76ad6451d85f586ddbafc88f69ee35417"
+  },
+  {
+    "source": "Ghidra/Features/Base/src/main/java/ghidra/app/util/xml/ExtEntryPointXmlMgr.java",
+    "local": "references/upstream/Ghidra/Features/Base/src/main/java/ghidra/app/util/xml/ExtEntryPointXmlMgr.java",
+    "bytes": 3572,
+    "sha256": "d12e07a5254e63b6548a1191e848539ba0cc33fdd526f1f1645de4c2ba09638e"
+  },
+  {
+    "source": "Ghidra/Features/BytePatterns/README.md",
+    "local": "references/upstream/Ghidra/Features/BytePatterns/README.md",
+    "bytes": 15,
+    "sha256": "ec9154949c848e3e42c3608749f41bc6c808febca729c65e2df842dd7a183fb8"
+  },
+  {
+    "source": "Ghidra/Features/ByteViewer/README.md",
+    "local": "references/upstream/Ghidra/Features/ByteViewer/README.md",
+    "bytes": 13,
+    "sha256": "e86cbbe44d030ee7b506a92b76697e91c8bf9d11b30453b20fe963aca6cbdad5"
+  },
+  {
+    "source": "Ghidra/Features/CodeCompare/README.md",
+    "local": "references/upstream/Ghidra/Features/CodeCompare/README.md",
+    "bytes": 14,
+    "sha256": "c685412c3294d951461fa73ca9347d8ee884229a95b3b230151dec9fc57bd0f8"
+  },
+  {
+    "source": "Ghidra/Features/DebugUtils/README.md",
+    "local": "references/upstream/Ghidra/Features/DebugUtils/README.md",
+    "bytes": 13,
+    "sha256": "c8dcfda3dc79596fae8344a808af768b052707eaa18b9944eaa0141453b7aee0"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/README.md",
+    "local": "references/upstream/Ghidra/Features/Decompiler/README.md",
+    "bytes": 13,
+    "sha256": "e3ff44bb6b1d73295f74754a1a917c99cb37419b969eb5ab11f926ef0d0af76a"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/src/decompile/cpp/Makefile",
+    "local": "references/upstream/Ghidra/Features/Decompiler/src/decompile/cpp/Makefile",
+    "bytes": 14450,
+    "sha256": "47d5466faca48f357ce9801d4dc30f7890561eedde2ea3e1e2198a0d632c70b1"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/src/decompile/zlib/README.txt",
+    "local": "references/upstream/Ghidra/Features/Decompiler/src/decompile/zlib/README.txt",
+    "bytes": 568,
+    "sha256": "a7e55574f22d02e7d97d431b2bd51350a10c41fd1eb87565b14f725e74d55966"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/src/main/doc/cspec.xml",
+    "local": "references/upstream/Ghidra/Features/Decompiler/src/main/doc/cspec.xml",
+    "bytes": 67242,
+    "sha256": "82afb15d091706fcda53cc8c292d8820a8825e3b94e37adeca22d6679a580326"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/src/main/doc/decompileplugin.xml",
+    "local": "references/upstream/Ghidra/Features/Decompiler/src/main/doc/decompileplugin.xml",
+    "bytes": 258113,
+    "sha256": "da5206cf9292ac597f068834ed0f9d8410d9e578be695212210b2f756e434c64"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/src/main/doc/main.xml",
+    "local": "references/upstream/Ghidra/Features/Decompiler/src/main/doc/main.xml",
+    "bytes": 865,
+    "sha256": "fe4f930653de35a8b915246be5981ea846c613bd32a463037be7e108317fbda1"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/src/main/doc/pcoderef.xml",
+    "local": "references/upstream/Ghidra/Features/Decompiler/src/main/doc/pcoderef.xml",
+    "bytes": 127895,
+    "sha256": "3b69a8e09da1373e0ec1a427a1fd9a5953eb3b73308773e87bb3faef2ecf848b"
+  },
+  {
+    "source": "Ghidra/Features/Decompiler/src/main/doc/sleigh.xml",
+    "local": "references/upstream/Ghidra/Features/Decompiler/src/main/doc/sleigh.xml",
+    "bytes": 183279,
+    "sha256": "132efb7d6b8240c847a84e570e9a6b28a68f9d86c37f702fb7d07599e1a5af43"
+  },
+  {
+    "source": "Ghidra/Features/DecompilerDependent/README.md",
+    "local": "references/upstream/Ghidra/Features/DecompilerDependent/README.md",
+    "bytes": 22,
+    "sha256": "eb08b58b589800080dfe993d8e6c11da93cb01024b22035e0cb17749e7d48bb2"
+  },
+  {
+    "source": "Ghidra/Features/FileFormats/README.md",
+    "local": "references/upstream/Ghidra/Features/FileFormats/README.md",
+    "bytes": 14,
+    "sha256": "557e1de38326249fe72aba6d34cf62c796f7b0946f34de1ca136842343e6a93f"
+  },
+  {
+    "source": "Ghidra/Features/FileFormats/data/crypto/README.txt",
+    "local": "references/upstream/Ghidra/Features/FileFormats/data/crypto/README.txt",
+    "bytes": 325,
+    "sha256": "79f9dc8987d8932cf417f7e29891c5e80c6b281d8ff670af1852a9f9238a4989"
+  },
+  {
+    "source": "Ghidra/Features/FunctionGraph/README.md",
+    "local": "references/upstream/Ghidra/Features/FunctionGraph/README.md",
+    "bytes": 16,
+    "sha256": "a06c720e3d3648096136c01fa7f8c7d4a5ab165729df4df2c8bc851c6a2a5649"
+  },
+  {
+    "source": "Ghidra/Features/FunctionGraphDecompilerExtension/README.md",
+    "local": "references/upstream/Ghidra/Features/FunctionGraphDecompilerExtension/README.md",
+    "bytes": 35,
+    "sha256": "8f0f4d289a9f3fea0a4347d8ded9aed189b0c5e2b1305189bc6eb145f0ba3d2a"
+  },
+  {
+    "source": "Ghidra/Features/FunctionID/README.md",
+    "local": "references/upstream/Ghidra/Features/FunctionID/README.md",
+    "bytes": 13,
+    "sha256": "c82ff5bb14466809d01a454f9d1ad53ae029bbde31517cdc544eb63e0e08c22b"
+  },
+  {
+    "source": "Ghidra/Features/FunctionID/src/main/doc/fid.xml",
+    "local": "references/upstream/Ghidra/Features/FunctionID/src/main/doc/fid.xml",
+    "bytes": 44838,
+    "sha256": "bf24405868aca2a065d5203ac5cec4313cdd7869192a4b216e84489990e7f608"
+  },
+  {
+    "source": "Ghidra/Features/GhidraGo/README.md",
+    "local": "references/upstream/Ghidra/Features/GhidraGo/README.md",
+    "bytes": 11,
+    "sha256": "da86a45b0e5fe4d32fcb6386b67172c1037ac6d06468980a262c4d13db00d68d"
+  },
+  {
+    "source": "Ghidra/Features/GhidraServer/README.md",
+    "local": "references/upstream/Ghidra/Features/GhidraServer/README.md",
+    "bytes": 15,
+    "sha256": "5a74273c43051138638de412e870c893217943862a16d127d6994992e101f6bb"
+  },
+  {
+    "source": "Ghidra/Features/GhidraServer/os/readme.txt",
+    "local": "references/upstream/Ghidra/Features/GhidraServer/os/readme.txt",
+    "bytes": 228,
+    "sha256": "bd281b489f67c01808a011b58b4ff9c34f12db897dfd26e9a64067f9f4f728ae"
+  },
+  {
+    "source": "Ghidra/Features/GnuDemangler/README.md",
+    "local": "references/upstream/Ghidra/Features/GnuDemangler/README.md",
+    "bytes": 15,
+    "sha256": "1f486d67fc7018e75392add524e5627ffd38debe37c1dffb3a92d641413f9e35"
+  },
+  {
+    "source": "Ghidra/Features/GraphFunctionCalls/README.md",
+    "local": "references/upstream/Ghidra/Features/GraphFunctionCalls/README.md",
+    "bytes": 21,
+    "sha256": "60f9329169f206300ee224c608fda1d34a086fc3db80e0010d277f8a85ee61e5"
+  },
+  {
+    "source": "Ghidra/Features/GraphServices/README.md",
+    "local": "references/upstream/Ghidra/Features/GraphServices/README.md",
+    "bytes": 16,
+    "sha256": "c0c3327d2f757d94358e1a82c15664b49711ab54a3b63ac7871d98ded8d61b71"
+  },
+  {
+    "source": "Ghidra/Features/MicrosoftCodeAnalyzer/README.md",
+    "local": "references/upstream/Ghidra/Features/MicrosoftCodeAnalyzer/README.md",
+    "bytes": 24,
+    "sha256": "522ff321eb4887c0e55e85b27f8a71472903d7244deccc11ed302988aa1ca4a1"
+  },
+  {
+    "source": "Ghidra/Features/MicrosoftDemangler/README.md",
+    "local": "references/upstream/Ghidra/Features/MicrosoftDemangler/README.md",
+    "bytes": 21,
+    "sha256": "290d8303e011bb2e1307b495ae49029fa6807af2ca9ccb2f1d2aebb2812d11a4"
+  },
+  {
+    "source": "Ghidra/Features/MicrosoftDmang/README.md",
+    "local": "references/upstream/Ghidra/Features/MicrosoftDmang/README.md",
+    "bytes": 17,
+    "sha256": "fc4cc1e084b9ad8cccdf2b8241899e5cfefcf574499ee900f66a314f1824e5d6"
+  },
+  {
+    "source": "Ghidra/Features/Objective-C/README.md",
+    "local": "references/upstream/Ghidra/Features/Objective-C/README.md",
+    "bytes": 113,
+    "sha256": "3ffa9172f734d6b2f01eccf0caa8bffe74df09dae8d5304e9dd2070aa741f152"
+  },
+  {
+    "source": "Ghidra/Features/PDB/README.md",
+    "local": "references/upstream/Ghidra/Features/PDB/README.md",
+    "bytes": 6,
+    "sha256": "b54bb727191d10493a36bc69026bdeb145f92578ec7d7108d5fca572c960a411"
+  },
+  {
+    "source": "Ghidra/Features/PDB/src/global/docs/README_PDB.html",
+    "local": "references/upstream/Ghidra/Features/PDB/src/global/docs/README_PDB.html",
+    "bytes": 6102,
+    "sha256": "48729ddd81296e7ca699008dbe48ff5d314e429a71fe81cc48b410f2d48f04db"
+  },
+  {
+    "source": "Ghidra/Features/PDB/src/pdb/README.txt",
+    "local": "references/upstream/Ghidra/Features/PDB/src/pdb/README.txt",
+    "bytes": 950,
+    "sha256": "411f74d64adefabe0eec3676052946c8972b51a5852b586575751bfc0ae44a40"
+  },
+  {
+    "source": "Ghidra/Features/ProgramDiff/README.md",
+    "local": "references/upstream/Ghidra/Features/ProgramDiff/README.md",
+    "bytes": 14,
+    "sha256": "62889b232ad1e466e3a43655de79b241c94336f932cea4764af843603805321d"
+  },
+  {
+    "source": "Ghidra/Features/ProgramGraph/README.md",
+    "local": "references/upstream/Ghidra/Features/ProgramGraph/README.md",
+    "bytes": 15,
+    "sha256": "a72554fe4da67aeee19afaf281d9c87799cd8e1f67fa24657b8e669e599a2abe"
+  },
+  {
+    "source": "Ghidra/Features/PyGhidra/README.md",
+    "local": "references/upstream/Ghidra/Features/PyGhidra/README.md",
+    "bytes": 716,
+    "sha256": "bdd2847ce4036096f61f62d1ed03d04617bf8627cfd339b8b03ffae86b9e90d8"
+  },
+  {
+    "source": "Ghidra/Features/PyGhidra/src/main/py/LICENSE",
+    "local": "references/upstream/Ghidra/Features/PyGhidra/src/main/py/LICENSE",
+    "bytes": 525,
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source": "Ghidra/Features/PyGhidra/src/main/py/README.md",
+    "local": "references/upstream/Ghidra/Features/PyGhidra/src/main/py/README.md",
+    "bytes": 26641,
+    "sha256": "d48a78ff17c1523c651dc62dd12b760131c2f95a70c94d396a628782c7e58bf1"
+  },
+  {
+    "source": "Ghidra/Features/PyGhidra/src/main/py/pyproject.toml",
+    "local": "references/upstream/Ghidra/Features/PyGhidra/src/main/py/pyproject.toml",
+    "bytes": 1538,
+    "sha256": "28de6775fd7ccb74f326a9e70b853cdbb6b20502e8bdb0c68ef66290c0711f53"
+  },
+  {
+    "source": "Ghidra/Features/PyGhidra/src/main/py/src/pyghidra/__main__.py",
+    "local": "references/upstream/Ghidra/Features/PyGhidra/src/main/py/src/pyghidra/__main__.py",
+    "bytes": 8342,
+    "sha256": "a7741a50c5e9bdc4c0c7b4929bd84e3d1d7b6874716d6b4bfe7c6e0d981e59ba"
+  },
+  {
+    "source": "Ghidra/Features/Recognizers/README.md",
+    "local": "references/upstream/Ghidra/Features/Recognizers/README.md",
+    "bytes": 14,
+    "sha256": "b8b79dc6a7346230cf92e35273a9f18ad086b86c0e3ca65461d21c063b96ec0f"
+  },
+  {
+    "source": "Ghidra/Features/Rust/README.md",
+    "local": "references/upstream/Ghidra/Features/Rust/README.md",
+    "bytes": 100,
+    "sha256": "fa550dd2fb37d4cfe378b76b0f968747c0bbc44c0f8768ceb3feea4eae8c1222"
+  },
+  {
+    "source": "Ghidra/Features/Sarif/README.md",
+    "local": "references/upstream/Ghidra/Features/Sarif/README.md",
+    "bytes": 8,
+    "sha256": "d9e545a7e8430dad1d68d1b6ec436518a090e0717e3afd5b14429c24b07b1f68"
+  },
+  {
+    "source": "Ghidra/Features/Sarif/src/main/java/sarif/export/ep/ExtEntryPoint.java",
+    "local": "references/upstream/Ghidra/Features/Sarif/src/main/java/sarif/export/ep/ExtEntryPoint.java",
+    "bytes": 801,
+    "sha256": "efcd869e7fbd837782ec880414a0be71411d6274168dabeb9cff17297b671d57"
+  },
+  {
+    "source": "Ghidra/Features/Sarif/src/main/java/sarif/export/ep/SarifEntryPointWriter.java",
+    "local": "references/upstream/Ghidra/Features/Sarif/src/main/java/sarif/export/ep/SarifEntryPointWriter.java",
+    "bytes": 1769,
+    "sha256": "34cc8a6e41d3862173f7ac0d7e73d3ec020e6ac25ece31c317ccafe8cb62d529"
+  },
+  {
+    "source": "Ghidra/Features/Sarif/src/main/java/sarif/managers/ExtEntryPointSarifMgr.java",
+    "local": "references/upstream/Ghidra/Features/Sarif/src/main/java/sarif/managers/ExtEntryPointSarifMgr.java",
+    "bytes": 3282,
+    "sha256": "19b5696f0d34a744f4e6687f2e92f28eae5ee4672667ade17c424eb8cb9d5c2d"
+  },
+  {
+    "source": "Ghidra/Features/SourceCodeLookup/README.md",
+    "local": "references/upstream/Ghidra/Features/SourceCodeLookup/README.md",
+    "bytes": 19,
+    "sha256": "0c4cd339311f01dc72168e35455c093b98bd7e835286a3772eaeb4c8234404f3"
+  },
+  {
+    "source": "Ghidra/Features/Swift/README.md",
+    "local": "references/upstream/Ghidra/Features/Swift/README.md",
+    "bytes": 1034,
+    "sha256": "d7261dd7ab3ff7e0c1f31cb44bc549cfe9d6a43fd585d48a4407391ae3dc71cf"
+  },
+  {
+    "source": "Ghidra/Features/Swift/src/main/java/ghidra/app/util/bin/format/swift/types/EntryPoint.java",
+    "local": "references/upstream/Ghidra/Features/Swift/src/main/java/ghidra/app/util/bin/format/swift/types/EntryPoint.java",
+    "bytes": 1927,
+    "sha256": "6a1335a1c92ae150f0b963b597b2aa0f65e3239f4aa30371a210cc77b8f5e538"
+  },
+  {
+    "source": "Ghidra/Features/SystemEmulation/README.md",
+    "local": "references/upstream/Ghidra/Features/SystemEmulation/README.md",
+    "bytes": 18,
+    "sha256": "9ce763b1414e13b7760a89bcbef8a31b13c10b461419e4cdd6159845c578e903"
+  },
+  {
+    "source": "Ghidra/Features/VersionTracking/README.md",
+    "local": "references/upstream/Ghidra/Features/VersionTracking/README.md",
+    "bytes": 18,
+    "sha256": "bc67dcfd853560ae6e261ba1368c48f6fa61d44862f0f6c13b81b420c5583fdb"
+  },
+  {
+    "source": "Ghidra/Features/VersionTracking/src/main/java/ghidra/feature/vt/api/markuptype/FunctionEntryPointBasedAbstractMarkupType.java",
+    "local": "references/upstream/Ghidra/Features/VersionTracking/src/main/java/ghidra/feature/vt/api/markuptype/FunctionEntryPointBasedAbstractMarkupType.java",
+    "bytes": 1322,
+    "sha256": "61c71cfcefd2836ed276aa5302bb2e338ca30d1ab3f5a24ce6e5b44ffd9e24b8"
+  },
+  {
+    "source": "Ghidra/Features/VersionTrackingBSim/README.md",
+    "local": "references/upstream/Ghidra/Features/VersionTrackingBSim/README.md",
+    "bytes": 22,
+    "sha256": "63b989ab984099ada060543815875133fdcc1961bfb2f8a99a5cc83ca752fea8"
+  },
+  {
+    "source": "Ghidra/Features/WildcardAssembler/README.md",
+    "local": "references/upstream/Ghidra/Features/WildcardAssembler/README.md",
+    "bytes": 20,
+    "sha256": "c42e74eed02873b8f3543e75646c7204d0fcc0e107c031294cf0647e672dfea0"
+  },
+  {
+    "source": "Ghidra/Framework/DB/README.md",
+    "local": "references/upstream/Ghidra/Framework/DB/README.md",
+    "bytes": 5,
+    "sha256": "9e911773a38a300f2ca5a7287acf421682fcdf99584d5226132b2dc15cbdbdd9"
+  },
+  {
+    "source": "Ghidra/Framework/Docking/README.md",
+    "local": "references/upstream/Ghidra/Framework/Docking/README.md",
+    "bytes": 10,
+    "sha256": "1b07ee8f93abcd93d8a227f5a79f72b841de4282e3b4d82fb8a81f540c204c47"
+  },
+  {
+    "source": "Ghidra/Framework/Emulation/README.md",
+    "local": "references/upstream/Ghidra/Framework/Emulation/README.md",
+    "bytes": 12,
+    "sha256": "d006b561851df1da96aacab3c3eecc227452e6f2de5c1f30ccef3651b36a2f9e"
+  },
+  {
+    "source": "Ghidra/Framework/FileSystem/README.md",
+    "local": "references/upstream/Ghidra/Framework/FileSystem/README.md",
+    "bytes": 13,
+    "sha256": "9a44f359c34d20ce20003218127364a1c1183d1647d05bcd72caf06236924320"
+  },
+  {
+    "source": "Ghidra/Framework/FileSystem/data/serialFilterREADME.md",
+    "local": "references/upstream/Ghidra/Framework/FileSystem/data/serialFilterREADME.md",
+    "bytes": 4966,
+    "sha256": "057855d296d9e7cd14c26a34fa349171e2c7d081bbdd69c3e86d8a9a99f26467"
+  },
+  {
+    "source": "Ghidra/Framework/Generic/README.md",
+    "local": "references/upstream/Ghidra/Framework/Generic/README.md",
+    "bytes": 10,
+    "sha256": "c1e853f94e07d6a64d1df4bab38f2ca3199972ec951c3d2a4b2ffcec73ebc4d1"
+  },
+  {
+    "source": "Ghidra/Framework/Graph/src/main/docs/README.txt",
+    "local": "references/upstream/Ghidra/Framework/Graph/src/main/docs/README.txt",
+    "bytes": 149,
+    "sha256": "1b59b6a5f55149a81b440e068f26c1cba9da4d9367923999315ac60cdfe53f5b"
+  },
+  {
+    "source": "Ghidra/Framework/Graph/src/main/docs/VerticesAndEdges.xml",
+    "local": "references/upstream/Ghidra/Framework/Graph/src/main/docs/VerticesAndEdges.xml",
+    "bytes": 1883,
+    "sha256": "466ef2dc9486247cc071d4e9301d88dae4d41a1fd5bcab12d2742a62506c47ff"
+  },
+  {
+    "source": "Ghidra/Framework/Graph/src/main/docs/VisualGraphHierarchy.xml",
+    "local": "references/upstream/Ghidra/Framework/Graph/src/main/docs/VisualGraphHierarchy.xml",
+    "bytes": 2151,
+    "sha256": "921c8b342388b21677db13a52ba6f5ed123c7a5e0947dabc6a8cb2c328a8959d"
+  },
+  {
+    "source": "Ghidra/Framework/Graph/src/main/docs/VisualGraphViewer.xml",
+    "local": "references/upstream/Ghidra/Framework/Graph/src/main/docs/VisualGraphViewer.xml",
+    "bytes": 2111,
+    "sha256": "0edbad76b8094142eb1f9524bad79dd49fb46524465a2de750130e6f389f2321"
+  },
+  {
+    "source": "Ghidra/Framework/Gui/README.md",
+    "local": "references/upstream/Ghidra/Framework/Gui/README.md",
+    "bytes": 6,
+    "sha256": "8b7ef9bf259089b47abfabf8b9213d17bb350a2d1716338d2bfbdf5edfd67d07"
+  },
+  {
+    "source": "Ghidra/Framework/Help/README.md",
+    "local": "references/upstream/Ghidra/Framework/Help/README.md",
+    "bytes": 7,
+    "sha256": "1f58c64bf8c793a4753a92dcfc19cf5d39cb42ec9249dd6112b4853e0cc07756"
+  },
+  {
+    "source": "Ghidra/Framework/Project/README.md",
+    "local": "references/upstream/Ghidra/Framework/Project/README.md",
+    "bytes": 10,
+    "sha256": "aef277fb6a70a89681a85e1b6d23f44ee2a6cc58490f9f5c95fc99db6d2d3542"
+  },
+  {
+    "source": "Ghidra/Framework/Pty/README.md",
+    "local": "references/upstream/Ghidra/Framework/Pty/README.md",
+    "bytes": 6,
+    "sha256": "4ea527ebd7d092ff7573117bbe654be81df1e5dd38893a9169c740243e2f4663"
+  },
+  {
+    "source": "Ghidra/Framework/SoftwareModeling/README.md",
+    "local": "references/upstream/Ghidra/Framework/SoftwareModeling/README.md",
+    "bytes": 19,
+    "sha256": "e698e255151ac131453fc3b84564846fe4d2cd978fe3b1c878766c607eec0f01"
+  },
+  {
+    "source": "Ghidra/Framework/SoftwareModeling/src/main/antlr/ghidra/sleigh/grammar/README.txt",
+    "local": "references/upstream/Ghidra/Framework/SoftwareModeling/src/main/antlr/ghidra/sleigh/grammar/README.txt",
+    "bytes": 8844,
+    "sha256": "4109d69a67566c8356348b7761d29d5f2c6c488aec9014d320ef4b8dad5f3d4d"
+  },
+  {
+    "source": "Ghidra/Framework/SoftwareModeling/src/main/java/ghidra/program/database/references/EntryPointReferenceDB.java",
+    "local": "references/upstream/Ghidra/Framework/SoftwareModeling/src/main/java/ghidra/program/database/references/EntryPointReferenceDB.java",
+    "bytes": 1722,
+    "sha256": "f3d1bc81ef08606dc33dcb12d8b9cdc38f7a074a4f7fb715170d5f5a7276516f"
+  },
+  {
+    "source": "Ghidra/Framework/SoftwareModeling/src/main/java/ghidra/program/model/symbol/EntryPointReference.java",
+    "local": "references/upstream/Ghidra/Framework/SoftwareModeling/src/main/java/ghidra/program/model/symbol/EntryPointReference.java",
+    "bytes": 746,
+    "sha256": "6acf82d58789e90ba60d357f54ebbb92baa30b3d0e46c59ee952f53d45e02165"
+  },
+  {
+    "source": "Ghidra/Framework/Utility/README.md",
+    "local": "references/upstream/Ghidra/Framework/Utility/README.md",
+    "bytes": 269,
+    "sha256": "b780b54a011b5d0f28b459a10048be6367902ab48174a5b423ad835c66599ede"
+  },
+  {
+    "source": "Ghidra/Processors/6502/README.md",
+    "local": "references/upstream/Ghidra/Processors/6502/README.md",
+    "bytes": 7,
+    "sha256": "4566356c1967482a92cd299802b3f8a846ed2f60e370adcfdafc0d1a6abc2557"
+  },
+  {
+    "source": "Ghidra/Processors/68000/README.md",
+    "local": "references/upstream/Ghidra/Processors/68000/README.md",
+    "bytes": 8,
+    "sha256": "e67cee1279c3ec5bdf1a0bfb3984bac4beae20a01da892c79a287b79192bfc38"
+  },
+  {
+    "source": "Ghidra/Processors/8048/README.md",
+    "local": "references/upstream/Ghidra/Processors/8048/README.md",
+    "bytes": 7,
+    "sha256": "1de701dd93a399d30e3e426453ebd717f18f9fab66092c547b2fa968a2c746a3"
+  },
+  {
+    "source": "Ghidra/Processors/8051/README.md",
+    "local": "references/upstream/Ghidra/Processors/8051/README.md",
+    "bytes": 7,
+    "sha256": "a2e3abf0aab0b4c8c8764d112c818f8b7716b6f8b6a9e93a76199624d1b76de5"
+  },
+  {
+    "source": "Ghidra/Processors/8085/README.md",
+    "local": "references/upstream/Ghidra/Processors/8085/README.md",
+    "bytes": 7,
+    "sha256": "edb87586a526fe6897e7d9c63dcc59c7a68a0f27f5f3ebc2f0f095d4ca2f7d09"
+  },
+  {
+    "source": "Ghidra/Processors/AARCH64/README.md",
+    "local": "references/upstream/Ghidra/Processors/AARCH64/README.md",
+    "bytes": 10,
+    "sha256": "acf1e528f7034268991b2d366f5b52d0cc0e11caebc5fdfef7332f4125535825"
+  },
+  {
+    "source": "Ghidra/Processors/ARM/README.md",
+    "local": "references/upstream/Ghidra/Processors/ARM/README.md",
+    "bytes": 6,
+    "sha256": "fee85cdb6b69a03e4c04448f0057c0d130f67a194356be585831c558166d8f22"
+  },
+  {
+    "source": "Ghidra/Processors/ARM/src/main/java/ghidra/program/emulation/ArmCpuState.java",
+    "local": "references/upstream/Ghidra/Processors/ARM/src/main/java/ghidra/program/emulation/ArmCpuState.java",
+    "bytes": 2095,
+    "sha256": "f16c348076610d686cd4bff1ee41daeed40228223644af013deefb8403dbb604"
+  },
+  {
+    "source": "Ghidra/Processors/Atmel/README.md",
+    "local": "references/upstream/Ghidra/Processors/Atmel/README.md",
+    "bytes": 8,
+    "sha256": "8daf5ad45f8748420b2adf853624bd8ffaeb350079076a4df0b227524ad7f6c0"
+  },
+  {
+    "source": "Ghidra/Processors/BPF/README.md",
+    "local": "references/upstream/Ghidra/Processors/BPF/README.md",
+    "bytes": 6,
+    "sha256": "d1fc71f20c3a18ccfaa28167f66909c0c992c824e3951e3e9a07d3d9aa9454f0"
+  },
+  {
+    "source": "Ghidra/Processors/CP1600/README.md",
+    "local": "references/upstream/Ghidra/Processors/CP1600/README.md",
+    "bytes": 9,
+    "sha256": "3f6dcc134b76d8cc010bc6a6da2b7771eb7895fa17fe0bdfe3ddb58f6338fac1"
+  },
+  {
+    "source": "Ghidra/Processors/CR16/README.md",
+    "local": "references/upstream/Ghidra/Processors/CR16/README.md",
+    "bytes": 7,
+    "sha256": "71ea6ec2442aa044e69f425f77da6ed130322c9586f33165c3fe25b057d57719"
+  },
+  {
+    "source": "Ghidra/Processors/DATA/README.md",
+    "local": "references/upstream/Ghidra/Processors/DATA/README.md",
+    "bytes": 7,
+    "sha256": "73b3669b95ed58f8754d2b6393f6e56e73992dcccf4dd7b4468262590d6bb836"
+  },
+  {
+    "source": "Ghidra/Processors/Dalvik/README.md",
+    "local": "references/upstream/Ghidra/Processors/Dalvik/README.md",
+    "bytes": 9,
+    "sha256": "1e3ecca42cfbdf3934c6361626e510b27734dc65d6ca8787008480e34425a15a"
+  },
+  {
+    "source": "Ghidra/Processors/HCS08/README.md",
+    "local": "references/upstream/Ghidra/Processors/HCS08/README.md",
+    "bytes": 8,
+    "sha256": "b81bd51580888eb445502e6513456b124d781c49b7bff14cdb002e3ddd04a63e"
+  },
+  {
+    "source": "Ghidra/Processors/HCS12/README.md",
+    "local": "references/upstream/Ghidra/Processors/HCS12/README.md",
+    "bytes": 8,
+    "sha256": "ee3907c93bb9a6ca8cfb5292d176450855923b9eabf6bf3025b8154654f23691"
+  },
+  {
+    "source": "Ghidra/Processors/JVM/README.md",
+    "local": "references/upstream/Ghidra/Processors/JVM/README.md",
+    "bytes": 6,
+    "sha256": "652cc4c4ba01291fe1328d2660ffdb7dc7dcded2e9a948f689b2b8954b227979"
+  },
+  {
+    "source": "Ghidra/Processors/Loongarch/README.md",
+    "local": "references/upstream/Ghidra/Processors/Loongarch/README.md",
+    "bytes": 12,
+    "sha256": "8f438a67b2f8a40da1a84736ab72f830a924dddf83f1bb2c6bb38274dcb79b74"
+  },
+  {
+    "source": "Ghidra/Processors/M16C/README.md",
+    "local": "references/upstream/Ghidra/Processors/M16C/README.md",
+    "bytes": 7,
+    "sha256": "1e3345d028b7cfb01c17e91fb40e5d65ce907aa4ee8354c58258417e6c035ee5"
+  },
+  {
+    "source": "Ghidra/Processors/M8C/README.md",
+    "local": "references/upstream/Ghidra/Processors/M8C/README.md",
+    "bytes": 6,
+    "sha256": "d43af9f317e400ac25cac24b86e4719a259ba687b42feec8228649ff82dcd216"
+  },
+  {
+    "source": "Ghidra/Processors/MC6800/README.md",
+    "local": "references/upstream/Ghidra/Processors/MC6800/README.md",
+    "bytes": 9,
+    "sha256": "f74450d1970964f74da44909e79ebaeeb7445c188e5c517092e73b02e20e4ed9"
+  },
+  {
+    "source": "Ghidra/Processors/MCS96/README.md",
+    "local": "references/upstream/Ghidra/Processors/MCS96/README.md",
+    "bytes": 8,
+    "sha256": "25ca55f5e42a67f21655c950426b686078869b05f5eb8c140dfd62807bcad4ad"
+  },
+  {
+    "source": "Ghidra/Processors/MIPS/README.md",
+    "local": "references/upstream/Ghidra/Processors/MIPS/README.md",
+    "bytes": 7,
+    "sha256": "dba6c7db8f627abf3f0548109751d3a9364e68b690d32513246de4101aa945f5"
+  },
+  {
+    "source": "Ghidra/Processors/PA-RISC/README.md",
+    "local": "references/upstream/Ghidra/Processors/PA-RISC/README.md",
+    "bytes": 10,
+    "sha256": "7b63e499d1343190f54410681a5184c4d321c854b8b7b2fa21c72ebcc77849fd"
+  },
+  {
+    "source": "Ghidra/Processors/PIC/README.md",
+    "local": "references/upstream/Ghidra/Processors/PIC/README.md",
+    "bytes": 6,
+    "sha256": "aaeb718dd48de8fa321be5e2acd019b38c55c7e6cd241d08b589baa1b18c27d7"
+  },
+  {
+    "source": "Ghidra/Processors/PowerPC/README.md",
+    "local": "references/upstream/Ghidra/Processors/PowerPC/README.md",
+    "bytes": 10,
+    "sha256": "303d0536357fc8f8df88f6e159b75acef14f970ac4bc0514ecbf439d43f76196"
+  },
+  {
+    "source": "Ghidra/Processors/RISCV/README.md",
+    "local": "references/upstream/Ghidra/Processors/RISCV/README.md",
+    "bytes": 8,
+    "sha256": "39d510003d85c9e71d149184d9e22cb6c705aa8997142b43c2f745fac4832cb9"
+  },
+  {
+    "source": "Ghidra/Processors/RISCV/scripts/binutil.py",
+    "local": "references/upstream/Ghidra/Processors/RISCV/scripts/binutil.py",
+    "bytes": 122127,
+    "sha256": "f83b9cd071d272d9eeb8b4da0a7b1b684d5c89fadcc6c4db46e39c0922cdec69"
+  },
+  {
+    "source": "Ghidra/Processors/Sparc/README.md",
+    "local": "references/upstream/Ghidra/Processors/Sparc/README.md",
+    "bytes": 8,
+    "sha256": "f5f4e7b6e0806f6100be382bccc93fd2ddace700a9702bb43c543aaf2d5af0ff"
+  },
+  {
+    "source": "Ghidra/Processors/SuperH/README.md",
+    "local": "references/upstream/Ghidra/Processors/SuperH/README.md",
+    "bytes": 9,
+    "sha256": "27ad6233d18946aee64da4efd37e73d14bd562aee673fd2d5594e78f9298bcd7"
+  },
+  {
+    "source": "Ghidra/Processors/SuperH4/README.md",
+    "local": "references/upstream/Ghidra/Processors/SuperH4/README.md",
+    "bytes": 10,
+    "sha256": "e8443bbbd931d75d3d4b35b31edde1ca4aa166298db745b78719f77db265edf4"
+  },
+  {
+    "source": "Ghidra/Processors/TI_MSP430/README.md",
+    "local": "references/upstream/Ghidra/Processors/TI_MSP430/README.md",
+    "bytes": 12,
+    "sha256": "e2fd704fc5196ef64d8b8984574fcb9cf42623bb404bedd5b5a72f71d055cd5f"
+  },
+  {
+    "source": "Ghidra/Processors/Toy/README.md",
+    "local": "references/upstream/Ghidra/Processors/Toy/README.md",
+    "bytes": 6,
+    "sha256": "95db51f10f7e78440c381ba39bdf9f77f08554763eae1d83f72d66b9d6c63297"
+  },
+  {
+    "source": "Ghidra/Processors/V850/README.md",
+    "local": "references/upstream/Ghidra/Processors/V850/README.md",
+    "bytes": 7,
+    "sha256": "9a7fc38dbc537fed6cf6909c66aedfa0f22d1afbf75ceed59f00624d8ab30726"
+  },
+  {
+    "source": "Ghidra/Processors/Xtensa/README.md",
+    "local": "references/upstream/Ghidra/Processors/Xtensa/README.md",
+    "bytes": 9,
+    "sha256": "ae0a21b3a96535b23b40f1e4e881da42688c80b337d4a7237b2fef89f9b4cb32"
+  },
+  {
+    "source": "Ghidra/Processors/Z80/README.md",
+    "local": "references/upstream/Ghidra/Processors/Z80/README.md",
+    "bytes": 6,
+    "sha256": "24829fef81a8e8533b6f70865cf86084d1f177ccaedd09fd3d24ad5c01bd2047"
+  },
+  {
+    "source": "Ghidra/Processors/eBPF/README.md",
+    "local": "references/upstream/Ghidra/Processors/eBPF/README.md",
+    "bytes": 7,
+    "sha256": "6ca138045e34cb9e648f083d7047262fec92d0b43de1b64624c43197aa66afb2"
+  },
+  {
+    "source": "Ghidra/Processors/tricore/README.md",
+    "local": "references/upstream/Ghidra/Processors/tricore/README.md",
+    "bytes": 10,
+    "sha256": "d07eddab5d6ff49efe7091d53ef76d4a5cbb461972d252e8db60a9965444f9ee"
+  },
+  {
+    "source": "Ghidra/Processors/x86/README.md",
+    "local": "references/upstream/Ghidra/Processors/x86/README.md",
+    "bytes": 6,
+    "sha256": "ae232c2eceb3e1ae5f031d23d82317e11f6c757bf5a5aec8dc067bf130e5749e"
+  },
+  {
+    "source": "Ghidra/RuntimeScripts/server/svrREADME.md",
+    "local": "references/upstream/Ghidra/RuntimeScripts/server/svrREADME.md",
+    "bytes": 63146,
+    "sha256": "8e9b60632fbaf6d895884cac430f3044279624a24a4451d0b73f85e68c611d44"
+  },
+  {
+    "source": "Ghidra/RuntimeScripts/support/README_createPdbXmlFiles.txt",
+    "local": "references/upstream/Ghidra/RuntimeScripts/support/README_createPdbXmlFiles.txt",
+    "bytes": 1538,
+    "sha256": "22622e3a22ca59266d372d7de55549159976d0c4bbf44385ee3e3baaca3c0d3e"
+  },
+  {
+    "source": "Ghidra/RuntimeScripts/support/analyzeHeadlessREADME.md",
+    "local": "references/upstream/Ghidra/RuntimeScripts/support/analyzeHeadlessREADME.md",
+    "bytes": 57395,
+    "sha256": "790550bde852f7963d28a377cb115a5e5c741b74c832ed9bb418a771af6d2b2c"
+  },
+  {
+    "source": "GhidraBuild/BuildFiles/Doclets/support/GhidraStubs_README.md",
+    "local": "references/upstream/GhidraBuild/BuildFiles/Doclets/support/GhidraStubs_README.md",
+    "bytes": 1590,
+    "sha256": "116676979acbd2ae4d01ba5aa2750ad1916c68c58542e010c27a022b3708c70a"
+  },
+  {
+    "source": "GhidraBuild/EclipsePlugins/GhidraDev/GhidraDevPlugin/README.md",
+    "local": "references/upstream/GhidraBuild/EclipsePlugins/GhidraDev/GhidraDevPlugin/README.md",
+    "bytes": 22632,
+    "sha256": "ef583576ae702278c9e2036f5c1a2349821d55cfa57e47a9cb0e2d2577dbd002"
+  },
+  {
+    "source": "GhidraBuild/EclipsePlugins/GhidraDev/GhidraDevPlugin/src/main/java/ghidradev/ghidraprojectcreator/commands/AboutCommand.java",
+    "local": "references/upstream/GhidraBuild/EclipsePlugins/GhidraDev/GhidraDevPlugin/src/main/java/ghidradev/ghidraprojectcreator/commands/AboutCommand.java",
+    "bytes": 1314,
+    "sha256": "244f09bed232ca53cbc4685e7c762654f9e69fff83f43656852f71695fe1ce37"
+  },
+  {
+    "source": "GhidraBuild/EclipsePlugins/GhidraDev/GhidraDevPlugin/src/main/java/ghidradev/ghidraprojectcreator/commands/LinkGhidraCommand.java",
+    "local": "references/upstream/GhidraBuild/EclipsePlugins/GhidraDev/GhidraDevPlugin/src/main/java/ghidradev/ghidraprojectcreator/commands/LinkGhidraCommand.java",
+    "bytes": 1382,
+    "sha256": "7752628ecd76765f0a943ac36e625052fc59678e51a9fecd3bd71d432a42be63"
+  },
+  {
+    "source": "GhidraBuild/EclipsePlugins/GhidraSleighEditor/ghidra.xtext.sleigh/README.md",
+    "local": "references/upstream/GhidraBuild/EclipsePlugins/GhidraSleighEditor/ghidra.xtext.sleigh/README.md",
+    "bytes": 13272,
+    "sha256": "a26f31f0b89ebf1ea108ff7049ebb821a70c4671fa73bfe4e7dcb775ff5b1a9a"
+  },
+  {
+    "source": "GhidraBuild/IDAPro/Python/6xx/README.html",
+    "local": "references/upstream/GhidraBuild/IDAPro/Python/6xx/README.html",
+    "bytes": 1298,
+    "sha256": "53d50db41ca4faca25a259a5fb416670f196131f15b479b46bfcc153dd2404a3"
+  },
+  {
+    "source": "GhidraBuild/IDAPro/Python/7xx/README.html",
+    "local": "references/upstream/GhidraBuild/IDAPro/Python/7xx/README.html",
+    "bytes": 1472,
+    "sha256": "08ee80af596eaebfb22006f40a4bed52387883c24e33618002bdba6cfab19ab0"
+  },
+  {
+    "source": "GhidraBuild/IDAPro/Python/9xx/README.html",
+    "local": "references/upstream/GhidraBuild/IDAPro/Python/9xx/README.html",
+    "bytes": 1472,
+    "sha256": "0ee58dbca03e9efc3b99b3af5a15cfa761db256a38ba38934777e538574e29d4"
+  },
+  {
+    "source": "GhidraBuild/IDAPro/README.html",
+    "local": "references/upstream/GhidraBuild/IDAPro/README.html",
+    "bytes": 547,
+    "sha256": "2467df8a27285ca98ae2c85349c2d95f268e3bc2f59912e78257c6872b88eacf"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/README.md",
+    "local": "references/upstream/GhidraBuild/Skeleton/README.md",
+    "bytes": 11,
+    "sha256": "81b01c9fc97de3351c7dd82a8ebff87053c157dff7021838fc432eac594482e4"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/data/README.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/data/README.txt",
+    "bytes": 789,
+    "sha256": "2aca61f871b9d0b6522c4fa766d89e2f59053c10783cff5643707cec81feae67"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/ghidra_scripts/README.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/ghidra_scripts/README.txt",
+    "bytes": 62,
+    "sha256": "e13390d391f8d08e5472136b057a750c590ef94437a71569f1f9bbf5a6c77d38"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/lib/README.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/lib/README.txt",
+    "bytes": 229,
+    "sha256": "66c54164125448dafe5f2ca19538ab45e98220b4d8d3d74bdf1b46499f65317d"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/os/linux_x86_64/README.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/os/linux_x86_64/README.txt",
+    "bytes": 237,
+    "sha256": "f1d4e8694328789022f118c1c6ff66d45c2c7d9085bfad347d69d90aa64093d5"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/os/mac_x86_64/README.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/os/mac_x86_64/README.txt",
+    "bytes": 242,
+    "sha256": "e2cc85628c604505cd64ef52bab77aa8076ed6d66e0a4e76ee72361b41b03713"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/os/win_x86_64/README.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/os/win_x86_64/README.txt",
+    "bytes": 247,
+    "sha256": "ffe95995dda3ba4a5a082cb689113648ee3cff1ac6db91f7e210afa211ac39db"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/src/main/resources/images/README.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/src/main/resources/images/README.txt",
+    "bytes": 99,
+    "sha256": "19e43882bb2f0e80601508fa5435181569d39ac401450d5ec297e3d840c511da"
+  },
+  {
+    "source": "GhidraBuild/Skeleton/src/test/java/README.test.txt",
+    "local": "references/upstream/GhidraBuild/Skeleton/src/test/java/README.test.txt",
+    "bytes": 153,
+    "sha256": "1c04ada55db4a33f735458b1999c6fdb68c0dda3365e921f9721a41c6569d50e"
+  },
+  {
+    "source": "GhidraBuild/patch/README.txt",
+    "local": "references/upstream/GhidraBuild/patch/README.txt",
+    "bytes": 696,
+    "sha256": "837bb7119eaf4dda51301ced5fb5d33c6437f685eda9b7897244af46dffb8827"
+  },
+  {
+    "source": "GhidraDocs/GettingStarted.md",
+    "local": "references/upstream/GhidraDocs/GettingStarted.md",
+    "bytes": 26142,
+    "sha256": "49ed03e933ffa1265b4d1cd8c56dfba6d021788c20dee67a0b1496f06503b950"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Advanced/src/Examples/Makefile",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Advanced/src/Examples/Makefile",
+    "bytes": 1682,
+    "sha256": "a4e201c31e1ccfcc8bf50b76f2389ddc0df57c2137c8a8ae7cb218c90705ecba"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_BSim_Command_Line.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_BSim_Command_Line.md",
+    "bytes": 4136,
+    "sha256": "3a2e15ff0d44a78c8730c408dcad088b713ec27e11c08787e59e058e6b10fe46"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Basic_Queries.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Basic_Queries.md",
+    "bytes": 10194,
+    "sha256": "67702b5351c29ebe0f6344c6835c5248e426fad580f9692bf88be793f4228839"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Creating_Database_From_GUI.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Creating_Database_From_GUI.md",
+    "bytes": 1365,
+    "sha256": "af7e9e9e562879f6642a15abf86e86a1b1ef9f2b702f83b5c31313ec51df7a88"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Enabling.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Enabling.md",
+    "bytes": 607,
+    "sha256": "7d0b8aec24ab3808057c3a4c0f27a50e2bc191fa94e730e53e7e7e682bf8d245"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Evaluating_Matches.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Evaluating_Matches.md",
+    "bytes": 7350,
+    "sha256": "a08af6c8340ea5561570926a7ddbfc3168f0d423a9bf0ee533db1ba85b91f63d"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Exe_Results.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Exe_Results.md",
+    "bytes": 3082,
+    "sha256": "7ec470706cb14063be9b11414d8818ef9604dc906f6dda553e8b445ec3271fdb"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Filters.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Filters.md",
+    "bytes": 1460,
+    "sha256": "b54b903f816a8873e604c58e8734890194dac1a6659025617ce5844c29a42f51"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Ghidra_Command_Line.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Ghidra_Command_Line.md",
+    "bytes": 2386,
+    "sha256": "fe6cd922003dcfe0d0ea57a900746dda3b3d6196645b1f3a4d81f9d1ce1ba8e7"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Intro.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Intro.md",
+    "bytes": 4664,
+    "sha256": "a23562a3175409a66e12e5ba47bd19e218cd7868b03bc3210c4ae7e0d296c33e"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Overview_Queries.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Overview_Queries.md",
+    "bytes": 2495,
+    "sha256": "8d6d5291efaae76332be5e51ca569b6c45cac2fa7aa533b58cbcf1b514e8f4ed"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/BSimTutorial_Scripting.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/BSimTutorial_Scripting.md",
+    "bytes": 900,
+    "sha256": "1536b1dfccf7b28c386475765443804d3bea646ffebcfa64ffebc8c8769aa52c"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/BSim/README.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/BSim/README.md",
+    "bytes": 1223,
+    "sha256": "5ec83a71507f7182aa05321cb648d55ce32510c52e58b494971c10aab8b4a61d"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Beginner/README.txt",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Beginner/README.txt",
+    "bytes": 494,
+    "sha256": "635d9ea2d744c4004b41667ee86afea273162a7a0ad1041d840bad7cba5a1071"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/A1-GettingStarted.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/A1-GettingStarted.md",
+    "bytes": 12786,
+    "sha256": "be8aca41e1b474c886dbb0bdba1eb57acaa830ad0bbed4ed617bdbf6cd414b45"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/A2-UITour.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/A2-UITour.md",
+    "bytes": 13422,
+    "sha256": "82cfc92aaf09c870fac535a161257dc6be337d2e61e843bf5b06a14454223be8"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/A3-Breakpoints.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/A3-Breakpoints.md",
+    "bytes": 14338,
+    "sha256": "d0685cb7afc2cd7695844c9bd30a89f4257dacd0347716f154a0397ffb53007c"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/A4-MachineState.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/A4-MachineState.md",
+    "bytes": 24747,
+    "sha256": "278076340bfb087654c1272b8a1df68675834eadd8e555cfffe044127b24be4d"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/A5-Navigation.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/A5-Navigation.md",
+    "bytes": 14220,
+    "sha256": "997354ed0f1c8f7ce9818202fe68ee1e4dc72af1fe80ef957b3a4d7a9f665f98"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/A6-MemoryMap.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/A6-MemoryMap.md",
+    "bytes": 10119,
+    "sha256": "cd9d2b1bcbf24fd87257c28fbe52346ab378e1b9b845c8f5b0a27efd42a4b6fd"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/B1-RemoteTargets.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/B1-RemoteTargets.md",
+    "bytes": 10031,
+    "sha256": "205b1c17f3c086c712465b8aec73a7b79fe2babea07d7a7b7eaac0cd0834e720"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/B2-Emulation.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/B2-Emulation.md",
+    "bytes": 30974,
+    "sha256": "f230c3dfbe62fc2b0ee50a5fda99704b6284400e9ad4b4b04fce09d240ce306d"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/B3-Scripting.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/B3-Scripting.md",
+    "bytes": 17052,
+    "sha256": "8e7896ba547310d60b21c9f3cd300f0efa5cf4b0246eb54b31b6786264fd48af"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/B4-Modeling.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/B4-Modeling.md",
+    "bytes": 42045,
+    "sha256": "bd5683dc742340ff34019030897abde67729d421b1c5cf841271058923988069"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/B5-AddingDebuggers.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/B5-AddingDebuggers.md",
+    "bytes": 20347,
+    "sha256": "dd6895e0a9d437bb2d7de713b7575520d7d6a8ca2bae2b0aeac972fef9b4ade9"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/Makefile",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/Makefile",
+    "bytes": 555,
+    "sha256": "3b74d3e87cca429cfebd3f0afbec43832c2a923f43a97dcb0be3891bc02c43fb"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/README.html",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/README.html",
+    "bytes": 3247,
+    "sha256": "03bf424c242b3e9f1cd2a044b09ccc8f5755ccacd2277e03e7434051411d524b"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Debugger/README.md",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Debugger/README.md",
+    "bytes": 1004,
+    "sha256": "341172ccc06d4dbcd30959c4ad6d792ccd2d0c7f2625c04fa433ca00fee2dd84"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/ExerciseFiles/Debugger/Makefile",
+    "local": "references/upstream/GhidraDocs/GhidraClass/ExerciseFiles/Debugger/Makefile",
+    "bytes": 223,
+    "sha256": "4c2735b20725f40b4013d9d7e2fcc2fd17c907b7b1fe4d3f04050fa967516760"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/ExerciseFiles/Emulation/Source/README.txt",
+    "local": "references/upstream/GhidraDocs/GhidraClass/ExerciseFiles/Emulation/Source/README.txt",
+    "bytes": 587,
+    "sha256": "f8b66b8d5d7e11f0339e4728d5be6b5af73f8ee811c5ae6ff84202e866cb80e4"
+  },
+  {
+    "source": "GhidraDocs/GhidraClass/Intermediate/README.txt",
+    "local": "references/upstream/GhidraDocs/GhidraClass/Intermediate/README.txt",
+    "bytes": 501,
+    "sha256": "95c34abef6a2c1cd3562df627360e7cc2a443fa3807c8cde8ec3aa0098763538"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "NOTICE",
+    "local": "references/upstream/NOTICE",
+    "bytes": 2281,
+    "sha256": "ad4b2bb6e75e908251226180081b5afa01c7161d7710e08b603d0c340a08a23f"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 7205,
+    "sha256": "bc211b0cd68a0a586a07b1cccea28aec99c8aa695d888405fd7ffa4533807a35"
+  },
+  {
+    "source": "SECURITY.md",
+    "local": "references/upstream/SECURITY.md",
+    "bytes": 2326,
+    "sha256": "cbfb5a8e2f7422d10dfb38d4e9153a47b3663a2800cfab466791e2d426248935"
+  },
+  {
+    "source": "docker/Dockerfile",
+    "local": "references/upstream/docker/Dockerfile",
+    "bytes": 2353,
+    "sha256": "55eecf1509e1bf4d6903764f8ba1614bf5684406c9ce81366519a98fcd090ee6"
+  },
+  {
+    "source": "docker/README.md",
+    "local": "references/upstream/docker/README.md",
+    "bytes": 8710,
+    "sha256": "bdb879453b467075748dc7fb3201234a29bc37e84318cb99b977f2968e68e22a"
+  },
+  {
+    "source": "docker/entrypoint.sh",
+    "local": "references/upstream/docker/entrypoint.sh",
+    "bytes": 2799,
+    "sha256": "c391293b82909090f886fa6300a1645430fb3cf0ca0cf0f722407cfd0010f34c"
+  },
+  {
+    "source": "gradle/README.txt",
+    "local": "references/upstream/gradle/README.txt",
+    "bytes": 1662,
+    "sha256": "c0328bb43580f4f476a0e53e55d88e3007853dfbcc20a96b3af98240e2e62b84"
+  }
+]

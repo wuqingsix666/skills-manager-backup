@@ -1,0 +1,69 @@
+{
+  "repo": "obra/superpowers",
+  "ref": "main",
+  "commit": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
+  "fetchedAtUTC": "2026-10-13T07:20:17.538714+00:00",
+  "selectionOnly": true,
+  "upstreamCodeExecuted": false,
+  "requestedPathsAbsentAtCommit": [],
+  "fileCount": 7,
+  "totalBytes": 92152,
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/general-skills-20261013/obra--superpowers/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/bb92a77741419a4ab5f06e711a283343f1ada0c3/README.md",
+      "bytes": 14589,
+      "gitBlobSha": "e40ddfa8f87a374e1b9a3663b80c1aa954cf8eec",
+      "sha256": "9b7be460027bf53c29f628eee72dceeebb83e52dd5e94a1b6f9828a64c579198"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/general-skills-20261013/obra--superpowers/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/bb92a77741419a4ab5f06e711a283343f1ada0c3/LICENSE",
+      "bytes": 1070,
+      "gitBlobSha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+    },
+    {
+      "path": "skills/writing-plans/SKILL.md",
+      "localPath": "research/general-skills-20261013/obra--superpowers/upstream/skills/writing-plans/SKILL.md",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/writing-plans/SKILL.md",
+      "bytes": 10335,
+      "gitBlobSha": "4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00",
+      "sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a"
+    },
+    {
+      "path": "skills/executing-plans/SKILL.md",
+      "localPath": "research/general-skills-20261013/obra--superpowers/upstream/skills/executing-plans/SKILL.md",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/executing-plans/SKILL.md",
+      "bytes": 20405,
+      "gitBlobSha": "49077ad961268a840d7dcb5d8c5d06c46fc276ae",
+      "sha256": "f38e8f2ddcf079f65493adc713c1fed78421dfaf5f4dbf6b3a6b2b1d95466e71"
+    },
+    {
+      "path": "skills/verification-before-completion/SKILL.md",
+      "localPath": "research/general-skills-20261013/obra--superpowers/upstream/skills/verification-before-completion/SKILL.md",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/verification-before-completion/SKILL.md",
+      "bytes": 3646,
+      "gitBlobSha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+      "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+    },
+    {
+      "path": "skills/systematic-debugging/SKILL.md",
+      "localPath": "research/general-skills-20261013/obra--superpowers/upstream/skills/systematic-debugging/SKILL.md",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/systematic-debugging/SKILL.md",
+      "bytes": 9530,
+      "gitBlobSha": "62fc752aaef59a8bbed5d305f4cadc60f8ae07ed",
+      "sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202"
+    },
+    {
+      "path": "skills/subagent-driven-development/SKILL.md",
+      "localPath": "research/general-skills-20261013/obra--superpowers/upstream/skills/subagent-driven-development/SKILL.md",
+      "url": "https://raw.githubusercontent.com/obra/superpowers/bb92a77741419a4ab5f06e711a283343f1ada0c3/skills/subagent-driven-development/SKILL.md",
+      "bytes": 32577,
+      "gitBlobSha": "f7bbf6a01b519807ec00baf5e98522bed33f8834",
+      "sha256": "8dde5589ee083fb4999106d116f01c8fdaf3116a8a9813fdedeb80329de49046"
+    }
+  ]
+}

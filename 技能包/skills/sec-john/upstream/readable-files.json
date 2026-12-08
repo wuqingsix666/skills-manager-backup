@@ -1,0 +1,476 @@
+[
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 1654,
+    "sha256": "25ea9c9e53c12390c48cdc40dd6e7c6c1940f46d2eae7246d2f2b36abd7ee693"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 2332,
+    "sha256": "d6fbc22f36529e0d8b222bd4c7dc6a4402e1f526caf8d76ffc0cf1b97787086a"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 8124,
+    "sha256": "c947e357770706cd1c45c8fe293d88bbe6cbd56043b387991d5a4871f745d2b5"
+  },
+  {
+    "source": "doc/Auditing-Kerio-Connect.md",
+    "local": "references/upstream/doc/Auditing-Kerio-Connect.md",
+    "bytes": 8927,
+    "sha256": "96b611bbe7f6de8e17002d85ebf35e08fb5c076088702079e88b9566d4e50702"
+  },
+  {
+    "source": "doc/Auditing-Openfire.md",
+    "local": "references/upstream/doc/Auditing-Openfire.md",
+    "bytes": 2621,
+    "sha256": "540dd5942c09b7d0f42d0c58d866cd05589b80f1a8e1ac933b2f68a86d3d31b8"
+  },
+  {
+    "source": "doc/AxCrypt-Auditing-HOWTO.md",
+    "local": "references/upstream/doc/AxCrypt-Auditing-HOWTO.md",
+    "bytes": 4002,
+    "sha256": "e599fdc0a7b83252816760f5d3cbc2a7870fb231330f9df10010400951f31836"
+  },
+  {
+    "source": "doc/COPYING",
+    "local": "references/upstream/doc/COPYING",
+    "bytes": 18092,
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source": "doc/DYNAMIC_COMPILER_FORMATS.md",
+    "local": "references/upstream/doc/DYNAMIC_COMPILER_FORMATS.md",
+    "bytes": 6534,
+    "sha256": "6cd7a9e5f2712e81f853196600152863bd60f810e644a4abb91d3a15f16369c9"
+  },
+  {
+    "source": "doc/DiskCryptor-HOWTO.md",
+    "local": "references/upstream/doc/DiskCryptor-HOWTO.md",
+    "bytes": 1089,
+    "sha256": "2a5a64309f7343933548059e57432141e2329e2f2b3ee88e3383b98147993601"
+  },
+  {
+    "source": "doc/Kerberos-Auditing-HOWTO.md",
+    "local": "references/upstream/doc/Kerberos-Auditing-HOWTO.md",
+    "bytes": 4051,
+    "sha256": "ba7f2ccf49ff5747f8ee9e4702b91c5d35aa62c46c3ac687756c3bd8344f6697"
+  },
+  {
+    "source": "doc/LICENSE",
+    "local": "references/upstream/doc/LICENSE",
+    "bytes": 10,
+    "sha256": "1e881ecf2862d01e6e5bc2b861e46886d2a6fb01499c0c508a209a7271b13cf2"
+  },
+  {
+    "source": "doc/LICENSE.mpi",
+    "local": "references/upstream/doc/LICENSE.mpi",
+    "bytes": 260,
+    "sha256": "99ead42943d13310977523b04e03d5d8d6263b22a3e3ea639f4a13c1f32f84d8"
+  },
+  {
+    "source": "doc/README",
+    "local": "references/upstream/doc/README",
+    "bytes": 12,
+    "sha256": "dbcc210d7f4962499db6d4cfa18658e26d05ee700c962a811cac911f095e22fd"
+  },
+  {
+    "source": "doc/README-Armory",
+    "local": "references/upstream/doc/README-Armory",
+    "bytes": 4285,
+    "sha256": "f8982e4fdb74ba51d5e9dec5a180592c6c79c8177ea1d4601605c7f0242c71e4"
+  },
+  {
+    "source": "doc/README-CUDA",
+    "local": "references/upstream/doc/README-CUDA",
+    "bytes": 504,
+    "sha256": "fcd434ee0a299f9b37bea2339f85006c2ebee502597a155bc90d245207b8abd4"
+  },
+  {
+    "source": "doc/README-DISTROS",
+    "local": "references/upstream/doc/README-DISTROS",
+    "bytes": 5664,
+    "sha256": "6babb67b2e6d26fb8324033878f020c406b384ca57c78011006be7c5671d2365"
+  },
+  {
+    "source": "doc/README-ENCDataVault.md",
+    "local": "references/upstream/doc/README-ENCDataVault.md",
+    "bytes": 1116,
+    "sha256": "2929e116e5245cebdda5bf27d3360be20a2f4952c873033d2cfff31c5c9dc0dd"
+  },
+  {
+    "source": "doc/README-MIC",
+    "local": "references/upstream/doc/README-MIC",
+    "bytes": 2953,
+    "sha256": "fc9b00a1f879df402e1fb9d1bb79331da04afe770a7ac3e5f4160cd49f5b8796"
+  },
+  {
+    "source": "doc/README-OPENCL",
+    "local": "references/upstream/doc/README-OPENCL",
+    "bytes": 9240,
+    "sha256": "7e42fd26af5b0c5d04c6d54e1f871277147e66f17926385c6b983bd9a926e750"
+  },
+  {
+    "source": "doc/README-PDF",
+    "local": "references/upstream/doc/README-PDF",
+    "bytes": 276,
+    "sha256": "83f30f37fb86c20dc6c4cbd60ca339224868199839641d58a98709e5ff080763"
+  },
+  {
+    "source": "doc/README-PST",
+    "local": "references/upstream/doc/README-PST",
+    "bytes": 343,
+    "sha256": "3a25d10621c5ef231b604e8f7c94c9b31f0634b1d8f9b0e31531a9082d49c550"
+  },
+  {
+    "source": "doc/README-TACACS+",
+    "local": "references/upstream/doc/README-TACACS+",
+    "bytes": 2153,
+    "sha256": "07fb04a72540af2afa0acaa8e6cbade3ae1d58aa08493165a3f16f914946cece"
+  },
+  {
+    "source": "doc/README-ZIP",
+    "local": "references/upstream/doc/README-ZIP",
+    "bytes": 270,
+    "sha256": "09b59eca7be29a674b3f08567f4e72f186d4461d809cdabdada1e7b4fe5fecf0"
+  },
+  {
+    "source": "doc/README-ZTEX",
+    "local": "references/upstream/doc/README-ZTEX",
+    "bytes": 3694,
+    "sha256": "6f53d2cc8f96271ab8be543284f901520651ac3199bcad2694b0e5a845d015ea"
+  },
+  {
+    "source": "doc/README-krb5-18-23",
+    "local": "references/upstream/doc/README-krb5-18-23",
+    "bytes": 1746,
+    "sha256": "a874422197e4d59a56e0f1a3ed9da49ec56e56856299d64c26c57a22018371c0"
+  },
+  {
+    "source": "doc/README-mosquitto.md",
+    "local": "references/upstream/doc/README-mosquitto.md",
+    "bytes": 5144,
+    "sha256": "d56533f23a570455511d1c4b07c1a2be8fbb14be8e756daf21124968049622a7"
+  },
+  {
+    "source": "doc/README.7z2john.md",
+    "local": "references/upstream/doc/README.7z2john.md",
+    "bytes": 502,
+    "sha256": "ba2d9828d5c873b15b7db725d406194de28dd3bae2723146d7654527fc0bc7db"
+  },
+  {
+    "source": "doc/README.Apple_DMG",
+    "local": "references/upstream/doc/README.Apple_DMG",
+    "bytes": 323,
+    "sha256": "24e766e53bd26398ccc8746df69aa673d00ad05e38e3012b9a9180653aa70a48"
+  },
+  {
+    "source": "doc/README.BitLocker",
+    "local": "references/upstream/doc/README.BitLocker",
+    "bytes": 5487,
+    "sha256": "48355f6eeba2d40be9390688f422dbf72dd54afdebb8399f22df5dd7b860a971"
+  },
+  {
+    "source": "doc/README.Ethereum",
+    "local": "references/upstream/doc/README.Ethereum",
+    "bytes": 562,
+    "sha256": "e2c1f64efa884374ec5b3dafce5ca51f8fe00a6dfbd1b3c8eb33e5505e66bddd"
+  },
+  {
+    "source": "doc/README.FileVault2",
+    "local": "references/upstream/doc/README.FileVault2",
+    "bytes": 2543,
+    "sha256": "2a40dc202b1fc0fab3388650ad08c12ea10288d13e08ba2631e29520ad705ecb"
+  },
+  {
+    "source": "doc/README.FreeBSD",
+    "local": "references/upstream/doc/README.FreeBSD",
+    "bytes": 150,
+    "sha256": "e7a5112987dd16ad002bd90abc933886b581ff48052c96d00d9eed26a4e0211b"
+  },
+  {
+    "source": "doc/README.IBM_AS400",
+    "local": "references/upstream/doc/README.IBM_AS400",
+    "bytes": 4089,
+    "sha256": "79b7fa07f79d11ce373b7240a5140a03e294bf505fcc312a88a4c705187d72f5"
+  },
+  {
+    "source": "doc/README.LUKS",
+    "local": "references/upstream/doc/README.LUKS",
+    "bytes": 1264,
+    "sha256": "c37890e9c28ddbf6ef06434029dee8485a32aa81ad35c5a2d1d5340959819d8b"
+  },
+  {
+    "source": "doc/README.LotusNotes",
+    "local": "references/upstream/doc/README.LotusNotes",
+    "bytes": 459,
+    "sha256": "f31ee4a01e717a3deb522d41429a4a63d3064e9e9e0aa9736007e9795cfbf5fa"
+  },
+  {
+    "source": "doc/README.MinGW",
+    "local": "references/upstream/doc/README.MinGW",
+    "bytes": 1073,
+    "sha256": "aa7ade743a8d06e7a7092459270d2f7f919fb6fc968cb853fc80644a6871f2d3"
+  },
+  {
+    "source": "doc/README.RACF",
+    "local": "references/upstream/doc/README.RACF",
+    "bytes": 462,
+    "sha256": "56757062ae67b7b12ea90f2f9092535af88df253876a25fa73d3a3997448d38c"
+  },
+  {
+    "source": "doc/README.Tezos",
+    "local": "references/upstream/doc/README.Tezos",
+    "bytes": 841,
+    "sha256": "b425964646bf48723eaada449cd9c2987e00f89b55b4c8164b77f3e67d3c2aa3"
+  },
+  {
+    "source": "doc/README.apex",
+    "local": "references/upstream/doc/README.apex",
+    "bytes": 1730,
+    "sha256": "ee109de67169060772304e9adcad8f62128650d58e61a9ca63789f8f68d38350"
+  },
+  {
+    "source": "doc/README.bash-completion",
+    "local": "references/upstream/doc/README.bash-completion",
+    "bytes": 19541,
+    "sha256": "94f2e1fbd4be33329af36256947cb514690ed9751243394e0c67c1873553800a"
+  },
+  {
+    "source": "doc/README.bitcoin",
+    "local": "references/upstream/doc/README.bitcoin",
+    "bytes": 3346,
+    "sha256": "78400eb0fea12c3155cd3a10fb74f7681a32ed175f841c1c55a79ee82ab11232"
+  },
+  {
+    "source": "doc/README.coding-style",
+    "local": "references/upstream/doc/README.coding-style",
+    "bytes": 5546,
+    "sha256": "b5839cf18632e2d478ecde443dfa5f79f36cdc0f10e7809fa8f13c378f26a71c"
+  },
+  {
+    "source": "doc/README.cprepair",
+    "local": "references/upstream/doc/README.cprepair",
+    "bytes": 889,
+    "sha256": "ea6592f8bc0d8aeaca66a06d5a1792ac756297526eea73ad062bd24a06beb9bb"
+  },
+  {
+    "source": "doc/README.format-epi",
+    "local": "references/upstream/doc/README.format-epi",
+    "bytes": 1066,
+    "sha256": "1595662a6cb4c01e6a9b1fb75039d291936580ef4146593e4d5c5c173a9e17cb"
+  },
+  {
+    "source": "doc/README.gpg",
+    "local": "references/upstream/doc/README.gpg",
+    "bytes": 444,
+    "sha256": "515b76c5cec64ce00faeccbf6fa67c52c6391d8ddf3010bc11f56611b19ed630"
+  },
+  {
+    "source": "doc/README.ios7",
+    "local": "references/upstream/doc/README.ios7",
+    "bytes": 657,
+    "sha256": "511b52e4073e314187d3f725aa2394ca25b7d02cd56d741e64f31174c945cbb4"
+  },
+  {
+    "source": "doc/README.keychain",
+    "local": "references/upstream/doc/README.keychain",
+    "bytes": 285,
+    "sha256": "a106069d3848a5b892df1d91fd5abc6c9dbebbd8295a70ddc51ba6ee165d0efc"
+  },
+  {
+    "source": "doc/README.keyring",
+    "local": "references/upstream/doc/README.keyring",
+    "bytes": 262,
+    "sha256": "22cc5ca74836167b0477d47c6de4c33833b65b7fd9a0f3dfbdd2ffe89a6825d1"
+  },
+  {
+    "source": "doc/README.keystore",
+    "local": "references/upstream/doc/README.keystore",
+    "bytes": 344,
+    "sha256": "3ebce95b6c600ef8b441f6755c2eabee8df61aaa35c11f92c2821a83442d0d89"
+  },
+  {
+    "source": "doc/README.krb5tgs-17-18-23.md",
+    "local": "references/upstream/doc/README.krb5tgs-17-18-23.md",
+    "bytes": 5027,
+    "sha256": "431aa30a678691ce2279f52a91df8414b6b663192f57d5c82246405dda1accc4"
+  },
+  {
+    "source": "doc/README.kwallet",
+    "local": "references/upstream/doc/README.kwallet",
+    "bytes": 241,
+    "sha256": "e98a9f92470452d78174bd01626af25e3c240397dd83f06d183e359fe3465d2c"
+  },
+  {
+    "source": "doc/README.librexgen",
+    "local": "references/upstream/doc/README.librexgen",
+    "bytes": 3773,
+    "sha256": "c83abf5e1354839a5211484a54ec765cfbd448efd5b3718db3cc0f3186e844c7"
+  },
+  {
+    "source": "doc/README.mozilla",
+    "local": "references/upstream/doc/README.mozilla",
+    "bytes": 339,
+    "sha256": "76f1fc92841ebe69f873d42a2c9fa6acad85e1ea286899a13baa2c29f3a19d61"
+  },
+  {
+    "source": "doc/README.mpi",
+    "local": "references/upstream/doc/README.mpi",
+    "bytes": 9624,
+    "sha256": "79cbc44b5ff6cae92d03d67b0879e424edc2df62fee61509e45341f1ebbe7ffa"
+  },
+  {
+    "source": "doc/README.pwsafe",
+    "local": "references/upstream/doc/README.pwsafe",
+    "bytes": 345,
+    "sha256": "b5527b30b07b5689fa8b6f2bcb2a1aa64aee34d2a54a99321cbfd48b279e3ddd"
+  },
+  {
+    "source": "doc/README.restic",
+    "local": "references/upstream/doc/README.restic",
+    "bytes": 283,
+    "sha256": "c3396177157ae00c9970d03d11bca30ebba8b3f53ee1f3d282fa17beac24d699"
+  },
+  {
+    "source": "doc/README.ssh",
+    "local": "references/upstream/doc/README.ssh",
+    "bytes": 195,
+    "sha256": "6f3b1f7c95189a43f62fe4dde50c20f061efec40bdc93719facb716b0d0b02d5"
+  },
+  {
+    "source": "doc/SHOW_FORMATS.md",
+    "local": "references/upstream/doc/SHOW_FORMATS.md",
+    "bytes": 10657,
+    "sha256": "4fc985d06f161dfdfa0ea42a236223c68fca7296cefbf85c4bc6ffd432971321"
+  },
+  {
+    "source": "doc/SecureMode-tutorial.md",
+    "local": "references/upstream/doc/SecureMode-tutorial.md",
+    "bytes": 1282,
+    "sha256": "473b79aa72daddcd0551773247cb517fb14d7811d09d460efc5f824362344f6c"
+  },
+  {
+    "source": "doc/extras/HACKING.md",
+    "local": "references/upstream/doc/extras/HACKING.md",
+    "bytes": 3031,
+    "sha256": "f77fb46e38d2b1d92cfb376cad8dfca8d0f809f04cb7a26828a20421d3795a4f"
+  },
+  {
+    "source": "run/bip-0039/bip-0039-wordlists.md",
+    "local": "references/upstream/run/bip-0039/bip-0039-wordlists.md",
+    "bytes": 4952,
+    "sha256": "9ed0ac7ed74ac3a0b4e3275843bf0a8a305aaeca95c8df24aa3cbca9ecfe4ec3"
+  },
+  {
+    "source": "run/ccl_chrome_indexeddb/LICENSE",
+    "local": "references/upstream/run/ccl_chrome_indexeddb/LICENSE",
+    "bytes": 1053,
+    "sha256": "a6daf6d2f098cd2cd25a79fa30daacc92e25352ab0b9491008c33acaa723cdaa"
+  },
+  {
+    "source": "run/ccl_chrome_indexeddb/README.md",
+    "local": "references/upstream/run/ccl_chrome_indexeddb/README.md",
+    "bytes": 5934,
+    "sha256": "d9dd08570e8b506e44c7f7565e2f730f3a318861b841d4bc0f8898d96b587432"
+  },
+  {
+    "source": "run/dns/README.txt",
+    "local": "references/upstream/run/dns/README.txt",
+    "bytes": 104,
+    "sha256": "d8f0f4c391f9f95223e20dc35c40d0d626e54f8a63999672a7e882f9b986afc9"
+  },
+  {
+    "source": "run/opencl/blake2_mjosref/LICENSE",
+    "local": "references/upstream/run/opencl/blake2_mjosref/LICENSE",
+    "bytes": 6555,
+    "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+  },
+  {
+    "source": "run/opencl/blake2_mjosref/README.md",
+    "local": "references/upstream/run/opencl/blake2_mjosref/README.md",
+    "bytes": 599,
+    "sha256": "46659e2f828356268677972c27ce42df624d921b3881360600863d0b9b9c0ad0"
+  },
+  {
+    "source": "run/opencl/ed25519-donna/README",
+    "local": "references/upstream/run/opencl/ed25519-donna/README",
+    "bytes": 528,
+    "sha256": "5f2f3076f17ffc3523fabdaec49f1f85a6855dac4cb335c275229178a6c75c00"
+  },
+  {
+    "source": "run/requirements.txt",
+    "local": "references/upstream/run/requirements.txt",
+    "bytes": 139,
+    "sha256": "0ab0e01a983c9dc75ef40edef7465311042273bac4f9c6007e784a6b26bfe952"
+  },
+  {
+    "source": "src/packaging/readme.md",
+    "local": "references/upstream/src/packaging/readme.md",
+    "bytes": 284,
+    "sha256": "63cb0481d485230b586dc4e45dde4da6400fdb8f9b8ce51df8d582b62194b7ec"
+  },
+  {
+    "source": "src/poly1305-donna/README.md",
+    "local": "references/upstream/src/poly1305-donna/README.md",
+    "bytes": 4239,
+    "sha256": "1258ed3cabd7393b15ea7fb34dbefd0b17ed178dfb0af943fcfa71a3877d6690"
+  },
+  {
+    "source": "src/yescrypt/Makefile",
+    "local": "references/upstream/src/yescrypt/Makefile",
+    "bytes": 2814,
+    "sha256": "fdae74a4213987dca610c819a82ad7aaebfefdd1d72b594ce2913bf622de8ea5"
+  },
+  {
+    "source": "src/yescrypt/README",
+    "local": "references/upstream/src/yescrypt/README",
+    "bytes": 7808,
+    "sha256": "9290001f3cf359057e7639d0d0813036d4a17d85143f69bc565a7a7354fa196f"
+  },
+  {
+    "source": "src/ztex/ez-usb/README",
+    "local": "references/upstream/src/ztex/ez-usb/README",
+    "bytes": 776,
+    "sha256": "742ca08373381a85d0fce3d578d250a3ffc456e6e0881c6b8006821074c7120c"
+  },
+  {
+    "source": "src/ztex/fpga-bcrypt/README.md",
+    "local": "references/upstream/src/ztex/fpga-bcrypt/README.md",
+    "bytes": 5320,
+    "sha256": "559ad872fec0169bfa4948caad08355669b87ffc3d9be8b9f1fb5f3c1c8b7797"
+  },
+  {
+    "source": "src/ztex/fpga-descrypt/README.md",
+    "local": "references/upstream/src/ztex/fpga-descrypt/README.md",
+    "bytes": 5884,
+    "sha256": "986cd257af42f09eebf53413753dd9b9d2fba7a396026871f8a18f53660c5299"
+  },
+  {
+    "source": "src/ztex/fpga-md5crypt/README.md",
+    "local": "references/upstream/src/ztex/fpga-md5crypt/README.md",
+    "bytes": 10536,
+    "sha256": "4b3c6a8cb804e550d31872b0cc231cd43210a5c2d901e8c24ae3fd4d1a9657e5"
+  },
+  {
+    "source": "src/ztex/fpga-sha256crypt/CHANGES.md",
+    "local": "references/upstream/src/ztex/fpga-sha256crypt/CHANGES.md",
+    "bytes": 12365,
+    "sha256": "cf1cc78a2fc3ad1edb0d82d2959e3aeb1d31a1a1974fd5d8bb2c39db3bd4026b"
+  },
+  {
+    "source": "src/ztex/fpga-sha256crypt/README.md",
+    "local": "references/upstream/src/ztex/fpga-sha256crypt/README.md",
+    "bytes": 12447,
+    "sha256": "7d8460cfc45ca66ca76f31d484e658f325e206ebc53056a33f050e16fb1ce8ef"
+  },
+  {
+    "source": "src/ztex/fpga-sha512crypt/README.md",
+    "local": "references/upstream/src/ztex/fpga-sha512crypt/README.md",
+    "bytes": 10617,
+    "sha256": "a0dd2ac5b1cd358a7893e31f51486ef52799e407b7619e6c56b1ae54e7526f38"
+  }
+]

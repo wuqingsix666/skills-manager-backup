@@ -1,0 +1,164 @@
+[
+  {
+    "source": ".devcontainer/Dockerfile",
+    "local": "references/upstream/.devcontainer/Dockerfile",
+    "bytes": 4470,
+    "sha256": "99e48b1dca0d4f4da2cb91f529b6d803429a52af1a996d2597331a5030243c94"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 4577,
+    "sha256": "f3469e48c0633072b869da7f80eb4f8e3c20b47cc13318b969e85a8ce5e16268"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 894,
+    "sha256": "e087bffb87ad4b5ac99ec1962a8bc7b60c1d20839c053b40c9ccfa3da5fb5c92"
+  },
+  {
+    "source": ".pre-commit-config.yaml",
+    "local": "references/upstream/.pre-commit-config.yaml",
+    "bytes": 1171,
+    "sha256": "f83adcb46c37c3a68a53c724caa6790780d54c5e88f2a5214e8db771ae3e85ba"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 1929,
+    "sha256": "2101c1daa7ae76a7b7cf5029c210a0a471e9aeaba068f643c38f6db4e2c0613c"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 18009,
+    "sha256": "fc51fd3a97223f2fd47b057202d4a6b0daaedf23b5a1f5ff8723c192fc1e021d"
+  },
+  {
+    "source": "LICENSE.OpenSSL",
+    "local": "references/upstream/LICENSE.OpenSSL",
+    "bytes": 6279,
+    "sha256": "81d5872403d0f080f0e2ba0ff305023eab07245691704e93b6bd1b144a20d9e1"
+  },
+  {
+    "source": "README",
+    "local": "references/upstream/README",
+    "bytes": 6999,
+    "sha256": "207bec6c492b6db22a6d38f47f20867ddabc05f390ebb5b6ca1e890bfbc92bb1"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 23634,
+    "sha256": "7479198810b46cf2667572b49dd6e856d7e22cb04cafa667b538bdad901c6b40"
+  },
+  {
+    "source": "SECURITY.md",
+    "local": "references/upstream/SECURITY.md",
+    "bytes": 3039,
+    "sha256": "1f5b67fd1ddd72490514591e82c42ce6f6fa89994e480f33f076b67b05d5d632"
+  },
+  {
+    "source": "autogen.sh",
+    "local": "references/upstream/autogen.sh",
+    "bytes": 3261,
+    "sha256": "8d7461f6773ee7c4013e893b7c5463d0dd96b65434a6d6b2fc988cebea081221"
+  },
+  {
+    "source": "centos_autotools.sh",
+    "local": "references/upstream/centos_autotools.sh",
+    "bytes": 2507,
+    "sha256": "60c4c75b1c75ce2eb0abbf4a58492a6cfdb00aa09d0ee4ac51b15a9dd3daa25d"
+  },
+  {
+    "source": "contrib/airpcap/Makefile",
+    "local": "references/upstream/contrib/airpcap/Makefile",
+    "bytes": 444,
+    "sha256": "ee7daa8f224012c42da4891d9c592f744254eb2eeed8487492c32d0761d50bb1"
+  },
+  {
+    "source": "contrib/commview/Makefile",
+    "local": "references/upstream/contrib/commview/Makefile",
+    "bytes": 265,
+    "sha256": "d4fb0218070730cb52e91a1a28703a6fcf52d8acb53f8785817632f2ddd377d5"
+  },
+  {
+    "source": "contrib/peek/Makefile",
+    "local": "references/upstream/contrib/peek/Makefile",
+    "bytes": 240,
+    "sha256": "be0eb62a1a59d0a2075050837c94731eeabf1a1c0962b57fc08683ac72fac6e1"
+  },
+  {
+    "source": "docker_package_install.sh",
+    "local": "references/upstream/docker_package_install.sh",
+    "bytes": 13420,
+    "sha256": "a9170070d4ecf05a78b2dd307d8c3080ef5a0678d5ff378cf6a711858b047142"
+  },
+  {
+    "source": "lib/radiotap/COPYING",
+    "local": "references/upstream/lib/radiotap/COPYING",
+    "bytes": 820,
+    "sha256": "716053d9fdfe7cf567014170d02db740d5af96d476320e5b32bc9468553de01c"
+  },
+  {
+    "source": "patches/wpe/freeradius-wpe/Dockerfile",
+    "local": "references/upstream/patches/wpe/freeradius-wpe/Dockerfile",
+    "bytes": 2489,
+    "sha256": "2f06825d400dab8dfb8bf47786c366475f6900c8a50290da2dbb91c152ad71d7"
+  },
+  {
+    "source": "patches/wpe/freeradius-wpe/README.md",
+    "local": "references/upstream/patches/wpe/freeradius-wpe/README.md",
+    "bytes": 1998,
+    "sha256": "78503fdf165fe9cfff2638ed7d917d5605685b504d06afc4d32d0156a3caa59c"
+  },
+  {
+    "source": "patches/wpe/hostapd-wpe/Dockerfile",
+    "local": "references/upstream/patches/wpe/hostapd-wpe/Dockerfile",
+    "bytes": 1838,
+    "sha256": "0f9d0bf578b5a58cb0ca90c49325e45057c7044d68f01675a007294abd46e996"
+  },
+  {
+    "source": "patches/wpe/hostapd-wpe/README.md",
+    "local": "references/upstream/patches/wpe/hostapd-wpe/README.md",
+    "bytes": 6511,
+    "sha256": "cd356984435ffdb8b7d2bcc2226bb344241fc53c4cc2c21bd1b0c4555bc40ff9"
+  },
+  {
+    "source": "scripts/airdrop-ng/README",
+    "local": "references/upstream/scripts/airdrop-ng/README",
+    "bytes": 5179,
+    "sha256": "7a678c665e86114e1ad2159170e396507b97aeda6c6d910962297340394eb912"
+  },
+  {
+    "source": "scripts/airdrop-ng/doc/Apple.sample.txt",
+    "local": "references/upstream/scripts/airdrop-ng/doc/Apple.sample.txt",
+    "bytes": 314,
+    "sha256": "1fb297b556e9758c232bcb71079b81a32935f10d95612b09fc7e53a001ad261e"
+  },
+  {
+    "source": "scripts/airgraph-ng/README",
+    "local": "references/upstream/scripts/airgraph-ng/README",
+    "bytes": 1479,
+    "sha256": "f9153ab5ad6721477ebeed0124018d1a2e40e9417d948387f5de327d2cb84988"
+  },
+  {
+    "source": "scripts/airgraph-ng/lib/Makefile",
+    "local": "references/upstream/scripts/airgraph-ng/lib/Makefile",
+    "bytes": 307,
+    "sha256": "ec4ef267eb470c557f2c56de82f6b804530ec17d2fcda43d5985ef8bbe0c2dfb"
+  },
+  {
+    "source": "scripts/versuck-ng/README",
+    "local": "references/upstream/scripts/versuck-ng/README",
+    "bytes": 204,
+    "sha256": "fec88d9c21502358bb80435e997597147769d6f8de1d843620e070597d0bbaed"
+  },
+  {
+    "source": "test/cryptounittest/README",
+    "local": "references/upstream/test/cryptounittest/README",
+    "bytes": 2104,
+    "sha256": "27cb40636564a9f4ce20f71589a417a55ad7fff3708e63e302fa4b5694fc1280"
+  }
+]

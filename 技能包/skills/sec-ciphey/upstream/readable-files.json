@@ -1,0 +1,374 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 671,
+    "sha256": "9f9d18ff4afb162faf783d2e3b4b75bcb5e18ecbb7a05a314104368e7672f2db"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 595,
+    "sha256": "1f48c52f209a971b8e7eae4120144d28fcf8ee38a7778a7b4d8cf1ab356617d2"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/proposal--large-feature--large-idea-.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/proposal--large-feature--large-idea-.md",
+    "bytes": 162,
+    "sha256": "720511f0dac9c9c8c1f7a2821af147fe9f019bb005b72c374eb58c605321610d"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/technical-debt.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/technical-debt.md",
+    "bytes": 217,
+    "sha256": "c4101677113c1754ac8375034f24731f1feb504eefc15504bad32d5f270a7838"
+  },
+  {
+    "source": "Cargo.toml",
+    "local": "references/upstream/Cargo.toml",
+    "bytes": 4475,
+    "sha256": "1be74178f549e1eb2649a8d623f6a16ed8492ca9a8278310f42ab0dfea2519eb"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 509,
+    "sha256": "5105b2dd23b239982ad542886530cdb16ec9432e76bcec95edfa766ff588f319"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 1079,
+    "sha256": "3449bc6bc62a1648dbb60f73b18a879d07ecc2d5d7b6097ebcf9156ed32c3c00"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 22557,
+    "sha256": "ac9e8fe0be632b33b649d748d6cebd014306691e86beb0dc1c8e53c1c94e5d5f"
+  },
+  {
+    "source": "SECURITY.md",
+    "local": "references/upstream/SECURITY.md",
+    "bytes": 604,
+    "sha256": "1b846430e9f634da4919844351178914667bf88cc6a1fdc277321a193fd565ee"
+  },
+  {
+    "source": "benches/README.md",
+    "local": "references/upstream/benches/README.md",
+    "bytes": 5534,
+    "sha256": "2f3c14c7d97cea637516933c9de4ad6d17ff6d9bd8eb0d4c00d09f8b130ddc6a"
+  },
+  {
+    "source": "docs/README.md",
+    "local": "references/upstream/docs/README.md",
+    "bytes": 2581,
+    "sha256": "8e794a613f3482ac4abc588a57670f1ae862de97602b79f8953a0c3b2297934b"
+  },
+  {
+    "source": "docs/ares_architecture.md",
+    "local": "references/upstream/docs/ares_architecture.md",
+    "bytes": 7942,
+    "sha256": "98450367a02075c68e6608254b4eb6be37d5d70106a4a1742542b02bd6948ef7"
+  },
+  {
+    "source": "docs/ares_overview.md",
+    "local": "references/upstream/docs/ares_overview.md",
+    "bytes": 7098,
+    "sha256": "67fcb3cc48268c4e6bcd0f0c10042de4610f4e1ebdc81306b7223c7ed2bc007c"
+  },
+  {
+    "source": "docs/astar.md",
+    "local": "references/upstream/docs/astar.md",
+    "bytes": 6829,
+    "sha256": "a25bf5d46de417d6822c2bf024d46ea2b1e05f01840f802b872ee24ebbe485d9"
+  },
+  {
+    "source": "docs/astar_algorithm_improvements.md",
+    "local": "references/upstream/docs/astar_algorithm_improvements.md",
+    "bytes": 7394,
+    "sha256": "3f02035c7a4faa7d194a9f771cd96e622d9bd43cb8d2aa3ebd7b0b62c3b0f072"
+  },
+  {
+    "source": "docs/astar_decoder_specific_nodes.md",
+    "local": "references/upstream/docs/astar_decoder_specific_nodes.md",
+    "bytes": 5234,
+    "sha256": "06985c51166cabc2e45aa9b41a97dc07bdedc1bbe511c5f47f9fe7a208d4c57c"
+  },
+  {
+    "source": "docs/astar_human_checker_improvements.md",
+    "local": "references/upstream/docs/astar_human_checker_improvements.md",
+    "bytes": 10136,
+    "sha256": "783369aaf1d71e288e35a5a412acdaabc5188a9ebe6a43fd55854239c4a88dd2"
+  },
+  {
+    "source": "docs/astar_node_with_decoder_implementation_plan.md",
+    "local": "references/upstream/docs/astar_node_with_decoder_implementation_plan.md",
+    "bytes": 16866,
+    "sha256": "494e2b45c99d7edf07152c7533ad93c0f76472fb020e13883028fb1bb92fa797"
+  },
+  {
+    "source": "docs/benchmarks.md",
+    "local": "references/upstream/docs/benchmarks.md",
+    "bytes": 11946,
+    "sha256": "c82202420c498f1d71c544c12c29a32e13eec5c3b618ae9413edd5ebc0a6bf27"
+  },
+  {
+    "source": "docs/changes/2024-03-11-fix-duplicate-human-prompts.md",
+    "local": "references/upstream/docs/changes/2024-03-11-fix-duplicate-human-prompts.md",
+    "bytes": 2329,
+    "sha256": "b2d3df0cd64c3d150c139c9036d2d5f50688791024fa05ef37b164a36a7df207"
+  },
+  {
+    "source": "docs/changes/2024-03-21-add-vigenere-decoder.md",
+    "local": "references/upstream/docs/changes/2024-03-21-add-vigenere-decoder.md",
+    "bytes": 1473,
+    "sha256": "58ad2dca58fb7abc5adcac17140acccbf8786154c92a4a370f2bece971796092"
+  },
+  {
+    "source": "docs/changes/2024-07-01-wordlist-checker.md",
+    "local": "references/upstream/docs/changes/2024-07-01-wordlist-checker.md",
+    "bytes": 1631,
+    "sha256": "54ce9559ce841983ed3c0ec96ec97eeebf487d4129222189bd8823612cbda423"
+  },
+  {
+    "source": "docs/changes/2024-07-02-sensitivity-trait.md",
+    "local": "references/upstream/docs/changes/2024-07-02-sensitivity-trait.md",
+    "bytes": 1918,
+    "sha256": "a191080254d785604d96bcd32313d802d7a6d2b09bd884bdcbdf96df4728bdb3"
+  },
+  {
+    "source": "docs/changes/2024-07-10-astar-refactor.md",
+    "local": "references/upstream/docs/changes/2024-07-10-astar-refactor.md",
+    "bytes": 1472,
+    "sha256": "f0ea5163c5f8dbb91293e417ce43bfe890e06b621881e9286b3f0cf79b7c18f4"
+  },
+  {
+    "source": "docs/changes/2024-07-10-astar-simplified-heuristic-rewrite.md",
+    "local": "references/upstream/docs/changes/2024-07-10-astar-simplified-heuristic-rewrite.md",
+    "bytes": 5637,
+    "sha256": "2333939193250657057cbb56840fe62f986488cbcd34d98f9e30f91bddc003d4"
+  },
+  {
+    "source": "docs/changes/2024-07-10-astar-simplified-heuristic.md",
+    "local": "references/upstream/docs/changes/2024-07-10-astar-simplified-heuristic.md",
+    "bytes": 15744,
+    "sha256": "933572443a24b57cd2a8cc59691e769232b690f4b9295931eb2ac1216ce9c2ab"
+  },
+  {
+    "source": "docs/changes/2024-07-10-improve-string-pruning.md",
+    "local": "references/upstream/docs/changes/2024-07-10-improve-string-pruning.md",
+    "bytes": 1645,
+    "sha256": "567ae46f891db4674769064a7c0101c0dad6b5182be2e6eb0aaeb746fb50da72"
+  },
+  {
+    "source": "docs/changes/2024-07-10-remove-cipher-mapping.md",
+    "local": "references/upstream/docs/changes/2024-07-10-remove-cipher-mapping.md",
+    "bytes": 1277,
+    "sha256": "82af24153f3c71406305a8b4804cd433c0f3281619438340972fb308312752fa"
+  },
+  {
+    "source": "docs/changes/2024-07-10-remove-decoder-popularity.md",
+    "local": "references/upstream/docs/changes/2024-07-10-remove-decoder-popularity.md",
+    "bytes": 1491,
+    "sha256": "288a6b32485e489fd682e7128cfedff70c18ab0fad6899f4f02427db03341c7e"
+  },
+  {
+    "source": "docs/changes/2024-07-10-wait-athena-checker.md",
+    "local": "references/upstream/docs/changes/2024-07-10-wait-athena-checker.md",
+    "bytes": 2306,
+    "sha256": "92095a76f78e45e0a7b6ecb35e97d5ec89a3228863de210305e92add415a27a9"
+  },
+  {
+    "source": "docs/changes/wordlist.md",
+    "local": "references/upstream/docs/changes/wordlist.md",
+    "bytes": 16372,
+    "sha256": "fa8e06ad171ef25684dd8fc0d14cc8848ae369157747dcd047f95855a831922f"
+  },
+  {
+    "source": "docs/config_file_implementation_plan.md",
+    "local": "references/upstream/docs/config_file_implementation_plan.md",
+    "bytes": 5889,
+    "sha256": "7a2083bc0de7c844ae0a54f05ba4fdff40dc403cd072bee3d10bc5f060180185"
+  },
+  {
+    "source": "docs/database_implementation.md",
+    "local": "references/upstream/docs/database_implementation.md",
+    "bytes": 4852,
+    "sha256": "385f45412e1ced640cd67d6a3adeb5d480fed714dff3362e0b504b1c819704fd"
+  },
+  {
+    "source": "docs/enhanced_detection_plan.md",
+    "local": "references/upstream/docs/enhanced_detection_plan.md",
+    "bytes": 10390,
+    "sha256": "62839fba34937794325c4df846dd8216145539ab2d685f41d91f792f273fa69e"
+  },
+  {
+    "source": "docs/first_run_implementation_plan.md",
+    "local": "references/upstream/docs/first_run_implementation_plan.md",
+    "bytes": 5550,
+    "sha256": "576e34bfb604d510d8a153290c43c09f4a7142b4b6adcbe35f566016623340e0"
+  },
+  {
+    "source": "docs/hash_crack_decoder_plan.md",
+    "local": "references/upstream/docs/hash_crack_decoder_plan.md",
+    "bytes": 17584,
+    "sha256": "9983d96a6d90d173822e1881ce72ef1bc9dcce50f3e16b01d23544eb21eb528b"
+  },
+  {
+    "source": "docs/incident_response.md",
+    "local": "references/upstream/docs/incident_response.md",
+    "bytes": 148,
+    "sha256": "1a76791df641e9c9bcebdb07c3a0f596c15310f0bb0d0cff71757ac044573ac1"
+  },
+  {
+    "source": "docs/invisible_characters.md",
+    "local": "references/upstream/docs/invisible_characters.md",
+    "bytes": 3242,
+    "sha256": "1339ae19998745c4809e7e9bc057d5f227515939856218299c731bcb102b15f5"
+  },
+  {
+    "source": "docs/package-managers.md",
+    "local": "references/upstream/docs/package-managers.md",
+    "bytes": 467,
+    "sha256": "fed1aa2ff4dc8254042d5fff447d30cf1b14e46886feace128e288bfc8fae71f"
+  },
+  {
+    "source": "docs/parallel_astar_implementation.md",
+    "local": "references/upstream/docs/parallel_astar_implementation.md",
+    "bytes": 22678,
+    "sha256": "cab92765aefa03d66426bf0ba158dce5dd125580de8c478dd298178cf08e671a"
+  },
+  {
+    "source": "docs/parallel_astar_implementation_clarifications.md",
+    "local": "references/upstream/docs/parallel_astar_implementation_clarifications.md",
+    "bytes": 4300,
+    "sha256": "c1ff754b9128607fec9c114744b8c18278f5bfd6e9d93031aaedcfec919429e1"
+  },
+  {
+    "source": "docs/parallel_astar_search.md",
+    "local": "references/upstream/docs/parallel_astar_search.md",
+    "bytes": 5976,
+    "sha256": "c38b0f2b1be1dbb3e3a4b3da913c3924838b2d334e4135122bb04a0a3797dc05"
+  },
+  {
+    "source": "docs/parallelization.md",
+    "local": "references/upstream/docs/parallelization.md",
+    "bytes": 6211,
+    "sha256": "f03c1091b95292d7757902ed193a7835cedec8818caa6d3cfcb61f59b1bba9b7"
+  },
+  {
+    "source": "docs/plaintext_identification.md",
+    "local": "references/upstream/docs/plaintext_identification.md",
+    "bytes": 9022,
+    "sha256": "888313c99722fd7ec14d37f60f70bb6a86330afa202d6a76c6638bdbbec67cb5"
+  },
+  {
+    "source": "docs/sensitivity.md",
+    "local": "references/upstream/docs/sensitivity.md",
+    "bytes": 2190,
+    "sha256": "6e6afbc8aaed19018de0ff42672406eebcbc638e12cf73f9625444225598f5e2"
+  },
+  {
+    "source": "docs/storage.md",
+    "local": "references/upstream/docs/storage.md",
+    "bytes": 1782,
+    "sha256": "0e79d24ce969058f5d5257dda05ce195e2fd774b1f409114a8947d1653064e8d"
+  },
+  {
+    "source": "docs/threat_model.md",
+    "local": "references/upstream/docs/threat_model.md",
+    "bytes": 118,
+    "sha256": "9b9d81c33e8199eb07ec5e7d1bc39f4cbed950c8559c2c85c2d04510f1836db3"
+  },
+  {
+    "source": "docs/using_ares.md",
+    "local": "references/upstream/docs/using_ares.md",
+    "bytes": 7723,
+    "sha256": "0946a888b5011e05b70d8adb8a6db8bf89e6cba9e977b63388a07f133aca46e0"
+  },
+  {
+    "source": "docs/wait_athena.md",
+    "local": "references/upstream/docs/wait_athena.md",
+    "bytes": 22212,
+    "sha256": "fc54a1a67958c43d0ac630d70f7558e8ea404e6a95b0a36e91e87962fc14fe81"
+  },
+  {
+    "source": "docs/wordlist.md",
+    "local": "references/upstream/docs/wordlist.md",
+    "bytes": 16372,
+    "sha256": "fa8e06ad171ef25684dd8fc0d14cc8848ae369157747dcd047f95855a831922f"
+  },
+  {
+    "source": "images/README.md",
+    "local": "references/upstream/images/README.md",
+    "bytes": 637,
+    "sha256": "66e188ef94ae8b050ba0d9f20f80b4ca84e8f8893862f6205f16cedbefc5a892"
+  },
+  {
+    "source": "security/SECURITY.md",
+    "local": "references/upstream/security/SECURITY.md",
+    "bytes": 2580,
+    "sha256": "66586a5664ee193f2b10a1e727209783b92a279d6db3582ed65f2d37c9b85a89"
+  },
+  {
+    "source": "security/incident_response.md",
+    "local": "references/upstream/security/incident_response.md",
+    "bytes": 5739,
+    "sha256": "e01054034b8089436d49fcc80a6c9bf101dba638f77290f85d38d7e7bd870131"
+  },
+  {
+    "source": "security/threat_model.md",
+    "local": "references/upstream/security/threat_model.md",
+    "bytes": 5150,
+    "sha256": "4841c0c0a773c882eed0ee9c44af6446e4b034b94184b5b1a07d4a2a55b90cd2"
+  },
+  {
+    "source": "src/cli_input_parser/README.md",
+    "local": "references/upstream/src/cli_input_parser/README.md",
+    "bytes": 126,
+    "sha256": "9b286a8a422a7cdd7164858bf146c5fbaded0bd096bef2ae5ac7fbf8e7fa7ed7"
+  },
+  {
+    "source": "src/cli_pretty_printing/README.md",
+    "local": "references/upstream/src/cli_pretty_printing/README.md",
+    "bytes": 293,
+    "sha256": "f4b298adf4e366dcfd0523a6cab7ebb36874b3a6f5b59eb42b0c34ffa84f0b5b"
+  },
+  {
+    "source": "src/config/readme.md",
+    "local": "references/upstream/src/config/readme.md",
+    "bytes": 139,
+    "sha256": "76ac556d241d6650cda43fc8cac289873355a27b208505fc23fe0b23b3f8a2fb"
+  },
+  {
+    "source": "src/decoders/README.md",
+    "local": "references/upstream/src/decoders/README.md",
+    "bytes": 129,
+    "sha256": "f8d1ddfe8078c6de65a5fd9c9f7bd5ffd6e0c98599dfdde4e723e189337460d1"
+  },
+  {
+    "source": "src/filtration_system/README.md",
+    "local": "references/upstream/src/filtration_system/README.md",
+    "bytes": 143,
+    "sha256": "7d580ef24f616815e9adb21778cc626c9f766cffa2935bb736943ac1c1cc0475"
+  },
+  {
+    "source": "src/searchers/README.md",
+    "local": "references/upstream/src/searchers/README.md",
+    "bytes": 524,
+    "sha256": "4848163ee02b2211a686c2f67911942c98dd6c416dffc03aa46ed04b98d0d419"
+  },
+  {
+    "source": "src/storage/README.md",
+    "local": "references/upstream/src/storage/README.md",
+    "bytes": 345,
+    "sha256": "ac6def8abe818a77d76c72255eaa965c2d338e16bf1e44da0141baa910daa348"
+  },
+  {
+    "source": "tests/test_fixtures/README.md",
+    "local": "references/upstream/tests/test_fixtures/README.md",
+    "bytes": 63,
+    "sha256": "614978754357af583002e9f8b9cba0680116aac0d44668e4857c6ee4a975af5f"
+  }
+]

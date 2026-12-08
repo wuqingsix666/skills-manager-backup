@@ -1,0 +1,7220 @@
+[
+  {
+    "path": ".clang-tidy",
+    "bytes": 3899,
+    "crc32": "60aaeeb2",
+    "symlink": false
+  },
+  {
+    "path": ".dockerignore",
+    "bytes": 45,
+    "crc32": "de7f33e6",
+    "symlink": false
+  },
+  {
+    "path": ".gdbinit",
+    "bytes": 393,
+    "crc32": "680c93e3",
+    "symlink": false
+  },
+  {
+    "path": ".gitattributes",
+    "bytes": 78,
+    "crc32": "ffd86f8d",
+    "symlink": false
+  },
+  {
+    "path": ".github/FUNDING.yml",
+    "bytes": 85,
+    "crc32": "ad3b5084",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.yaml",
+    "bytes": 1614,
+    "crc32": "c6b266f7",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.yaml",
+    "bytes": 826,
+    "crc32": "f5861148",
+    "symlink": false
+  },
+  {
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 825,
+    "crc32": "5533a64b",
+    "symlink": false
+  },
+  {
+    "path": ".github/codecov.yml",
+    "bytes": 273,
+    "crc32": "f78df9f7",
+    "symlink": false
+  },
+  {
+    "path": ".github/scripts/delete-artifact.sh",
+    "bytes": 318,
+    "crc32": "59af0805",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/analysis.yml",
+    "bytes": 1752,
+    "crc32": "e6ce33db",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/build.yml",
+    "bytes": 37848,
+    "crc32": "27ad6ed1",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/dl-cache.yml",
+    "bytes": 1428,
+    "crc32": "5c63c0c6",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/nightly_release.yml",
+    "bytes": 5137,
+    "crc32": "b4c1d787",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/release.yml",
+    "bytes": 10014,
+    "crc32": "f37d696f",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/stale_issues.yml",
+    "bytes": 1149,
+    "crc32": "e445b5c2",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/tests.yml",
+    "bytes": 3877,
+    "crc32": "04c2fce8",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 215,
+    "crc32": "5148125c",
+    "symlink": false
+  },
+  {
+    "path": ".gitmodules",
+    "bytes": 1723,
+    "crc32": "c60ebffd",
+    "symlink": false
+  },
+  {
+    "path": "CMakeLists.txt",
+    "bytes": 6302,
+    "crc32": "d557c9da",
+    "symlink": false
+  },
+  {
+    "path": "CMakePresets.json",
+    "bytes": 2229,
+    "crc32": "95dc6242",
+    "symlink": false
+  },
+  {
+    "path": "CODE_OF_CONDUCT.md",
+    "bytes": 5223,
+    "crc32": "e7687155",
+    "symlink": false
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 5349,
+    "crc32": "498483f1",
+    "symlink": false
+  },
+  {
+    "path": "INSTALL.md",
+    "bytes": 3428,
+    "crc32": "6babeebe",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 18092,
+    "crc32": "4e46f4a1",
+    "symlink": false
+  },
+  {
+    "path": "PLUGINS.md",
+    "bytes": 923,
+    "crc32": "e77ff984",
+    "symlink": false
+  },
+  {
+    "path": "PRIVACY.md",
+    "bytes": 1072,
+    "crc32": "9d411f36",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 21423,
+    "crc32": "e9d01a00",
+    "symlink": false
+  },
+  {
+    "path": "SECURITY.md",
+    "bytes": 450,
+    "crc32": "3888d7a9",
+    "symlink": false
+  },
+  {
+    "path": "VERSION",
+    "bytes": 10,
+    "crc32": "e778f51e",
+    "symlink": false
+  },
+  {
+    "path": "changelog.md",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "cmake/build_helpers.cmake",
+    "bytes": 42131,
+    "crc32": "b74e94a0",
+    "symlink": false
+  },
+  {
+    "path": "cmake/cmake_uninstall.cmake.in",
+    "bytes": 852,
+    "crc32": "949f3593",
+    "symlink": false
+  },
+  {
+    "path": "cmake/ide_helpers.cmake",
+    "bytes": 5246,
+    "crc32": "6062a129",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindBacktrace.cmake",
+    "bytes": 3526,
+    "crc32": "2cfb4331",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindCapstone.cmake",
+    "bytes": 303,
+    "crc32": "66c42cea",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindCoreClrEmbed.cmake",
+    "bytes": 3664,
+    "crc32": "e385348c",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindGLFW.cmake",
+    "bytes": 5496,
+    "crc32": "5dfb6319",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindLZ4.cmake",
+    "bytes": 1783,
+    "crc32": "64a29b3b",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindMagic.cmake",
+    "bytes": 288,
+    "crc32": "d0d3ac87",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindPackageHandleStandardArgs.cmake",
+    "bytes": 23173,
+    "crc32": "59a3bda4",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindPackageMessage.cmake",
+    "bytes": 1710,
+    "crc32": "bc52613d",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindYara.cmake",
+    "bytes": 127,
+    "crc32": "6b528b35",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindZSTD.cmake",
+    "bytes": 1421,
+    "crc32": "57af0f1b",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/Findelfutils.cmake",
+    "bytes": 4991,
+    "crc32": "16f4675f",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/Findlibssh2.cmake",
+    "bytes": 573,
+    "crc32": "547820a6",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/FindmbedTLS.cmake",
+    "bytes": 3778,
+    "crc32": "aa07771b",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/ImHexPlugin.cmake",
+    "bytes": 8373,
+    "crc32": "19a8d11e",
+    "symlink": false
+  },
+  {
+    "path": "cmake/modules/PostprocessBundle.cmake",
+    "bytes": 3548,
+    "crc32": "2563d885",
+    "symlink": false
+  },
+  {
+    "path": "cmake/sdk/CMakeLists.txt",
+    "bytes": 3026,
+    "crc32": "b28c2d5d",
+    "symlink": false
+  },
+  {
+    "path": "cmake/sdk/template/CMakeLists.txt",
+    "bytes": 3400,
+    "crc32": "aee96582",
+    "symlink": false
+  },
+  {
+    "path": "cmake/sdk/template/source/example_plugin.cpp",
+    "bytes": 538,
+    "crc32": "9a6006aa",
+    "symlink": false
+  },
+  {
+    "path": "dist/AppImage/AppImageBuilder.yml.in",
+    "bytes": 6071,
+    "crc32": "bbc4826d",
+    "symlink": false
+  },
+  {
+    "path": "dist/AppImage/AppRun.env.in",
+    "bytes": 478,
+    "crc32": "5b2b567e",
+    "symlink": false
+  },
+  {
+    "path": "dist/AppImage/AppRun.sh",
+    "bytes": 1652,
+    "crc32": "d22ca6f3",
+    "symlink": false
+  },
+  {
+    "path": "dist/AppImage/Dockerfile",
+    "bytes": 8820,
+    "crc32": "ac4c4449",
+    "symlink": false
+  },
+  {
+    "path": "dist/AppImage/vcpkg-triplets/arm64-linux-release.cmake",
+    "bytes": 244,
+    "crc32": "9bdb3d21",
+    "symlink": false
+  },
+  {
+    "path": "dist/AppImage/vcpkg-triplets/gcc-16.cmake",
+    "bytes": 345,
+    "crc32": "ca2d0d95",
+    "symlink": false
+  },
+  {
+    "path": "dist/AppImage/vcpkg-triplets/x64-linux-release.cmake",
+    "bytes": 242,
+    "crc32": "c509aa55",
+    "symlink": false
+  },
+  {
+    "path": "dist/Arch/Dockerfile",
+    "bytes": 1310,
+    "crc32": "ab9017a7",
+    "symlink": false
+  },
+  {
+    "path": "dist/Arch/PKGBUILD",
+    "bytes": 1327,
+    "crc32": "1c2f703b",
+    "symlink": false
+  },
+  {
+    "path": "dist/ImHex-9999.ebuild",
+    "bytes": 810,
+    "crc32": "4fff01eb",
+    "symlink": false
+  },
+  {
+    "path": "dist/ImHex.run.xml",
+    "bytes": 858,
+    "crc32": "cfb5a714",
+    "symlink": false
+  },
+  {
+    "path": "dist/cli/imhex.bat",
+    "bytes": 42,
+    "crc32": "573e88b8",
+    "symlink": false
+  },
+  {
+    "path": "dist/cli/imhex.sh",
+    "bytes": 130,
+    "crc32": "fb919311",
+    "symlink": false
+  },
+  {
+    "path": "dist/compiling/docker.md",
+    "bytes": 3207,
+    "crc32": "3e9087b0",
+    "symlink": false
+  },
+  {
+    "path": "dist/compiling/linux.md",
+    "bytes": 796,
+    "crc32": "c220fba9",
+    "symlink": false
+  },
+  {
+    "path": "dist/compiling/macos.md",
+    "bytes": 727,
+    "crc32": "817b9bd2",
+    "symlink": false
+  },
+  {
+    "path": "dist/compiling/windows.md",
+    "bytes": 1011,
+    "crc32": "052d0382",
+    "symlink": false
+  },
+  {
+    "path": "dist/cppcheck.supp",
+    "bytes": 445,
+    "crc32": "37517fdf",
+    "symlink": false
+  },
+  {
+    "path": "dist/flake.nix",
+    "bytes": 1664,
+    "crc32": "aab3d785",
+    "symlink": false
+  },
+  {
+    "path": "dist/flatpak/net.werwolv.ImHex.yaml",
+    "bytes": 3172,
+    "crc32": "35076655",
+    "symlink": false
+  },
+  {
+    "path": "dist/fonts/move_private_use_area.py",
+    "bytes": 2370,
+    "crc32": "b226dd3f",
+    "symlink": false
+  },
+  {
+    "path": "dist/fonts/ttf_to_header_file.py",
+    "bytes": 2515,
+    "crc32": "c40dcda9",
+    "symlink": false
+  },
+  {
+    "path": "dist/gen_release_notes.py",
+    "bytes": 1638,
+    "crc32": "f25d93c2",
+    "symlink": false
+  },
+  {
+    "path": "dist/get_deps_archlinux.sh",
+    "bytes": 610,
+    "crc32": "5ff2c7c9",
+    "symlink": false
+  },
+  {
+    "path": "dist/get_deps_debian.sh",
+    "bytes": 1118,
+    "crc32": "cabe42a8",
+    "symlink": false
+  },
+  {
+    "path": "dist/get_deps_fedora.sh",
+    "bytes": 745,
+    "crc32": "15703476",
+    "symlink": false
+  },
+  {
+    "path": "dist/get_deps_msys2.sh",
+    "bytes": 485,
+    "crc32": "8f02ec28",
+    "symlink": false
+  },
+  {
+    "path": "dist/get_deps_tumbleweed.sh",
+    "bytes": 730,
+    "crc32": "3712ea41",
+    "symlink": false
+  },
+  {
+    "path": "dist/imhex.desktop",
+    "bytes": 453,
+    "crc32": "82e8c56f",
+    "symlink": false
+  },
+  {
+    "path": "dist/imhex.mime.xml",
+    "bytes": 271,
+    "crc32": "7e2e52c1",
+    "symlink": false
+  },
+  {
+    "path": "dist/langtool.py",
+    "bytes": 15073,
+    "crc32": "c0f02e05",
+    "symlink": false
+  },
+  {
+    "path": "dist/macOS/Brewfile",
+    "bytes": 225,
+    "crc32": "b43fa508",
+    "symlink": false
+  },
+  {
+    "path": "dist/macOS/arm64.Dockerfile",
+    "bytes": 5364,
+    "crc32": "fc09cf40",
+    "symlink": false
+  },
+  {
+    "path": "dist/macOS/arm64.crosscompile.Dockerfile",
+    "bytes": 2513,
+    "crc32": "caa14064",
+    "symlink": false
+  },
+  {
+    "path": "dist/macOS/osx_10_15/x64-osx.cmake",
+    "bytes": 406,
+    "crc32": "09429f22",
+    "symlink": false
+  },
+  {
+    "path": "dist/msvc/Dockerfile",
+    "bytes": 9573,
+    "crc32": "e38ead24",
+    "symlink": false
+  },
+  {
+    "path": "dist/msvc/vcpkg-triplets/arm64-windows-msvc.cmake",
+    "bytes": 628,
+    "crc32": "07560afd",
+    "symlink": false
+  },
+  {
+    "path": "dist/msvc/vcpkg-triplets/x64-windows-msvc.cmake",
+    "bytes": 620,
+    "crc32": "9615b8da",
+    "symlink": false
+  },
+  {
+    "path": "dist/msys2/PKGBUILD",
+    "bytes": 1476,
+    "crc32": "7b6b0624",
+    "symlink": false
+  },
+  {
+    "path": "dist/net.werwolv.ImHex.metainfo.xml",
+    "bytes": 3392,
+    "crc32": "2d6fafc3",
+    "symlink": false
+  },
+  {
+    "path": "dist/snap/snapcraft.yaml",
+    "bytes": 5043,
+    "crc32": "1ec482b0",
+    "symlink": false
+  },
+  {
+    "path": "dist/vcpkg.json",
+    "bytes": 322,
+    "crc32": "1267a492",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/Dockerfile",
+    "bytes": 4736,
+    "crc32": "df78eab4",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/Host.Dockerfile",
+    "bytes": 112,
+    "crc32": "ad9eca41",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/compose.yml",
+    "bytes": 218,
+    "crc32": "3242ba11",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/plugin-bundle.cpp.in",
+    "bytes": 231,
+    "crc32": "dc252152",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/serve.py",
+    "bytes": 576,
+    "crc32": "e3f2049c",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/enable-threads.js",
+    "bytes": 3356,
+    "crc32": "6ee7a60c",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/favicon.ico",
+    "bytes": 165662,
+    "crc32": "22ad6b26",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/icon.svg",
+    "bytes": 2122,
+    "crc32": "f4d32c77",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/index.html",
+    "bytes": 4085,
+    "crc32": "f42c05fb",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/manifest.json",
+    "bytes": 501,
+    "crc32": "81489b70",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/robots.txt",
+    "bytes": 70,
+    "crc32": "8f8fb458",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/sitemap.xml",
+    "bytes": 2023,
+    "crc32": "93b5bb1e",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/splash_wasm.png",
+    "bytes": 489825,
+    "crc32": "e4dbef87",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/style.css",
+    "bytes": 3388,
+    "crc32": "8a4dfbf9",
+    "symlink": false
+  },
+  {
+    "path": "dist/web/source/wasm-config.js",
+    "bytes": 7354,
+    "crc32": "cf9d4c8f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/CMakeLists.txt",
+    "bytes": 7148,
+    "crc32": "eee7a85b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/LICENSE",
+    "bytes": 26530,
+    "crc32": "5622583e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex.cppm",
+    "bytes": 1678,
+    "crc32": "2ccda439",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex.hpp",
+    "bytes": 150,
+    "crc32": "75055b4d",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/achievement_manager.hpp",
+    "bytes": 12386,
+    "crc32": "817b662c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/background_services.hpp",
+    "bytes": 496,
+    "crc32": "2da8a0cd",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/command_palette.hpp",
+    "bytes": 3766,
+    "crc32": "e4fffb0a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/communication_interface.hpp",
+    "bytes": 1024,
+    "crc32": "35f8b146",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/data_formatter.hpp",
+    "bytes": 3444,
+    "crc32": "21805322",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/data_information.hpp",
+    "bytes": 2867,
+    "crc32": "a65bbab0",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/data_inspector.hpp",
+    "bytes": 5331,
+    "crc32": "40d5854f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/data_processor.hpp",
+    "bytes": 1954,
+    "crc32": "d3a38e01",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/diffing.hpp",
+    "bytes": 2006,
+    "crc32": "17659bb8",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/disassemblers.hpp",
+    "bytes": 2213,
+    "crc32": "c72bbc69",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/experiments.hpp",
+    "bytes": 892,
+    "crc32": "a7577ca6",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/file_type_handler.hpp",
+    "bytes": 1010,
+    "crc32": "96da2659",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/hashes.hpp",
+    "bytes": 2610,
+    "crc32": "73e6133d",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/hex_editor.hpp",
+    "bytes": 3372,
+    "crc32": "61034d58",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/pattern_language.hpp",
+    "bytes": 5566,
+    "crc32": "167eafe2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/provider.hpp",
+    "bytes": 2143,
+    "crc32": "3e11d99a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/reports.hpp",
+    "bytes": 662,
+    "crc32": "efa7e1df",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/settings.hpp",
+    "bytes": 15052,
+    "crc32": "dbf63861",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/tools.hpp",
+    "bytes": 909,
+    "crc32": "2404c3ab",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/user_interface.hpp",
+    "bytes": 13160,
+    "crc32": "362eefa9",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/content_registry/views.hpp",
+    "bytes": 2015,
+    "crc32": "1be09a26",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/event_manager.hpp",
+    "bytes": 10044,
+    "crc32": "05d4ba5f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/events_gui.hpp",
+    "bytes": 3661,
+    "crc32": "d353b213",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/events_interaction.hpp",
+    "bytes": 5586,
+    "crc32": "1e9efe52",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/events_lifecycle.hpp",
+    "bytes": 3306,
+    "crc32": "8bfd6756",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/events_provider.hpp",
+    "bytes": 4197,
+    "crc32": "ac995231",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/requests_gui.hpp",
+    "bytes": 1155,
+    "crc32": "e556a75f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/requests_interaction.hpp",
+    "bytes": 3301,
+    "crc32": "3f707082",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/requests_lifecycle.hpp",
+    "bytes": 2382,
+    "crc32": "e9de9d81",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/events/requests_provider.hpp",
+    "bytes": 909,
+    "crc32": "cc3049b2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/http/api_urls.hpp",
+    "bytes": 167,
+    "crc32": "e345010e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/http/github_api.hpp",
+    "bytes": 2807,
+    "crc32": "8aafe08f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/http/store_api.hpp",
+    "bytes": 3035,
+    "crc32": "2e7e19a2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/http/tips_api.hpp",
+    "bytes": 1136,
+    "crc32": "d6469f9a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/imhex_api/bookmarks.hpp",
+    "bytes": 1449,
+    "crc32": "93f40487",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/imhex_api/fonts.hpp",
+    "bytes": 1902,
+    "crc32": "dae8545d",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/imhex_api/hex_editor.hpp",
+    "bytes": 9650,
+    "crc32": "9b509111",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/imhex_api/messaging.hpp",
+    "bytes": 819,
+    "crc32": "0ac80a49",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/imhex_api/provider.hpp",
+    "bytes": 5195,
+    "crc32": "4f8ded5c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/imhex_api/system.hpp",
+    "bytes": 12012,
+    "crc32": "6852931b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/layout_manager.hpp",
+    "bytes": 2632,
+    "crc32": "d88a7ad1",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/localization_manager.hpp",
+    "bytes": 6503,
+    "crc32": "a77bbec0",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/plugin_manager.hpp",
+    "bytes": 6568,
+    "crc32": "3953947a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/project_manager.hpp",
+    "bytes": 3462,
+    "crc32": "1c88f9b2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/shortcut_manager.hpp",
+    "bytes": 7178,
+    "crc32": "97064f18",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/task_manager.hpp",
+    "bytes": 9886,
+    "crc32": "db07330b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/theme_manager.hpp",
+    "bytes": 2800,
+    "crc32": "e7310627",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/tutorial_manager.hpp",
+    "bytes": 6961,
+    "crc32": "08c0b893",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/api/workspace_manager.hpp",
+    "bytes": 1024,
+    "crc32": "da884918",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/data_processor/attribute.hpp",
+    "bytes": 2034,
+    "crc32": "d4f637b5",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/data_processor/link.hpp",
+    "bytes": 462,
+    "crc32": "5d8f2f62",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/data_processor/node.hpp",
+    "bytes": 3706,
+    "crc32": "881785b1",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/auto_reset.hpp",
+    "bytes": 2462,
+    "crc32": "f646bd9e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/binary_pattern.hpp",
+    "bytes": 594,
+    "crc32": "4e0188e6",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/codepage.hpp",
+    "bytes": 2030,
+    "crc32": "ce314431",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/concepts.hpp",
+    "bytes": 426,
+    "crc32": "1862f4ba",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/crypto.hpp",
+    "bytes": 2547,
+    "crc32": "f0662eee",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/debugging.hpp",
+    "bytes": 2074,
+    "crc32": "0c0f39c1",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/default_paths.hpp",
+    "bytes": 3676,
+    "crc32": "a2d94629",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/encoding_file.hpp",
+    "bytes": 11419,
+    "crc32": "a974e6d7",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/file_attached_data.hpp",
+    "bytes": 4673,
+    "crc32": "8ba744ad",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/fmt.hpp",
+    "bytes": 214,
+    "crc32": "3176c6c6",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/formatting.hpp",
+    "bytes": 282,
+    "crc32": "6898495f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/fs.hpp",
+    "bytes": 952,
+    "crc32": "bc779da7",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/http_requests.hpp",
+    "bytes": 5942,
+    "crc32": "1aff52f0",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/http_requests_emscripten.hpp",
+    "bytes": 2887,
+    "crc32": "4685167c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/http_requests_native.hpp",
+    "bytes": 3623,
+    "crc32": "f529c6d8",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/keys.hpp",
+    "bytes": 1351,
+    "crc32": "e14781a8",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/literals.hpp",
+    "bytes": 612,
+    "crc32": "0f15e73a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/logger.hpp",
+    "bytes": 4566,
+    "crc32": "d3b8d116",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/magic.hpp",
+    "bytes": 1779,
+    "crc32": "3af24ac1",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/menu_items.hpp",
+    "bytes": 953,
+    "crc32": "04920ab8",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/opengl.hpp",
+    "bytes": 37183,
+    "crc32": "bcc5e3d1",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/patches.hpp",
+    "bytes": 1151,
+    "crc32": "1d2fa376",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/scaling.hpp",
+    "bytes": 290,
+    "crc32": "2ba7abc3",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/search.hpp",
+    "bytes": 1244,
+    "crc32": "9811cb1f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/semantic_version.hpp",
+    "bytes": 880,
+    "crc32": "714da909",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/string_codec.hpp",
+    "bytes": 912,
+    "crc32": "628eeeb4",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/tar.hpp",
+    "bytes": 1837,
+    "crc32": "6ee915ed",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/types.hpp",
+    "bytes": 2345,
+    "crc32": "0f1c68fd",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/udp_server.hpp",
+    "bytes": 1570,
+    "crc32": "947d166d",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/unicode.hpp",
+    "bytes": 5984,
+    "crc32": "b784f034",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/utils.hpp",
+    "bytes": 14041,
+    "crc32": "4773702c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/utils_linux.hpp",
+    "bytes": 128,
+    "crc32": "a19a775c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/helpers/utils_macos.hpp",
+    "bytes": 1225,
+    "crc32": "c113e9c4",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/mcp/client.hpp",
+    "bytes": 216,
+    "crc32": "6ec3411e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/mcp/server.hpp",
+    "bytes": 3534,
+    "crc32": "879d2cf6",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/plugin.hpp",
+    "bytes": 12363,
+    "crc32": "dc11e15f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/buffered_reader.hpp",
+    "bytes": 815,
+    "crc32": "cd3bc6cf",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/cached_provider.hpp",
+    "bytes": 1958,
+    "crc32": "0d656b44",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/concatenated_provider.hpp",
+    "bytes": 1814,
+    "crc32": "a1321941",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/file_backed_provider_data.hpp",
+    "bytes": 25090,
+    "crc32": "0f9690e2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/matchers/base_matcher.hpp",
+    "bytes": 1589,
+    "crc32": "7b33a3c7",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/matchers/filename.hpp",
+    "bytes": 1748,
+    "crc32": "3f2046fa",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/matchers/magic.hpp",
+    "bytes": 2342,
+    "crc32": "174ca794",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/matchers/mime.hpp",
+    "bytes": 511,
+    "crc32": "39b3692b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/matchers/provider_type.hpp",
+    "bytes": 373,
+    "crc32": "a7e43da7",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/memory_provider.hpp",
+    "bytes": 2131,
+    "crc32": "91a78be7",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/overlay.hpp",
+    "bytes": 485,
+    "crc32": "d6a10d1b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/provider.hpp",
+    "bytes": 15595,
+    "crc32": "3e3902dd",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/provider_data.hpp",
+    "bytes": 4324,
+    "crc32": "aae31fe1",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/undo_redo/operations/operation.hpp",
+    "bytes": 692,
+    "crc32": "3702cfdf",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/undo_redo/operations/operation_group.hpp",
+    "bytes": 2407,
+    "crc32": "df351157",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/providers/undo_redo/stack.hpp",
+    "bytes": 1649,
+    "crc32": "38afbaa9",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/subcommands/subcommands.hpp",
+    "bytes": 1103,
+    "crc32": "7c097a20",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/test/test_provider.hpp",
+    "bytes": 1913,
+    "crc32": "f95f469a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/test/tests.hpp",
+    "bytes": 5239,
+    "crc32": "8fac46c2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/ui/banner.hpp",
+    "bytes": 1441,
+    "crc32": "975cbce0",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/ui/imgui_imhex_extensions.h",
+    "bytes": 17350,
+    "crc32": "d33a03ac",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/ui/popup.hpp",
+    "bytes": 2531,
+    "crc32": "22d2ed68",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/ui/toast.hpp",
+    "bytes": 1448,
+    "crc32": "6df44d62",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/ui/view.hpp",
+    "bytes": 7500,
+    "crc32": "5f2b3c71",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/include/hex/ui/widgets.hpp",
+    "bytes": 1770,
+    "crc32": "9560f0c9",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/achievement_manager.cpp",
+    "bytes": 10684,
+    "crc32": "94f86f4b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/content_registry.cpp",
+    "bytes": 64134,
+    "crc32": "d6f18934",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/event_manager.cpp",
+    "bytes": 1321,
+    "crc32": "7db4b092",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/http/github_api.cpp",
+    "bytes": 9445,
+    "crc32": "bfd61f4b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/http/store_api.cpp",
+    "bytes": 6955,
+    "crc32": "bd976de6",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/http/tips_api.cpp",
+    "bytes": 3070,
+    "crc32": "5fbba75e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/imhex_api.cpp",
+    "bytes": 44070,
+    "crc32": "d7a4a979",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/layout_manager.cpp",
+    "bytes": 5488,
+    "crc32": "8e755dae",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/localization_manager.cpp",
+    "bytes": 9746,
+    "crc32": "2e4e7ff9",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/plugin_manager.cpp",
+    "bytes": 15232,
+    "crc32": "4d9eaabc",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/project_manager.cpp",
+    "bytes": 5528,
+    "crc32": "4541b5d2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/shortcut_manager.cpp",
+    "bytes": 21999,
+    "crc32": "13ae829d",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/task_manager.cpp",
+    "bytes": 19446,
+    "crc32": "5146a54c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/theme_manager.cpp",
+    "bytes": 12644,
+    "crc32": "14992185",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/tutorial_manager.cpp",
+    "bytes": 19213,
+    "crc32": "7cd03c77",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/api/workspace_manager.cpp",
+    "bytes": 6559,
+    "crc32": "d26c806c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/data_processor/attribute.cpp",
+    "bytes": 569,
+    "crc32": "39b4efb5",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/data_processor/link.cpp",
+    "bytes": 283,
+    "crc32": "e30127c8",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/data_processor/node.cpp",
+    "bytes": 6929,
+    "crc32": "52c9a582",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/binary_pattern.cpp",
+    "bytes": 5700,
+    "crc32": "c86e90c5",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/codepage.cpp",
+    "bytes": 1292,
+    "crc32": "d15e6b4a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/crypto.cpp",
+    "bytes": 20218,
+    "crc32": "7aa0dbf7",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/debugging.cpp",
+    "bytes": 1286,
+    "crc32": "1bf511b4",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/default_paths.cpp",
+    "bytes": 5756,
+    "crc32": "e61d9a92",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/encoding_file.cpp",
+    "bytes": 30524,
+    "crc32": "621a6e2a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/formatting.cpp",
+    "bytes": 1683,
+    "crc32": "6cd6463c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/fs.cpp",
+    "bytes": 13289,
+    "crc32": "90e49533",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/http_requests.cpp",
+    "bytes": 1905,
+    "crc32": "9632a918",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/http_requests_emscripten.cpp",
+    "bytes": 1922,
+    "crc32": "5a15e3d6",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/http_requests_native.cpp",
+    "bytes": 7973,
+    "crc32": "1f7c1a9e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/imgui_hooks.cpp",
+    "bytes": 611,
+    "crc32": "88893617",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/keys.cpp",
+    "bytes": 13913,
+    "crc32": "7ef229f6",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/logger.cpp",
+    "bytes": 4964,
+    "crc32": "d1cfca6d",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/macos_menu.m",
+    "bytes": 13344,
+    "crc32": "c8421028",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/magic.cpp",
+    "bytes": 11588,
+    "crc32": "08504400",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/opengl.cpp",
+    "bytes": 24269,
+    "crc32": "17761f4a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/patches.cpp",
+    "bytes": 11297,
+    "crc32": "cad5d22c",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/scaling.cpp",
+    "bytes": 552,
+    "crc32": "0ca9661f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/semantic_version.cpp",
+    "bytes": 3325,
+    "crc32": "4201cbf2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/string_codec.cpp",
+    "bytes": 5249,
+    "crc32": "98568fc5",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/tar.cpp",
+    "bytes": 6403,
+    "crc32": "28203532",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/udp_server.cpp",
+    "bytes": 1789,
+    "crc32": "58a9ef7b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/unicode.cpp",
+    "bytes": 14177,
+    "crc32": "3104ea7b",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/utils.cpp",
+    "bytes": 34429,
+    "crc32": "76bc28d2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/utils_linux.cpp",
+    "bytes": 674,
+    "crc32": "0ebd2ac0",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/helpers/utils_macos.m",
+    "bytes": 22356,
+    "crc32": "1fc0280e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/mcp/client.cpp",
+    "bytes": 1525,
+    "crc32": "5f31c890",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/mcp/server.cpp",
+    "bytes": 8952,
+    "crc32": "e460aab2",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/providers/cached_provider.cpp",
+    "bytes": 4589,
+    "crc32": "fda59d27",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/providers/concatenated_provider.cpp",
+    "bytes": 2159,
+    "crc32": "99717ba5",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/providers/file_backed_provider_data.cpp",
+    "bytes": 6591,
+    "crc32": "c95b92ca",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/providers/memory_provider.cpp",
+    "bytes": 890,
+    "crc32": "41b15e6f",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/providers/provider.cpp",
+    "bytes": 14280,
+    "crc32": "4741f7b5",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/providers/undo/stack.cpp",
+    "bytes": 3830,
+    "crc32": "4af3210a",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/subcommands/subcommands.cpp",
+    "bytes": 6611,
+    "crc32": "e1a41e7d",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/test/tests.cpp",
+    "bytes": 1359,
+    "crc32": "24562c5e",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/ui/banner.cpp",
+    "bytes": 399,
+    "crc32": "70b72cde",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/ui/imgui_imhex_extensions.cpp",
+    "bytes": 68475,
+    "crc32": "169ed7ca",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/ui/popup.cpp",
+    "bytes": 398,
+    "crc32": "86444730",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/ui/toast.cpp",
+    "bytes": 397,
+    "crc32": "405b7912",
+    "symlink": false
+  },
+  {
+    "path": "lib/libimhex/source/ui/view.cpp",
+    "bytes": 8994,
+    "crc32": "728f1907",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/.clang-tidy",
+    "bytes": 34,
+    "crc32": "4264f12b",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/CMakeLists.txt",
+    "bytes": 39,
+    "crc32": "1aa53924",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/CMakeLists.txt",
+    "bytes": 238,
+    "crc32": "301cb035",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/cregex.hpp",
+    "bytes": 796,
+    "crc32": "ffd096ef",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex.h",
+    "bytes": 2174,
+    "crc32": "3bfa7451",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex.hpp",
+    "bytes": 897,
+    "crc32": "7600cca7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/concepts.hpp",
+    "bytes": 44929,
+    "crc32": "b7933ea8",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/config.hpp",
+    "bytes": 14007,
+    "crc32": "c641581a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/config/borland.hpp",
+    "bytes": 2261,
+    "crc32": "cdfd8111",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/config/cwchar.hpp",
+    "bytes": 4082,
+    "crc32": "c0eec6a2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/icu.hpp",
+    "bytes": 674,
+    "crc32": "6dd03a1a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/mfc.hpp",
+    "bytes": 6559,
+    "crc32": "33250fc2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/pattern_except.hpp",
+    "bytes": 749,
+    "crc32": "c7107980",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/pending/object_cache.hpp",
+    "bytes": 698,
+    "crc32": "0c470843",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/pending/static_mutex.hpp",
+    "bytes": 4328,
+    "crc32": "9bd26ae7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/pending/unicode_iterator.hpp",
+    "bytes": 823,
+    "crc32": "a0dcbbcd",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/regex_traits.hpp",
+    "bytes": 819,
+    "crc32": "1a89d13a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/user.hpp",
+    "bytes": 3282,
+    "crc32": "684da819",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/basic_regex.hpp",
+    "bytes": 24126,
+    "crc32": "47748241",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/basic_regex_creator.hpp",
+    "bytes": 54377,
+    "crc32": "4ea1259d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/basic_regex_parser.hpp",
+    "bytes": 113354,
+    "crc32": "2161cefc",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/c_regex_traits.hpp",
+    "bytes": 16213,
+    "crc32": "bc815d31",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/char_regex_traits.hpp",
+    "bytes": 1726,
+    "crc32": "26bb7b9f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/cpp_regex_traits.hpp",
+    "bytes": 42100,
+    "crc32": "a8685cb7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/cregex.hpp",
+    "bytes": 6334,
+    "crc32": "b7f3be82",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/error_type.hpp",
+    "bytes": 1258,
+    "crc32": "48a0e81f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/icu.hpp",
+    "bytes": 65435,
+    "crc32": "ec61ae56",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/indexed_bit_flag.hpp",
+    "bytes": 1316,
+    "crc32": "3259ea63",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/iterator_category.hpp",
+    "bytes": 1960,
+    "crc32": "300e17c9",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/iterator_traits.hpp",
+    "bytes": 3802,
+    "crc32": "dfa1cd68",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/match_flags.hpp",
+    "bytes": 6939,
+    "crc32": "c941d8e2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/match_results.hpp",
+    "bytes": 22821,
+    "crc32": "c224549d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/mem_block_cache.hpp",
+    "bytes": 3904,
+    "crc32": "f5a00f4c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/object_cache.hpp",
+    "bytes": 5442,
+    "crc32": "25908ae4",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/pattern_except.hpp",
+    "bytes": 2811,
+    "crc32": "24d86591",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/perl_matcher.hpp",
+    "bytes": 19095,
+    "crc32": "4ee8024d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/perl_matcher_common.hpp",
+    "bytes": 30482,
+    "crc32": "580629c6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/perl_matcher_non_recursive.hpp",
+    "bytes": 63472,
+    "crc32": "297b7bfb",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/perl_matcher_recursive.hpp",
+    "bytes": 34576,
+    "crc32": "43aec08f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/primary_transform.hpp",
+    "bytes": 3348,
+    "crc32": "125cf6fb",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/protected_call.hpp",
+    "bytes": 1724,
+    "crc32": "b370d9a7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regbase.hpp",
+    "bytes": 5972,
+    "crc32": "549c02f6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex.hpp",
+    "bytes": 3698,
+    "crc32": "cd8708aa",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_format.hpp",
+    "bytes": 34249,
+    "crc32": "d4ef5e60",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_fwd.hpp",
+    "bytes": 1646,
+    "crc32": "92769ffe",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_grep.hpp",
+    "bytes": 4879,
+    "crc32": "91627cc7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_iterator.hpp",
+    "bytes": 6474,
+    "crc32": "6445722f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_match.hpp",
+    "bytes": 14475,
+    "crc32": "4a70b8ea",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_merge.hpp",
+    "bytes": 2765,
+    "crc32": "86f33551",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_raw_buffer.hpp",
+    "bytes": 4582,
+    "crc32": "94883d48",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_replace.hpp",
+    "bytes": 2925,
+    "crc32": "16666ee6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_search.hpp",
+    "bytes": 7097,
+    "crc32": "8e7ab12a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_split.hpp",
+    "bytes": 4956,
+    "crc32": "ba60af2c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_token_iterator.hpp",
+    "bytes": 12850,
+    "crc32": "e4a9f622",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_traits.hpp",
+    "bytes": 4965,
+    "crc32": "fac45637",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_traits_defaults.hpp",
+    "bytes": 39216,
+    "crc32": "9bb2852c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/regex_workaround.hpp",
+    "bytes": 6185,
+    "crc32": "5ede4df5",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/states.hpp",
+    "bytes": 11915,
+    "crc32": "0952dc11",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/sub_match.hpp",
+    "bytes": 23155,
+    "crc32": "a070ed70",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/syntax_type.hpp",
+    "bytes": 4374,
+    "crc32": "69506e7f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/u32regex_iterator.hpp",
+    "bytes": 6475,
+    "crc32": "8d1d37b7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/u32regex_token_iterator.hpp",
+    "bytes": 15068,
+    "crc32": "a7b91387",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/unicode_iterator.hpp",
+    "bytes": 25134,
+    "crc32": "f80e9e19",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v4/w32_regex_traits.hpp",
+    "bytes": 39564,
+    "crc32": "feb3005f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/basic_regex.hpp",
+    "bytes": 21769,
+    "crc32": "e7d635e7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/basic_regex_creator.hpp",
+    "bytes": 54236,
+    "crc32": "3f60b46f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/basic_regex_parser.hpp",
+    "bytes": 112420,
+    "crc32": "0a23588d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/c_regex_traits.hpp",
+    "bytes": 15346,
+    "crc32": "3024d114",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/char_regex_traits.hpp",
+    "bytes": 1348,
+    "crc32": "c9f22b92",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/cpp_regex_traits.hpp",
+    "bytes": 34568,
+    "crc32": "5447f34c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/cregex.hpp",
+    "bytes": 6325,
+    "crc32": "9716f765",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/error_type.hpp",
+    "bytes": 1258,
+    "crc32": "48a0e81f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/icu.hpp",
+    "bytes": 60878,
+    "crc32": "601e9ca2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/iterator_category.hpp",
+    "bytes": 1699,
+    "crc32": "caef9650",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/iterator_traits.hpp",
+    "bytes": 759,
+    "crc32": "dc0e5d78",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/match_flags.hpp",
+    "bytes": 6807,
+    "crc32": "0f6540c9",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/match_results.hpp",
+    "bytes": 21227,
+    "crc32": "e9614117",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/mem_block_cache.hpp",
+    "bytes": 3594,
+    "crc32": "19e43be1",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/object_cache.hpp",
+    "bytes": 4991,
+    "crc32": "cd7871ac",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/pattern_except.hpp",
+    "bytes": 2433,
+    "crc32": "0196b0f6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/perl_matcher.hpp",
+    "bytes": 17366,
+    "crc32": "9447a186",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/perl_matcher_common.hpp",
+    "bytes": 27410,
+    "crc32": "e8b3f489",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/perl_matcher_non_recursive.hpp",
+    "bytes": 61348,
+    "crc32": "6c93ee68",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/primary_transform.hpp",
+    "bytes": 2966,
+    "crc32": "7ee3b7c2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regbase.hpp",
+    "bytes": 5577,
+    "crc32": "3e913d1c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex.hpp",
+    "bytes": 2385,
+    "crc32": "790baaac",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_format.hpp",
+    "bytes": 33430,
+    "crc32": "78e779d4",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_fwd.hpp",
+    "bytes": 1646,
+    "crc32": "92769ffe",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_grep.hpp",
+    "bytes": 3007,
+    "crc32": "1f37282b",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_iterator.hpp",
+    "bytes": 6033,
+    "crc32": "55782540",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_match.hpp",
+    "bytes": 3247,
+    "crc32": "fb291537",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_merge.hpp",
+    "bytes": 2387,
+    "crc32": "77edf866",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_raw_buffer.hpp",
+    "bytes": 4054,
+    "crc32": "4eb27914",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_replace.hpp",
+    "bytes": 2546,
+    "crc32": "6dd0705a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_search.hpp",
+    "bytes": 3534,
+    "crc32": "15007023",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_split.hpp",
+    "bytes": 4596,
+    "crc32": "18f4ac8b",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_token_iterator.hpp",
+    "bytes": 10320,
+    "crc32": "92e59e14",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_traits.hpp",
+    "bytes": 3744,
+    "crc32": "a200a24f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_traits_defaults.hpp",
+    "bytes": 39169,
+    "crc32": "7a99d3e0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/regex_workaround.hpp",
+    "bytes": 4003,
+    "crc32": "01aceeec",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/states.hpp",
+    "bytes": 11521,
+    "crc32": "d89176be",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/sub_match.hpp",
+    "bytes": 18256,
+    "crc32": "50478ffe",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/syntax_type.hpp",
+    "bytes": 4374,
+    "crc32": "69506e7f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/u32regex_iterator.hpp",
+    "bytes": 6334,
+    "crc32": "a99ffb80",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/u32regex_token_iterator.hpp",
+    "bytes": 13204,
+    "crc32": "dd3a41f2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/unicode_iterator.hpp",
+    "bytes": 24865,
+    "crc32": "7ca39f16",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex/v5/w32_regex_traits.hpp",
+    "bytes": 45169,
+    "crc32": "39ab4725",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/boost/regex/include/boost/regex_fwd.hpp",
+    "bytes": 771,
+    "crc32": "b59bc500",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/CMakeLists.txt",
+    "bytes": 651,
+    "crc32": "a29077f9",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/CMakeLists.txt",
+    "bytes": 2724,
+    "crc32": "60cf1d5d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/include/emscripten_browser_clipboard.h",
+    "bytes": 3777,
+    "crc32": "27684250",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/include/imgui_impl_glfw.h",
+    "bytes": 5513,
+    "crc32": "e4c7cab4",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/include/imgui_impl_opengl3.h",
+    "bytes": 3941,
+    "crc32": "d0e12195",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/include/imgui_impl_opengl3_loader.h",
+    "bytes": 490979,
+    "crc32": "537dcb30",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/include/opengl_support.h",
+    "bytes": 225,
+    "crc32": "174e8fb2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/include/stb_image.h",
+    "bytes": 284733,
+    "crc32": "56228235",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/source/imgui_impl_glfw.cpp",
+    "bytes": 94050,
+    "crc32": "f3c1ba59",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/backend/source/imgui_impl_opengl3.cpp",
+    "bytes": 58683,
+    "crc32": "16191292",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/cimgui/CMakeLists.txt",
+    "bytes": 421,
+    "crc32": "a5611348",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/cimgui/include/cimgui.h",
+    "bytes": 257111,
+    "crc32": "a9c630d1",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/cimgui/source/cimgui.cpp",
+    "bytes": 204381,
+    "crc32": "5c32c821",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/CMakeLists.txt",
+    "bytes": 1206,
+    "crc32": "fc84c2d9",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/LICENSE.txt",
+    "bytes": 1083,
+    "crc32": "c7d8fe6e",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/README.md",
+    "bytes": 20297,
+    "crc32": "ef2876fe",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/include/imconfig.h",
+    "bytes": 11924,
+    "crc32": "a6adeb4b",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/include/imgui.h",
+    "bytes": 460190,
+    "crc32": "20ceb3d5",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/include/imgui_internal.h",
+    "bytes": 328553,
+    "crc32": "5918e982",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/include/imstb_rectpack.h",
+    "bytes": 20346,
+    "crc32": "90112770",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/include/imstb_textedit.h",
+    "bytes": 60111,
+    "crc32": "deb999cf",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/include/imstb_truetype.h",
+    "bytes": 199503,
+    "crc32": "60c53eb7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/include/misc/freetype/imgui_freetype.h",
+    "bytes": 5750,
+    "crc32": "cfa0aed0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/source/imgui.cpp",
+    "bytes": 1274271,
+    "crc32": "33a0be84",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/source/imgui_demo.cpp",
+    "bytes": 611776,
+    "crc32": "93111821",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/source/imgui_draw.cpp",
+    "bytes": 431912,
+    "crc32": "a6f66041",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/source/imgui_tables.cpp",
+    "bytes": 251338,
+    "crc32": "cc2b5c81",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/source/imgui_widgets.cpp",
+    "bytes": 548035,
+    "crc32": "3f23d2ce",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui/source/misc/freetype/imgui_freetype.cpp",
+    "bytes": 36153,
+    "crc32": "c9d13d26",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/CMakeLists.txt",
+    "bytes": 1178,
+    "crc32": "fdb41dd7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/LICENSE.txt",
+    "bytes": 2648,
+    "crc32": "e83e4ae8",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/README.md",
+    "bytes": 5809,
+    "crc32": "8191b7be",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_capture_tool.h",
+    "bytes": 11963,
+    "crc32": "9ede4008",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_context.h",
+    "bytes": 45382,
+    "crc32": "0a333946",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_coroutine.h",
+    "bytes": 2801,
+    "crc32": "dab174ef",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_engine.h",
+    "bytes": 28211,
+    "crc32": "a3d32f0a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_exporters.h",
+    "bytes": 2492,
+    "crc32": "c9fcbc7d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_imconfig.h",
+    "bytes": 3775,
+    "crc32": "eb345065",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_internal.h",
+    "bytes": 10304,
+    "crc32": "82675625",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_perftool.h",
+    "bytes": 8100,
+    "crc32": "04a38cf7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_ui.h",
+    "bytes": 849,
+    "crc32": "e2f8daee",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/imgui_te_utils.h",
+    "bytes": 9243,
+    "crc32": "941bf105",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/README.md",
+    "bytes": 312,
+    "crc32": "42bf78ac",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/Str/.editorconfig",
+    "bytes": 51,
+    "crc32": "5f00172b",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/Str/README.md",
+    "bytes": 3521,
+    "crc32": "720c36e3",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/Str/Str.h",
+    "bytes": 22840,
+    "crc32": "5546920f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/Str/Str.natvis",
+    "bytes": 359,
+    "crc32": "e36fe139",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/stb/imstb_image_write.h",
+    "bytes": 66371,
+    "crc32": "71d711d4",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_capture_tool.cpp",
+    "bytes": 46331,
+    "crc32": "e75dd600",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_te_context.cpp",
+    "bytes": 159277,
+    "crc32": "0122cd7d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_te_coroutine.cpp",
+    "bytes": 5979,
+    "crc32": "eb5a75d0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_te_engine.cpp",
+    "bytes": 107472,
+    "crc32": "455a88d7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_te_exporters.cpp",
+    "bytes": 13321,
+    "crc32": "d2e99f6c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_te_perftool.cpp",
+    "bytes": 80819,
+    "crc32": "7b17b720",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_te_ui.cpp",
+    "bytes": 38329,
+    "crc32": "ebc67b79",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imgui_test_engine/source/imgui_te_utils.cpp",
+    "bytes": 52217,
+    "crc32": "ee9f2b63",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imnodes/CMakeLists.txt",
+    "bytes": 448,
+    "crc32": "0265ea2d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imnodes/LICENSE.md",
+    "bytes": 1072,
+    "crc32": "d8d35f94",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imnodes/README.md",
+    "bytes": 9463,
+    "crc32": "b60a0652",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imnodes/include/imnodes.h",
+    "bytes": 18234,
+    "crc32": "eecd66c0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imnodes/include/imnodes_internal.h",
+    "bytes": 12918,
+    "crc32": "83141722",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/imnodes/source/imnodes.cpp",
+    "bytes": 114231,
+    "crc32": "c10e7ec6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/CMakeLists.txt",
+    "bytes": 504,
+    "crc32": "32482862",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/LICENSE.txt",
+    "bytes": 1068,
+    "crc32": "e9a3e121",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/README.md",
+    "bytes": 12224,
+    "crc32": "8b13de7b",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/include/implot.h",
+    "bytes": 80055,
+    "crc32": "e22e96ff",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/include/implot_internal.h",
+    "bytes": 67549,
+    "crc32": "47d1e77e",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/source/implot.cpp",
+    "bytes": 274786,
+    "crc32": "39a9108a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/source/implot_demo.cpp",
+    "bytes": 114533,
+    "crc32": "076cd453",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot/source/implot_items.cpp",
+    "bytes": 123329,
+    "crc32": "702534c4",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/CMakeLists.txt",
+    "bytes": 577,
+    "crc32": "8d92cff9",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/LICENSE",
+    "bytes": 1076,
+    "crc32": "ac6969d2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/README.md",
+    "bytes": 6977,
+    "crc32": "043553fb",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/include/implot3d.h",
+    "bytes": 42216,
+    "crc32": "88f9c0dc",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/include/implot3d_internal.h",
+    "bytes": 29580,
+    "crc32": "6be5c0b2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/source/implot3d.cpp",
+    "bytes": 157249,
+    "crc32": "f6481157",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/source/implot3d_demo.cpp",
+    "bytes": 51444,
+    "crc32": "75636db0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/source/implot3d_items.cpp",
+    "bytes": 69673,
+    "crc32": "74b409d7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/imgui/implot3d/source/implot3d_meshes.cpp",
+    "bytes": 30743,
+    "crc32": "1f0e026f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/CMakeLists.txt",
+    "bytes": 362,
+    "crc32": "8196a3be",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/LICENSE.TXT",
+    "bytes": 15141,
+    "crc32": "ebdf44e4",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/Demangle.h",
+    "bytes": 5092,
+    "crc32": "a8483fb6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/DemangleConfig.h",
+    "bytes": 3151,
+    "crc32": "3e2b84ff",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/ItaniumDemangle.h",
+    "bytes": 185698,
+    "crc32": "564fcdb3",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/ItaniumNodes.def",
+    "bytes": 2442,
+    "crc32": "9c91fa9f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/MicrosoftDemangle.h",
+    "bytes": 11029,
+    "crc32": "619288b2",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/MicrosoftDemangleNodes.h",
+    "bytes": 18341,
+    "crc32": "3097907f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/README.txt",
+    "bytes": 2645,
+    "crc32": "dd71739c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/StringViewExtras.h",
+    "bytes": 1250,
+    "crc32": "f1c89529",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/include/llvm/Demangle/Utility.h",
+    "bytes": 5870,
+    "crc32": "8552ba85",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/source/DLangDemangle.cpp",
+    "bytes": 17082,
+    "crc32": "26955880",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/source/Demangle.cpp",
+    "bytes": 2359,
+    "crc32": "780f0e9f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/source/ItaniumDemangle.cpp",
+    "bytes": 17238,
+    "crc32": "afe77382",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/source/MicrosoftDemangle.cpp",
+    "bytes": 80935,
+    "crc32": "6ec2b287",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/source/MicrosoftDemangleNodes.cpp",
+    "bytes": 22266,
+    "crc32": "b1c01db3",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/llvm-demangle/source/RustDemangle.cpp",
+    "bytes": 29151,
+    "crc32": "88673a17",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/microtar/CMakeLists.txt",
+    "bytes": 165,
+    "crc32": "c1ffe546",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/microtar/LICENSE",
+    "bytes": 1047,
+    "crc32": "f6b74fc9",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/microtar/README.md",
+    "bytes": 3176,
+    "crc32": "536ef434",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/microtar/include/microtar.h",
+    "bytes": 1997,
+    "crc32": "064a0037",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/microtar/source/microtar.c",
+    "bytes": 9335,
+    "crc32": "7ac43c25",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/miniaudio/CMakeLists.txt",
+    "bytes": 349,
+    "crc32": "b013d62c",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/miniaudio/LICENSE",
+    "bytes": 2597,
+    "crc32": "1c0d1be7",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/miniaudio/include/miniaudio.h",
+    "bytes": 3985015,
+    "crc32": "8b40ebf6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/miniaudio/source/miniaudio.c",
+    "bytes": 63,
+    "crc32": "a295841a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/CMakeLists.txt",
+    "bytes": 7180,
+    "crc32": "ae36601a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/LICENSE.MIT",
+    "bytes": 1076,
+    "crc32": "2e091509",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/cmake/config.cmake.in",
+    "bytes": 710,
+    "crc32": "82615609",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/cmake/nlohmann_jsonConfigVersion.cmake.in",
+    "bytes": 709,
+    "crc32": "34cdff66",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/cmake/pkg-config.pc.in",
+    "bytes": 126,
+    "crc32": "dcbfbf57",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/adl_serializer.hpp",
+    "bytes": 2281,
+    "crc32": "8266df30",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/byte_container_with_subtype.hpp",
+    "bytes": 3535,
+    "crc32": "c56e45b0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/abi_macros.hpp",
+    "bytes": 4121,
+    "crc32": "1d3873f0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/conversions/from_json.hpp",
+    "bytes": 21759,
+    "crc32": "13bc44ec",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/conversions/to_chars.hpp",
+    "bytes": 38589,
+    "crc32": "4fe813cc",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/conversions/to_json.hpp",
+    "bytes": 17642,
+    "crc32": "66c2fb3f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/exceptions.hpp",
+    "bytes": 10589,
+    "crc32": "37ef2fd5",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/hash.hpp",
+    "bytes": 4018,
+    "crc32": "c511bb21",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/input/binary_reader.hpp",
+    "bytes": 105700,
+    "crc32": "5fd6f2f3",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/input/input_adapters.hpp",
+    "bytes": 19641,
+    "crc32": "9d0ee58e",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/input/json_sax.hpp",
+    "bytes": 31145,
+    "crc32": "446984cb",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/input/lexer.hpp",
+    "bytes": 55546,
+    "crc32": "9a1e0da8",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/input/parser.hpp",
+    "bytes": 20705,
+    "crc32": "7e8acac9",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/input/position_t.hpp",
+    "bytes": 960,
+    "crc32": "42e90c53",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/iterators/internal_iterator.hpp",
+    "bytes": 1073,
+    "crc32": "e798d1dd",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/iterators/iter_impl.hpp",
+    "bytes": 24868,
+    "crc32": "67136d24",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/iterators/iteration_proxy.hpp",
+    "bytes": 8073,
+    "crc32": "f9401a48",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/iterators/iterator_traits.hpp",
+    "bytes": 1751,
+    "crc32": "5ea654f0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/iterators/json_reverse_iterator.hpp",
+    "bytes": 3863,
+    "crc32": "93dea70f",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/iterators/primitive_iterator.hpp",
+    "bytes": 3231,
+    "crc32": "72af2e04",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/json_custom_base_class.hpp",
+    "bytes": 1180,
+    "crc32": "31f7f497",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/json_pointer.hpp",
+    "bytes": 37242,
+    "crc32": "57a8b3ad",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/json_ref.hpp",
+    "bytes": 1813,
+    "crc32": "321a96a0",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/macro_scope.hpp",
+    "bytes": 52146,
+    "crc32": "e22aa222",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/macro_unscope.hpp",
+    "bytes": 1308,
+    "crc32": "2c5b897a",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/call_std/begin.hpp",
+    "bytes": 455,
+    "crc32": "edb68bfa",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/call_std/end.hpp",
+    "bytes": 453,
+    "crc32": "4f296747",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/cpp_future.hpp",
+    "bytes": 5173,
+    "crc32": "f8c02883",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/detected.hpp",
+    "bytes": 2111,
+    "crc32": "9cf27cfd",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/identity_tag.hpp",
+    "bytes": 528,
+    "crc32": "04dc81bf",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/is_sax.hpp",
+    "bytes": 6962,
+    "crc32": "718e8351",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/std_fs.hpp",
+    "bytes": 791,
+    "crc32": "4672a2e6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/type_traits.hpp",
+    "bytes": 30112,
+    "crc32": "e77ea717",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/meta/void_t.hpp",
+    "bytes": 599,
+    "crc32": "b6742e35",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/output/binary_writer.hpp",
+    "bytes": 72520,
+    "crc32": "c0191ff5",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/output/output_adapters.hpp",
+    "bytes": 4069,
+    "crc32": "9e061b59",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/output/serializer.hpp",
+    "bytes": 40230,
+    "crc32": "dbd5c4d3",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/string_concat.hpp",
+    "bytes": 5953,
+    "crc32": "f770735e",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/string_escape.hpp",
+    "bytes": 2178,
+    "crc32": "cb6ff952",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/string_utils.hpp",
+    "bytes": 840,
+    "crc32": "d5847fd6",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/detail/value_t.hpp",
+    "bytes": 4328,
+    "crc32": "e14d4704",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/json.hpp",
+    "bytes": 203128,
+    "crc32": "e4921c63",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/json_fwd.hpp",
+    "bytes": 2543,
+    "crc32": "e0edf5cb",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/ordered_map.hpp",
+    "bytes": 11690,
+    "crc32": "e016aee8",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/thirdparty/hedley/hedley.hpp",
+    "bytes": 86072,
+    "crc32": "2c523b3e",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/include/nlohmann/thirdparty/hedley/hedley_undef.hpp",
+    "bytes": 5502,
+    "crc32": "aeb9c9aa",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/nlohmann_json.natvis",
+    "bytes": 19578,
+    "crc32": "d158fd3d",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/single_include/nlohmann/json.hpp",
+    "bytes": 959238,
+    "crc32": "189de4ec",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/nlohmann_json/single_include/nlohmann/json_fwd.hpp",
+    "bytes": 6656,
+    "crc32": "db7a062b",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/yara/CMakeLists.txt",
+    "bytes": 5732,
+    "crc32": "242de3ab",
+    "symlink": false
+  },
+  {
+    "path": "lib/third_party/yara/crypto.h",
+    "bytes": 7131,
+    "crc32": "c1dd7f6f",
+    "symlink": false
+  },
+  {
+    "path": "lib/trace/CMakeLists.txt",
+    "bytes": 4219,
+    "crc32": "7bb71c70",
+    "symlink": false
+  },
+  {
+    "path": "lib/trace/include/hex/trace/exceptions.hpp",
+    "bytes": 437,
+    "crc32": "0a5a1666",
+    "symlink": false
+  },
+  {
+    "path": "lib/trace/include/hex/trace/stacktrace.hpp",
+    "bytes": 517,
+    "crc32": "fd6a2ee6",
+    "symlink": false
+  },
+  {
+    "path": "lib/trace/source/exceptions.cpp",
+    "bytes": 1509,
+    "crc32": "9b7b477e",
+    "symlink": false
+  },
+  {
+    "path": "lib/trace/source/instr_entry.cpp",
+    "bytes": 539,
+    "crc32": "f822a1eb",
+    "symlink": false
+  },
+  {
+    "path": "lib/trace/source/stacktrace.cpp",
+    "bytes": 13195,
+    "crc32": "6f17732b",
+    "symlink": false
+  },
+  {
+    "path": "main/CMakeLists.txt",
+    "bytes": 271,
+    "crc32": "c91f1695",
+    "symlink": false
+  },
+  {
+    "path": "main/forwarder/CMakeLists.txt",
+    "bytes": 474,
+    "crc32": "984740ab",
+    "symlink": false
+  },
+  {
+    "path": "main/forwarder/source/main.cpp",
+    "bytes": 8157,
+    "crc32": "6540b812",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/CMakeLists.txt",
+    "bytes": 3782,
+    "crc32": "5f3fb918",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/include/crash_handlers.hpp",
+    "bytes": 199,
+    "crc32": "8dedc5ac",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/include/init/run.hpp",
+    "bytes": 228,
+    "crc32": "61ce2d62",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/include/init/splash_window.hpp",
+    "bytes": 1678,
+    "crc32": "53b677e1",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/include/init/tasks.hpp",
+    "bytes": 270,
+    "crc32": "673e6d48",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/include/messaging.hpp",
+    "bytes": 1025,
+    "crc32": "5740932b",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/include/window.hpp",
+    "bytes": 1668,
+    "crc32": "2080f5a4",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/romfs/splash_background.svg",
+    "bytes": 14206,
+    "crc32": "105688a9",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/romfs/splash_colors.json",
+    "bytes": 1294,
+    "crc32": "f52874e0",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/romfs/splash_text.svg",
+    "bytes": 147461,
+    "crc32": "e6929c1e",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/crash_handlers.cpp",
+    "bytes": 8170,
+    "crc32": "aff45648",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/init/run/cli.cpp",
+    "bytes": 2858,
+    "crc32": "4c945191",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/init/run/common.cpp",
+    "bytes": 2015,
+    "crc32": "d7f94b41",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/init/run/desktop.cpp",
+    "bytes": 1775,
+    "crc32": "5ea367cb",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/init/run/web.cpp",
+    "bytes": 3577,
+    "crc32": "49514fb2",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/init/splash_window.cpp",
+    "bytes": 25731,
+    "crc32": "c6f3bf3c",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/init/tasks.cpp",
+    "bytes": 11763,
+    "crc32": "49275850",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/main.cpp",
+    "bytes": 2305,
+    "crc32": "8b5c242c",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/messaging/common.cpp",
+    "bytes": 2141,
+    "crc32": "432ab78d",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/messaging/linux.cpp",
+    "bytes": 2518,
+    "crc32": "e4f78004",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/messaging/macos.cpp",
+    "bytes": 837,
+    "crc32": "f4cd01f3",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/messaging/web.cpp",
+    "bytes": 542,
+    "crc32": "793c9291",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/messaging/windows.cpp",
+    "bytes": 2833,
+    "crc32": "2414b33d",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/window/platform/linux.cpp",
+    "bytes": 8397,
+    "crc32": "16192a9e",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/window/platform/macos.cpp",
+    "bytes": 5424,
+    "crc32": "7035bfc2",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/window/platform/web.cpp",
+    "bytes": 5439,
+    "crc32": "62e32e58",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/window/platform/windows.cpp",
+    "bytes": 26957,
+    "crc32": "861ede2d",
+    "symlink": false
+  },
+  {
+    "path": "main/gui/source/window/window.cpp",
+    "bytes": 59664,
+    "crc32": "244260ad",
+    "symlink": false
+  },
+  {
+    "path": "main/updater/CMakeLists.txt",
+    "bytes": 492,
+    "crc32": "4bd6de5e",
+    "symlink": false
+  },
+  {
+    "path": "main/updater/source/main.cpp",
+    "bytes": 14588,
+    "crc32": "fb4df377",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/CMakeLists.txt",
+    "bytes": 6958,
+    "crc32": "e73a7ab5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/command_line_interface.hpp",
+    "bytes": 2037,
+    "crc32": "3ebc26fb",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/data_processor_nodes.hpp",
+    "bytes": 387,
+    "crc32": "31b2cb54",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/differing_byte_searcher.hpp",
+    "bytes": 509,
+    "crc32": "db8dc9c2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/global_actions.hpp",
+    "bytes": 179,
+    "crc32": "2f3020ac",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/helpers/constants.hpp",
+    "bytes": 595,
+    "crc32": "971929c4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/helpers/decoded_string.hpp",
+    "bytes": 3539,
+    "crc32": "b779baa1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/helpers/diagrams.hpp",
+    "bytes": 48537,
+    "crc32": "93882fd1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/helpers/encoding_chooser.hpp",
+    "bytes": 2343,
+    "crc32": "665585b0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/helpers/popup_encoding_chooser.hpp",
+    "bytes": 3356,
+    "crc32": "f644db20",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/legacy_project_importer.hpp",
+    "bytes": 841,
+    "crc32": "3baeab50",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_base_address.hpp",
+    "bytes": 764,
+    "crc32": "57c4102b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_decoded_string.hpp",
+    "bytes": 598,
+    "crc32": "38a2c636",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_fill.hpp",
+    "bytes": 577,
+    "crc32": "859dcb13",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_find.hpp",
+    "bytes": 1640,
+    "crc32": "fc2ebce4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_goto.hpp",
+    "bytes": 799,
+    "crc32": "248d19ae",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_insert.hpp",
+    "bytes": 488,
+    "crc32": "9364c539",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_page_size.hpp",
+    "bytes": 463,
+    "crc32": "bab1555e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_paste_behaviour.hpp",
+    "bytes": 683,
+    "crc32": "6dff0fd1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_paste_from_source.hpp",
+    "bytes": 3859,
+    "crc32": "b3da39cd",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_remove.hpp",
+    "bytes": 488,
+    "crc32": "469e4729",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_resize.hpp",
+    "bytes": 620,
+    "crc32": "b8d867fd",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/hex_editor/popup_hex_editor_select.hpp",
+    "bytes": 551,
+    "crc32": "4eaa7dc1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/popup_blocking_task.hpp",
+    "bytes": 1345,
+    "crc32": "06f41875",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/popup_crash_recovered.hpp",
+    "bytes": 1324,
+    "crc32": "71c4990a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/popup_docs_question.hpp",
+    "bytes": 6039,
+    "crc32": "574346bf",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/popup_tasks_waiting.hpp",
+    "bytes": 1570,
+    "crc32": "6386498f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/popups/popup_unsaved_changes.hpp",
+    "bytes": 1057,
+    "crc32": "26a70137",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/project.hpp",
+    "bytes": 1457,
+    "crc32": "c40d47b7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/base64_provider.hpp",
+    "bytes": 876,
+    "crc32": "6aa74c1f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/command_provider.hpp",
+    "bytes": 2148,
+    "crc32": "a543d447",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/disk_provider.hpp",
+    "bytes": 3020,
+    "crc32": "9b683de2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/file_provider.hpp",
+    "bytes": 3446,
+    "crc32": "87bb0539",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/gdb_provider.hpp",
+    "bytes": 2584,
+    "crc32": "519af655",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/intel_hex_provider.hpp",
+    "bytes": 2933,
+    "crc32": "b28ace8e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/memory_file_provider.hpp",
+    "bytes": 2607,
+    "crc32": "3d6991d1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/motorola_srec_provider.hpp",
+    "bytes": 717,
+    "crc32": "ae88fe6a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/null_provider.hpp",
+    "bytes": 2168,
+    "crc32": "e78b7661",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/process_memory_provider.hpp",
+    "bytes": 5314,
+    "crc32": "562c4d70",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/udp_provider.hpp",
+    "bytes": 2159,
+    "crc32": "25e1257e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/undo_operations/operation_bookmark.hpp",
+    "bytes": 1245,
+    "crc32": "42900bb2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/undo_operations/operation_insert.hpp",
+    "bytes": 1066,
+    "crc32": "5d73618d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/undo_operations/operation_remove.hpp",
+    "bytes": 1385,
+    "crc32": "b1238923",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/undo_operations/operation_write.hpp",
+    "bytes": 1593,
+    "crc32": "bb0cbe60",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/providers/view_provider.hpp",
+    "bytes": 3541,
+    "crc32": "0391f0c4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/recent.hpp",
+    "bytes": 2008,
+    "crc32": "1678db8f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/text_highlighting/pattern_language.hpp",
+    "bytes": 16194,
+    "crc32": "fe6c319d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/tools_entries.hpp",
+    "bytes": 688,
+    "crc32": "156f070d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/fullscreen/view_fullscreen_file_info.hpp",
+    "bytes": 706,
+    "crc32": "a14e55f3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/fullscreen/view_fullscreen_save_editor.hpp",
+    "bytes": 793,
+    "crc32": "4ebda1e0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_about.hpp",
+    "bytes": 1497,
+    "crc32": "d90ccc06",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_achievements.hpp",
+    "bytes": 1454,
+    "crc32": "812c81f8",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_bookmarks.hpp",
+    "bytes": 1538,
+    "crc32": "79fcff48",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_command_palette.hpp",
+    "bytes": 1790,
+    "crc32": "56e54cca",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_data_inspector.hpp",
+    "bytes": 3734,
+    "crc32": "d04e090f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_data_processor.hpp",
+    "bytes": 2743,
+    "crc32": "df3bfb84",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_find.hpp",
+    "bytes": 5226,
+    "crc32": "67762e97",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_hex_editor.hpp",
+    "bytes": 4171,
+    "crc32": "7fd7f89b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_highlight_rules.hpp",
+    "bytes": 2437,
+    "crc32": "d0aedac4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_information.hpp",
+    "bytes": 1583,
+    "crc32": "b16779d5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_logs.hpp",
+    "bytes": 476,
+    "crc32": "36db6eb3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_patches.hpp",
+    "bytes": 546,
+    "crc32": "9954e838",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_pattern_data.hpp",
+    "bytes": 1099,
+    "crc32": "0ad8ded5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_pattern_editor.hpp",
+    "bytes": 9920,
+    "crc32": "41c470cb",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_provider_settings.hpp",
+    "bytes": 731,
+    "crc32": "7c096b36",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_settings.hpp",
+    "bytes": 865,
+    "crc32": "f3cd913f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_store.hpp",
+    "bytes": 2386,
+    "crc32": "11e5fab9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_theme_manager.hpp",
+    "bytes": 735,
+    "crc32": "71eb6d2e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_tools.hpp",
+    "bytes": 680,
+    "crc32": "2b52350c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/content/views/view_tutorials.hpp",
+    "bytes": 883,
+    "crc32": "7fbdddf6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/include/plugin_builtin.hpp",
+    "bytes": 1453,
+    "crc32": "5d721915",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/color_names.json",
+    "bytes": 60347,
+    "crc32": "5e799683",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/compass.png",
+    "bytes": 39822,
+    "crc32": "723fea22",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/donation/github.png",
+    "bytes": 3243,
+    "crc32": "569ec120",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/donation/ko-fi.png",
+    "bytes": 10583,
+    "crc32": "98a89dfe",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/donation/paypal.png",
+    "bytes": 8274,
+    "crc32": "c64e1e9f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/globe.png",
+    "bytes": 32459,
+    "crc32": "cb90bdb3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/icon.png",
+    "bytes": 4702,
+    "crc32": "5c2ab95e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/logo.svg",
+    "bytes": 2122,
+    "crc32": "f4d32c77",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/common/nightly.svg",
+    "bytes": 1414,
+    "crc32": "0c983082",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/dark/backdrop.png",
+    "bytes": 6152,
+    "crc32": "57025408",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/dark/banner.svg",
+    "bytes": 119529,
+    "crc32": "ce57f727",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/light/backdrop.png",
+    "bytes": 9701,
+    "crc32": "de0a435e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/light/banner.svg",
+    "bytes": 119424,
+    "crc32": "663b7df5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshot_descriptions.json",
+    "bytes": 3478,
+    "crc32": "55addd0e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/3d_visualizer.png",
+    "bytes": 72295,
+    "crc32": "a2e4fe7a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/bookmarks.png",
+    "bytes": 72279,
+    "crc32": "8cf48a84",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/data_analysis.png",
+    "bytes": 49219,
+    "crc32": "ba202ddb",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/data_processor.png",
+    "bytes": 62317,
+    "crc32": "7987db50",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/diffing.png",
+    "bytes": 58798,
+    "crc32": "7075e21b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/floating_windows.png",
+    "bytes": 43726,
+    "crc32": "bfda8ace",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/patterns.png",
+    "bytes": 90286,
+    "crc32": "04fc05f0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/simplified_mode.png",
+    "bytes": 6705,
+    "crc32": "6cca6b63",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/tools.png",
+    "bytes": 49613,
+    "crc32": "240b0e7a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/assets/screenshots/welcome_screen.png",
+    "bytes": 23129,
+    "crc32": "64c40c03",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/auto_extract/workspaces/default.hexws",
+    "bytes": 6442,
+    "crc32": "f2b2f608",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/auto_extract/workspaces/minimal.hexws",
+    "bytes": 6224,
+    "crc32": "33049f33",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/de_DE.json",
+    "bytes": 66198,
+    "crc32": "149de845",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/en_US.json",
+    "bytes": 104006,
+    "crc32": "bdaec90a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/es_ES.json",
+    "bytes": 58468,
+    "crc32": "224c272a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/fr_FR.json",
+    "bytes": 85323,
+    "crc32": "a1f37333",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/hu_HU.json",
+    "bytes": 94587,
+    "crc32": "62cbe884",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/it_IT.json",
+    "bytes": 53149,
+    "crc32": "8051b7ea",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/ja_JP.json",
+    "bytes": 56285,
+    "crc32": "fcb808c8",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/ko_KR.json",
+    "bytes": 94224,
+    "crc32": "5b78cd60",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/languages.json",
+    "bytes": 2311,
+    "crc32": "0188810f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/pl_PL.json",
+    "bytes": 82033,
+    "crc32": "39289dad",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/pt_BR.json",
+    "bytes": 54282,
+    "crc32": "c0293ba9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/ru_RU.json",
+    "bytes": 93736,
+    "crc32": "a4e180fc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/uk_UA.json",
+    "bytes": 115790,
+    "crc32": "b015e655",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/zh_CN.json",
+    "bytes": 80181,
+    "crc32": "27c9210c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/lang/zh_TW.json",
+    "bytes": 59385,
+    "crc32": "594e2273",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/layouts/default.hexlyt",
+    "bytes": 3678,
+    "crc32": "a43c21c0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/layouts/minimal.hexlyt",
+    "bytes": 4300,
+    "crc32": "1a9d5db5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/licenses/LICENSE",
+    "bytes": 18092,
+    "crc32": "4e46f4a1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/logo.ans",
+    "bytes": 8405,
+    "crc32": "ed5bbf41",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/mcp/tools/execute_pattern_code.json",
+    "bytes": 1644,
+    "crc32": "69fbb305",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/mcp/tools/get_pattern_console_content.json",
+    "bytes": 776,
+    "crc32": "0fea27c6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/mcp/tools/get_patterns.json",
+    "bytes": 855,
+    "crc32": "8d0dca8f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/mcp/tools/list_open_data_sources.json",
+    "bytes": 1820,
+    "crc32": "7ee2b5a2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/mcp/tools/open_file.json",
+    "bytes": 1487,
+    "crc32": "968b4187",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/mcp/tools/read_data.json",
+    "bytes": 1358,
+    "crc32": "89cfdf37",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/mcp/tools/select_data_source.json",
+    "bytes": 1095,
+    "crc32": "f9bf228d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/shaders/retro/fragment.glsl",
+    "bytes": 1501,
+    "crc32": "f2943c9c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/shaders/retro/vertex.glsl",
+    "bytes": 163,
+    "crc32": "068b6dcb",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/themes/classic.json",
+    "bytes": 14117,
+    "crc32": "52da3ad0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/themes/dark.json",
+    "bytes": 14112,
+    "crc32": "acf87561",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/themes/light.json",
+    "bytes": 14058,
+    "crc32": "0c445945",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/romfs/tips.json",
+    "bytes": 1431,
+    "crc32": "0d43c97f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/achievements.cpp",
+    "bytes": 14202,
+    "crc32": "8a453771",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/background_services.cpp",
+    "bytes": 3637,
+    "crc32": "0d5690cd",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/command_line_interface.cpp",
+    "bytes": 24090,
+    "crc32": "cbe77c21",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/command_palette_commands.cpp",
+    "bytes": 23114,
+    "crc32": "8e6930e3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/communication_interface.cpp",
+    "bytes": 1311,
+    "crc32": "1827f79c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_formatters.cpp",
+    "bytes": 13550,
+    "crc32": "941f6e2e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_information_sections.cpp",
+    "bytes": 27759,
+    "crc32": "51fbe2b2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_inspector.cpp",
+    "bytes": 41218,
+    "crc32": "6f9fa26b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes.cpp",
+    "bytes": 435,
+    "crc32": "97cf8a90",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes/basic_nodes.cpp",
+    "bytes": 10855,
+    "crc32": "a1c197c3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes/control_nodes.cpp",
+    "bytes": 9068,
+    "crc32": "79517566",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes/decode_nodes.cpp",
+    "bytes": 7540,
+    "crc32": "d332d966",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes/logic_nodes.cpp",
+    "bytes": 9061,
+    "crc32": "4a1ba964",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes/math_nodes.cpp",
+    "bytes": 10129,
+    "crc32": "7434c661",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes/other_nodes.cpp",
+    "bytes": 26392,
+    "crc32": "be7e992c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_processor_nodes/visual_nodes.cpp",
+    "bytes": 7938,
+    "crc32": "83d1b84d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/data_visualizers.cpp",
+    "bytes": 14520,
+    "crc32": "4af0cf3d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/differing_byte_searcher.cpp",
+    "bytes": 1760,
+    "crc32": "d367a1e4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/events.cpp",
+    "bytes": 27507,
+    "crc32": "6a77077c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/file_extraction.cpp",
+    "bytes": 1396,
+    "crc32": "adee3965",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/file_handlers.cpp",
+    "bytes": 1075,
+    "crc32": "8198f505",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/global_actions.cpp",
+    "bytes": 7191,
+    "crc32": "33e4e60c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/helpers/constants.cpp",
+    "bytes": 1312,
+    "crc32": "e47921a9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/helpers/decoded_string.cpp",
+    "bytes": 3211,
+    "crc32": "30f3886a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/helpers/encoding_chooser.cpp",
+    "bytes": 2488,
+    "crc32": "55c13196",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/init_tasks.cpp",
+    "bytes": 7169,
+    "crc32": "ca4cecd4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/legacy_project_importer.cpp",
+    "bytes": 18063,
+    "crc32": "b462939e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/main_menu_items.cpp",
+    "bytes": 35924,
+    "crc32": "a186eb4b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/mcp_tools.cpp",
+    "bytes": 4109,
+    "crc32": "282ac476",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/minimap_visualizers.cpp",
+    "bytes": 7215,
+    "crc32": "bc2a6089",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/out_of_box_experience.cpp",
+    "bytes": 25842,
+    "crc32": "d7d9b6cc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/pl_builtin_functions.cpp",
+    "bytes": 6497,
+    "crc32": "6f09279a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/pl_builtin_types.cpp",
+    "bytes": 12602,
+    "crc32": "d686dbcf",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/pl_pragmas.cpp",
+    "bytes": 1296,
+    "crc32": "0fe82c1f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/pl_visualizers.cpp",
+    "bytes": 725,
+    "crc32": "c39847a3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/pl_visualizers/chunk_entropy.cpp",
+    "bytes": 826,
+    "crc32": "3bfeaece",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/pl_visualizers/hex_viewer.cpp",
+    "bytes": 1182,
+    "crc32": "c2c4a673",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_base_address.cpp",
+    "bytes": 4314,
+    "crc32": "2d9a740e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_decoded_string.cpp",
+    "bytes": 1668,
+    "crc32": "c9e53278",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_fill.cpp",
+    "bytes": 4751,
+    "crc32": "ca69bf41",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_find.cpp",
+    "bytes": 13014,
+    "crc32": "23cf99c0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_goto.cpp",
+    "bytes": 4470,
+    "crc32": "24261bfa",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_insert.cpp",
+    "bytes": 1396,
+    "crc32": "4389e869",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_page_size.cpp",
+    "bytes": 1393,
+    "crc32": "a30a1e4e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_paste_behaviour.cpp",
+    "bytes": 1790,
+    "crc32": "1b308044",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_paste_from_source.cpp",
+    "bytes": 53206,
+    "crc32": "92830c62",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_remove.cpp",
+    "bytes": 1396,
+    "crc32": "1184b1ce",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_resize.cpp",
+    "bytes": 2912,
+    "crc32": "f5e73ca2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/hex_editor/popup_hex_editor_select.cpp",
+    "bytes": 3249,
+    "crc32": "0e02a88a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/popups/popup_unsaved_changes.cpp",
+    "bytes": 5858,
+    "crc32": "e4fc1b8b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/import.cpp",
+    "bytes": 16070,
+    "crc32": "1620cf7d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/internal.hpp",
+    "bytes": 4080,
+    "crc32": "b47b9673",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/lifecycle.cpp",
+    "bytes": 16087,
+    "crc32": "04fab7fd",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/providers.cpp",
+    "bytes": 35511,
+    "crc32": "2339e515",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/registration.cpp",
+    "bytes": 7025,
+    "crc32": "2026bab0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/sidebar.cpp",
+    "bytes": 41942,
+    "crc32": "cf787210",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/state.cpp",
+    "bytes": 384,
+    "crc32": "b73b58c0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/project/storage.cpp",
+    "bytes": 12599,
+    "crc32": "c80f0955",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers.cpp",
+    "bytes": 1635,
+    "crc32": "e11b1236",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/base64_provider.cpp",
+    "bytes": 2376,
+    "crc32": "a067a4de",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/command_provider.cpp",
+    "bytes": 9339,
+    "crc32": "82670ea3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/disk_provider.cpp",
+    "bytes": 17981,
+    "crc32": "379192c3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/file_provider.cpp",
+    "bytes": 17704,
+    "crc32": "c5511e5a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/gdb_provider.cpp",
+    "bytes": 10802,
+    "crc32": "7d5aab2f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/intel_hex_provider.cpp",
+    "bytes": 14749,
+    "crc32": "9946c92c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/memory_file_provider.cpp",
+    "bytes": 4047,
+    "crc32": "4b738883",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/motorola_srec_provider.cpp",
+    "bytes": 7958,
+    "crc32": "4e43fcc5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/process_memory_provider.cpp",
+    "bytes": 27110,
+    "crc32": "f18280e7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/udp_provider.cpp",
+    "bytes": 3767,
+    "crc32": "edfe8d0b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/providers/view_provider.cpp",
+    "bytes": 6458,
+    "crc32": "aa0985c6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/recent.cpp",
+    "bytes": 14526,
+    "crc32": "ccb8897b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/report_generators.cpp",
+    "bytes": 1934,
+    "crc32": "4f7f8646",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/settings_entries.cpp",
+    "bytes": 55770,
+    "crc32": "39ab50a8",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/text_highlighting/pattern_language.cpp",
+    "bytes": 109932,
+    "crc32": "5cfab8cc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/themes.cpp",
+    "bytes": 38087,
+    "crc32": "8de11a76",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/ascii_table.cpp",
+    "bytes": 8211,
+    "crc32": "ef0556fc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/base_converter.cpp",
+    "bytes": 3633,
+    "crc32": "67b0ff50",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/byte_swapper.cpp",
+    "bytes": 1138,
+    "crc32": "3237c49d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/color_picker.cpp",
+    "bytes": 10748,
+    "crc32": "2d71566c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/demangler.cpp",
+    "bytes": 2172,
+    "crc32": "d3b8d992",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/euclidean_alg.cpp",
+    "bytes": 2889,
+    "crc32": "aaa667ef",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/file_tool_combiner.cpp",
+    "bytes": 5981,
+    "crc32": "db649bf1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/file_tool_shredder.cpp",
+    "bytes": 6160,
+    "crc32": "0c059726",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/file_tool_splitter.cpp",
+    "bytes": 6220,
+    "crc32": "997e48de",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/file_uploader.cpp",
+    "bytes": 3813,
+    "crc32": "2cf5cf0f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/graphing_calc.cpp",
+    "bytes": 2447,
+    "crc32": "ce287566",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/http_requests.cpp",
+    "bytes": 5634,
+    "crc32": "58685076",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/ieee_decoder.cpp",
+    "bytes": 31975,
+    "crc32": "212e9442",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/math_eval.cpp",
+    "bytes": 14029,
+    "crc32": "3b9a6355",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/multiplication_decoder.cpp",
+    "bytes": 2233,
+    "crc32": "80e8e981",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/perms_calc.cpp",
+    "bytes": 2402,
+    "crc32": "c61c4c6d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/regex_replacer.cpp",
+    "bytes": 1503,
+    "crc32": "ea27beb1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/tcp_client_server.cpp",
+    "bytes": 11159,
+    "crc32": "d393e218",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools/wiki_explainer.cpp",
+    "bytes": 3769,
+    "crc32": "a35ef0ac",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tools_entries.cpp",
+    "bytes": 3404,
+    "crc32": "f3552194",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tutorials/introduction.cpp",
+    "bytes": 4074,
+    "crc32": "51df9f17",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/tutorials/tutorials.cpp",
+    "bytes": 430,
+    "crc32": "cd105e1a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/ui_items.cpp",
+    "bytes": 31591,
+    "crc32": "d1d717f5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views.cpp",
+    "bytes": 2911,
+    "crc32": "3525ed2e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/fullscreen/view_fullscreen_file_info.cpp",
+    "bytes": 4635,
+    "crc32": "5a4c24b8",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/fullscreen/view_fullscreen_save_editor.cpp",
+    "bytes": 7428,
+    "crc32": "79542a04",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_about.cpp",
+    "bytes": 35156,
+    "crc32": "dd8ee74a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_achievements.cpp",
+    "bytes": 21223,
+    "crc32": "931d67f6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_bookmarks.cpp",
+    "bytes": 32241,
+    "crc32": "b758f51e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_command_palette.cpp",
+    "bytes": 12597,
+    "crc32": "6ccdb425",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_data_inspector.cpp",
+    "bytes": 35793,
+    "crc32": "81b3db6f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_data_processor.cpp",
+    "bytes": 56055,
+    "crc32": "b570027d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_find.cpp",
+    "bytes": 60853,
+    "crc32": "27b18f99",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_hex_editor.cpp",
+    "bytes": 65883,
+    "crc32": "d979b059",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_highlight_rules.cpp",
+    "bytes": 16490,
+    "crc32": "e3271ea4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_information.cpp",
+    "bytes": 13759,
+    "crc32": "f496a8c4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_logs.cpp",
+    "bytes": 3352,
+    "crc32": "d554701d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_patches.cpp",
+    "bytes": 10629,
+    "crc32": "4f1277f0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_pattern_data.cpp",
+    "bytes": 19057,
+    "crc32": "ccb2c026",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_pattern_editor.cpp",
+    "bytes": 149626,
+    "crc32": "c85baf75",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_provider_settings.cpp",
+    "bytes": 3376,
+    "crc32": "e10d9d24",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_settings.cpp",
+    "bytes": 7858,
+    "crc32": "f8831968",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_store.cpp",
+    "bytes": 16548,
+    "crc32": "b7a7fc10",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_theme_manager.cpp",
+    "bytes": 6006,
+    "crc32": "edc22394",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_tools.cpp",
+    "bytes": 5122,
+    "crc32": "15425006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/views/view_tutorials.cpp",
+    "bytes": 3610,
+    "crc32": "2ee2cf6f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/welcome_screen.cpp",
+    "bytes": 45145,
+    "crc32": "643da097",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/window_decoration.cpp",
+    "bytes": 39812,
+    "crc32": "d06a868a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/content/workspaces.cpp",
+    "bytes": 584,
+    "crc32": "f86f529d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/source/plugin_builtin.cpp",
+    "bytes": 6057,
+    "crc32": "5e1d5289",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/tests/CMakeLists.txt",
+    "bytes": 838,
+    "crc32": "cdf51a18",
+    "symlink": false
+  },
+  {
+    "path": "plugins/builtin/tests/source/main.cpp",
+    "bytes": 27367,
+    "crc32": "cfca096c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/decompress/CMakeLists.txt",
+    "bytes": 1095,
+    "crc32": "22d04770",
+    "symlink": false
+  },
+  {
+    "path": "plugins/decompress/source/content/pl_functions.cpp",
+    "bytes": 17872,
+    "crc32": "ddbda491",
+    "symlink": false
+  },
+  {
+    "path": "plugins/decompress/source/plugin_decompress.cpp",
+    "bytes": 421,
+    "crc32": "c1c79451",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/CMakeLists.txt",
+    "bytes": 655,
+    "crc32": "0dccab44",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/include/content/views/view_diff.hpp",
+    "bytes": 1384,
+    "crc32": "fad62fd2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/de_DE.json",
+    "bytes": 314,
+    "crc32": "7865e878",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/en_US.json",
+    "bytes": 1823,
+    "crc32": "982a0680",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/es_ES.json",
+    "bytes": 327,
+    "crc32": "117307b2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/fr_FR.json",
+    "bytes": 1286,
+    "crc32": "8e908d18",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/hu_HU.json",
+    "bytes": 1736,
+    "crc32": "21b74eac",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/it_IT.json",
+    "bytes": 258,
+    "crc32": "3980fbc9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/ja_JP.json",
+    "bytes": 257,
+    "crc32": "354948a7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/ko_KR.json",
+    "bytes": 1716,
+    "crc32": "585bf3a0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/pl_PL.json",
+    "bytes": 1224,
+    "crc32": "4995b262",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/pt_BR.json",
+    "bytes": 264,
+    "crc32": "f0d002bf",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/ru_RU.json",
+    "bytes": 1443,
+    "crc32": "614ce64a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/uk_UA.json",
+    "bytes": 2141,
+    "crc32": "0f112892",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/zh_CN.json",
+    "bytes": 1494,
+    "crc32": "df44cd88",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/romfs/lang/zh_TW.json",
+    "bytes": 306,
+    "crc32": "dd3c52a2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/source/content/diffing_algorithms.cpp",
+    "bytes": 9103,
+    "crc32": "b65a7a84",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/source/content/views/view_diff.cpp",
+    "bytes": 29166,
+    "crc32": "459b7975",
+    "symlink": false
+  },
+  {
+    "path": "plugins/diffing/source/plugin_diffing.cpp",
+    "bytes": 701,
+    "crc32": "bde9d966",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/CMakeLists.txt",
+    "bytes": 1541,
+    "crc32": "036b827d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/include/content/helpers/capstone.hpp",
+    "bytes": 33555,
+    "crc32": "1892ba38",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/include/content/views/view_disassembler.hpp",
+    "bytes": 1717,
+    "crc32": "3f250ff0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/de_DE.json",
+    "bytes": 4248,
+    "crc32": "28c7cf0b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/en_US.json",
+    "bytes": 9765,
+    "crc32": "887fa912",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/es_ES.json",
+    "bytes": 3857,
+    "crc32": "dbd02251",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/fr_FR.json",
+    "bytes": 4686,
+    "crc32": "9cd9edeb",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/hu_HU.json",
+    "bytes": 8273,
+    "crc32": "26a758ec",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/it_IT.json",
+    "bytes": 3865,
+    "crc32": "45cf0092",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/ja_JP.json",
+    "bytes": 3895,
+    "crc32": "faf835bf",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/ko_KR.json",
+    "bytes": 8401,
+    "crc32": "39749432",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/pl_PL.json",
+    "bytes": 4639,
+    "crc32": "95c18b54",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/pt_BR.json",
+    "bytes": 3866,
+    "crc32": "b4db5e70",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/ru_RU.json",
+    "bytes": 4064,
+    "crc32": "2e4d09b5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/uk_UA.json",
+    "bytes": 6558,
+    "crc32": "9e79a0c3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/zh_CN.json",
+    "bytes": 4581,
+    "crc32": "2b7d2e06",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/romfs/lang/zh_TW.json",
+    "bytes": 3906,
+    "crc32": "e3be87f0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/source/content/disassemblers/capstone_architectures.cpp",
+    "bytes": 44772,
+    "crc32": "68cba1a7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/source/content/disassemblers/custom_architectures.cpp",
+    "bytes": 6384,
+    "crc32": "9d9dbb05",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/source/content/pl_builtin_types.cpp",
+    "bytes": 5625,
+    "crc32": "d8c6dd9c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/source/content/pl_visualizers/disassembler.cpp",
+    "bytes": 2857,
+    "crc32": "422b1435",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/source/content/views/view_disassembler.cpp",
+    "bytes": 35686,
+    "crc32": "01a5732a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/disassembler/source/plugin_disassembler.cpp",
+    "bytes": 1403,
+    "crc32": "a6989349",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/CMakeLists.txt",
+    "bytes": 285,
+    "crc32": "475b8380",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/LICENSE",
+    "bytes": 26530,
+    "crc32": "5622583e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/include/font_settings.hpp",
+    "bytes": 3342,
+    "crc32": "83d924e5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/include/fonts/blender_icons.hpp",
+    "bytes": 878,
+    "crc32": "eba93d1a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/include/fonts/fonts.hpp",
+    "bytes": 259,
+    "crc32": "c3a46efc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/include/fonts/tabler_icons.hpp",
+    "bytes": 294099,
+    "crc32": "f804745a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/include/fonts/vscode_icons.hpp",
+    "bytes": 26235,
+    "crc32": "f3adc123",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/BLENDERICONS_LICENSE.txt",
+    "bytes": 20130,
+    "crc32": "a1b7bc47",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/JETBRAINS_MONO_LICENSE.txt",
+    "bytes": 4399,
+    "crc32": "86c1878d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/TABLERICONS_LICENSE.txt",
+    "bytes": 1072,
+    "crc32": "5d5deac9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/UNIFONT_LICENSE.txt",
+    "bytes": 4250,
+    "crc32": "c678bc34",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/VSCODICONS_LICENSE.txt",
+    "bytes": 18653,
+    "crc32": "d89e9388",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/fonts/JetBrainsMono.ttf",
+    "bytes": 273860,
+    "crc32": "0a9980fa",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/fonts/blendericons.ttf",
+    "bytes": 3780,
+    "crc32": "3dd394c4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/fonts/codicons.ttf",
+    "bytes": 89044,
+    "crc32": "4ae2afa7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/fonts/tablericons.ttf",
+    "bytes": 2023772,
+    "crc32": "44d3cfaf",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/fonts/unifont.otf",
+    "bytes": 5105244,
+    "crc32": "e1baf01d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/de_DE.json",
+    "bytes": 427,
+    "crc32": "353645bc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/en_US.json",
+    "bytes": 733,
+    "crc32": "6b214f3c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/es_ES.json",
+    "bytes": 289,
+    "crc32": "dde482b8",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/fr_FR.json",
+    "bytes": 648,
+    "crc32": "dccd5f07",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/hu_HU.json",
+    "bytes": 806,
+    "crc32": "ac013bbc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/it_IT.json",
+    "bytes": 266,
+    "crc32": "0779d247",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/ja_JP.json",
+    "bytes": 299,
+    "crc32": "f3a5ee37",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/ko_KR.json",
+    "bytes": 797,
+    "crc32": "82774285",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/pl_PL.json",
+    "bytes": 700,
+    "crc32": "15a6fe43",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/pt_BR.json",
+    "bytes": 287,
+    "crc32": "bc1e06b7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/ru_RU.json",
+    "bytes": 47,
+    "crc32": "fbb0a7c5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/uk_UA.json",
+    "bytes": 942,
+    "crc32": "ec3fd57c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/zh_CN.json",
+    "bytes": 792,
+    "crc32": "0cdc7b66",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/romfs/lang/zh_TW.json",
+    "bytes": 284,
+    "crc32": "c29f8ab7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/source/font_loader.cpp",
+    "bytes": 5749,
+    "crc32": "b900ac5b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/source/font_settings.cpp",
+    "bytes": 11488,
+    "crc32": "e45e59b7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/source/fonts.cpp",
+    "bytes": 1411,
+    "crc32": "9a9f4eec",
+    "symlink": false
+  },
+  {
+    "path": "plugins/fonts/source/library_fonts.cpp",
+    "bytes": 885,
+    "crc32": "d90fbaa0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/CMakeLists.txt",
+    "bytes": 440,
+    "crc32": "206f5c9f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/include/content/views/view_hashes.hpp",
+    "bytes": 3823,
+    "crc32": "33683c55",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/de_DE.json",
+    "bytes": 1527,
+    "crc32": "c01d1e8e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/en_US.json",
+    "bytes": 2139,
+    "crc32": "c11f7f16",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/es_ES.json",
+    "bytes": 1092,
+    "crc32": "1989ca6d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/fr_FR.json",
+    "bytes": 1721,
+    "crc32": "d3c63f16",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/hu_HU.json",
+    "bytes": 1761,
+    "crc32": "028e5160",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/it_IT.json",
+    "bytes": 1028,
+    "crc32": "277bc9dd",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/ja_JP.json",
+    "bytes": 1067,
+    "crc32": "3bf78333",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/ko_KR.json",
+    "bytes": 1771,
+    "crc32": "bf3090fc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/pl_PL.json",
+    "bytes": 1646,
+    "crc32": "56157396",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/pt_BR.json",
+    "bytes": 1095,
+    "crc32": "c0449f67",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/ru_RU.json",
+    "bytes": 1786,
+    "crc32": "8e5c834c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/uk_UA.json",
+    "bytes": 2140,
+    "crc32": "d7355fc0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/zh_CN.json",
+    "bytes": 1685,
+    "crc32": "f751ee7d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/romfs/lang/zh_TW.json",
+    "bytes": 1215,
+    "crc32": "ec38169a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/source/content/hashes.cpp",
+    "bytes": 32915,
+    "crc32": "0e001595",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/source/content/views/view_hashes.cpp",
+    "bytes": 17066,
+    "crc32": "4fc7b9b3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/hashes/source/plugin_hashes.cpp",
+    "bytes": 1121,
+    "crc32": "14b42ab8",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/CMakeLists.txt",
+    "bytes": 559,
+    "crc32": "b1cc68ec",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/LICENSE",
+    "bytes": 26530,
+    "crc32": "5622583e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/include/content/helpers/sftp_client.hpp",
+    "bytes": 5844,
+    "crc32": "340ccdf7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/include/content/providers/ssh_provider.hpp",
+    "bytes": 2521,
+    "crc32": "8a6af6d4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/de_DE.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/en_US.json",
+    "bytes": 631,
+    "crc32": "bc00e82e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/es_ES.json",
+    "bytes": 294,
+    "crc32": "9326e8aa",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/fr_FR.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/hu_HU.json",
+    "bytes": 672,
+    "crc32": "3d46936b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/it_IT.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/ja_JP.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/ko_KR.json",
+    "bytes": 658,
+    "crc32": "5d45d4e9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/pl_PL.json",
+    "bytes": 496,
+    "crc32": "af9ce77f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/pt_BR.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/ru_RU.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/uk_UA.json",
+    "bytes": 802,
+    "crc32": "a9addf30",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/zh_CN.json",
+    "bytes": 465,
+    "crc32": "c3fc3b0a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/romfs/lang/zh_TW.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/source/content/helpers/sftp_client.cpp",
+    "bytes": 13465,
+    "crc32": "85c0ab6a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/source/content/providers/ssh_provider.cpp",
+    "bytes": 8594,
+    "crc32": "41eabd82",
+    "symlink": false
+  },
+  {
+    "path": "plugins/remote/source/plugin_remote.cpp",
+    "bytes": 788,
+    "crc32": "799b16b9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/CMakeLists.txt",
+    "bytes": 1730,
+    "crc32": "b3530659",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/include/loaders/dotnet/dotnet_loader.hpp",
+    "bytes": 651,
+    "crc32": "f65861e5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/include/loaders/loader.hpp",
+    "bytes": 2371,
+    "crc32": "3f1a0357",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/de_DE.json",
+    "bytes": 182,
+    "crc32": "01dacefb",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/en_US.json",
+    "bytes": 294,
+    "crc32": "1df96bba",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/es_ES.json",
+    "bytes": 56,
+    "crc32": "db263b34",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/fr_FR.json",
+    "bytes": 325,
+    "crc32": "28af22f5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/hu_HU.json",
+    "bytes": 319,
+    "crc32": "d9421067",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/it_IT.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/ja_JP.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/ko_KR.json",
+    "bytes": 331,
+    "crc32": "26da3cba",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/pl_PL.json",
+    "bytes": 324,
+    "crc32": "d86f4f18",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/pt_BR.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/ru_RU.json",
+    "bytes": 374,
+    "crc32": "752ad75e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/uk_UA.json",
+    "bytes": 387,
+    "crc32": "6fa10211",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/zh_CN.json",
+    "bytes": 301,
+    "crc32": "4f9eb63e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/romfs/lang/zh_TW.json",
+    "bytes": 186,
+    "crc32": "6b009b45",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/source/loaders/dotnet/dotnet_loader.cpp",
+    "bytes": 12092,
+    "crc32": "8d373cd4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/source/plugin_script_loader.cpp",
+    "bytes": 4522,
+    "crc32": "5639843f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/c/CMakeLists.txt",
+    "bytes": 356,
+    "crc32": "25354a49",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/c/include/script_api.hpp",
+    "bytes": 330,
+    "crc32": "33fb4c26",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/c/source/script_api/v1/bookmarks.cpp",
+    "bytes": 279,
+    "crc32": "aafdc34c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/c/source/script_api/v1/logger.cpp",
+    "bytes": 696,
+    "crc32": "1867f90a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/c/source/script_api/v1/mem.cpp",
+    "bytes": 4041,
+    "crc32": "f22170be",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/c/source/script_api/v1/ui.cpp",
+    "bytes": 6147,
+    "crc32": "6f046d32",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/dotnet/AssemblyLoader/.gitignore",
+    "bytes": 33,
+    "crc32": "37074f1d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/dotnet/AssemblyLoader/AssemblyLoader.csproj",
+    "bytes": 619,
+    "crc32": "40fc654c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/dotnet/AssemblyLoader/Program.cs",
+    "bytes": 7291,
+    "crc32": "e2e42ed2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/dotnet/AssemblyLoader/Properties/PublishProfiles/FolderProfile.pubxml",
+    "bytes": 373,
+    "crc32": "8d229b83",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/dotnet/AssemblyLoader/Properties/PublishProfiles/FolderProfile.pubxml.user",
+    "bytes": 241,
+    "crc32": "5b96c3a1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/support/dotnet/CMakeLists.txt",
+    "bytes": 974,
+    "crc32": "194c0dc0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/.gitignore",
+    "bytes": 18,
+    "crc32": "371ef88d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexLibrary/Bookmarks.cs",
+    "bytes": 649,
+    "crc32": "a9361b12",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexLibrary/ImHexLibrary.csproj",
+    "bytes": 254,
+    "crc32": "fafe243e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexLibrary/Library.cs",
+    "bytes": 157,
+    "crc32": "e040c6ad",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexLibrary/Logger.cs",
+    "bytes": 2170,
+    "crc32": "c0a17f04",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexLibrary/Memory.cs",
+    "bytes": 3652,
+    "crc32": "1bddffe2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexLibrary/UI.cs",
+    "bytes": 3491,
+    "crc32": "f342df15",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexScript.sln",
+    "bytes": 1598,
+    "crc32": "20887847",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexScript/ImHexScript.csproj",
+    "bytes": 735,
+    "crc32": "bf51b942",
+    "symlink": false
+  },
+  {
+    "path": "plugins/script_loader/templates/CSharp/ImHexScript/Program.cs",
+    "bytes": 358,
+    "crc32": "aad1ef71",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/CMakeLists.txt",
+    "bytes": 829,
+    "crc32": "b6bf593b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/LICENSE",
+    "bytes": 26530,
+    "crc32": "5622583e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/banners/banner_button.hpp",
+    "bytes": 4196,
+    "crc32": "0fb5c291",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/banners/banner_icon.hpp",
+    "bytes": 841,
+    "crc32": "09704c0c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/popups/popup_file_chooser.hpp",
+    "bytes": 6977,
+    "crc32": "bcf61e4b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/popups/popup_notification.hpp",
+    "bytes": 2934,
+    "crc32": "057e627b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/popups/popup_question.hpp",
+    "bytes": 3781,
+    "crc32": "81550281",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/popups/popup_text_input.hpp",
+    "bytes": 2293,
+    "crc32": "6c254cd4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/toasts/toast_notification.hpp",
+    "bytes": 2613,
+    "crc32": "7c26a77c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/control_byte_picture.hpp",
+    "bytes": 1754,
+    "crc32": "a380fa7c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/hex_editor.hpp",
+    "bytes": 18975,
+    "crc32": "d71903c4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/line_comment.hpp",
+    "bytes": 533,
+    "crc32": "18ae8fa6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/markdown.hpp",
+    "bytes": 1606,
+    "crc32": "f257a889",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/pattern_drawer.hpp",
+    "bytes": 7143,
+    "crc32": "0a8f9bc1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/pattern_value_editor.hpp",
+    "bytes": 1718,
+    "crc32": "0d2a45d6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/text_editor.hpp",
+    "bytes": 57503,
+    "crc32": "1bf5fcc2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/visualizer_drawer.hpp",
+    "bytes": 797,
+    "crc32": "647b8fcd",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/include/ui/widgets.hpp",
+    "bytes": 439,
+    "crc32": "85b8b9b2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/de_DE.json",
+    "bytes": 4271,
+    "crc32": "ef285334",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/en_US.json",
+    "bytes": 6079,
+    "crc32": "a19a3fa1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/es_ES.json",
+    "bytes": 4085,
+    "crc32": "bd21818a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/fr_FR.json",
+    "bytes": 5226,
+    "crc32": "9d67ea60",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/hu_HU.json",
+    "bytes": 5716,
+    "crc32": "b73f9250",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/it_IT.json",
+    "bytes": 3754,
+    "crc32": "1ef9031e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/ja_JP.json",
+    "bytes": 3944,
+    "crc32": "75a7e5f4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/ko_KR.json",
+    "bytes": 5586,
+    "crc32": "02a64e7d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/pl_PL.json",
+    "bytes": 5207,
+    "crc32": "efe411fc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/pt_BR.json",
+    "bytes": 3745,
+    "crc32": "77c2cc0b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/ru_RU.json",
+    "bytes": 5643,
+    "crc32": "71249b9c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/uk_UA.json",
+    "bytes": 6750,
+    "crc32": "e62b8fdf",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/zh_CN.json",
+    "bytes": 4924,
+    "crc32": "042b9f50",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/romfs/lang/zh_TW.json",
+    "bytes": 3996,
+    "crc32": "20214d97",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/library_ui.cpp",
+    "bytes": 442,
+    "crc32": "4fbddc97",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/hex_editor.cpp",
+    "bytes": 84446,
+    "crc32": "8ec90168",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/markdown.cpp",
+    "bytes": 18100,
+    "crc32": "9ca45865",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/menu_items.cpp",
+    "bytes": 5342,
+    "crc32": "149cd6d6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/pattern_drawer.cpp",
+    "bytes": 62846,
+    "crc32": "e57c86be",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/pattern_value_editor.cpp",
+    "bytes": 9272,
+    "crc32": "1ec40950",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/LICENSE.txt",
+    "bytes": 1067,
+    "crc32": "09d71c49",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/code_folder.cpp",
+    "bytes": 35008,
+    "crc32": "107574d3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/editor.cpp",
+    "bytes": 40456,
+    "crc32": "db483a23",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/highlighter.cpp",
+    "bytes": 73118,
+    "crc32": "d0ac90eb",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/line_comment.cpp",
+    "bytes": 2088,
+    "crc32": "01786781",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/navigate.cpp",
+    "bytes": 39977,
+    "crc32": "9fa218a7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/render.cpp",
+    "bytes": 94415,
+    "crc32": "8ea0bf5c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/support.cpp",
+    "bytes": 55813,
+    "crc32": "c57bda6b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/text_editor/utf8.cpp",
+    "bytes": 21296,
+    "crc32": "a5b1047b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/visualizer_drawer.cpp",
+    "bytes": 1939,
+    "crc32": "6fe4519e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/ui/source/ui/widgets.cpp",
+    "bytes": 3732,
+    "crc32": "e247cb47",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/CMakeLists.txt",
+    "bytes": 1123,
+    "crc32": "09e17f2a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/include/content/visualizer_helpers.hpp",
+    "bytes": 494,
+    "crc32": "6356e4c3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/assets/common/map.jpg",
+    "bytes": 174514,
+    "crc32": "9218cf95",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/de_DE.json",
+    "bytes": 998,
+    "crc32": "c0bf5c01",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/en_US.json",
+    "bytes": 2363,
+    "crc32": "552baa30",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/es_ES.json",
+    "bytes": 808,
+    "crc32": "b0a3b83b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/fr_FR.json",
+    "bytes": 2282,
+    "crc32": "48a4c43e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/hu_HU.json",
+    "bytes": 2529,
+    "crc32": "206a119d",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/it_IT.json",
+    "bytes": 808,
+    "crc32": "b0a3b83b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/ja_JP.json",
+    "bytes": 808,
+    "crc32": "b0a3b83b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/ko_KR.json",
+    "bytes": 2495,
+    "crc32": "073a140b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/pl_PL.json",
+    "bytes": 2442,
+    "crc32": "caad1400",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/pt_BR.json",
+    "bytes": 808,
+    "crc32": "b0a3b83b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/ru_RU.json",
+    "bytes": 1304,
+    "crc32": "d5b81f55",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/uk_UA.json",
+    "bytes": 3037,
+    "crc32": "58405034",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/zh_CN.json",
+    "bytes": 2362,
+    "crc32": "9ba5b109",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/lang/zh_TW.json",
+    "bytes": 868,
+    "crc32": "7e4be2e5",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/licenses/MAP_LICENSE",
+    "bytes": 12571,
+    "crc32": "523a1f64",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/shaders/default/fragment.glsl",
+    "bytes": 1351,
+    "crc32": "813b4c1f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/shaders/default/lightFragment.glsl",
+    "bytes": 405,
+    "crc32": "cfbb4b1f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/shaders/default/lightVertex.glsl",
+    "bytes": 784,
+    "crc32": "9948648a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/shaders/default/lineFragment.glsl",
+    "bytes": 100,
+    "crc32": "7db86a22",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/shaders/default/lineVertex.glsl",
+    "bytes": 339,
+    "crc32": "cd5d7a40",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/romfs/shaders/default/vertex.glsl",
+    "bytes": 1241,
+    "crc32": "ca8244b3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_inline_visualizers.cpp",
+    "bytes": 2889,
+    "crc32": "f2ea4ea4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers.cpp",
+    "bytes": 2752,
+    "crc32": "8a03b8a7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/3d_model.cpp",
+    "bytes": 42282,
+    "crc32": "c972798b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/coordinates.cpp",
+    "bytes": 5859,
+    "crc32": "fee58cc4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/digital_signal.cpp",
+    "bytes": 3896,
+    "crc32": "c06c6b0b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/image.cpp",
+    "bytes": 4728,
+    "crc32": "0a0ff8d8",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/line_plot.cpp",
+    "bytes": 904,
+    "crc32": "3e8a48d4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/scatter_plot.cpp",
+    "bytes": 1111,
+    "crc32": "8f87948f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/sound.cpp",
+    "bytes": 6415,
+    "crc32": "186ab422",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/table.cpp",
+    "bytes": 2277,
+    "crc32": "0c43723b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/content/pl_visualizers/timestamp.cpp",
+    "bytes": 4998,
+    "crc32": "1cbf8682",
+    "symlink": false
+  },
+  {
+    "path": "plugins/visualizers/source/plugin_visualizers.cpp",
+    "bytes": 754,
+    "crc32": "c57c9b4b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/CMakeLists.txt",
+    "bytes": 457,
+    "crc32": "87f0230c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/include/views/view_tty_console.hpp",
+    "bytes": 2133,
+    "crc32": "5e444687",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/de_DE.json",
+    "bytes": 1327,
+    "crc32": "62c93cc6",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/en_US.json",
+    "bytes": 1293,
+    "crc32": "9535d15c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/es_ES.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/fr_FR.json",
+    "bytes": 1420,
+    "crc32": "d807b72b",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/hu_HU.json",
+    "bytes": 1404,
+    "crc32": "b6ab55f1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/it_IT.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/ja_JP.json",
+    "bytes": 3,
+    "crc32": "dda1b006",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/ko_KR.json",
+    "bytes": 1410,
+    "crc32": "cba367c7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/pl_PL.json",
+    "bytes": 1385,
+    "crc32": "0592719e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/pt_BR.json",
+    "bytes": 1326,
+    "crc32": "0d6d7229",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/ru_RU.json",
+    "bytes": 1676,
+    "crc32": "a5c966c9",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/uk_UA.json",
+    "bytes": 1705,
+    "crc32": "047b5989",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/zh_CN.json",
+    "bytes": 1317,
+    "crc32": "77b977e1",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/romfs/lang/zh_TW.json",
+    "bytes": 1302,
+    "crc32": "22b700d2",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/source/content/settings_entries.cpp",
+    "bytes": 2669,
+    "crc32": "91ba0756",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/source/content/ui_items.cpp",
+    "bytes": 3307,
+    "crc32": "e3745e5e",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/source/plugin_windows.cpp",
+    "bytes": 2287,
+    "crc32": "6e6843c0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/windows/source/views/view_tty_console.cpp",
+    "bytes": 19595,
+    "crc32": "15ebe43f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/CMakeLists.txt",
+    "bytes": 730,
+    "crc32": "46cb8eb4",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/include/content/views/view_yara.hpp",
+    "bytes": 946,
+    "crc32": "521736b7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/include/content/yara_rule.hpp",
+    "bytes": 1393,
+    "crc32": "732c3d47",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/de_DE.json",
+    "bytes": 614,
+    "crc32": "b83cfe4c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/en_US.json",
+    "bytes": 811,
+    "crc32": "8fec27ec",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/es_ES.json",
+    "bytes": 449,
+    "crc32": "e0245f8a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/fr_FR.json",
+    "bytes": 661,
+    "crc32": "66d7fb2c",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/hu_HU.json",
+    "bytes": 861,
+    "crc32": "1a45c65a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/it_IT.json",
+    "bytes": 422,
+    "crc32": "9bd02c4f",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/ja_JP.json",
+    "bytes": 435,
+    "crc32": "d76ed683",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/ko_KR.json",
+    "bytes": 840,
+    "crc32": "2ec9c084",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/languages.json",
+    "bytes": 1010,
+    "crc32": "d0485df7",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/pl_PL.json",
+    "bytes": 622,
+    "crc32": "f9ad6263",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/pt_BR.json",
+    "bytes": 420,
+    "crc32": "74e258c3",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/ru_RU.json",
+    "bytes": 730,
+    "crc32": "4a20478a",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/uk_UA.json",
+    "bytes": 1021,
+    "crc32": "46549017",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/zh_CN.json",
+    "bytes": 847,
+    "crc32": "67c05ab0",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/romfs/lang/zh_TW.json",
+    "bytes": 407,
+    "crc32": "da546a58",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/source/content/data_information_sections.cpp",
+    "bytes": 4434,
+    "crc32": "b74f4ccc",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/source/content/views/view_yara.cpp",
+    "bytes": 14668,
+    "crc32": "66b461de",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/source/content/yara_rule.cpp",
+    "bytes": 7841,
+    "crc32": "dd3e7234",
+    "symlink": false
+  },
+  {
+    "path": "plugins/yara_rules/source/plugin_yara.cpp",
+    "bytes": 772,
+    "crc32": "63fee4fe",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/get_nightly_banner.png",
+    "bytes": 4891,
+    "crc32": "f889d3ca",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/get_release_banner.png",
+    "bytes": 4398,
+    "crc32": "3c58e83c",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/logo/ImHexLogoSVGBG.svg",
+    "bytes": 123839,
+    "crc32": "be0e53bf",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/logo/ImHexLogoSVGBGShadows.svg",
+    "bytes": 130035,
+    "crc32": "851e5ca9",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/logo/ImHexLogoSVGFilled.svg",
+    "bytes": 119424,
+    "crc32": "663b7df5",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/logo/ImHexLogoSVGFilledLight.svg",
+    "bytes": 119529,
+    "crc32": "ce57f727",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/read_docs_banner.png",
+    "bytes": 4992,
+    "crc32": "726fa319",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/common/try_online_banner.png",
+    "bytes": 3664,
+    "crc32": "c618e943",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/macos/AppIcon.icns",
+    "bytes": 1570528,
+    "crc32": "a0655e2d",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/macos/Entitlements.plist",
+    "bytes": 222,
+    "crc32": "907d2352",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/macos/Info.plist.in",
+    "bytes": 4216,
+    "crc32": "192f369f",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/LICENSE.rtf",
+    "bytes": 18968,
+    "crc32": "9e6db2c9",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/WIX.template.in",
+    "bytes": 1728,
+    "crc32": "5b5a02b3",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/icon.ico",
+    "bytes": 55630,
+    "crc32": "6f0074b3",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/imhex.manifest",
+    "bytes": 827,
+    "crc32": "e16d636e",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/wix/BrowseDlg.wxs",
+    "bytes": 2985,
+    "crc32": "13d97814",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/wix/LicenseAgreementDlg.wxs",
+    "bytes": 2304,
+    "crc32": "9912f1fb",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/wix/WixUI_InstallDirImHex.wxs",
+    "bytes": 5288,
+    "crc32": "6bd930f6",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/wix_banner.png",
+    "bytes": 2674,
+    "crc32": "642a16d5",
+    "symlink": false
+  },
+  {
+    "path": "resources/dist/windows/wix_dialog.png",
+    "bytes": 14522,
+    "crc32": "add4ed8b",
+    "symlink": false
+  },
+  {
+    "path": "resources/icon.svg",
+    "bytes": 2122,
+    "crc32": "f4d32c77",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/dmg_background.xcf",
+    "bytes": 295966,
+    "crc32": "7a96a37d",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/icon.xcf",
+    "bytes": 1875,
+    "crc32": "1be01248",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/imhex_bg.svg",
+    "bytes": 73284,
+    "crc32": "0bfbfb2a",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/imhex_logo.afdesign",
+    "bytes": 88481,
+    "crc32": "35a38f86",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/logo_text.svg",
+    "bytes": 32197,
+    "crc32": "e5274b8f",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/logo_text_dark.svg",
+    "bytes": 32116,
+    "crc32": "7e896222",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/logo_text_light.svg",
+    "bytes": 32116,
+    "crc32": "cb2ce1a9",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/ms_banner.xcf",
+    "bytes": 786675,
+    "crc32": "b6fc6bfb",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/readme_banners.xcf",
+    "bytes": 11909,
+    "crc32": "7572256b",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/snap_featured_banner.svg",
+    "bytes": 79092,
+    "crc32": "92d0ae94",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/splash_screen.svg",
+    "bytes": 44590,
+    "crc32": "35ca3229",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/splash_wasm.xcf",
+    "bytes": 1878235,
+    "crc32": "b9e67353",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/wix_banner.xcf",
+    "bytes": 14391,
+    "crc32": "48d5a4e9",
+    "symlink": false
+  },
+  {
+    "path": "resources/projects/wix_dialog.xcf",
+    "bytes": 165027,
+    "crc32": "3daafe53",
+    "symlink": false
+  },
+  {
+    "path": "resources/resource.rc",
+    "bytes": 945,
+    "crc32": "e02a5b5c",
+    "symlink": false
+  },
+  {
+    "path": "tests/CMakeLists.txt",
+    "bytes": 292,
+    "crc32": "89908f61",
+    "symlink": false
+  },
+  {
+    "path": "tests/algorithms/CMakeLists.txt",
+    "bytes": 1182,
+    "crc32": "e888ded9",
+    "symlink": false
+  },
+  {
+    "path": "tests/algorithms/source/aes.cpp",
+    "bytes": 16138,
+    "crc32": "05c63092",
+    "symlink": false
+  },
+  {
+    "path": "tests/algorithms/source/crypto.cpp",
+    "bytes": 73958,
+    "crc32": "5261c36a",
+    "symlink": false
+  },
+  {
+    "path": "tests/algorithms/source/endian.cpp",
+    "bytes": 739,
+    "crc32": "965f71a0",
+    "symlink": false
+  },
+  {
+    "path": "tests/check_langs.py",
+    "bytes": 3441,
+    "crc32": "6aea0e58",
+    "symlink": false
+  },
+  {
+    "path": "tests/common/CMakeLists.txt",
+    "bytes": 196,
+    "crc32": "c20c7781",
+    "symlink": false
+  },
+  {
+    "path": "tests/common/source/main.cpp",
+    "bytes": 1779,
+    "crc32": "6752e263",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/CMakeLists.txt",
+    "bytes": 2979,
+    "crc32": "439c303e",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/common.cpp",
+    "bytes": 2379,
+    "crc32": "cb3cfc73",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/decoded_string.cpp",
+    "bytes": 8221,
+    "crc32": "cd123bf0",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/encoding.cpp",
+    "bytes": 21230,
+    "crc32": "ee895a89",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/encoding_line_cache.cpp",
+    "bytes": 511,
+    "crc32": "50e4e2e6",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/file.cpp",
+    "bytes": 8121,
+    "crc32": "65487c71",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/line_comment.cpp",
+    "bytes": 2429,
+    "crc32": "6110c24a",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/net.cpp",
+    "bytes": 1899,
+    "crc32": "01946e48",
+    "symlink": false
+  },
+  {
+    "path": "tests/helpers/source/utils.cpp",
+    "bytes": 3598,
+    "crc32": "49adf054",
+    "symlink": false
+  },
+  {
+    "path": "tests/plugins/CMakeLists.txt",
+    "bytes": 517,
+    "crc32": "ac7816b8",
+    "symlink": false
+  },
+  {
+    "path": "tests/plugins/source/plugins.cpp",
+    "bytes": 623,
+    "crc32": "3c6ff8d0",
+    "symlink": false
+  }
+]

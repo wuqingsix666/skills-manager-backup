@@ -1,0 +1,272 @@
+[
+  {
+    "source": ".github/DISCUSSION_TEMPLATE.md",
+    "local": "references/upstream/.github/DISCUSSION_TEMPLATE.md",
+    "bytes": 3341,
+    "sha256": "936364781b5b20f13190b3df0952f139cbacb40c812427fff4cfee14abf76ea9"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/reference-templates/README.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/reference-templates/README.md",
+    "bytes": 2163,
+    "sha256": "1b779f6d03165df9d05e63050a37adea4b20370da5a113296b2f9953de422ddb"
+  },
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 936,
+    "sha256": "8e5820edc78c395e92bd75e0407ff5c90a8e38f956702b0c45e038ab2b3faec5"
+  },
+  {
+    "source": ".goreleaser.yml",
+    "local": "references/upstream/.goreleaser.yml",
+    "bytes": 4341,
+    "sha256": "91cea33df4265302dfad3bda2d4aacd98cfae0f401528247c23842a2fe874b9d"
+  },
+  {
+    "source": ".sops.yaml",
+    "local": "references/upstream/.sops.yaml",
+    "bytes": 190,
+    "sha256": "9d69f2516172d204d019fda87032ee6efc335d9490cd98218f21041386261f44"
+  },
+  {
+    "source": "CLAUDE.md",
+    "local": "references/upstream/CLAUDE.md",
+    "bytes": 4224,
+    "sha256": "ba8ac9dbdad6022fb770e6ab653f729a2806d89f0a867209511d2f74ae72a5a9"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 1628,
+    "sha256": "240d6ea105d3f96f3a2116d94605baf576725a683d630d8fc7e49eb7e7d5db2b"
+  },
+  {
+    "source": "DEBUG.md",
+    "local": "references/upstream/DEBUG.md",
+    "bytes": 2272,
+    "sha256": "e1e85c363a04f733e2371097b8142031737510a2d5537a9f824877b63cc7408c"
+  },
+  {
+    "source": "DESIGN.md",
+    "local": "references/upstream/DESIGN.md",
+    "bytes": 25468,
+    "sha256": "6d0065c3c27e16f33c47cc5966d10c2b61bea2fccdf81d2bc142e13326c48512"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 288,
+    "sha256": "8ceb6ecba679b9d6b7b00a247b717550bd5752f5834766ed624ff5bcb54867b0"
+  },
+  {
+    "source": "FUZZING.md",
+    "local": "references/upstream/FUZZING.md",
+    "bytes": 2920,
+    "sha256": "da5a67f14ea9a50ec69de4013dcbba0579b737056ee2f75e87f7aa78c0bbac85"
+  },
+  {
+    "source": "LICENSE.md",
+    "local": "references/upstream/LICENSE.md",
+    "bytes": 1079,
+    "sha256": "5fa6644d2dd1987a79c06f4af210d2cf8cfc4ee799999029d0f9980c9cf95a2c"
+  },
+  {
+    "source": "Makefile",
+    "local": "references/upstream/Makefile",
+    "bytes": 10339,
+    "sha256": "f82c2fe8e906600f23e7b6ad0d69a208a592ac9b9601d54b6c3dadd535def26d"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 61607,
+    "sha256": "6a65ac07a19172d93187fc76ff405eb5190e33fe96c1b862fa8b1b4d693484d8"
+  },
+  {
+    "source": "README_CN.md",
+    "local": "references/upstream/README_CN.md",
+    "bytes": 60928,
+    "sha256": "eab2c2cc2dfc361efd51012b0d8b22935d797a210f476fa731419ae9ba2bb6e8"
+  },
+  {
+    "source": "README_ES.md",
+    "local": "references/upstream/README_ES.md",
+    "bytes": 62401,
+    "sha256": "3927d171e9aeeb0a0ed5680dbdd5c21869d7ad9e07f5f15d8dd3f9ffb8553ac6"
+  },
+  {
+    "source": "README_ID.md",
+    "local": "references/upstream/README_ID.md",
+    "bytes": 62074,
+    "sha256": "598f1064053c18561cf01877769dd9f7e48fb24e864cad7b326149d07eccbe4b"
+  },
+  {
+    "source": "README_JP.md",
+    "local": "references/upstream/README_JP.md",
+    "bytes": 64206,
+    "sha256": "8e3f1ee261823451808ec216efe91fa2a8b55543972c19d86b5166b46c04659f"
+  },
+  {
+    "source": "README_KR.md",
+    "local": "references/upstream/README_KR.md",
+    "bytes": 62677,
+    "sha256": "34b997869742614c61c54954f6694b85c039ab2cec9ec3a7edbd69972c9a3cce"
+  },
+  {
+    "source": "README_PT-BR.md",
+    "local": "references/upstream/README_PT-BR.md",
+    "bytes": 62203,
+    "sha256": "f08eadbd9b83f1dd0f473b29d038f8c734544f57f834fdb7ece03afb4289dab0"
+  },
+  {
+    "source": "README_TR.md",
+    "local": "references/upstream/README_TR.md",
+    "bytes": 62520,
+    "sha256": "3e747e5bd29c36af27ce5fa1c9f776e36388aab8068ff318b9e70c593f69357b"
+  },
+  {
+    "source": "SECURITY_CONTEXT.md",
+    "local": "references/upstream/SECURITY_CONTEXT.md",
+    "bytes": 24629,
+    "sha256": "3090a3cbdf1d55116371cb3feb03e8f1e227bf6b9322ff10262866d846c20e8c"
+  },
+  {
+    "source": "SYNTAX-REFERENCE.md",
+    "local": "references/upstream/SYNTAX-REFERENCE.md",
+    "bytes": 70812,
+    "sha256": "016810f2a12065d7a9c0222538c15d2b47f5c89f3a5a08b0acc39e34493238ca"
+  },
+  {
+    "source": "THANKS.md",
+    "local": "references/upstream/THANKS.md",
+    "bytes": 1206,
+    "sha256": "dad77eaf006426b20c447f6008809af84dedc8d14b8cbf960f8f09c7097ef0b1"
+  },
+  {
+    "source": "_typos.toml",
+    "local": "references/upstream/_typos.toml",
+    "bytes": 1696,
+    "sha256": "314b83fe41766eac80aae8a08a0af5341af912aa3a701fc521f1694b11d7fcf8"
+  },
+  {
+    "source": "go.mod",
+    "local": "references/upstream/go.mod",
+    "bytes": 24189,
+    "sha256": "8861072229f641b94772f29530d7f6c89ec5ce682c8644d702b61d881656dce5"
+  },
+  {
+    "source": "internal/tests/integration/testdata/protocols/keys/README.md",
+    "local": "references/upstream/internal/tests/integration/testdata/protocols/keys/README.md",
+    "bytes": 184,
+    "sha256": "30ea0259aa61dc867c8e4a826e9960c9946a72243a513fc5d277ca36ed262cdc"
+  },
+  {
+    "source": "lib/README.md",
+    "local": "references/upstream/lib/README.md",
+    "bytes": 2639,
+    "sha256": "643101b6a17730107e57c0dfa20b322ade3884bce3b703a0384c2639e6e8400a"
+  },
+  {
+    "source": "nuclei-jsonschema.json",
+    "local": "references/upstream/nuclei-jsonschema.json",
+    "bytes": 65519,
+    "sha256": "1b20122c3c420bdeeb64bcb68a1d7786baf4750794a38e0daa1debbae571afef"
+  },
+  {
+    "source": "pkg/input/README.md",
+    "local": "references/upstream/pkg/input/README.md",
+    "bytes": 4337,
+    "sha256": "3d2f652e34846ab9b73cbf15875cb3ee23bb98632c3eb486975d621beff0674d"
+  },
+  {
+    "source": "pkg/input/formats/README.md",
+    "local": "references/upstream/pkg/input/formats/README.md",
+    "bytes": 4510,
+    "sha256": "3e999afaf5c391f36c8dac6da01b62098d27ec7c56a3febce7298b98567cce0f"
+  },
+  {
+    "source": "pkg/js/CONTRIBUTE.md",
+    "local": "references/upstream/pkg/js/CONTRIBUTE.md",
+    "bytes": 5271,
+    "sha256": "ea2b10633627c0c0cd5cb57595d8e867a9e8fdcdfdd822bbbafdfc3e9130eecf"
+  },
+  {
+    "source": "pkg/js/DESIGN.md",
+    "local": "references/upstream/pkg/js/DESIGN.md",
+    "bytes": 2378,
+    "sha256": "d81c8256b495f32905ecdf116806775041ad7139751377397ee38f1fa2b81e96"
+  },
+  {
+    "source": "pkg/js/THANKS.md",
+    "local": "references/upstream/pkg/js/THANKS.md",
+    "bytes": 613,
+    "sha256": "c1b3ed74764279ba764867359ed0d3d92f3f0e4050fb9dd080f4c666e30f2c80"
+  },
+  {
+    "source": "pkg/js/devtools/README.md",
+    "local": "references/upstream/pkg/js/devtools/README.md",
+    "bytes": 1014,
+    "sha256": "fdffb3c67949b6825891bb994ba44b766a1ec30c2d1fdf8fc13c73ddf9370bcc"
+  },
+  {
+    "source": "pkg/js/devtools/bindgen/INSTALL.md",
+    "local": "references/upstream/pkg/js/devtools/bindgen/INSTALL.md",
+    "bytes": 113,
+    "sha256": "7a61e009daca5eeec063c2acf4d4a9554756c467b138dec6411df8007c7fb522"
+  },
+  {
+    "source": "pkg/js/devtools/bindgen/README.md",
+    "local": "references/upstream/pkg/js/devtools/bindgen/README.md",
+    "bytes": 822,
+    "sha256": "519909898e73a963412940289a5921788e928bc51544701dce7c30da7dfc83ea"
+  },
+  {
+    "source": "pkg/js/devtools/scrapefuncs/README.md",
+    "local": "references/upstream/pkg/js/devtools/scrapefuncs/README.md",
+    "bytes": 3623,
+    "sha256": "8c117bf16e3d61399003113b91419e2ce8b3056eac90a706760d43e3fe3f9761"
+  },
+  {
+    "source": "pkg/js/devtools/tsgen/README.md",
+    "local": "references/upstream/pkg/js/devtools/tsgen/README.md",
+    "bytes": 259,
+    "sha256": "1b64ce8eb3cc6615862e216ff44548484485d1dd88fc64bbacff855ef99255e1"
+  },
+  {
+    "source": "pkg/js/generated/README.md",
+    "local": "references/upstream/pkg/js/generated/README.md",
+    "bytes": 167,
+    "sha256": "ac864a3becd1f056b18233332bf95e4fc97f838045c6da20ec203167f8111799"
+  },
+  {
+    "source": "pkg/js/libs/LICENSE.md",
+    "local": "references/upstream/pkg/js/libs/LICENSE.md",
+    "bytes": 11483,
+    "sha256": "b151404d3ad89b1c5b5bd0cdb04cccec3901c51510d3e2664afaa7eb0239fd13"
+  },
+  {
+    "source": "pkg/protocols/common/helpers/deserialization/testdata/README.md",
+    "local": "references/upstream/pkg/protocols/common/helpers/deserialization/testdata/README.md",
+    "bytes": 243,
+    "sha256": "2ad4f9e83eac7d076df9e6c1ed156ea9ff5ba01db574b47206d6bbe32e0e35a0"
+  },
+  {
+    "source": "pkg/tmplexec/README.md",
+    "local": "references/upstream/pkg/tmplexec/README.md",
+    "bytes": 1077,
+    "sha256": "571a6797124b41b7216e65627b1b77e4e3f0b04e685b9010f598c8de683a642a"
+  },
+  {
+    "source": "pkg/tmplexec/flow/README.md",
+    "local": "references/upstream/pkg/tmplexec/flow/README.md",
+    "bytes": 12938,
+    "sha256": "092a096eaf2c228d1d1111e92b96d154af3a60e357bf6e5b4e4ffca1b3d425d3"
+  },
+  {
+    "source": "pkg/tmplexec/multiproto/README.md",
+    "local": "references/upstream/pkg/tmplexec/multiproto/README.md",
+    "bytes": 2431,
+    "sha256": "539b7733ce32097e62e68af65cb0cb2b12726986f5e597049c9304696ee1d280"
+  }
+]

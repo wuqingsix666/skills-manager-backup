@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dbf9e1e-f5dc-45ca-ad9c-f04dda2b1d36",
+  "path": "wechat-cli",
+  "path_key": "wechat-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

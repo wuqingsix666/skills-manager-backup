@@ -1,0 +1,110 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 18092,
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source": "lib/libimhex/LICENSE",
+    "local": "references/upstream/lib/libimhex/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui/LICENSE.txt",
+    "local": "references/upstream/lib/third_party/imgui/imgui/LICENSE.txt",
+    "bytes": 1083,
+    "sha256": "438f0d4dd95acd6723a8f2996ec365245de154ff52a390aa644624aa95aabf2c"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui_test_engine/LICENSE.txt",
+    "local": "references/upstream/lib/third_party/imgui/imgui_test_engine/LICENSE.txt",
+    "bytes": 2648,
+    "sha256": "3387117084b9ea0dd30b2ad56d57f514ee97554836bda0154cdc592c84ed131b"
+  },
+  {
+    "source": "lib/third_party/imgui/imnodes/LICENSE.md",
+    "local": "references/upstream/lib/third_party/imgui/imnodes/LICENSE.md",
+    "bytes": 1072,
+    "sha256": "b7e20dc32020807b0525c1f8f84a15a9f52693a58974b38354d3f4819b9b5174"
+  },
+  {
+    "source": "lib/third_party/imgui/implot/LICENSE.txt",
+    "local": "references/upstream/lib/third_party/imgui/implot/LICENSE.txt",
+    "bytes": 1068,
+    "sha256": "38bd30c2111fe7e3d8fb86d8607491239659eff1df1b1004b9a8349e20a91967"
+  },
+  {
+    "source": "lib/third_party/imgui/implot3d/LICENSE",
+    "local": "references/upstream/lib/third_party/imgui/implot3d/LICENSE",
+    "bytes": 1076,
+    "sha256": "13605d5366f7ec67bf8734edc04db482eaf2626fc8a5e7ded595712233bdc02f"
+  },
+  {
+    "source": "lib/third_party/llvm-demangle/LICENSE.TXT",
+    "local": "references/upstream/lib/third_party/llvm-demangle/LICENSE.TXT",
+    "bytes": 15141,
+    "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+  },
+  {
+    "source": "lib/third_party/microtar/LICENSE",
+    "local": "references/upstream/lib/third_party/microtar/LICENSE",
+    "bytes": 1047,
+    "sha256": "235ac8c3e43c67ced4a89fad8af65dc9f92a7627e5ce3e0016627b7505ead0ae"
+  },
+  {
+    "source": "lib/third_party/miniaudio/LICENSE",
+    "local": "references/upstream/lib/third_party/miniaudio/LICENSE",
+    "bytes": 2597,
+    "sha256": "d869218df386b7d112f64bfc16dfe9a28ad0d9afd183cbc5f8888c824f14ca6f"
+  },
+  {
+    "source": "lib/third_party/nlohmann_json/LICENSE.MIT",
+    "local": "references/upstream/lib/third_party/nlohmann_json/LICENSE.MIT",
+    "bytes": 1076,
+    "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14"
+  },
+  {
+    "source": "plugins/builtin/romfs/licenses/LICENSE",
+    "local": "references/upstream/plugins/builtin/romfs/licenses/LICENSE",
+    "bytes": 18092,
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source": "plugins/fonts/LICENSE",
+    "local": "references/upstream/plugins/fonts/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "plugins/remote/LICENSE",
+    "local": "references/upstream/plugins/remote/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "plugins/ui/LICENSE",
+    "local": "references/upstream/plugins/ui/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "plugins/ui/source/ui/text_editor/LICENSE.txt",
+    "local": "references/upstream/plugins/ui/source/ui/text_editor/LICENSE.txt",
+    "bytes": 1067,
+    "sha256": "7d8a940bdfabdc84091e8d597811784f21eb453b1eba157597ac319f59ec2b19"
+  },
+  {
+    "source": "resources/dist/windows/LICENSE.rtf",
+    "local": "references/upstream/resources/dist/windows/LICENSE.rtf",
+    "bytes": 18968,
+    "sha256": "f0243daf90d2ff95e9ed06a134b733365f76176ebf9992a65ff07d68462d74ea"
+  },
+  {
+    "source": "resources/dist/windows/wix/LicenseAgreementDlg.wxs",
+    "local": "references/upstream/resources/dist/windows/wix/LicenseAgreementDlg.wxs",
+    "bytes": 2304,
+    "sha256": "56170b298803358ba875aeb550cb5a44f6378bd2650c093b3be01405c754a667"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "LICENSE.go.header",
+    "local": "references/upstream/LICENSE.go.header",
+    "bytes": 619,
+    "sha256": "47ff1ba5512b3e9289990c4a33f5dd20009980a6f597e984af2a6d395faa4ae1"
+  },
+  {
+    "source": "LICENSE.header",
+    "local": "references/upstream/LICENSE.header",
+    "bytes": 577,
+    "sha256": "9e95a5ae7c9f9ce31b91babb097e76b27c9d6caabc648c4c6e63c810a34a5b9e"
+  },
+  {
+    "source": "debian/copyright",
+    "local": "references/upstream/debian/copyright",
+    "bytes": 350,
+    "sha256": "9da090011e49898020c5396ad48e7e9360c21d30162e5df17debafd53e56d086"
+  },
+  {
+    "source": "packages/go/stbernard/command/license/license.go",
+    "local": "references/upstream/packages/go/stbernard/command/license/license.go",
+    "bytes": 2454,
+    "sha256": "84065cc60caeb923fc530774fb5d0ff40fa4a0ca3c7a64a0791aa891c15b2feb"
+  }
+]

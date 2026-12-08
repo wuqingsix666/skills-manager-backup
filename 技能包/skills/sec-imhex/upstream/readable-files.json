@@ -1,0 +1,338 @@
+[
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 825,
+    "sha256": "c44902ce4773391d8d182f7b91c4c37f7d6cef7f82f3ece5f82f608f686bebc3"
+  },
+  {
+    "source": ".github/scripts/delete-artifact.sh",
+    "local": "references/upstream/.github/scripts/delete-artifact.sh",
+    "bytes": 318,
+    "sha256": "6f9dcc2bfba854dbb1b47fdcd655a1ba3d10fc063bb6813b6f2fe2d4f1184c5b"
+  },
+  {
+    "source": ".gitmodules",
+    "local": "references/upstream/.gitmodules",
+    "bytes": 1723,
+    "sha256": "74191a81fc4ec920be077ccc8df231e1d2ad7c2f4b101f49ab04380d7dfde6a1"
+  },
+  {
+    "source": "CMakeLists.txt",
+    "local": "references/upstream/CMakeLists.txt",
+    "bytes": 6302,
+    "sha256": "ab81a83fdbbeaa94cc26f1118fd4a5cd7aa3e2bad716a98dc763fb95921c7460"
+  },
+  {
+    "source": "CMakePresets.json",
+    "local": "references/upstream/CMakePresets.json",
+    "bytes": 2229,
+    "sha256": "7c5a706ea52a599614c63da033cf2932358cd6130a90e84410d324539868fa45"
+  },
+  {
+    "source": "CODE_OF_CONDUCT.md",
+    "local": "references/upstream/CODE_OF_CONDUCT.md",
+    "bytes": 5223,
+    "sha256": "79b4dd79d5f132c5274c02e1af1e8affab37086f30a9e382a4e5af6cf33fea90"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 5349,
+    "sha256": "b4d9749828477d1073378dbb5d76adc60052d67579ef87e6f0bcf5307a8d32ac"
+  },
+  {
+    "source": "INSTALL.md",
+    "local": "references/upstream/INSTALL.md",
+    "bytes": 3428,
+    "sha256": "72794254390abd9ab89b6d67f6be3ff1605ecea139b264074aca495ce2d3bc06"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 18092,
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source": "PLUGINS.md",
+    "local": "references/upstream/PLUGINS.md",
+    "bytes": 923,
+    "sha256": "6793a39eac591c631d0d23551e2d0f246de2bc0ecefe0f8074915725cf697e21"
+  },
+  {
+    "source": "PRIVACY.md",
+    "local": "references/upstream/PRIVACY.md",
+    "bytes": 1072,
+    "sha256": "f42b4dccc90c9fc783cb2f07008c7516a07915b188b90f17e92701ade6963f27"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 21423,
+    "sha256": "8f4c89c636606543b6396cbca436a7586bd662ef52eb365a00bc8b2f88ad5e97"
+  },
+  {
+    "source": "SECURITY.md",
+    "local": "references/upstream/SECURITY.md",
+    "bytes": 450,
+    "sha256": "2f1b754b3004776bf8127dd0538ef1b2f3aefa59e6e9dcbb55d66f26273a2d49"
+  },
+  {
+    "source": "changelog.md",
+    "local": "references/upstream/changelog.md",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "dist/AppImage/Dockerfile",
+    "local": "references/upstream/dist/AppImage/Dockerfile",
+    "bytes": 8820,
+    "sha256": "1a4df1e45e19e1c3e59adb824199a12f906a6275788cf10d033cdb0c0709fddc"
+  },
+  {
+    "source": "dist/Arch/Dockerfile",
+    "local": "references/upstream/dist/Arch/Dockerfile",
+    "bytes": 1310,
+    "sha256": "fb9e39aba1da7eee2c4678ecd99334f782f4792ae684487eefad3a7b4ce0648a"
+  },
+  {
+    "source": "dist/compiling/docker.md",
+    "local": "references/upstream/dist/compiling/docker.md",
+    "bytes": 3207,
+    "sha256": "96142d1beaad7466537e62b9fc06c32fb9b12ae16fa3283c83e1944c28b9eb0c"
+  },
+  {
+    "source": "dist/compiling/linux.md",
+    "local": "references/upstream/dist/compiling/linux.md",
+    "bytes": 796,
+    "sha256": "4ff627f0466f114630fbed2897d901cd3e272cc212f95cb510eca851988b4ea7"
+  },
+  {
+    "source": "dist/compiling/macos.md",
+    "local": "references/upstream/dist/compiling/macos.md",
+    "bytes": 727,
+    "sha256": "a358bdb08f3b7a4f2272a8d0aeb0adc73589ef579a6d969df51e155a622e5e20"
+  },
+  {
+    "source": "dist/compiling/windows.md",
+    "local": "references/upstream/dist/compiling/windows.md",
+    "bytes": 1011,
+    "sha256": "a6df34f7b88142827441fcbb8b9e88d898d3dbc00421a66908941cdd797feaa0"
+  },
+  {
+    "source": "dist/msvc/Dockerfile",
+    "local": "references/upstream/dist/msvc/Dockerfile",
+    "bytes": 9573,
+    "sha256": "bddcb0af072201a9b817d91df489f925d324e03c824a0dd5964e1c0bb5fb4c2a"
+  },
+  {
+    "source": "dist/web/Dockerfile",
+    "local": "references/upstream/dist/web/Dockerfile",
+    "bytes": 4736,
+    "sha256": "9e2bf6255d74b0de4b251701968517d15c8ae758d0bf859fab8ab8124232ade5"
+  },
+  {
+    "source": "dist/web/compose.yml",
+    "local": "references/upstream/dist/web/compose.yml",
+    "bytes": 218,
+    "sha256": "21f162bcf1a75ef1e2ded473b9ac34560fe46fa153ce6661e071500919718223"
+  },
+  {
+    "source": "lib/libimhex/LICENSE",
+    "local": "references/upstream/lib/libimhex/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui/LICENSE.txt",
+    "local": "references/upstream/lib/third_party/imgui/imgui/LICENSE.txt",
+    "bytes": 1083,
+    "sha256": "438f0d4dd95acd6723a8f2996ec365245de154ff52a390aa644624aa95aabf2c"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui/README.md",
+    "local": "references/upstream/lib/third_party/imgui/imgui/README.md",
+    "bytes": 20297,
+    "sha256": "b57abb7dc0dabf1a540195b422641d997aca794dc5312292fcc2a36a606804a3"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui_test_engine/LICENSE.txt",
+    "local": "references/upstream/lib/third_party/imgui/imgui_test_engine/LICENSE.txt",
+    "bytes": 2648,
+    "sha256": "3387117084b9ea0dd30b2ad56d57f514ee97554836bda0154cdc592c84ed131b"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui_test_engine/README.md",
+    "local": "references/upstream/lib/third_party/imgui/imgui_test_engine/README.md",
+    "bytes": 5809,
+    "sha256": "e739ac754730d538e744c699ab09d9e8b00e439832f05ee2f74d5fdebe01e7c9"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/README.md",
+    "local": "references/upstream/lib/third_party/imgui/imgui_test_engine/include/thirdparty/README.md",
+    "bytes": 312,
+    "sha256": "4cc212b15d628f34a050daa1537f552f0e87b9732d85797d02c4003e3b0e208a"
+  },
+  {
+    "source": "lib/third_party/imgui/imgui_test_engine/include/thirdparty/Str/README.md",
+    "local": "references/upstream/lib/third_party/imgui/imgui_test_engine/include/thirdparty/Str/README.md",
+    "bytes": 3521,
+    "sha256": "c899fa61f78ab5aa309640b9993910b9e25dcb828b3d0aac9f918a4c28ba086b"
+  },
+  {
+    "source": "lib/third_party/imgui/imnodes/LICENSE.md",
+    "local": "references/upstream/lib/third_party/imgui/imnodes/LICENSE.md",
+    "bytes": 1072,
+    "sha256": "b7e20dc32020807b0525c1f8f84a15a9f52693a58974b38354d3f4819b9b5174"
+  },
+  {
+    "source": "lib/third_party/imgui/imnodes/README.md",
+    "local": "references/upstream/lib/third_party/imgui/imnodes/README.md",
+    "bytes": 9463,
+    "sha256": "43687057f0d02648e50305c6d0220b129165f2d3086a6a0f30c8a8302d777e34"
+  },
+  {
+    "source": "lib/third_party/imgui/implot/LICENSE.txt",
+    "local": "references/upstream/lib/third_party/imgui/implot/LICENSE.txt",
+    "bytes": 1068,
+    "sha256": "38bd30c2111fe7e3d8fb86d8607491239659eff1df1b1004b9a8349e20a91967"
+  },
+  {
+    "source": "lib/third_party/imgui/implot/README.md",
+    "local": "references/upstream/lib/third_party/imgui/implot/README.md",
+    "bytes": 12224,
+    "sha256": "f7a24cf9a56e59766fc323051b438ab8b4a9f6154fb40cd0ac76025e7c706976"
+  },
+  {
+    "source": "lib/third_party/imgui/implot3d/LICENSE",
+    "local": "references/upstream/lib/third_party/imgui/implot3d/LICENSE",
+    "bytes": 1076,
+    "sha256": "13605d5366f7ec67bf8734edc04db482eaf2626fc8a5e7ded595712233bdc02f"
+  },
+  {
+    "source": "lib/third_party/imgui/implot3d/README.md",
+    "local": "references/upstream/lib/third_party/imgui/implot3d/README.md",
+    "bytes": 6977,
+    "sha256": "74900da2a7955ae7a917aa90671fecd7235412b40ebc69095b46c652bae55c36"
+  },
+  {
+    "source": "lib/third_party/llvm-demangle/LICENSE.TXT",
+    "local": "references/upstream/lib/third_party/llvm-demangle/LICENSE.TXT",
+    "bytes": 15141,
+    "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+  },
+  {
+    "source": "lib/third_party/llvm-demangle/include/llvm/Demangle/README.txt",
+    "local": "references/upstream/lib/third_party/llvm-demangle/include/llvm/Demangle/README.txt",
+    "bytes": 2645,
+    "sha256": "55b44220b0613814d6f8002e4782ac5c730b346c3129c065f79945e97cc8bd8e"
+  },
+  {
+    "source": "lib/third_party/microtar/LICENSE",
+    "local": "references/upstream/lib/third_party/microtar/LICENSE",
+    "bytes": 1047,
+    "sha256": "235ac8c3e43c67ced4a89fad8af65dc9f92a7627e5ce3e0016627b7505ead0ae"
+  },
+  {
+    "source": "lib/third_party/microtar/README.md",
+    "local": "references/upstream/lib/third_party/microtar/README.md",
+    "bytes": 3176,
+    "sha256": "49912678b82460057c8ab73735c9b81e5f4cd2198e81b019c3081444adf56caa"
+  },
+  {
+    "source": "lib/third_party/miniaudio/LICENSE",
+    "local": "references/upstream/lib/third_party/miniaudio/LICENSE",
+    "bytes": 2597,
+    "sha256": "d869218df386b7d112f64bfc16dfe9a28ad0d9afd183cbc5f8888c824f14ca6f"
+  },
+  {
+    "source": "lib/third_party/nlohmann_json/LICENSE.MIT",
+    "local": "references/upstream/lib/third_party/nlohmann_json/LICENSE.MIT",
+    "bytes": 1076,
+    "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14"
+  },
+  {
+    "source": "plugins/builtin/romfs/licenses/LICENSE",
+    "local": "references/upstream/plugins/builtin/romfs/licenses/LICENSE",
+    "bytes": 18092,
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source": "plugins/builtin/romfs/mcp/tools/execute_pattern_code.json",
+    "local": "references/upstream/plugins/builtin/romfs/mcp/tools/execute_pattern_code.json",
+    "bytes": 1644,
+    "sha256": "c1c4dc2e7c606f6c00ff569f6119308999af38543ea4b6ab71b7821591473f85"
+  },
+  {
+    "source": "plugins/builtin/romfs/mcp/tools/get_pattern_console_content.json",
+    "local": "references/upstream/plugins/builtin/romfs/mcp/tools/get_pattern_console_content.json",
+    "bytes": 776,
+    "sha256": "c05476b0b56110adfba6ca2cc1a00251ea01ec548cfd148675d5bea00cc86b70"
+  },
+  {
+    "source": "plugins/builtin/romfs/mcp/tools/get_patterns.json",
+    "local": "references/upstream/plugins/builtin/romfs/mcp/tools/get_patterns.json",
+    "bytes": 855,
+    "sha256": "f44515138f68a57fed11a13d61632c8e1a7e0b04c3349f8b00bd599ede09d046"
+  },
+  {
+    "source": "plugins/builtin/romfs/mcp/tools/list_open_data_sources.json",
+    "local": "references/upstream/plugins/builtin/romfs/mcp/tools/list_open_data_sources.json",
+    "bytes": 1820,
+    "sha256": "2ee20a9cd8912386044b6ebcf9d1c4d5eec71c4498525eeeb34a7deb184b9ad0"
+  },
+  {
+    "source": "plugins/builtin/romfs/mcp/tools/open_file.json",
+    "local": "references/upstream/plugins/builtin/romfs/mcp/tools/open_file.json",
+    "bytes": 1487,
+    "sha256": "d43d8fcc4120db77aa323726676c8f92db8efbf626ff75f4ff5e0404ac180974"
+  },
+  {
+    "source": "plugins/builtin/romfs/mcp/tools/read_data.json",
+    "local": "references/upstream/plugins/builtin/romfs/mcp/tools/read_data.json",
+    "bytes": 1358,
+    "sha256": "615a3916a6ef82dccc82704ce5abdb3a947bff5b95a3eb10f0e3df795d2492a0"
+  },
+  {
+    "source": "plugins/builtin/romfs/mcp/tools/select_data_source.json",
+    "local": "references/upstream/plugins/builtin/romfs/mcp/tools/select_data_source.json",
+    "bytes": 1095,
+    "sha256": "1ff24fd599e427f69741222e2f11d7c082a5e9275287d0dc0fc28e363e1cb86b"
+  },
+  {
+    "source": "plugins/fonts/LICENSE",
+    "local": "references/upstream/plugins/fonts/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "plugins/remote/LICENSE",
+    "local": "references/upstream/plugins/remote/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "plugins/ui/LICENSE",
+    "local": "references/upstream/plugins/ui/LICENSE",
+    "bytes": 26530,
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  {
+    "source": "plugins/ui/source/ui/text_editor/LICENSE.txt",
+    "local": "references/upstream/plugins/ui/source/ui/text_editor/LICENSE.txt",
+    "bytes": 1067,
+    "sha256": "7d8a940bdfabdc84091e8d597811784f21eb453b1eba157597ac319f59ec2b19"
+  },
+  {
+    "source": "resources/dist/windows/LICENSE.rtf",
+    "local": "references/upstream/resources/dist/windows/LICENSE.rtf",
+    "bytes": 18968,
+    "sha256": "f0243daf90d2ff95e9ed06a134b733365f76176ebf9992a65ff07d68462d74ea"
+  },
+  {
+    "source": "resources/dist/windows/wix/LicenseAgreementDlg.wxs",
+    "local": "references/upstream/resources/dist/windows/wix/LicenseAgreementDlg.wxs",
+    "bytes": 2304,
+    "sha256": "56170b298803358ba875aeb550cb5a44f6378bd2650c093b3be01405c754a667"
+  }
+]

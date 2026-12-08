@@ -1,0 +1,1688 @@
+[
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 992,
+    "sha256": "3d2681b722066ce02989813b8213046d0969241cd08a58b8c634f912441df8dd"
+  },
+  {
+    "source": ".github/release-notes.md",
+    "local": "references/upstream/.github/release-notes.md",
+    "bytes": 4221,
+    "sha256": "6869d0d76425f238a60b583ffa51605bb3a1c41cd455bc3916d585361b460df9"
+  },
+  {
+    "source": ".ona/README.md",
+    "local": "references/upstream/.ona/README.md",
+    "bytes": 1111,
+    "sha256": "679d334a063303bdf1fa71f148cced62ad4c8fbe4454cb4b2c3685182c43a1b5"
+  },
+  {
+    "source": "AGENTS.md",
+    "local": "references/upstream/AGENTS.md",
+    "bytes": 7941,
+    "sha256": "bf9fded1a37508750cd810e638767e5153ef75f643d0b67307979668fa57be87"
+  },
+  {
+    "source": "CHANGELOG.md",
+    "local": "references/upstream/CHANGELOG.md",
+    "bytes": 705,
+    "sha256": "728d4d2d98506d17c806144fcc229959e68c2820637c2351c85cbb70d23fcca8"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 4908,
+    "sha256": "5a5d06923097ad97a75472ccf4a1e02d5f61ad778c1719ab008b06b5aabaded9"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 2711,
+    "sha256": "06ce5d68dcd3c03ba83366a9d6156e21c0bf90c4e387af12baaa7b3e0abfac10"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 10926,
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 7930,
+    "sha256": "9359ecb715f129eeb900c041d7efbe63cd966210bf5307cbc69fe3df36baef0a"
+  },
+  {
+    "source": "RELEASING.md",
+    "local": "references/upstream/RELEASING.md",
+    "bytes": 15864,
+    "sha256": "de5f280154f9d334a87dba9a129cc59ceb048775cdb1d2ffde1c9f0e0109a2d4"
+  },
+  {
+    "source": "SECURITY.md",
+    "local": "references/upstream/SECURITY.md",
+    "bytes": 2049,
+    "sha256": "fb6780cbd53cfb8bfa23c4a82657f40d68084d6ae9d1670934b1c994a535944c"
+  },
+  {
+    "source": "action.yml",
+    "local": "references/upstream/action.yml",
+    "bytes": 5075,
+    "sha256": "3729ab4c780830765b29360131e95f2f294c3896a3553eb9a566a40617f5cd56"
+  },
+  {
+    "source": "compose.apparmor.yaml",
+    "local": "references/upstream/compose.apparmor.yaml",
+    "bytes": 88,
+    "sha256": "762e727979c591a931dfe6aa001f49d2fc64e89fa180154d166c1666414a682e"
+  },
+  {
+    "source": "compose.findings.yaml",
+    "local": "references/upstream/compose.findings.yaml",
+    "bytes": 539,
+    "sha256": "a3c7caeb9c15ce6273222ff81866890d20684d0669e99e0ef81997e766564e1b"
+  },
+  {
+    "source": "compose.runner.yaml",
+    "local": "references/upstream/compose.runner.yaml",
+    "bytes": 764,
+    "sha256": "a1fd2e18ec843e3aa719ad066f4069ea1715a0cf6fff495298d8509905b40a35"
+  },
+  {
+    "source": "compose.yaml",
+    "local": "references/upstream/compose.yaml",
+    "bytes": 1041,
+    "sha256": "6344490e00746db7ab13a6beed8c01052ffa09fbbc513bc5ea108bd04d775209"
+  },
+  {
+    "source": "docker/README.md",
+    "local": "references/upstream/docker/README.md",
+    "bytes": 12099,
+    "sha256": "9c012347e1002de9c70c74241d05596dc1dea020d206a145fdec4b14aec0de3d"
+  },
+  {
+    "source": "docker/entrypoint.sh",
+    "local": "references/upstream/docker/entrypoint.sh",
+    "bytes": 2780,
+    "sha256": "aa732936d93c737c79bac5ec6a70edd6f1622d3eaf9f9c2cf9427cdc8a749638"
+  },
+  {
+    "source": "docs/bedrock.md",
+    "local": "references/upstream/docs/bedrock.md",
+    "bytes": 11336,
+    "sha256": "099018ad0fcfcce1d64a61bc93833b68aaa1c01bc94cb0084067eb6b18ea461b"
+  },
+  {
+    "source": "docs/examples/codex-security.json",
+    "local": "references/upstream/docs/examples/codex-security.json",
+    "bytes": 310,
+    "sha256": "80ca1b017cfc1603ad97800ddfc2ee03f5145f6135befec281a00f4df7738217"
+  },
+  {
+    "source": "docs/examples/codex-security.yaml",
+    "local": "references/upstream/docs/examples/codex-security.yaml",
+    "bytes": 333,
+    "sha256": "9938e745c665025646054ab59106a2187f366388f72ba23a71c8fc642e526acb"
+  },
+  {
+    "source": "docs/plugin-connectors.md",
+    "local": "references/upstream/docs/plugin-connectors.md",
+    "bytes": 1836,
+    "sha256": "1cd45399818f55c10bb9171455bb6b2bba8e2d879afcf624fff4deea354f0335"
+  },
+  {
+    "source": "docs/project-configuration.md",
+    "local": "references/upstream/docs/project-configuration.md",
+    "bytes": 20248,
+    "sha256": "51e0211649a65487b153b7975dab0316ee0c5fea019cf7c115a48c686dbfb771"
+  },
+  {
+    "source": "evals/README.md",
+    "local": "references/upstream/evals/README.md",
+    "bytes": 878,
+    "sha256": "c8756d6e961123538443637768e8c429b4c7e5486acdd75dc17c7b59be3e5e27"
+  },
+  {
+    "source": "evals/deep-reducer/README.md",
+    "local": "references/upstream/evals/deep-reducer/README.md",
+    "bytes": 2619,
+    "sha256": "8529ef9061b648d626c049dfa10a6283e8540b0362cd2a770fd4dc6addd89770"
+  },
+  {
+    "source": "evals/secret-discovery/README.md",
+    "local": "references/upstream/evals/secret-discovery/README.md",
+    "bytes": 6274,
+    "sha256": "f1f0295ff4529ff6aa4710b63a37783aaead365656e35e0c866659a078f2a6e4"
+  },
+  {
+    "source": "evals/triage-finding/README.md",
+    "local": "references/upstream/evals/triage-finding/README.md",
+    "bytes": 6920,
+    "sha256": "44825c3559b3107c1cffd8e260568e16857dd20b653275589c01f1ec3ba5e935"
+  },
+  {
+    "source": "evals/triage-finding/datasets/README.md",
+    "local": "references/upstream/evals/triage-finding/datasets/README.md",
+    "bytes": 2105,
+    "sha256": "62c77bb939a1071ff0dc6a664d27d0fd27e40015a461d365fd8f1ce46cdf6327"
+  },
+  {
+    "source": "evals/triage-finding/fixtures/policy-repo/SECURITY.md",
+    "local": "references/upstream/evals/triage-finding/fixtures/policy-repo/SECURITY.md",
+    "bytes": 693,
+    "sha256": "41c405b6aaac0ebf963cc077cd92abaad10e433c88f117672702d41131fea6dd"
+  },
+  {
+    "source": "evals/triage-finding/fixtures/policy-repo/package.json",
+    "local": "references/upstream/evals/triage-finding/fixtures/policy-repo/package.json",
+    "bytes": 225,
+    "sha256": "e05fbd1df0370ea8ad809c4aeff85810d72d304ff7c9b3d911f3d1cc402cc1b9"
+  },
+  {
+    "source": "evals/triage-finding/fixtures/policy-repo/service/SECURITY.md",
+    "local": "references/upstream/evals/triage-finding/fixtures/policy-repo/service/SECURITY.md",
+    "bytes": 528,
+    "sha256": "c4971fb18886f6624790aa1104841dcff336732ee6486890abc3537d66310444"
+  },
+  {
+    "source": "evals/triage-finding/fixtures/repo/package.json",
+    "local": "references/upstream/evals/triage-finding/fixtures/repo/package.json",
+    "bytes": 189,
+    "sha256": "618a7bd9c3b8898a1e4057aa411035f2c83a2b404cce78f1148a3dce85a81307"
+  },
+  {
+    "source": "evals/triage-finding/package.json",
+    "local": "references/upstream/evals/triage-finding/package.json",
+    "bytes": 5501,
+    "sha256": "ceb2c6fe071b5b7a94923002ee655279be558a78b297790bcfb56d7a62f0c5ce"
+  },
+  {
+    "source": "evals/triage-finding/sastbench/DESIGN.md",
+    "local": "references/upstream/evals/triage-finding/sastbench/DESIGN.md",
+    "bytes": 4123,
+    "sha256": "c98cad1529dd8fa4f1cb75f519df1adf2385f5d852c846437a038be05d287944"
+  },
+  {
+    "source": "evals/triage-finding/sastbench/README.md",
+    "local": "references/upstream/evals/triage-finding/sastbench/README.md",
+    "bytes": 16658,
+    "sha256": "2a2847b3a08103dc5ad7bca3b5e96828cec899d674ade5a6df55fb691c6f7d96"
+  },
+  {
+    "source": "examples/README.md",
+    "local": "references/upstream/examples/README.md",
+    "bytes": 2121,
+    "sha256": "2581b305f2dda2e1f8ae0ab0797ef3d1c251512a4ecce012149ce9c18a02d7e4"
+  },
+  {
+    "source": "examples/azure-pipelines/README.md",
+    "local": "references/upstream/examples/azure-pipelines/README.md",
+    "bytes": 7766,
+    "sha256": "56a05101f1c5d1a7db24418faf22c217436cc9cc4dd53a14fff5969a880be946"
+  },
+  {
+    "source": "examples/custom-validation/README.md",
+    "local": "references/upstream/examples/custom-validation/README.md",
+    "bytes": 2247,
+    "sha256": "b3b3e96dade2f8e93b6c430adf80e04b57dc40d7b6ad04070eec648bda7a3a93"
+  },
+  {
+    "source": "examples/custom-validation/scan.md",
+    "local": "references/upstream/examples/custom-validation/scan.md",
+    "bytes": 285,
+    "sha256": "0abbb097bd3e62bd77e2081f358b3c18dd5149631b201b0a605fd835adf2dcf6"
+  },
+  {
+    "source": "examples/custom-validation/validation.md",
+    "local": "references/upstream/examples/custom-validation/validation.md",
+    "bytes": 1496,
+    "sha256": "7688d8b2986bf2f660361f5ec0088b08672b17cc3f7d3d5511d2752a726db260"
+  },
+  {
+    "source": "examples/github-actions/README.md",
+    "local": "references/upstream/examples/github-actions/README.md",
+    "bytes": 6582,
+    "sha256": "d61accba19b543bf03baf0d8d3929666206c3a6a75cb29463086fff8cd90f80a"
+  },
+  {
+    "source": "examples/invoice-desk/README.md",
+    "local": "references/upstream/examples/invoice-desk/README.md",
+    "bytes": 11856,
+    "sha256": "7577206ba1599686599408594b426278a5a123493cb52d2f8385cf718d1f665c"
+  },
+  {
+    "source": "examples/invoice-desk/SECURITY.md",
+    "local": "references/upstream/examples/invoice-desk/SECURITY.md",
+    "bytes": 13143,
+    "sha256": "2cd974bfbb4a842464b8b9707f233b0119c7fb1e0af088a2d5d46f5b9e58b509"
+  },
+  {
+    "source": "examples/invoice-desk/app/README.md",
+    "local": "references/upstream/examples/invoice-desk/app/README.md",
+    "bytes": 2090,
+    "sha256": "233fdb688cba224ea4db63f5bdc08dbe3913d5123d7e8a8bd14861b9516aec0c"
+  },
+  {
+    "source": "examples/invoice-desk/app/package.json",
+    "local": "references/upstream/examples/invoice-desk/app/package.json",
+    "bytes": 185,
+    "sha256": "9240dd2d82f11401259e2957ab45654cac0b8bb41f1650e82e1a5f6e104eaa0d"
+  },
+  {
+    "source": "examples/invoice-desk/qa/README.md",
+    "local": "references/upstream/examples/invoice-desk/qa/README.md",
+    "bytes": 4525,
+    "sha256": "5e071bacab62038ed9a0376ca010a43084a73791224cf8bc4286bf51769d9b86"
+  },
+  {
+    "source": "github-action/README.md",
+    "local": "references/upstream/github-action/README.md",
+    "bytes": 24206,
+    "sha256": "015214e2dc72e0cc4d17547a61a8372187074a7647d171891dc6c2807750f118"
+  },
+  {
+    "source": "github-action/package.json",
+    "local": "references/upstream/github-action/package.json",
+    "bytes": 1112,
+    "sha256": "21b29feb06557bd6d28c7a97eb9659c47670929ade4964dc77087125fe045ac4"
+  },
+  {
+    "source": "github-action/runtime/package.json",
+    "local": "references/upstream/github-action/runtime/package.json",
+    "bytes": 128,
+    "sha256": "37bb54d04d856ce438ecdd675f72715d2aeceae513be11662145dbc7d12f3ad9"
+  },
+  {
+    "source": "github-action/scripts/check-metadata.ts",
+    "local": "references/upstream/github-action/scripts/check-metadata.ts",
+    "bytes": 2210,
+    "sha256": "c500d5f328d06781c1d7e398915ac1ad49b67f8a1c1f2ac0ee1ad407eb8a22af"
+  },
+  {
+    "source": "github-action/scripts/cli-integration.ts",
+    "local": "references/upstream/github-action/scripts/cli-integration.ts",
+    "bytes": 15818,
+    "sha256": "8a192c76c3a86deb96bc4efe1c9bbc1898de3b206d613f1c9fb792d51887ec41"
+  },
+  {
+    "source": "package.json",
+    "local": "references/upstream/package.json",
+    "bytes": 194,
+    "sha256": "20f73a3654c230c3a24b07584626d7f65e5d199d149747e04fa47639e6e336e1"
+  },
+  {
+    "source": "plugins/codex-security/.mcp.json",
+    "local": "references/upstream/plugins/codex-security/.mcp.json",
+    "bytes": 1717,
+    "sha256": "0e4becdfb10c2ea2b2b15d086ef38ce7f10a42033d18b80cb35c4e5c8c265c4e"
+  },
+  {
+    "source": "plugins/codex-security/examples/completed-scan/coverage.json",
+    "local": "references/upstream/plugins/codex-security/examples/completed-scan/coverage.json",
+    "bytes": 467,
+    "sha256": "d55b9b98d48323b4659dfee6531ec83ec538f2084325412b7188bf85ad68b01b"
+  },
+  {
+    "source": "plugins/codex-security/examples/completed-scan/findings.json",
+    "local": "references/upstream/plugins/codex-security/examples/completed-scan/findings.json",
+    "bytes": 1844,
+    "sha256": "a6dc4521d6478828224fbafc33585401a47bfeb0e56e07b5d2886e8a29937f2f"
+  },
+  {
+    "source": "plugins/codex-security/examples/completed-scan/report.md",
+    "local": "references/upstream/plugins/codex-security/examples/completed-scan/report.md",
+    "bytes": 4158,
+    "sha256": "062030ba6d342c615aaed926775813b1c3a69bb503e3fa621298fe30914520df"
+  },
+  {
+    "source": "plugins/codex-security/examples/completed-scan/scan-manifest.json",
+    "local": "references/upstream/plugins/codex-security/examples/completed-scan/scan-manifest.json",
+    "bytes": 1245,
+    "sha256": "d245ae9fc62a676293c6821e562d1a2d7d59db12d5b8dc99b85f7c5f1462fe00"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/TESTING.md",
+    "local": "references/upstream/plugins/codex-security/mcp-app/TESTING.md",
+    "bytes": 1429,
+    "sha256": "87a92b10182e9d1b8f5447c8b4e66444c871d8a82324585aadcd35554b55e3fb"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/artifact-writer-main.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/artifact-writer-main.ts",
+    "bytes": 3670,
+    "sha256": "46a593590ecbd5c56a1cd3059dc942990f50a960a7f96002feb542c46c0ea7a3"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/helpers-main.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/helpers-main.ts",
+    "bytes": 5461,
+    "sha256": "65ce158a3d54752cc871308ccdd841591c68576e992b75f8c7e240a7bafc3597"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/main.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/main.ts",
+    "bytes": 1348,
+    "sha256": "fbc9a44b6ae54e6fbe51145aa0d9bc2ca3946f9cd682448bcf8344664e308964"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/package.json",
+    "local": "references/upstream/plugins/codex-security/mcp-app/package.json",
+    "bytes": 707,
+    "sha256": "8e415c8e858b0d1b639a43010663d25003131c9610b5290037be93cb81f25dd6"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/pnpm-lock.yaml",
+    "local": "references/upstream/plugins/codex-security/mcp-app/pnpm-lock.yaml",
+    "bytes": 43301,
+    "sha256": "7b9ed69a28a489262cd2bcce3bc0632ce6221a50c5b1d910683a11fec84f7fe3"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/pnpm-workspace.yaml",
+    "local": "references/upstream/plugins/codex-security/mcp-app/pnpm-workspace.yaml",
+    "bytes": 129,
+    "sha256": "85bbe0d9ff74978a329ac2abfc87d69beb822548dea20f27cb5e35938bcb3ca5"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/server.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/server.ts",
+    "bytes": 88147,
+    "sha256": "0b38ba639410e411f63cade323bb48a962b2dccd8ae077ed18bbdaf5cb5d5726"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-attack-path.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-attack-path.ts",
+    "bytes": 5000,
+    "sha256": "8652b19489730d25b8480e216ed19730dd44bf472e438aa6c48c06690c7091ad"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-context.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-context.ts",
+    "bytes": 4427,
+    "sha256": "9b5a15e2ccfc0ab6d2ff1ea6608ba44f0815707a911ff6fe1690bc5874a157d5"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-deep-reducer-pages.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-deep-reducer-pages.ts",
+    "bytes": 5976,
+    "sha256": "c9cc3701b17838f8663757ae0bf967a97fb5bc90710d0d555010ed66a452d2c8"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-deep-reducer.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-deep-reducer.ts",
+    "bytes": 7775,
+    "sha256": "6c3bad9710e53179280e8da2c123a7123a8c86bd6fb697560512a83efac2b795"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-discovery.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-discovery.ts",
+    "bytes": 7781,
+    "sha256": "f206af9f9f427300f59f72df6f028a2a87aa2b0e7f061daa84cad1f5cfdbc74a"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-inventory.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-inventory.ts",
+    "bytes": 5471,
+    "sha256": "14be5ff898ddc00114a7442799d86fba36a2bf7266a2d56d5311ab5cf4eee3fe"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-io.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-io.ts",
+    "bytes": 10005,
+    "sha256": "3bb0a95fbdab7eecc4e5011927a9a41046030d096b3dbea464a045a4df524c4b"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-scan-draft.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-scan-draft.ts",
+    "bytes": 81938,
+    "sha256": "a9c4cd655b8909a7f17b94d137ac06eaddb03e51115f24fa4b2ab5c4e369a44d"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-schema-loader.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-schema-loader.ts",
+    "bytes": 4280,
+    "sha256": "15317bf54658356477efdaa6cc3a0de0b652ace61db9562b6998ac69ad5ceb93"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-storage.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-storage.ts",
+    "bytes": 8650,
+    "sha256": "a8e07d617d27c2d745ec79e270d1a8172385edf76f77404f54dce1429fb90497"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/artifact-validation-phase.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/artifact-validation-phase.ts",
+    "bytes": 4204,
+    "sha256": "bf5bb0890ffbf25c67b3fa631766886114334e80b5d8076f40c8deb3715bb448"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/assets.d.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/assets.d.ts",
+    "bytes": 73,
+    "sha256": "ddb035e1093fff41af36ad567bf33ded58739d187ec3d38d21bc7e630aab96c7"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/artifact-contracts.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/artifact-contracts.ts",
+    "bytes": 1219,
+    "sha256": "886cc1075e83cb3ab03508c2bc1415fd33210662e707cd0ca42e2d8741c543d3"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/artifact-validation.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/artifact-validation.ts",
+    "bytes": 10991,
+    "sha256": "5e1ba918e6978c18ae14a33b54068ee5c24b7bb0bc12cb78a065dd8640018fd8"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/artifacts.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/artifacts.ts",
+    "bytes": 3379,
+    "sha256": "408056ce4ccb8e17dfe97168e3071b2d3ad2697be52d91aec02874fc67054c1d"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/coordinator.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/coordinator.ts",
+    "bytes": 41038,
+    "sha256": "da1ea296c5779381176f154cebbc84d237df56479e774d661709c85e1da26f61"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/errors.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/errors.ts",
+    "bytes": 4171,
+    "sha256": "664981c4b8234ffb065d369d8d748a4a8c99eaa65a3b20c1de7392ef94947999"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/executable-path.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/executable-path.ts",
+    "bytes": 406,
+    "sha256": "0914a0cfcd19b4e12dbb18f50e41458c934add05ad6599070c11b52c80f019dc"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/executor.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/executor.ts",
+    "bytes": 28354,
+    "sha256": "5680d0b2f81ef6c8c782a2a5e62a7734e9e051d692f457540ffbc415208fd3ec"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/parent-sandbox.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/parent-sandbox.ts",
+    "bytes": 8037,
+    "sha256": "be066b7a8d9fdd9c228c77c9e1339e1bb4a36ad42acbadf077204153ad4f46d0"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/permission-profile-preflight.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/permission-profile-preflight.ts",
+    "bytes": 24908,
+    "sha256": "f31c660aaae70f2534fc48e6387c7c3ca116a45b1a9cc78b84c80ef3497489a7"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/registry.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/registry.ts",
+    "bytes": 7567,
+    "sha256": "bd78ffde8724936c3f01895b5ed2b30e11940c02b0c59c3eaf87ada6de8e22cb"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/store.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/store.ts",
+    "bytes": 26716,
+    "sha256": "2f625294b6dec0dd0f560b5ab31c7b2c29cc4a15c36a47ed0abd87892a95cd46"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/templates.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/templates.ts",
+    "bytes": 1701,
+    "sha256": "7c619624154ab632510ada19f90d33e663c3b8c425b3adcf3ac997f00e10ac49"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/types.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/types.ts",
+    "bytes": 4602,
+    "sha256": "ee24d484e030fd7758e1f951eaa20598143dfbb180a59898dd60b72acc1adea2"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/deep-scan/worker-runner.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/deep-scan/worker-runner.ts",
+    "bytes": 26989,
+    "sha256": "470776b0870e5045c2c431526acd1cebf6c9b689f672f6cb0e9b1f9561b68867"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/bind-repo-scopes.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/bind-repo-scopes.ts",
+    "bytes": 2508,
+    "sha256": "cec9291525fe0c1fbdf4511e4f6c192c047f0b5f578a1ed545f4d1e8687149d5"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/deep-review-input.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/deep-review-input.ts",
+    "bytes": 2410,
+    "sha256": "12df00a6fa25c4fd49f0a4bb83c2deef02bd7b5d206e795e4b65ccb7c09daef4"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/helper-files.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/helper-files.ts",
+    "bytes": 4142,
+    "sha256": "cafb4222925632c31f755e1f354d3883087e480965c3b5748dc2a27cd0dc00ca"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/json.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/json.ts",
+    "bytes": 1326,
+    "sha256": "cd369969e094edd15a4f4133478cf74a8f4682e9d8a30b5aadfee90c8e51f190"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/normalize-candidates.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/normalize-candidates.ts",
+    "bytes": 15967,
+    "sha256": "cdcb24eb0c1874eac2ba3c30e097f8d1cacf58252490c1826e5bde38d9a15499"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/posix-path.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/posix-path.ts",
+    "bytes": 2334,
+    "sha256": "36a8acac25fb52e4cd5935c2215310582a99f889e737fdeb741a4c6eba9f1df9"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/rank-pool.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/rank-pool.ts",
+    "bytes": 12018,
+    "sha256": "5ba38afa19fbfd9ac35e8b35564d4dbb3c6bab72ab3eb718c677e27aa5526459"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/rank-shards.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/rank-shards.ts",
+    "bytes": 9535,
+    "sha256": "c2ed9c71cda990fb6d07a51b013d87a53681897e7cd3b9c80d98de24282c182b"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/rank-worklists.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/rank-worklists.ts",
+    "bytes": 6337,
+    "sha256": "83217f177817ff5d4864cc98c48f1cc40658d505b09ec92f42db77c63c1d780c"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/resolve-security-md.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/resolve-security-md.ts",
+    "bytes": 15320,
+    "sha256": "453b104674e6ba2c504e738ff8c74efee6246f708c41b3c4a01a1a2bcc10fd52"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/utf8.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/utf8.ts",
+    "bytes": 301,
+    "sha256": "6ab474c2e0f7909668e08d4fa4cef851b9b7c68c0836fbe281278168b8d4e04c"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/helpers/validate-patch-risk-assessment.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/helpers/validate-patch-risk-assessment.ts",
+    "bytes": 7034,
+    "sha256": "06d5b4b76cc8877ae4f60889ccb8bd9ae69c7a7f346c70074cb84ddfe99ebc6e"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/native.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/native.ts",
+    "bytes": 550,
+    "sha256": "edeab369d866f8b5e690cfd10ff8a256528f3401ba23361204dc357f036e3a4c"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/python_command.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/python_command.ts",
+    "bytes": 3263,
+    "sha256": "b75145553edd49bfe59df482863bc5a3291debb6f135f47094a758d6eb2d05a3"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/record.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/record.ts",
+    "bytes": 421,
+    "sha256": "617a7922fb99ae8ccc5586003928cb64eaf7053015f5c0f38fb56b373aadf7ec"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/server/compact-artifact-tools.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/server/compact-artifact-tools.ts",
+    "bytes": 14239,
+    "sha256": "0e07820ea23e99aec683a468ca914b5579c2f6f161faab0da6360781b1e5e128"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/server/handoff-tools.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/server/handoff-tools.ts",
+    "bytes": 4098,
+    "sha256": "3fdca22f34f7ca9ed340eebb408a8b5ae681a5c29e6fe76c1bb9b20027821823"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/server/tool-annotations.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/server/tool-annotations.ts",
+    "bytes": 272,
+    "sha256": "8e54d754e465e1f2ada1ca01ff71b14fa16adad7cc08f1e7dec65d8b8a4d0f7a"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/server/workbench-process.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/server/workbench-process.ts",
+    "bytes": 612,
+    "sha256": "0a572d654b65d387b01151bcd977f55f9198737b55a1fd9b3cff708704f72148"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/threat-model-document.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/threat-model-document.ts",
+    "bytes": 3852,
+    "sha256": "50f31e118a9832716adae732a316595dba0b33648cfdaa509166ca9eabccd677"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/types.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/types.ts",
+    "bytes": 50,
+    "sha256": "a3d0cb0e7e05282df5588523ca71a8196a36c37a8bf7b5c4b2eeac610c99b118"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/workbench/commands.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/workbench/commands.ts",
+    "bytes": 2961,
+    "sha256": "fea896f7f0d8c126051716b50c52cab95558bb67a72d021739fcd6e10c3e4b18"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/workbench/dashboard.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/workbench/dashboard.ts",
+    "bytes": 7017,
+    "sha256": "312d3a145bb70e1d91fcb4960632df4bbfdd9489bef67abb126d12e2eb63f850"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/workbench/database.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/workbench/database.ts",
+    "bytes": 3589,
+    "sha256": "548be1d533a7eb5ea61ad5393d7a6ea83e1a8fe4be46af1a1117c2a47487e73a"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/workbench/duplicates.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/workbench/duplicates.ts",
+    "bytes": 9697,
+    "sha256": "538e364dca60d4f4a2829ba1cb7ae0f17b2f390b21edd858f02ad6ec1ff7e4b2"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/workbench/findings.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/workbench/findings.ts",
+    "bytes": 4851,
+    "sha256": "9cfcc284b98851aa8339529295b23e36919c3bf1866f53def3da3fae1fbd2ba7"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/workbench/migrations.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/workbench/migrations.ts",
+    "bytes": 8565,
+    "sha256": "9a982701b9d0a462ee1765ce4cfde78c58a00b3a3488b0f03f1a25ae1285e746"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/src/workbench/transaction.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/src/workbench/transaction.ts",
+    "bytes": 456,
+    "sha256": "1bb98e0c5232b700e8e98f877d20eee399709e99d2083520b5732325358d41d3"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/templates/deep-scan/dedup.md",
+    "local": "references/upstream/plugins/codex-security/mcp-app/templates/deep-scan/dedup.md",
+    "bytes": 4206,
+    "sha256": "ded8798c5197a6e8d18ea7602f24b4d8e343fbef07074c405f9af38dc044b68f"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/templates/deep-scan/discovery.md",
+    "local": "references/upstream/plugins/codex-security/mcp-app/templates/deep-scan/discovery.md",
+    "bytes": 1040,
+    "sha256": "fa60e90db3b3b3e622a027c07c41228c02d0769288f7667647f07b2d5ef02fb5"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/assertions.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/assertions.ts",
+    "bytes": 708,
+    "sha256": "0dd8e72240f20c245ae4f8eb7814ca4be5c8293fcfd77c57db55b764a4c73a55"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/build-server.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/build-server.ts",
+    "bytes": 534,
+    "sha256": "5b6aa6b332a5410576ec462afe78b9969743e70b1b3bce309fcc0e35049f1660"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/deep_scan_context_snapshot_cases.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/deep_scan_context_snapshot_cases.ts",
+    "bytes": 8365,
+    "sha256": "f4f14e3617354922ece971584a69e3bbbb6d46100e62d080d7950ab5087612e8"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/deep_scan_coordinator_fixture.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/deep_scan_coordinator_fixture.ts",
+    "bytes": 28377,
+    "sha256": "99fe05501cb43925ba1d2d76e259c19debeb70db2b48fadff0e91e4360ec72e9"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/deep_scan_lifecycle_cases.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/deep_scan_lifecycle_cases.ts",
+    "bytes": 19269,
+    "sha256": "006d33c4c4a6a17dea31ca639f3809509335b645dd6d6d3f650796003e89d0b2"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/import-module.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/import-module.ts",
+    "bytes": 516,
+    "sha256": "1e9172e3087b38826142bcd22459af2db4742ec71e2a275fe284f3ca222d2388"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/sandbox-state.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/sandbox-state.ts",
+    "bytes": 463,
+    "sha256": "c71f55b8b147fd6f8745b3f0e755e2f43953d0316b20aebea5616ff5298bb33b"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/scan-draft-fixture.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/scan-draft-fixture.ts",
+    "bytes": 1014,
+    "sha256": "3fc998284650d7509a4272f132d8f7aa06333bc4b2484c6793705fc47132ba0c"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/scan-draft-recovery-fixture.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/scan-draft-recovery-fixture.ts",
+    "bytes": 3506,
+    "sha256": "8e0e9a78f40536dafc3fc4f626b2217173c221cd0f19db33589f52571d5b6dec"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/json.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/json.ts",
+    "bytes": 1138,
+    "sha256": "44df2aba2d4c037588de9a679e8732fd024c2fd9f343506e0de2946ed6d1b293"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/mcp-client.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/mcp-client.ts",
+    "bytes": 726,
+    "sha256": "0ea21fe4197d5cf3fe3fc069b6383feb5843fd341c023d778dc2c68907ab94c7"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/reducer-paging/controlled-code-mode.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/reducer-paging/controlled-code-mode.ts",
+    "bytes": 6305,
+    "sha256": "ee49655836cdec80ea7ddca1384e170f21af2db7dbcb60c5e889ae1458ce8b4f"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/reducer-paging/deep-reducer-paging-fixture.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/reducer-paging/deep-reducer-paging-fixture.ts",
+    "bytes": 11056,
+    "sha256": "7e21d27a5f0bae79b6b269999cb6c2666571ac2302e2f0f4fbf9c6ed59ed8d76"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/reducer-paging/deep-reducer-paging-server.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/reducer-paging/deep-reducer-paging-server.ts",
+    "bytes": 3222,
+    "sha256": "5d1d1c0578cc47755ab8b809d25424e146621c688c1ce9cbb0997a97c48105e6"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/reducer-paging/deep-reducer-paging.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/reducer-paging/deep-reducer-paging.ts",
+    "bytes": 9211,
+    "sha256": "18163b20f9c3964b57e1ed9f3eab34b93faa50d9fc3700b51a8396c2be503af9"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/rpc-server.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/rpc-server.ts",
+    "bytes": 4096,
+    "sha256": "e26f13d709307df8440a4b2573724f1972f4f661df4fdac383eb1ee2fbe6a042"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/source-references.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/source-references.ts",
+    "bytes": 259,
+    "sha256": "786860aeb8378d8f3e392398cdd4f2824a4f0c694a1f1872cf2072b5431991bf"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/streams.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/streams.ts",
+    "bytes": 687,
+    "sha256": "582b8eafc793a5a1df6b0bc46688f2b19c2b8c003e9031a39cf39efc050bced3"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/temporary-directories.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/temporary-directories.ts",
+    "bytes": 840,
+    "sha256": "ed14b6a1c2b447f049a382971827a3c401dc919b4513dbae8cf528c97944388e"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/support/workbench-process.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/support/workbench-process.ts",
+    "bytes": 839,
+    "sha256": "d4c9570847569cdecb0a49f4a5845a214d859d6c74ae9571246b760a571c8b5b"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_attack_path.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_attack_path.ts",
+    "bytes": 11199,
+    "sha256": "bfdc78251874607472086a0017c688365ff1fcaefbe01aac0748073791004d14"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_deep_reducer.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_deep_reducer.ts",
+    "bytes": 16008,
+    "sha256": "89c9bf6325ff2bfb47741cd3f55f6cb541fb6e4edab38f68622582dcfdf04360"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_deep_reducer_pages.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_deep_reducer_pages.ts",
+    "bytes": 9478,
+    "sha256": "11d711d52d85a13778fbfebe8515cd1a7e1bc0d7f7c7d83a2dd48f651f045e4d"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_discovery.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_discovery.ts",
+    "bytes": 15930,
+    "sha256": "4d408525b78dc904c52d84d4d8b88f6cb0693e9962f9dca487652d795339c6ac"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_foundation.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_foundation.ts",
+    "bytes": 15337,
+    "sha256": "913b8fce468acc097510b5b7e055bbf24cca4d79243f86512efaec7af2bc3315"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_inventory.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_inventory.ts",
+    "bytes": 15446,
+    "sha256": "b8c4943db786fbf5ab6591e69372c59cabcfaf1c3863d80fda9b94d1a0fc4d5f"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_scan_draft.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_scan_draft.ts",
+    "bytes": 95631,
+    "sha256": "f5c15d14288cfa0ea9353b2bb5fd3420c09202a330d981f331542a0ca6cc9e80"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_scan_draft_recovery.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_scan_draft_recovery.ts",
+    "bytes": 62134,
+    "sha256": "155f460394d3fba352b55a6ca242b82f5312bec9d499373d59c257a3caf22aab"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_storage.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_storage.ts",
+    "bytes": 15702,
+    "sha256": "6a018a1b0de74a403e2a2e68d08994e4233601ec352a9e71289fdf04e04bd28e"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_storage_regressions.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_storage_regressions.ts",
+    "bytes": 30324,
+    "sha256": "7ab2064164423fce62d94425467229eed51d185487f15ae4c6189673c530c537"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_artifact_validation_phase.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_artifact_validation_phase.ts",
+    "bytes": 7442,
+    "sha256": "8618070e1ef03ac40fe091afaaa3cd79cc2a14851a0b07f05b5be448ed6debb9"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_codex_profile.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_codex_profile.ts",
+    "bytes": 17998,
+    "sha256": "1e749f811fa2927deb4e81f45d7efb9ea0f70e2f97a90a705212b969d59cbbc8"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_compact_artifact_server.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_compact_artifact_server.ts",
+    "bytes": 53280,
+    "sha256": "f6aadf1f91c17f43d7c6c8889461e8d3c0dec61b1a359eade8c6aa7f94af4134"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_reducer_paging_eval.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_reducer_paging_eval.ts",
+    "bytes": 2669,
+    "sha256": "82cf6936e8578b579f1ff1a2a426876051914264eebc4d6f91e3b1cb480ffa07"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_artifact_validation.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_artifact_validation.ts",
+    "bytes": 19431,
+    "sha256": "db12fe075ee8f223aa93bf1bb7e9e493bb3228b1d961bd4695b1c65c4cae191c"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_cancel_response.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_cancel_response.ts",
+    "bytes": 6127,
+    "sha256": "f00688e40ee8a8e232738e241bc3244ceca74ac8666161e8c8a5753231738271"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_coordinator.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_coordinator.ts",
+    "bytes": 131229,
+    "sha256": "1aec92cf6f4529db7e19c0df0e5e591268b2b1222e58af4807325fa5fb1b242f"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_executor.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_executor.ts",
+    "bytes": 120295,
+    "sha256": "5eadd5edd60b9f69e436eba0d62c1558519a1b27940c54d65c8fe5a471df48be"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_parent_sandbox.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_parent_sandbox.ts",
+    "bytes": 7015,
+    "sha256": "5f8d8d0df8cb33021a98d24d099f17d11cf046c4fbb864ad88bb13bb7561dcb4"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_permission_profile_preflight.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_permission_profile_preflight.ts",
+    "bytes": 35838,
+    "sha256": "49317d8e9990311b3772699c859323431ff2b03f163bc72f96e09c5aeb507e7d"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_stdio_lifecycle.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_stdio_lifecycle.ts",
+    "bytes": 44501,
+    "sha256": "32ac684c5d26eb98878d9678357602d086aadb71f28b6757b958be53f1fdebc7"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_store.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_store.ts",
+    "bytes": 28860,
+    "sha256": "2db909dfcdff53544722e3b392283aa1d9f3aa4ec202f50a7c2c88d52140114a"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_store_integration.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_store_integration.ts",
+    "bytes": 25024,
+    "sha256": "db8134a18da96a1dcc68c07fb15a023bbbbfcce6840d3e3a8638344ad3fb55fc"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_deep_scan_templates.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_deep_scan_templates.ts",
+    "bytes": 2471,
+    "sha256": "11b99b6b771eed4eada7289276f3fcfbd0528f751aa8cd8e044c64fe3dc08f18"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_mcp_app_smoke.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_mcp_app_smoke.ts",
+    "bytes": 121813,
+    "sha256": "935fc7f4212c12c75a540f67cfdd6e15f5fb0b7909b9b54bfeb1baf31548c277"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_normalize_candidates.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_normalize_candidates.ts",
+    "bytes": 4609,
+    "sha256": "753c1cbb4a08400f46cf1e465b8fd23c08765c418022e73496957942eeadcc85"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_python_command.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_python_command.ts",
+    "bytes": 4967,
+    "sha256": "9d1e5bfd910060b23562e50cda058f2b8d454f27815a5644a8a2c2ee58ee39bd"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_reporter.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_reporter.ts",
+    "bytes": 2824,
+    "sha256": "d9d1f64921721102e2333bf8d74212f408ed547a0a76d84b2f1b54923cdad9ca"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_threat_model_document.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_threat_model_document.ts",
+    "bytes": 16005,
+    "sha256": "55b3697ce1def1b9da380270a7d3e6235ab2f86daa7abfd7e5ee1ff02835338f"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_workbench_dashboard.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_workbench_dashboard.ts",
+    "bytes": 7949,
+    "sha256": "873ca223b281eace4ce10e45d70d99fd47360322e3b369cc46950573082be11e"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_workbench_database.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_workbench_database.ts",
+    "bytes": 25971,
+    "sha256": "8ad24710d7bb02669851d00693fbc42913bf30d8954a107a34ef8cc5ca1902e2"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_workbench_duplicates.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_workbench_duplicates.ts",
+    "bytes": 17974,
+    "sha256": "3edfefbb9b3ea7cf01f216eb7a5a1bbc5f94af50054f9a52c950867b2c8f6787"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_workbench_findings.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_workbench_findings.ts",
+    "bytes": 10831,
+    "sha256": "927fff56fe56f98ed4d920862281cbd12cc2d28a4d3a0dc53c23cbe77f1b2fc0"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_workbench_process.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_workbench_process.ts",
+    "bytes": 5259,
+    "sha256": "0b9fe44d1e1eee0e79718573a81de3b0e0ee9b6c2c4b364ee3708f5b6bf3e1e1"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tests/test_workbench_state_fallback.ts",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tests/test_workbench_state_fallback.ts",
+    "bytes": 16289,
+    "sha256": "fcb522de57fdc437879af7ec11a8f0744ac502fe7ba140cde41669bf7cac1270"
+  },
+  {
+    "source": "plugins/codex-security/mcp-app/tsconfig.json",
+    "local": "references/upstream/plugins/codex-security/mcp-app/tsconfig.json",
+    "bytes": 360,
+    "sha256": "6c6cad99fe31aee4a742d1aeb787befd04836e3683ff2850f8467910cf260341"
+  },
+  {
+    "source": "plugins/codex-security/native/Cargo.toml",
+    "local": "references/upstream/plugins/codex-security/native/Cargo.toml",
+    "bytes": 658,
+    "sha256": "c9c049c75744046e4632a5a4b06a682e5ae0ea04357893cc628dc11b09351055"
+  },
+  {
+    "source": "plugins/codex-security/native/README.md",
+    "local": "references/upstream/plugins/codex-security/native/README.md",
+    "bytes": 10390,
+    "sha256": "db4ded4445d5313221f65e9e4c45d368ad28c8af67c2c9d32929b159eb301503"
+  },
+  {
+    "source": "plugins/codex-security/native/notices.mts",
+    "local": "references/upstream/plugins/codex-security/native/notices.mts",
+    "bytes": 2642,
+    "sha256": "958f1f783c5140712e0bb6ae811427fb0c2ab908a6a5bb6cb7c3dab9db14b476"
+  },
+  {
+    "source": "plugins/codex-security/pyproject.toml",
+    "local": "references/upstream/plugins/codex-security/pyproject.toml",
+    "bytes": 3140,
+    "sha256": "7825eb78a03ef0e427f9d141b872b954fdd31e1a864d21cdf03fadb67b46cd95"
+  },
+  {
+    "source": "plugins/codex-security/references/artifact-storage.md",
+    "local": "references/upstream/plugins/codex-security/references/artifact-storage.md",
+    "bytes": 7632,
+    "sha256": "ccce9c76f5d044fbce333d6129fbb55eb63f512c15c2ebeeca405e296f38325b"
+  },
+  {
+    "source": "plugins/codex-security/references/config-preflight.md",
+    "local": "references/upstream/plugins/codex-security/references/config-preflight.md",
+    "bytes": 17708,
+    "sha256": "f62b9a89292f33c055f896bc7910682459d656df42705be2b8d7fb1a687dc5c2"
+  },
+  {
+    "source": "plugins/codex-security/references/core-scan.md",
+    "local": "references/upstream/plugins/codex-security/references/core-scan.md",
+    "bytes": 23413,
+    "sha256": "9e9211f6de6eb8138246474e2ec24a8506abf08537c2a5f572de4fe16c38c19c"
+  },
+  {
+    "source": "plugins/codex-security/references/desktop-config-preflight.md",
+    "local": "references/upstream/plugins/codex-security/references/desktop-config-preflight.md",
+    "bytes": 1587,
+    "sha256": "d03e7c604a0459509a4a3238289c3ad0725811e8b11fb7d0044ce8bcee6a7a26"
+  },
+  {
+    "source": "plugins/codex-security/references/final-report.md",
+    "local": "references/upstream/plugins/codex-security/references/final-report.md",
+    "bytes": 29557,
+    "sha256": "2fd878cc453674281dc9cc360cee6846fba3e645572016d381f3236d80e77b42"
+  },
+  {
+    "source": "plugins/codex-security/references/finding-detail-fields.md",
+    "local": "references/upstream/plugins/codex-security/references/finding-detail-fields.md",
+    "bytes": 10648,
+    "sha256": "953420d0889adbc576f1a077ad1f75ad3d4b35f81be02b2072c39e148609f4be"
+  },
+  {
+    "source": "plugins/codex-security/references/sarif-adapter.md",
+    "local": "references/upstream/plugins/codex-security/references/sarif-adapter.md",
+    "bytes": 2341,
+    "sha256": "32725cc851d998c9b33f0232c435d720383c86bc13526b04d356b85d08101cc5"
+  },
+  {
+    "source": "plugins/codex-security/references/scan-artifacts.md",
+    "local": "references/upstream/plugins/codex-security/references/scan-artifacts.md",
+    "bytes": 11162,
+    "sha256": "f2e82f36c02c9cf2a49ba866016162d13d45a608844f7d92690086760f5894f2"
+  },
+  {
+    "source": "plugins/codex-security/references/scan-contract.md",
+    "local": "references/upstream/plugins/codex-security/references/scan-contract.md",
+    "bytes": 14537,
+    "sha256": "e84bf2e44668b706f25f67b11360afa64b2c3c324193f4cf74e338f9a682d6fb"
+  },
+  {
+    "source": "plugins/codex-security/references/scan-prologue.md",
+    "local": "references/upstream/plugins/codex-security/references/scan-prologue.md",
+    "bytes": 6291,
+    "sha256": "bca17b124e2767d26b44680fe9f687fa801b244ae31e5a240b686180cf5cbcde"
+  },
+  {
+    "source": "plugins/codex-security/references/security-guidance.md",
+    "local": "references/upstream/plugins/codex-security/references/security-guidance.md",
+    "bytes": 1757,
+    "sha256": "cc1e7fe2de19e5c742df5ea1af1c4ee5f4af36c4921e1e7e14d776bd262dc221"
+  },
+  {
+    "source": "plugins/codex-security/references/static-finding-assessment.md",
+    "local": "references/upstream/plugins/codex-security/references/static-finding-assessment.md",
+    "bytes": 3949,
+    "sha256": "78de933caef1c8d971dab83fbb71877602a1197a52eaa7a59d6ff7bc399d0bc7"
+  },
+  {
+    "source": "plugins/codex-security/references/threat-model.md",
+    "local": "references/upstream/plugins/codex-security/references/threat-model.md",
+    "bytes": 15203,
+    "sha256": "f3dd2d05d7f0c61b13d29a78e810b367772fe22d5ac58adbbc00080a9495706e"
+  },
+  {
+    "source": "plugins/codex-security/scripts/config_preflight.py",
+    "local": "references/upstream/plugins/codex-security/scripts/config_preflight.py",
+    "bytes": 34184,
+    "sha256": "c3967f9dbd5e7168bfca0fcae87f09ace72f40c01091df31b254f66f421846a5"
+  },
+  {
+    "source": "plugins/codex-security/scripts/deep_scan_config.py",
+    "local": "references/upstream/plugins/codex-security/scripts/deep_scan_config.py",
+    "bytes": 5175,
+    "sha256": "b2b712958d3b1aee9fec1cac97b22975b2baa8f06ff12591f8f2601b5a73b5ed"
+  },
+  {
+    "source": "plugins/codex-security/scripts/deep_scan_defaults.json",
+    "local": "references/upstream/plugins/codex-security/scripts/deep_scan_defaults.json",
+    "bytes": 143,
+    "sha256": "89bdb96ff721f0f1d509f3c5c83f5fc89022f14406d0a84df781b7e0e42cde66"
+  },
+  {
+    "source": "plugins/codex-security/scripts/deep_scan_workbench.py",
+    "local": "references/upstream/plugins/codex-security/scripts/deep_scan_workbench.py",
+    "bytes": 84954,
+    "sha256": "4be11d0f33ce8b11b978ad88f0a1b3782721cfe46fb2b46b7ca86d664e03d9e9"
+  },
+  {
+    "source": "plugins/codex-security/scripts/filesystem_identity.py",
+    "local": "references/upstream/plugins/codex-security/scripts/filesystem_identity.py",
+    "bytes": 893,
+    "sha256": "5298f2012b6e48ab1106837a5440ef2b3966383e2321507a47593010bb4dd01f"
+  },
+  {
+    "source": "plugins/codex-security/scripts/finalize_scan_contract.py",
+    "local": "references/upstream/plugins/codex-security/scripts/finalize_scan_contract.py",
+    "bytes": 132854,
+    "sha256": "d8fd75c4c9737d36d59e33664e06c648aa4b08c04c252abeca65cc6cf5bfba6b"
+  },
+  {
+    "source": "plugins/codex-security/scripts/finding_preview.py",
+    "local": "references/upstream/plugins/codex-security/scripts/finding_preview.py",
+    "bytes": 16089,
+    "sha256": "ebdf8e7b7e465c0937e73e945e3593d659b2f15ff1db08d0b4a2d3b106174c4d"
+  },
+  {
+    "source": "plugins/codex-security/scripts/generate_in_scope_files.py",
+    "local": "references/upstream/plugins/codex-security/scripts/generate_in_scope_files.py",
+    "bytes": 10607,
+    "sha256": "975588964beaa5613bf3945b3f2d94f71373320522fbe606c2fbb314e52f0adc"
+  },
+  {
+    "source": "plugins/codex-security/scripts/generate_rank_input.py",
+    "local": "references/upstream/plugins/codex-security/scripts/generate_rank_input.py",
+    "bytes": 15841,
+    "sha256": "0b228d7ab70c1a7b95b2913d450cd6914cc2c880c30d89fa78ee2ca03af719c2"
+  },
+  {
+    "source": "plugins/codex-security/scripts/rank_preview.py",
+    "local": "references/upstream/plugins/codex-security/scripts/rank_preview.py",
+    "bytes": 4289,
+    "sha256": "89ebe9a2ee716cf301c97623d81bb9b8426e85a395125e5a0a86bbdb45beb20e"
+  },
+  {
+    "source": "plugins/codex-security/scripts/report_projection.py",
+    "local": "references/upstream/plugins/codex-security/scripts/report_projection.py",
+    "bytes": 40830,
+    "sha256": "af630e7c4ca58b9eb569cf433aa2ca7d5ed44b0e1b08e77b5504f13796b6f468"
+  },
+  {
+    "source": "plugins/codex-security/scripts/reserved_artifact_paths.json",
+    "local": "references/upstream/plugins/codex-security/scripts/reserved_artifact_paths.json",
+    "bytes": 186,
+    "sha256": "58ba1cf42437ac3af65c85a66eeff46f22572e45081fa2620f4b241173efcc50"
+  },
+  {
+    "source": "plugins/codex-security/scripts/snapshot_sqlite.py",
+    "local": "references/upstream/plugins/codex-security/scripts/snapshot_sqlite.py",
+    "bytes": 1084,
+    "sha256": "9e0be851702f0962070ece6e0e2959e3955fc99126f68452d175fc22bc38423b"
+  },
+  {
+    "source": "plugins/codex-security/scripts/threat_model_projection.py",
+    "local": "references/upstream/plugins/codex-security/scripts/threat_model_projection.py",
+    "bytes": 6477,
+    "sha256": "348b39847812ada945ef9c830f291fad9ac920f214d5ecf8b5f8c484659b88ea"
+  },
+  {
+    "source": "plugins/codex-security/scripts/validate_scan_contract.py",
+    "local": "references/upstream/plugins/codex-security/scripts/validate_scan_contract.py",
+    "bytes": 2980,
+    "sha256": "757d0e9c88682f2a7c7cf8c61064e2fa1196d6d762364571cd176f16866ca3d5"
+  },
+  {
+    "source": "plugins/codex-security/scripts/validate_tracking_source.py",
+    "local": "references/upstream/plugins/codex-security/scripts/validate_tracking_source.py",
+    "bytes": 2439,
+    "sha256": "88ed8ab9f0d57e98b9749eb2a6d5bc1461252ef0e61be10aa244f0f531d9f367"
+  },
+  {
+    "source": "plugins/codex-security/scripts/windows_scan_local_files.py",
+    "local": "references/upstream/plugins/codex-security/scripts/windows_scan_local_files.py",
+    "bytes": 25004,
+    "sha256": "970781b057eaa20c3f33323703b5e6407acd4878ef226bb80886332787975823"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench/__init__.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench/__init__.py",
+    "bytes": 58,
+    "sha256": "3635fffd60f51d5a5d889e20c91df803c667f8b1b29cbcf68c96cb2e0a9c33ed"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench/handoff.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench/handoff.py",
+    "bytes": 7853,
+    "sha256": "f06efe1c805182da79bfced3c56480758d92b76ed74c620d05e051539f834eba"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench/runtime_toml.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench/runtime_toml.py",
+    "bytes": 692,
+    "sha256": "e7f4fc1cec6a0e4e45fb42472ecdefb449eede764d30d2244c1b8844648ea8fc"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench/storage.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench/storage.py",
+    "bytes": 1123,
+    "sha256": "27587c9f6a8eb61ca31f7d127faac930bede5b16b8f442d170d420caeadcf054"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_cli.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_cli.py",
+    "bytes": 20821,
+    "sha256": "bf1d5199e9f418f3af3d05cd0079fd29c604ab6fd37113e365c6069abed0c026"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_constants.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_constants.py",
+    "bytes": 2187,
+    "sha256": "0ff12b11b2ae9f71c1de6cff0afc234b035379bb1193f1ca9a56ddeb7aa32cf7"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_db.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_db.py",
+    "bytes": 146060,
+    "sha256": "04602506a235c229a464cba5c2ebd3404459b339bc77c4a88c55707017a4fb83"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_feedback.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_feedback.py",
+    "bytes": 4120,
+    "sha256": "675bc5897444a39950297f74353fa6fd296f73d3a5ac87d294647ae8425151dd"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_finding_index.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_finding_index.py",
+    "bytes": 4628,
+    "sha256": "4e23dc0248281229a0b9e2d55a9fe3496af88506ee2f96f961e174be44b96412"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_finding_workflows.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_finding_workflows.py",
+    "bytes": 9635,
+    "sha256": "efb2accd627897afe2ad0be64c889ff77da222e574c40fc789a0eb970c95d4e9"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_local_dedupe.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_local_dedupe.py",
+    "bytes": 5775,
+    "sha256": "49908083171ab408acec0ab27f50f0f0240fa971d293df535b6ed44edf858e21"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_native_indexes.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_native_indexes.py",
+    "bytes": 9934,
+    "sha256": "ebe5739e836663f7fdb81627bcea9cef42554fbc34abe280a525dec7907affc5"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_progress.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_progress.py",
+    "bytes": 12022,
+    "sha256": "5250ab0d894cfdecfd0d9407a7fb296dfcc8a0d0297756503d4d9895e73bbd51"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_publication.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_publication.py",
+    "bytes": 20431,
+    "sha256": "6e50246b4a9fd64d14ab0317e01f3ad03eff224b24475967f406ce24b4fb0608"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_remediation.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_remediation.py",
+    "bytes": 7281,
+    "sha256": "96585805c4956917bb473c3b60493a3c15daa2028b074b756e36358a9ac76525"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_saved_results.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_saved_results.py",
+    "bytes": 119030,
+    "sha256": "b34c2ff7e8722b2ad9d59fb60547373423974638c0e9c74646d5969860823f68"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_scan_history.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_scan_history.py",
+    "bytes": 48517,
+    "sha256": "fbb64826c51996f2391e3b3d295195cc91d784cecf94c53907e62657de24d562"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_scan_start.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_scan_start.py",
+    "bytes": 10534,
+    "sha256": "c1b9e9f9ca22b82b670813f5bad0d6d3a0df23951bbbed152985ad71daf8ce17"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_scan_usage.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_scan_usage.py",
+    "bytes": 22051,
+    "sha256": "2562ab41e7f55c61171fe43c6fe1a980a7c1134d870c1d27be6f7e7ce9fdc263"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_schema.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_schema.py",
+    "bytes": 10646,
+    "sha256": "3637ba7654fe02d438df722d9119f9d93717b0ed5c6a530bc89fb4c53c5f63fa"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_severity.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_severity.py",
+    "bytes": 6245,
+    "sha256": "ee3590549ba20259103d9369978a3c8a01bccd3e5c066d1491d70a457e171be8"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_source_excerpt.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_source_excerpt.py",
+    "bytes": 3374,
+    "sha256": "48727ee38179dfc87e3aaed5528a770c6b8e8f522a1a9226e9339236423cd252"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_target.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_target.py",
+    "bytes": 34713,
+    "sha256": "5d17de060f46626c493228b212498070cdab0750f3cb9031af495a5b2d00e141"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_target_state.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_target_state.py",
+    "bytes": 1920,
+    "sha256": "9c133f67397ab4b90ce1275edc09a7e6d05900236209bc72e8f113b9f0cde287"
+  },
+  {
+    "source": "plugins/codex-security/scripts/workbench_validation.py",
+    "local": "references/upstream/plugins/codex-security/scripts/workbench_validation.py",
+    "bytes": 6289,
+    "sha256": "336d9479d8f88545a06175137b5f3b37e573bb273d43124b80ccb9a1ec811be0"
+  },
+  {
+    "source": "plugins/codex-security/skills/assess-patch-risk/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/assess-patch-risk/SKILL.md",
+    "bytes": 9738,
+    "sha256": "7fad61eb2129bf2f02c740aebb7c0dc51e6b29db7b8ffb2a4c33c40db87d79de"
+  },
+  {
+    "source": "plugins/codex-security/skills/assess-patch-risk/references/risk-rubric.md",
+    "local": "references/upstream/plugins/codex-security/skills/assess-patch-risk/references/risk-rubric.md",
+    "bytes": 5049,
+    "sha256": "078a71175191580791685808980cb1815dc97265cfee8c0ddad1f4d3b8203b4a"
+  },
+  {
+    "source": "plugins/codex-security/skills/attack-path-analysis/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/attack-path-analysis/SKILL.md",
+    "bytes": 8568,
+    "sha256": "9465d2750182acbf6dd8f61e60bb47dc1ca502be5cc3f4a71da7ad39935d1eb1"
+  },
+  {
+    "source": "plugins/codex-security/skills/attack-path-analysis/references/attack-path-facts.md",
+    "local": "references/upstream/plugins/codex-security/skills/attack-path-analysis/references/attack-path-facts.md",
+    "bytes": 2882,
+    "sha256": "8c8f1abb46ddf045d76908df78e3a273da8d61aaa0f37fc992534a3ddfe42430"
+  },
+  {
+    "source": "plugins/codex-security/skills/attack-path-analysis/references/severity-policy.md",
+    "local": "references/upstream/plugins/codex-security/skills/attack-path-analysis/references/severity-policy.md",
+    "bytes": 15288,
+    "sha256": "44719bb96a1065df7683a4f7968145efd3b3f365ec95c22a4bed5b20b5d8a0a1"
+  },
+  {
+    "source": "plugins/codex-security/skills/deep-security-scan/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/deep-security-scan/SKILL.md",
+    "bytes": 14096,
+    "sha256": "d6aed0d9b47065a1384a96d0a45c843b0cda8ba48e3d2cbe96c65357c6e55ee3"
+  },
+  {
+    "source": "plugins/codex-security/skills/define-security-policy/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/define-security-policy/SKILL.md",
+    "bytes": 6256,
+    "sha256": "2817e1a03980a7ebea478c8d9e6c622e3c6205123e767a1e32f0204c06729cc7"
+  },
+  {
+    "source": "plugins/codex-security/skills/finding-discovery/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/finding-discovery/SKILL.md",
+    "bytes": 25640,
+    "sha256": "dd5375a621cf91473c002a5771c9ba89dac3895c0479d15642c35d159f7826bc"
+  },
+  {
+    "source": "plugins/codex-security/skills/fix-finding/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/fix-finding/SKILL.md",
+    "bytes": 9477,
+    "sha256": "ba7311f43b2c0742da0d5c6bdb2f0b26601c09cc59747cf8c62a09f8d0bb86d2"
+  },
+  {
+    "source": "plugins/codex-security/skills/propose-security-hardening/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/propose-security-hardening/SKILL.md",
+    "bytes": 22791,
+    "sha256": "ad07d88da7c2bc9e551849cdde686b0daad380ed0aac798e6c06444681d75959"
+  },
+  {
+    "source": "plugins/codex-security/skills/propose-security-hardening/references/proposal-format.md",
+    "local": "references/upstream/plugins/codex-security/skills/propose-security-hardening/references/proposal-format.md",
+    "bytes": 25933,
+    "sha256": "72b93c32f1cbe7d25a3d347d0894e7b642942e68f2d8a3c0409bc398a41b06e7"
+  },
+  {
+    "source": "plugins/codex-security/skills/security-diff-scan/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/security-diff-scan/SKILL.md",
+    "bytes": 5929,
+    "sha256": "2dbe04cbe50f8a511327fa384e37f23cdf0630b233186a52d02c515082c4c881"
+  },
+  {
+    "source": "plugins/codex-security/skills/security-scan/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/security-scan/SKILL.md",
+    "bytes": 8880,
+    "sha256": "5a565d8d0ba80d3048db75922b8b4f29e23c76690a5795b0d7dfbd24a233d3a0"
+  },
+  {
+    "source": "plugins/codex-security/skills/security-scan/references/desktop-scan.md",
+    "local": "references/upstream/plugins/codex-security/skills/security-scan/references/desktop-scan.md",
+    "bytes": 4747,
+    "sha256": "62a3b3baac5773c36eb291c74c0304dd97157aff5b89dd56fa8b0fed08803389"
+  },
+  {
+    "source": "plugins/codex-security/skills/security-scan/references/scan-artifacts-and-ledger.md",
+    "local": "references/upstream/plugins/codex-security/skills/security-scan/references/scan-artifacts-and-ledger.md",
+    "bytes": 14758,
+    "sha256": "8e7ce3828fc5a989a26e0872e92fe05c383036827a2e35244206f447cdc22433"
+  },
+  {
+    "source": "plugins/codex-security/skills/threat-model/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/threat-model/SKILL.md",
+    "bytes": 3606,
+    "sha256": "42568e50c787c4c0bfb9495ad67e72ab6c1a951bb910ecba2c67cff8961c4d56"
+  },
+  {
+    "source": "plugins/codex-security/skills/track-findings/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/track-findings/SKILL.md",
+    "bytes": 11408,
+    "sha256": "597f07de038f84aeef1fcbbb571305687ccedfe2c8d97946fef071daebbebe80"
+  },
+  {
+    "source": "plugins/codex-security/skills/track-findings/references/github-security-advisories.md",
+    "local": "references/upstream/plugins/codex-security/skills/track-findings/references/github-security-advisories.md",
+    "bytes": 3277,
+    "sha256": "f25687663dbd8cf9be51dec4863506c241119ab9a3757c87cad47727a41c275d"
+  },
+  {
+    "source": "plugins/codex-security/skills/track-findings/references/jira.md",
+    "local": "references/upstream/plugins/codex-security/skills/track-findings/references/jira.md",
+    "bytes": 3027,
+    "sha256": "bb1f7bb6fa638f20f1caad35b04482ae33f0cdbf2ab9c617e7805575dff457a0"
+  },
+  {
+    "source": "plugins/codex-security/skills/triage-finding/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/triage-finding/SKILL.md",
+    "bytes": 10004,
+    "sha256": "83081950bd4b29ff37cf82d137aec164532ae56b03dbaad3f4dd1d5423e758a7"
+  },
+  {
+    "source": "plugins/codex-security/skills/triage-finding/references/github-rest-intake.md",
+    "local": "references/upstream/plugins/codex-security/skills/triage-finding/references/github-rest-intake.md",
+    "bytes": 9314,
+    "sha256": "f026bef041ca92f3d9b47a131794aa54e98cf8d7716fae3f71ab53e8ab09c79f"
+  },
+  {
+    "source": "plugins/codex-security/skills/triage-finding/references/ticket-intake.md",
+    "local": "references/upstream/plugins/codex-security/skills/triage-finding/references/ticket-intake.md",
+    "bytes": 3645,
+    "sha256": "693b415fdfcdcf8e6d5539677ff89c79bb36995ae22916d87866ce2c25113439"
+  },
+  {
+    "source": "plugins/codex-security/skills/triage-finding/references/triage-result-contract.md",
+    "local": "references/upstream/plugins/codex-security/skills/triage-finding/references/triage-result-contract.md",
+    "bytes": 4447,
+    "sha256": "709c1d803c001a47c884ba10ac97f8c1434c3ce06a75033778343a662b25729b"
+  },
+  {
+    "source": "plugins/codex-security/skills/validation/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/validation/SKILL.md",
+    "bytes": 12845,
+    "sha256": "3c4660f79b12a92728e6bb25027064c3a911d0960d39aeafc8fda9e42ce517a5"
+  },
+  {
+    "source": "plugins/codex-security/skills/validation/references/validation-guidance.md",
+    "local": "references/upstream/plugins/codex-security/skills/validation/references/validation-guidance.md",
+    "bytes": 26823,
+    "sha256": "42f7a9d85b78d0deb5e6eda82b8c59ed101c40d36065833b9cf39fe50699e255"
+  },
+  {
+    "source": "plugins/codex-security/skills/verify-fix/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/verify-fix/SKILL.md",
+    "bytes": 3025,
+    "sha256": "3d4530484c7e4c18b6afe7c6527247e96517dce1ebd1bda9d349cd367ecb0ae3"
+  },
+  {
+    "source": "plugins/codex-security/skills/vulnerability-writeup/SKILL.md",
+    "local": "references/upstream/plugins/codex-security/skills/vulnerability-writeup/SKILL.md",
+    "bytes": 27640,
+    "sha256": "d08582d9963ce3bfbc3fe81b6e85a01e6fe306713d7951bfd8dd2fbc3df75de4"
+  },
+  {
+    "source": "plugins/codex-security/skills/vulnerability-writeup/references/report-format.md",
+    "local": "references/upstream/plugins/codex-security/skills/vulnerability-writeup/references/report-format.md",
+    "bytes": 14682,
+    "sha256": "60568466f7057562d7359dc3a396632c760c147582603896d7e569a77487d0b1"
+  },
+  {
+    "source": "plugins/codex-security/tests/LAYER1_FOLLOWUPS.md",
+    "local": "references/upstream/plugins/codex-security/tests/LAYER1_FOLLOWUPS.md",
+    "bytes": 2873,
+    "sha256": "a52e307d2094fcc66389ef0a70d0ab92b40e0dab68a4b1786474abceb599ab50"
+  },
+  {
+    "source": "sdk/typescript/AGENTS.md",
+    "local": "references/upstream/sdk/typescript/AGENTS.md",
+    "bytes": 3662,
+    "sha256": "3cff1f53e245c28d16a836816ec632e4188d99667f15a23ca2bcf4465d7446d3"
+  },
+  {
+    "source": "sdk/typescript/LICENSE",
+    "local": "references/upstream/sdk/typescript/LICENSE",
+    "bytes": 10926,
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+  },
+  {
+    "source": "sdk/typescript/README.md",
+    "local": "references/upstream/sdk/typescript/README.md",
+    "bytes": 22349,
+    "sha256": "86984ff02083719f3bdb24e79d28804313c19448bcdac659471a15cd00d20b87"
+  },
+  {
+    "source": "sdk/typescript/TESTING.md",
+    "local": "references/upstream/sdk/typescript/TESTING.md",
+    "bytes": 9411,
+    "sha256": "802beabc00d1078f78d577a3edf8185ca39249aa90dc16be4a76939a8a607cc8"
+  },
+  {
+    "source": "sdk/typescript/docs/cli.md",
+    "local": "references/upstream/sdk/typescript/docs/cli.md",
+    "bytes": 67421,
+    "sha256": "c9e6c12fa234d7a7b0c165a5b775bbee07a7cffdc993aabb6ec26ccbf900d68c"
+  },
+  {
+    "source": "sdk/typescript/docs/dedupe-records.md",
+    "local": "references/upstream/sdk/typescript/docs/dedupe-records.md",
+    "bytes": 14656,
+    "sha256": "25cb39cd7bf5d95378b66f764cc39131a93e1d2c508f14742dc7cbcdaec74a6b"
+  },
+  {
+    "source": "sdk/typescript/docs/findings-service.md",
+    "local": "references/upstream/sdk/typescript/docs/findings-service.md",
+    "bytes": 33257,
+    "sha256": "87f0229b85fc909c14deaa63ad73638f46f7a6f04d844e726802b8e81b8b50a2"
+  },
+  {
+    "source": "sdk/typescript/package.json",
+    "local": "references/upstream/sdk/typescript/package.json",
+    "bytes": 4825,
+    "sha256": "09672c1a58a87cf042d568d28a0a427b18e12b20ccedae94fabc63a2224830a1"
+  },
+  {
+    "source": "sdk/typescript/scripts/fixtures/findings-service-sqlite.ts",
+    "local": "references/upstream/sdk/typescript/scripts/fixtures/findings-service-sqlite.ts",
+    "bytes": 2494,
+    "sha256": "19a5519f961716679bf2f4ab3aa88b5518a00c1612dcc32dc2bfa09b4a0aec00"
+  },
+  {
+    "source": "sdk/typescript/scripts/fixtures/package-consumer.ts",
+    "local": "references/upstream/sdk/typescript/scripts/fixtures/package-consumer.ts",
+    "bytes": 6544,
+    "sha256": "f532e50302b17de5df00f80bd6c12dc768fa87c6fff3e0e2ac60e3d430d16901"
+  },
+  {
+    "source": "sdk/typescript/scripts/fixtures/prepare-runner-scan.ts",
+    "local": "references/upstream/sdk/typescript/scripts/fixtures/prepare-runner-scan.ts",
+    "bytes": 3904,
+    "sha256": "d840759f36d5dc59c96e19806be88f3919f24b4474e55ff9be857e69d9023c8b"
+  },
+  {
+    "source": "sdk/typescript/scripts/prepare-windows-test-root.ps1",
+    "local": "references/upstream/sdk/typescript/scripts/prepare-windows-test-root.ps1",
+    "bytes": 455,
+    "sha256": "fc14a530370c78a91de9eb86b5f5fdd5ab5a0ec5f12ce13d471950b29e58e069"
+  },
+  {
+    "source": "sdk/typescript/scripts/smoke-findings-service.ts",
+    "local": "references/upstream/sdk/typescript/scripts/smoke-findings-service.ts",
+    "bytes": 13032,
+    "sha256": "b8316eeb9f32a991aadc202023ecca63a718b5ed10693baaf96b39eec26242f3"
+  },
+  {
+    "source": "sdk/typescript/tests-ts/container-entrypoint.test.ts",
+    "local": "references/upstream/sdk/typescript/tests-ts/container-entrypoint.test.ts",
+    "bytes": 11600,
+    "sha256": "03c69902e5e7eec32544d2383e1ab64dcf48f9f84287f82d060e86a8fbe8dc37"
+  },
+  {
+    "source": "sdk/typescript/tests-ts/mcp-launcher.test.ts",
+    "local": "references/upstream/sdk/typescript/tests-ts/mcp-launcher.test.ts",
+    "bytes": 21165,
+    "sha256": "84427de0974ee0e45dea0e8f7cbe59889db2277a530432f6a864df9f374b1305"
+  },
+  {
+    "source": "sdk/typescript/tests-ts/script-entrypoints.test.ts",
+    "local": "references/upstream/sdk/typescript/tests-ts/script-entrypoints.test.ts",
+    "bytes": 6202,
+    "sha256": "e9de15bd7e26aa7320754c0c92951c1b81fdd5473a02d0583cedb58684c8871e"
+  }
+]

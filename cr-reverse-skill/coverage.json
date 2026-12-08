@@ -1,0 +1,13 @@
+{
+  "managed_by": "CR-POJIA",
+  "skill": "cr-reverse-skill",
+  "version": "1.0.0",
+  "providers": [
+    "workbuddy-intl"
+  ],
+  "legacy_provider": "workbuddy_ai",
+  "skill_profile": "curated",
+  "skill_policy": "takeover",
+  "domain_skills": [],
+  "core_skill": "core"
+}

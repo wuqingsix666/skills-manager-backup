@@ -1,0 +1,61 @@
+{
+  "repo": "openai/openai-agents-python",
+  "ref": "main",
+  "commit": "f53c62451c7f34c15f0c87fa745e05404025420f",
+  "fetchedAtUTC": "2026-10-13T07:20:15.366304+00:00",
+  "selectionOnly": true,
+  "upstreamCodeExecuted": false,
+  "requestedPathsAbsentAtCommit": [],
+  "fileCount": 6,
+  "totalBytes": 86002,
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/general-skills-20261013/openai--openai-agents-python/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/openai/openai-agents-python/f53c62451c7f34c15f0c87fa745e05404025420f/README.md",
+      "bytes": 9009,
+      "gitBlobSha": "40f490c110cd584f7034bd221c6da37379fc41ff",
+      "sha256": "cf68cb43182d6ea4f79a32421f6723e8ee2cc0f68f97524da7f300e9fc77940b"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/general-skills-20261013/openai--openai-agents-python/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/openai/openai-agents-python/f53c62451c7f34c15f0c87fa745e05404025420f/LICENSE",
+      "bytes": 1063,
+      "gitBlobSha": "e5ad2c5aa30343f143a5c418004ca1a8d2cfaff4",
+      "sha256": "13df7812ca53ecaae1cb4a868844bb598373047ae1d580e4debfbef1dd5b6915"
+    },
+    {
+      "path": "docs/sandbox/memory.md",
+      "localPath": "research/general-skills-20261013/openai--openai-agents-python/upstream/docs/sandbox/memory.md",
+      "url": "https://raw.githubusercontent.com/openai/openai-agents-python/f53c62451c7f34c15f0c87fa745e05404025420f/docs/sandbox/memory.md",
+      "bytes": 9822,
+      "gitBlobSha": "b0a6da12bdee3c2a6c95ad4bc42b55c23965563d",
+      "sha256": "8d6f883969228af3f1971c02d5d176e5ac3ef7f2c22beb479d3709dd60d900dd"
+    },
+    {
+      "path": "examples/sandbox/memory.py",
+      "localPath": "research/general-skills-20261013/openai--openai-agents-python/upstream/examples/sandbox/memory.py",
+      "url": "https://raw.githubusercontent.com/openai/openai-agents-python/f53c62451c7f34c15f0c87fa745e05404025420f/examples/sandbox/memory.py",
+      "bytes": 9647,
+      "gitBlobSha": "bdbf4a732ee561a63fb50ff28faec7d1be7f46cb",
+      "sha256": "5f525cf944bf9383fc240a276de72f7826e277834d4cfa6b9434ce0940cc3087"
+    },
+    {
+      "path": "src/agents/memory/openai_responses_compaction_session.py",
+      "localPath": "research/general-skills-20261013/openai--openai-agents-python/upstream/src/agents/memory/openai_responses_compaction_session.py",
+      "url": "https://raw.githubusercontent.com/openai/openai-agents-python/f53c62451c7f34c15f0c87fa745e05404025420f/src/agents/memory/openai_responses_compaction_session.py",
+      "bytes": 42591,
+      "gitBlobSha": "26a8300f958f1f1e17e63ed2517c0466cf069033",
+      "sha256": "cf0221b0c6126f79df249432919cab81de50384ed38c8516a4e321d0c0387c2d"
+    },
+    {
+      "path": "src/agents/sandbox/memory/manager.py",
+      "localPath": "research/general-skills-20261013/openai--openai-agents-python/upstream/src/agents/sandbox/memory/manager.py",
+      "url": "https://raw.githubusercontent.com/openai/openai-agents-python/f53c62451c7f34c15f0c87fa745e05404025420f/src/agents/sandbox/memory/manager.py",
+      "bytes": 13870,
+      "gitBlobSha": "8c16f3534a8161d5b2db5259dbe605a80cdec898",
+      "sha256": "c270a4992d19b302ba25c8656ff9c55a2e916d59fc48a7563682c066b77f4495"
+    }
+  ]
+}

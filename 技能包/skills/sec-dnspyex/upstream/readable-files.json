@@ -1,0 +1,578 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE.md",
+    "bytes": 308,
+    "sha256": "4d3b35f18b4a864cc7f0da634772970fc8b2a85726ba5da49a9fcb21c6bed89c"
+  },
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 278,
+    "sha256": "cb479183ed5b1a15fbca85df1452a9f8d30a5db192cdf8f636e6598242bd5512"
+  },
+  {
+    "source": ".gitmodules",
+    "local": "references/upstream/.gitmodules",
+    "bytes": 1099,
+    "sha256": "6066e84880323075d805f03ab141b03212f118ecb8b5f5751b590f09607d1ef7"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/CodeCtxMenus.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/CodeCtxMenus.cs",
+    "bytes": 6138,
+    "sha256": "905ed44dcc7c0e62f280ddceb8f921781db460ac402850d12de46e77feb0a74a"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/MainMenuCommands.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/MainMenuCommands.cs",
+    "bytes": 2591,
+    "sha256": "be395fd3c5981ef6c7500e957571acaeda5317afc2b63405180fc702c584339c"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/MySettings.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/MySettings.cs",
+    "bytes": 2480,
+    "sha256": "655471de08c90987a63c0317ca5b4a78a984f4620c577c61e6e276873b47c5a7"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/MySettingsControl.xaml.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/MySettingsControl.xaml.cs",
+    "bytes": 179,
+    "sha256": "07c65a6eec54e128ffe698bd4f73098127bf8fca6fcb3a816cc96b8085bd89c5"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/MySettingsPage.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/MySettingsPage.cs",
+    "bytes": 2480,
+    "sha256": "3a07c6940cd9e3a21a87340286a8c1b89991f8da0761970c43f987000e9e5a7a"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/README.md",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/README.md",
+    "bytes": 496,
+    "sha256": "c7c544280478677349749f1af3301d3a4dc05164b7afb8932d64d7d0172d59fe"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/TheExtension.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/TheExtension.cs",
+    "bytes": 590,
+    "sha256": "a22e6270da5b09de079655b91258cc11a4cc6b1b65616ab330a05735e4b49c93"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/ToolBarCommands.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/ToolBarCommands.cs",
+    "bytes": 1470,
+    "sha256": "0dc0aefcee4fffddfef4c2a587060fe8ce4b36e83ea240fa81a4a1c702329549"
+  },
+  {
+    "source": "Extensions/Examples/Example1.Extension/TreeViewCtxMenus.cs",
+    "local": "references/upstream/Extensions/Examples/Example1.Extension/TreeViewCtxMenus.cs",
+    "bytes": 4642,
+    "sha256": "fd091e208181a6598af9e2138ca1e23cb655645d002b00f9be5367972f7c1db0"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/AssemblyChildNodeTabContent.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/AssemblyChildNodeTabContent.cs",
+    "bytes": 6581,
+    "sha256": "99f13825f5bad3b0c0f270f1a311ea1dc052ee90b812596d9db2008a6f28683f"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/Colorizer.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/Colorizer.cs",
+    "bytes": 6533,
+    "sha256": "cca4988f8536e93efbc2d8cba0e37a689f9ceac6c8606ffc1330a1d10752a57d"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/DocumentViewerToolTipProvider.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/DocumentViewerToolTipProvider.cs",
+    "bytes": 920,
+    "sha256": "d1cb71d837b58560ed00664d9c3d34b6891526ac0ef4eb619b6e6f2a79e4c9c0"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/HexColorizer.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/HexColorizer.cs",
+    "bytes": 5545,
+    "sha256": "459148dbc6730ae774947732e63455ea77dbd7708f0c0017780e9d8465754c23"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/NewDsDocument.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/NewDsDocument.cs",
+    "bytes": 4799,
+    "sha256": "0b8986d80c481315101a1428d7c5270f422173fb21e2dd5b433d6395c0a74810"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/OutputTextPane.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/OutputTextPane.cs",
+    "bytes": 3289,
+    "sha256": "9647bdf95c552d6af36eae8b09b0c8473eede60f565441153e24ec761d5d78f7"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/README.md",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/README.md",
+    "bytes": 793,
+    "sha256": "f597830635076b4c68d12a12fa659497cf421e67ea654826987560cd9bbfd3f6"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/TheExtension.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/TheExtension.cs",
+    "bytes": 565,
+    "sha256": "301136eea17361cea85c7cec241fed59e1938d4e6fd7b4142a8d3b4e79d7eee8"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/ToolWindowContent.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/ToolWindowContent.cs",
+    "bytes": 5857,
+    "sha256": "6196f6b51fc3aeb0b0feb0a22f808a337e4bec2c9c6945b4af97d6332a0136d8"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/ToolWindowControl.xaml.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/ToolWindowControl.xaml.cs",
+    "bytes": 179,
+    "sha256": "220d812f636ac4ff25ee00fc122a45d767df3ce7f7c475d81e90e4afbbf144ee"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/TreeNodeDataProvider.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/TreeNodeDataProvider.cs",
+    "bytes": 8387,
+    "sha256": "693d031baef8cc41ef0019c17fc0b6b1a520eb9c53bc12cb15fb3c9b9ff0040f"
+  },
+  {
+    "source": "Extensions/Examples/Example2.Extension/TreeViewNodeColorizer.cs",
+    "local": "references/upstream/Extensions/Examples/Example2.Extension/TreeViewNodeColorizer.cs",
+    "bytes": 4373,
+    "sha256": "efb6f5c1c525c1f7812839142d9986d0457646522eb26d05cbf61bbc25be7cb7"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/AppService.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/AppService.cs",
+    "bytes": 1819,
+    "sha256": "77f2844a98b9e20a63947afb3a205ba757d87518bd3dd206a25bd10934b5110f"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/AsmEditorContext.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/AsmEditorContext.cs",
+    "bytes": 956,
+    "sha256": "4def2982ed0b5131a1ae8697b09bad836d06a7797d3d2f20a4521427957b76c7"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/ClipboardDataHolder.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/ClipboardDataHolder.cs",
+    "bytes": 3611,
+    "sha256": "aceab0cc2cd61fb69018aa8c5ca84eaaae967e5107ebf206c0efd881dbbd845c"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/CloseAllFrameworkAssembliesCommand.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/CloseAllFrameworkAssembliesCommand.cs",
+    "bytes": 2581,
+    "sha256": "20ab4e5ef79ebe4de3bd05ca86bcac20b6cb83951f86efb9694ea22e850fa75a"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/CloseAllMissingFilesCommand.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/CloseAllMissingFilesCommand.cs",
+    "bytes": 2264,
+    "sha256": "a097298d80d5fe20678d5bc1c16b66c92249af5d8ccaed62d1f742d5d9ce873a"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/CloseOldInMemoryModulesCommand.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/CloseOldInMemoryModulesCommand.cs",
+    "bytes": 2505,
+    "sha256": "bc682d99c41c6e4ed64113f81d8e690950bd6e0c2c1201da0ac41d898feba2fa"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/CodeContextMenuHandler.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/CodeContextMenuHandler.cs",
+    "bytes": 3081,
+    "sha256": "7caaa2dfc45e8f457b08fadc8241a9bb3e5d13c5a4b64aac4d4b19e076325505"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/CodeContextMenuHandlerCommandProxy.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/CodeContextMenuHandlerCommandProxy.cs",
+    "bytes": 2349,
+    "sha256": "dd39f7ddd1dc5a84debdf034bdcb931f73643299b0a2ac52328763b20407d279"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/CommandUtils.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/CommandUtils.cs",
+    "bytes": 2512,
+    "sha256": "31680df699779db8229056b5220bcaacc32e3c9926b79af71d297da167aaf40a"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/ContextMenuHandler.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/ContextMenuHandler.cs",
+    "bytes": 1224,
+    "sha256": "884e2a328ea115575a4cfb8d5491a39f050e6f59122e6c5b74f38e5d10a864be"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/DeletableNodes.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/DeletableNodes.cs",
+    "bytes": 2482,
+    "sha256": "6d920bfb5750a999eecede85ad5524bf10c2040b9d4c499baf0eb9c2c6426d57"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/DeletedEventUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/DeletedEventUpdater.cs",
+    "bytes": 1903,
+    "sha256": "4f54d8021f52464b907dbd048a59a145796b49f4d767616395dc2aeb7814f018"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/DeletedFieldUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/DeletedFieldUpdater.cs",
+    "bytes": 1899,
+    "sha256": "1eb0ee39dbe86059d033dec053ca03ff473903c7eaeafd78dd976010c8353903"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/DeletedMethodUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/DeletedMethodUpdater.cs",
+    "bytes": 1919,
+    "sha256": "cbf383b4ee63b3e30c73b7a970bebf425424593fb4c64870016d9af05b78ef42"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/DeletedPropertyUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/DeletedPropertyUpdater.cs",
+    "bytes": 1962,
+    "sha256": "87fb0fcee4bc819ba61e5c97d3c4215555caa132981ddc1d2c89eb4bbd13211c"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/DeletedTypeUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/DeletedTypeUpdater.cs",
+    "bytes": 2201,
+    "sha256": "f9ed365efcf24d3e1c9cdf3c9e6a95c9fe19034ef5ec35c61742ebda44c1c051"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/DocumentsContextMenuHandler.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/DocumentsContextMenuHandler.cs",
+    "bytes": 1533,
+    "sha256": "15f2951d37882b51715e1040333a519a43957adea166b011a15b235c5aa08b96"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/EditMenuHandler.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/EditMenuHandler.cs",
+    "bytes": 1579,
+    "sha256": "55ad7fa7f81fc4a9984beadfdc9467f03ca6268529bd295c8021513aa1e5cd36"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/EditMenuHandlerCommandProxy.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/EditMenuHandlerCommandProxy.cs",
+    "bytes": 1562,
+    "sha256": "0a6cd8b776a44cef054c891f10361111d50e878e72e32c20817f8aac1551bb6b"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/EditedEventUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/EditedEventUpdater.cs",
+    "bytes": 1726,
+    "sha256": "9bee7e14831176e1a2015cae7c1b1a19ffe1e4f6abbbf4db9067271d90e3735a"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/EditedFieldUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/EditedFieldUpdater.cs",
+    "bytes": 1722,
+    "sha256": "b42a1f2cc308b42612d75edf6d9dc99453973440e6f00d4ca196d762cdcaa7b1"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/EditedMethodUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/EditedMethodUpdater.cs",
+    "bytes": 2848,
+    "sha256": "edab07bedd2d4fab10ce64119afcee07035ab91669411fc91d522b49a4f121ff"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/EditedPropertyUpdater.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/EditedPropertyUpdater.cs",
+    "bytes": 1800,
+    "sha256": "b40a0cd64c90b9fcc110bcc7ed2873db86be55bf4d569459d3cde77eda769b9c"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/EventNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/EventNodeCreator.cs",
+    "bytes": 2274,
+    "sha256": "ec894536e34179bd57fe897da76f87e58bdd2bc2474c5c7f81d3afd0b7cdaf0d"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/FieldNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/FieldNodeCreator.cs",
+    "bytes": 1691,
+    "sha256": "4693e3d6d9246a1d5667a06c04250022998a34ad31e6bbea192816971b466056"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/FileMenuHandler.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/FileMenuHandler.cs",
+    "bytes": 1579,
+    "sha256": "01486dbc5581f7a9ce7dd28977854946f6117c04f0b942c2c50bfd626c6a0dde"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/IIndexedItem.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/IIndexedItem.cs",
+    "bytes": 834,
+    "sha256": "c06cfc6cb0a965f9c96530b8dc3c6d92e096f3963dec643b77f4dadfaacbd8c5"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/IndexObservableCollection.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/IndexObservableCollection.cs",
+    "bytes": 6517,
+    "sha256": "dacf1979456630a5820729f0b3a3ff52f9828072dcf2fed6d6f30b0e184d4734"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/InstructionCommands.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/InstructionCommands.cs",
+    "bytes": 5939,
+    "sha256": "017d1a75d9c59f74126df17115e40d6296f9a6cfeee76101dcc0c30ce90de94d"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/ListBoxHelperBase.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/ListBoxHelperBase.cs",
+    "bytes": 12371,
+    "sha256": "74601f778e7cb24350c69079748a1f914a841b5e1908795f515fa5135b4b19e4"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/MethodNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/MethodNodeCreator.cs",
+    "bytes": 1707,
+    "sha256": "bbb097d021abdee65e09330a6265f290f74c1989b7e6389d3d3b7d3f9ffab665"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/MyObservableCollection.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/MyObservableCollection.cs",
+    "bytes": 2804,
+    "sha256": "5152c1bc88894bc71940f638598fee1077939b8269732f75f46d24dead0deca8"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/NamespaceNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/NamespaceNodeCreator.cs",
+    "bytes": 2001,
+    "sha256": "f11b5266559fdd932a6e096c24dcf3a483695e88e1f1a0614134013538b4e40a"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/NestedTypeNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/NestedTypeNodeCreator.cs",
+    "bytes": 2207,
+    "sha256": "7c64c941e4045b150ead90a2d3d1d7deb0c1f7203acedfba36062089f4d1c9b3"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/PropertyNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/PropertyNodeCreator.cs",
+    "bytes": 2148,
+    "sha256": "47287805487552798e7c5aaa6c72bd33c98c54b35577dd26bd37f95eac9eb7a7"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/RefFinder.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/RefFinder.cs",
+    "bytes": 4207,
+    "sha256": "df28683b277dffda1cf8fb3ecdb00f87bf44791e264e5e9347e45b118fa5e039"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/RootDocumentNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/RootDocumentNodeCreator.cs",
+    "bytes": 2985,
+    "sha256": "d52f2912765099b5a88e7de2eedd0d6af45eccac9a57d653bf8b7254682d2508"
+  },
+  {
+    "source": "Extensions/dnSpy.AsmEditor/Commands/TypeNodeCreator.cs",
+    "local": "references/upstream/Extensions/dnSpy.AsmEditor/Commands/TypeNodeCreator.cs",
+    "bytes": 2901,
+    "sha256": "73054c17457fcf9ed29e3ea567103dc2deca8d41b3a2f71f85cee887faea9eb1"
+  },
+  {
+    "source": "Extensions/dnSpy.Scripting.Roslyn/Commands/RoslynReplCommandConstants.cs",
+    "local": "references/upstream/Extensions/dnSpy.Scripting.Roslyn/Commands/RoslynReplCommandConstants.cs",
+    "bytes": 1435,
+    "sha256": "b80bb33a44133f8c8c1cf96be9c3455dc68c34628af724cc82c1070732d2d7e8"
+  },
+  {
+    "source": "Extensions/dnSpy.Scripting.Roslyn/Commands/RoslynReplIds.cs",
+    "local": "references/upstream/Extensions/dnSpy.Scripting.Roslyn/Commands/RoslynReplIds.cs",
+    "bytes": 1037,
+    "sha256": "ee3f74b83876dba481668452b335517a497079c15e3119541041c20731a144d6"
+  },
+  {
+    "source": "Extensions/dnSpy.Scripting.Roslyn/Commands/RoslynReplIdsExtensions.cs",
+    "local": "references/upstream/Extensions/dnSpy.Scripting.Roslyn/Commands/RoslynReplIdsExtensions.cs",
+    "bytes": 1576,
+    "sha256": "9998fb071ace8299e22e4d3281d14bf8ac6593a05bce626eccfab1a023a86fe0"
+  },
+  {
+    "source": "LICENSE.txt",
+    "local": "references/upstream/LICENSE.txt",
+    "bytes": 35147,
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 4824,
+    "sha256": "c9f5030bc9ddd3a76fdc4890219066dfea4c1a391aa86644930cd84a9061ecff"
+  },
+  {
+    "source": "build.ps1",
+    "local": "references/upstream/build.ps1",
+    "bytes": 4241,
+    "sha256": "207e2ca41abed06c3700966e67924fbdc5ca8a2f6f4369373eb539b7157454a2"
+  },
+  {
+    "source": "dnSpy/dnSpy.Contracts.DnSpy/Search/EntryPointDocumentTreeNodeFilter.cs",
+    "local": "references/upstream/dnSpy/dnSpy.Contracts.DnSpy/Search/EntryPointDocumentTreeNodeFilter.cs",
+    "bytes": 3062,
+    "sha256": "d3d4df53440f73edf8ddd5e3943bd37d4a6675b12d879845875a14f566678612"
+  },
+  {
+    "source": "dnSpy/dnSpy/Bookmarks/Commands/AppMenuCommands.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Bookmarks/Commands/AppMenuCommands.cs",
+    "bytes": 10779,
+    "sha256": "f078e8f03c9cfb6b9f885ec4e2b5712bd27d3c91ecb0da841975267b9b156bb9"
+  },
+  {
+    "source": "dnSpy/dnSpy/Bookmarks/Commands/MainMenuOperations.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Bookmarks/Commands/MainMenuOperations.cs",
+    "bytes": 5194,
+    "sha256": "f9417c14c412e402115d93c123f82f3081d29a6726efcca83e26c115650ad028"
+  },
+  {
+    "source": "dnSpy/dnSpy/Commands/CommandService.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Commands/CommandService.cs",
+    "bytes": 2684,
+    "sha256": "30464f7bfeda6289036e8413d6fc576690f17965bc10abe5cff09e9448d465dd"
+  },
+  {
+    "source": "dnSpy/dnSpy/Commands/DefaultCommandInfoProvider.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Commands/DefaultCommandInfoProvider.cs",
+    "bytes": 2714,
+    "sha256": "b2fbf2804c7c102aa6e626469d68f40056f3f782bed76a153661aa2840dad1b0"
+  },
+  {
+    "source": "dnSpy/dnSpy/Commands/KeyShortcutCollection.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Commands/KeyShortcutCollection.cs",
+    "bytes": 2166,
+    "sha256": "1191e4ff0703b1d95e7bbdb15b963f6b77153b3953e20e697bde21c360654dc9"
+  },
+  {
+    "source": "dnSpy/dnSpy/Commands/ProviderAndCommand.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Commands/ProviderAndCommand.cs",
+    "bytes": 1141,
+    "sha256": "8927dcb1b611423f55d78996dac50b7bd0e8e3fe130facef8240a0371abf0271"
+  },
+  {
+    "source": "dnSpy/dnSpy/Commands/RegisteredCommandElement.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Commands/RegisteredCommandElement.cs",
+    "bytes": 10431,
+    "sha256": "d4d92217369057334ca50a304be44d4157a78d8650bb9160ec42619bbeb4680b"
+  },
+  {
+    "source": "dnSpy/dnSpy/Documents/Tabs/EntryPointCommands.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Documents/Tabs/EntryPointCommands.cs",
+    "bytes": 5546,
+    "sha256": "f324c81fa311e1dd99506284524c11b47d45863aca32897a78d7afe828cc1f2f"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/CommandInfoProvider.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/CommandInfoProvider.cs",
+    "bytes": 1616,
+    "sha256": "d644079bf91ab34283196d265064fdfce0cc9389b6e075cd1af8027f71a22261"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/CommandTargetFilter.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/CommandTargetFilter.cs",
+    "bytes": 7135,
+    "sha256": "2515af0c6e6d07d7881723eeac5f4038147fa95bbf392383ca8e6b9f815bae62"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/GoToMetadataDlg.xaml.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/GoToMetadataDlg.xaml.cs",
+    "bytes": 1866,
+    "sha256": "175861f5c172ca620c4c4b41cfbc360091297df190b259d442237edf83f40f41"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/GoToMetadataVM.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/GoToMetadataVM.cs",
+    "bytes": 8404,
+    "sha256": "ceeb44949c143ee331f486d707c92d3f6bab2926602ce586b37596b556e33853"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/GoToPositionDlg.xaml.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/GoToPositionDlg.xaml.cs",
+    "bytes": 1644,
+    "sha256": "c9d9e91f3c63a8e5c9f90636faa607a57a7318b792174183272b4a583b2f820c"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/GoToPositionVM.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/GoToPositionVM.cs",
+    "bytes": 3192,
+    "sha256": "b982603c20afef37e16d0661233c817d937f72fce21c872228064735166348d8"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/HexCommandConstants.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/HexCommandConstants.cs",
+    "bytes": 901,
+    "sha256": "3bee4d3c83d4452f511caa6fcddc6dfbc772c23c4def17f627c6c82b5efb0e9a"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/HexCommandIds.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/HexCommandIds.cs",
+    "bytes": 1104,
+    "sha256": "365617240d33c71eaa7fb4c1bd7f4bd9cef242a056c843c43398c33212c86a7f"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/HexCommandIdsExtensions.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/HexCommandIdsExtensions.cs",
+    "bytes": 1116,
+    "sha256": "710ffad789ec57156088a7676aeecb76db1932b6040bf4245269086e12361e10"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/HexCommandOperations.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/HexCommandOperations.cs",
+    "bytes": 17632,
+    "sha256": "51ba51d1a0891969dffb4b6df54bb34e4d5d8fd591ab091d5c860e342a9870b5"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/HexCommandOperationsFactoryService.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/HexCommandOperationsFactoryService.cs",
+    "bytes": 2580,
+    "sha256": "6920eadd7eadd54fb2843bf873a41b5ff1cca1777d88bcdd4f231aa9ef6d29a0"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/HexPositionVM.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/HexPositionVM.cs",
+    "bytes": 2522,
+    "sha256": "ce1a869d0f82464a12591072b772ce4047994503207a16bdfb6b81134a5f92ee"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/Integer64VM.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/Integer64VM.cs",
+    "bytes": 1968,
+    "sha256": "847454de11789662cb29c99bf2f868d95be3159f4cae76dfde052de9f32881c2"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/LocalSettingsDlg.xaml.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/LocalSettingsDlg.xaml.cs",
+    "bytes": 893,
+    "sha256": "a7f1378412232e3348bbf813c85c0665c017ba175fd812836e0fe76a7bde5e08"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/LocalSettingsVM.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/LocalSettingsVM.cs",
+    "bytes": 5326,
+    "sha256": "bcbb8040e16acf74c47b624e659beaa0febaa9156a4d3f2f2a36c918ce816570"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/SelectDlg.xaml.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/SelectDlg.xaml.cs",
+    "bytes": 1873,
+    "sha256": "3b2a536e2a8888433be352b90e74e3d8b0fd696f54f92f5097cc782832d29f06"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/SelectVM.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/SelectVM.cs",
+    "bytes": 4749,
+    "sha256": "8119cfa099181f54660e2d7dfe8d74ce8495efe8d441795d3cd0909b229472c4"
+  },
+  {
+    "source": "dnSpy/dnSpy/Hex/Commands/SettingsConstants.cs",
+    "local": "references/upstream/dnSpy/dnSpy/Hex/Commands/SettingsConstants.cs",
+    "bytes": 3100,
+    "sha256": "e5b10c6640e7162e0fb41a0376cbf6d7c577fc21e36d2e32220bc769288929c5"
+  },
+  {
+    "source": "dnSpy/dnSpy/LicenseInfo/LICENSE.txt",
+    "local": "references/upstream/dnSpy/dnSpy/LicenseInfo/LICENSE.txt",
+    "bytes": 789,
+    "sha256": "c8dcad23c1c2e0a245d6afdd41612290d82463774d0b08f749965474d0df89a4"
+  }
+]

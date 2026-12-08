@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03254f53-6521-4cf4-9791-b7bf67e7eff3",
+  "path": "rev-u3d-dump",
+  "path_key": "rev-u3d-dump",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

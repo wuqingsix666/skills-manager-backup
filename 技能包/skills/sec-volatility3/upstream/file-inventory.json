@@ -1,0 +1,3116 @@
+[
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 740,
+    "crc32": "842db5e5",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 566,
+    "crc32": "517720f0",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/build-pyinstaller.yml",
+    "bytes": 1157,
+    "crc32": "893e0315",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/build-pypi.yml",
+    "bytes": 792,
+    "crc32": "4f93a245",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/codeql.yml",
+    "bytes": 2834,
+    "crc32": "fd9b943e",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/install.yml",
+    "bytes": 655,
+    "crc32": "30227f0c",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/ruff.yaml",
+    "bytes": 281,
+    "crc32": "d2753148",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/stale.yml",
+    "bytes": 776,
+    "crc32": "97ebe10c",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/test.yaml",
+    "bytes": 2886,
+    "crc32": "58acee53",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/vol3-code-analysis.yml",
+    "bytes": 565,
+    "crc32": "bb6d5fdc",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 553,
+    "crc32": "649b0dce",
+    "symlink": false
+  },
+  {
+    "path": ".readthedocs.yml",
+    "bytes": 573,
+    "crc32": "4b01376c",
+    "symlink": false
+  },
+  {
+    "path": "API_CHANGES.md",
+    "bytes": 3593,
+    "crc32": "0f3911c1",
+    "symlink": false
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 1277,
+    "crc32": "07609a9c",
+    "symlink": false
+  },
+  {
+    "path": "CODING_STYLE.md",
+    "bytes": 7363,
+    "crc32": "7aa7f94a",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE.txt",
+    "bytes": 3910,
+    "crc32": "de6b143e",
+    "symlink": false
+  },
+  {
+    "path": "MANIFEST.in",
+    "bytes": 195,
+    "crc32": "e1927186",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 5752,
+    "crc32": "045699b7",
+    "symlink": false
+  },
+  {
+    "path": "development/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "development/banner_server.py",
+    "bytes": 2999,
+    "crc32": "0c45fb16",
+    "symlink": false
+  },
+  {
+    "path": "development/centos-kernels.txt",
+    "bytes": 6540,
+    "crc32": "89338f28",
+    "symlink": false
+  },
+  {
+    "path": "development/compare-vol.py",
+    "bytes": 12484,
+    "crc32": "f2113936",
+    "symlink": false
+  },
+  {
+    "path": "development/debian-kernels.txt",
+    "bytes": 11000,
+    "crc32": "aa7fa743",
+    "symlink": false
+  },
+  {
+    "path": "development/fedora-kernels.txt",
+    "bytes": 6329,
+    "crc32": "077995ba",
+    "symlink": false
+  },
+  {
+    "path": "development/jsonschema.schema",
+    "bytes": 4885,
+    "crc32": "afcd3656",
+    "symlink": false
+  },
+  {
+    "path": "development/mac-kdk/extract_kernel.sh",
+    "bytes": 1763,
+    "crc32": "d57a0d8f",
+    "symlink": false
+  },
+  {
+    "path": "development/mac-kdk/generate_json.sh",
+    "bytes": 934,
+    "crc32": "32974a2b",
+    "symlink": false
+  },
+  {
+    "path": "development/mac-kdk/parse_pbzx2.py",
+    "bytes": 3093,
+    "crc32": "34ad46fb",
+    "symlink": false
+  },
+  {
+    "path": "development/pdbparse-to-json.py",
+    "bytes": 13508,
+    "crc32": "0c805002",
+    "symlink": false
+  },
+  {
+    "path": "development/schema_validate.py",
+    "bytes": 1756,
+    "crc32": "6b3d4461",
+    "symlink": false
+  },
+  {
+    "path": "development/stock-linux-json.py",
+    "bytes": 4890,
+    "crc32": "7bda7a8e",
+    "symlink": false
+  },
+  {
+    "path": "doc/Makefile",
+    "bytes": 747,
+    "crc32": "444d3713",
+    "symlink": false
+  },
+  {
+    "path": "doc/make.bat",
+    "bytes": 791,
+    "crc32": "18aa8bd0",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/_static/favicon.ico",
+    "bytes": 107414,
+    "crc32": "ea9b8df4",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/_static/vol.png",
+    "bytes": 9843,
+    "crc32": "c53e7369",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/basics.rst",
+    "bytes": 12896,
+    "crc32": "d07a57a5",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/complex-plugin.rst",
+    "bytes": 20902,
+    "crc32": "168d23a5",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/conf.py",
+    "bytes": 14263,
+    "crc32": "c64fc47d",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/development.rst",
+    "bytes": 107,
+    "crc32": "0fe27a19",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/getting-started-linux-tutorial.rst",
+    "bytes": 12552,
+    "crc32": "949db277",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/getting-started-mac-tutorial.rst",
+    "bytes": 6384,
+    "crc32": "b86cb2a9",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/getting-started-windows-tutorial.rst",
+    "bytes": 5793,
+    "crc32": "e1ff603a",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/glossary.rst",
+    "bytes": 9535,
+    "crc32": "64f29baf",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/index.rst",
+    "bytes": 806,
+    "crc32": "4f377329",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/simple-plugin.rst",
+    "bytes": 17532,
+    "crc32": "246a7a56",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/symbol-tables.rst",
+    "bytes": 6537,
+    "crc32": "2debf918",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/using-as-a-library.rst",
+    "bytes": 14015,
+    "crc32": "189b30d3",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/vol-cli.rst",
+    "bytes": 6839,
+    "crc32": "c894fa9b",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/vol2to3.rst",
+    "bytes": 5971,
+    "crc32": "42ab4618",
+    "symlink": false
+  },
+  {
+    "path": "doc/source/volshell.rst",
+    "bytes": 11969,
+    "crc32": "88cea9b4",
+    "symlink": false
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 2368,
+    "crc32": "59497838",
+    "symlink": false
+  },
+  {
+    "path": "test/README.md",
+    "bytes": 1241,
+    "crc32": "2d4066ed",
+    "symlink": false
+  },
+  {
+    "path": "test/__init__.py",
+    "bytes": 679,
+    "crc32": "b8678dc6",
+    "symlink": false
+  },
+  {
+    "path": "test/conftest.py",
+    "bytes": 2156,
+    "crc32": "2720d273",
+    "symlink": false
+  },
+  {
+    "path": "test/known_files.json",
+    "bytes": 486,
+    "crc32": "709c9563",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/linux/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/linux/linux.py",
+    "bytes": 21138,
+    "crc32": "dec7ac83",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.driverirp.DriverIrp.json",
+    "bytes": 895,
+    "crc32": "0e384349",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.info.Info.json",
+    "bytes": 2258,
+    "crc32": "c61c2807",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.pstree.PsTree.json",
+    "bytes": 26083,
+    "crc32": "93038269",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.registry.hivescan.HiveScan.json",
+    "bytes": 2171,
+    "crc32": "2250f055",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.registry.printkey.PrintKey.json",
+    "bytes": 1909,
+    "crc32": "10876d30",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.registry.userassist.UserAssist.json",
+    "bytes": 7581,
+    "crc32": "ba0668d3",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.sessions.Sessions.json",
+    "bytes": 1035,
+    "crc32": "f534bac4",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.shimcachemem.ShimcacheMem.json",
+    "bytes": 1041,
+    "crc32": "3864dbdc",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.timers.Timers.json",
+    "bytes": 19860,
+    "crc32": "1e9155dc",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.unloadedmodules.UnloadedModules.json",
+    "bytes": 2139,
+    "crc32": "59ef1fb0",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.vadinfo.VadInfo.json",
+    "bytes": 2415,
+    "crc32": "36b9b260",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.vadwalk.VadWalk.json",
+    "bytes": 1631,
+    "crc32": "3f99f31b",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_data/windows.virtmap.VirtMap.json",
+    "bytes": 1916,
+    "crc32": "0c5d7279",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/test_scheduled_tasks.py",
+    "bytes": 48081,
+    "crc32": "76c6630f",
+    "symlink": false
+  },
+  {
+    "path": "test/plugins/windows/windows.py",
+    "bytes": 50617,
+    "crc32": "5597cedc",
+    "symlink": false
+  },
+  {
+    "path": "test/renderers/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "test/renderers/test_parquet_renderers.py",
+    "bytes": 4483,
+    "crc32": "033e07bb",
+    "symlink": false
+  },
+  {
+    "path": "test/test_cli.py",
+    "bytes": 2446,
+    "crc32": "15ddf7f0",
+    "symlink": false
+  },
+  {
+    "path": "test/test_volatility.py",
+    "bytes": 10938,
+    "crc32": "4beb0066",
+    "symlink": false
+  },
+  {
+    "path": "test/volatility3_code_analysis.py",
+    "bytes": 14394,
+    "crc32": "6a396bf7",
+    "symlink": false
+  },
+  {
+    "path": "vol.py",
+    "bytes": 504,
+    "crc32": "b0d7338c",
+    "symlink": false
+  },
+  {
+    "path": "vol.spec",
+    "bytes": 5450,
+    "crc32": "2efc7c0c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/__init__.py",
+    "bytes": 2845,
+    "crc32": "f27bd22e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/__init__.py",
+    "bytes": 37307,
+    "crc32": "26413eea",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/text_filter.py",
+    "bytes": 3227,
+    "crc32": "05376922",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/text_renderer.py",
+    "bytes": 26864,
+    "crc32": "1b7bd070",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/volargparse.py",
+    "bytes": 4974,
+    "crc32": "218d22e3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/volshell/__init__.py",
+    "bytes": 14220,
+    "crc32": "cc9196f5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/volshell/generic.py",
+    "bytes": 38448,
+    "crc32": "1cb2b0f7",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/volshell/linux.py",
+    "bytes": 6148,
+    "crc32": "2a97a759",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/volshell/mac.py",
+    "bytes": 3494,
+    "crc32": "6692e7ef",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/cli/volshell/windows.py",
+    "bytes": 5293,
+    "crc32": "46f1d7d6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/__init__.py",
+    "bytes": 8244,
+    "crc32": "be1ee4da",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/__init__.py",
+    "bytes": 6104,
+    "crc32": "a8d5c5a0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/construct_layers.py",
+    "bytes": 3816,
+    "crc32": "5fd4284d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/linux.py",
+    "bytes": 17379,
+    "crc32": "f2cd2398",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/mac.py",
+    "bytes": 9415,
+    "crc32": "7e030e4d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/module.py",
+    "bytes": 2638,
+    "crc32": "7eed5a36",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/pdbscan.py",
+    "bytes": 23302,
+    "crc32": "11bc4829",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/stacker.py",
+    "bytes": 14237,
+    "crc32": "355181e1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/symbol_cache.py",
+    "bytes": 22610,
+    "crc32": "2e14b569",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/symbol_finder.py",
+    "bytes": 8070,
+    "crc32": "abb2d609",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/automagic/windows.py",
+    "bytes": 21630,
+    "crc32": "d7229392",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/configuration/__init__.py",
+    "bytes": 265,
+    "crc32": "b343b95d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/configuration/requirements.py",
+    "bytes": 28577,
+    "crc32": "fe212a85",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/constants/__init__.py",
+    "bytes": 5437,
+    "crc32": "d7b3fe7a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/constants/_version.py",
+    "bytes": 460,
+    "crc32": "7d9f7211",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/constants/architectures.py",
+    "bytes": 663,
+    "crc32": "f17f7853",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/constants/linux/__init__.py",
+    "bytes": 13524,
+    "crc32": "9a17542f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/constants/windows/__init__.py",
+    "bytes": 1537,
+    "crc32": "b344908d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/contexts/__init__.py",
+    "bytes": 18543,
+    "crc32": "4001f190",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/deprecation.py",
+    "bytes": 6698,
+    "crc32": "0437e307",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/exceptions.py",
+    "bytes": 5699,
+    "crc32": "cd3d8401",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/__init__.py",
+    "bytes": 942,
+    "crc32": "be6c3884",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/automagic.py",
+    "bytes": 6785,
+    "crc32": "86c60023",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/configuration.py",
+    "bytes": 32057,
+    "crc32": "fbd8454a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/context.py",
+    "bytes": 13695,
+    "crc32": "6fc61007",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/layers.py",
+    "bytes": 29078,
+    "crc32": "05fe6a2e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/objects.py",
+    "bytes": 14403,
+    "crc32": "ea754c84",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/plugins.py",
+    "bytes": 6827,
+    "crc32": "de5cdeb6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/renderers.py",
+    "bytes": 10160,
+    "crc32": "455efcdc",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/interfaces/symbols.py",
+    "bytes": 14848,
+    "crc32": "82325acf",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/__init__.py",
+    "bytes": 187,
+    "crc32": "b9a4d8eb",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/avml.py",
+    "bytes": 8674,
+    "crc32": "1c414c3b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/cloudstorage.py",
+    "bytes": 1559,
+    "crc32": "38410f84",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/codecs/__init__.py",
+    "bytes": 253,
+    "crc32": "38930d77",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/crash.py",
+    "bytes": 11605,
+    "crc32": "c6dd5483",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/elf.py",
+    "bytes": 4944,
+    "crc32": "f55d4403",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/intel.py",
+    "bytes": 25394,
+    "crc32": "4013f36a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/leechcore.py",
+    "bytes": 6105,
+    "crc32": "956f9802",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/lime.py",
+    "bytes": 3855,
+    "crc32": "7490f8df",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/linear.py",
+    "bytes": 4021,
+    "crc32": "08ebb9c2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/msf.py",
+    "bytes": 10494,
+    "crc32": "d2675df1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/physical.py",
+    "bytes": 8187,
+    "crc32": "26faa988",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/qemu.py",
+    "bytes": 22107,
+    "crc32": "32f04383",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/registry.py",
+    "bytes": 14370,
+    "crc32": "d3206c9f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/resources.py",
+    "bytes": 13406,
+    "crc32": "a081616f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/scanners/__init__.py",
+    "bytes": 5185,
+    "crc32": "526aa513",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/scanners/multiregexp.py",
+    "bytes": 1226,
+    "crc32": "7f5906b8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/segmented.py",
+    "bytes": 7193,
+    "crc32": "0e908e23",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/vmware.py",
+    "bytes": 10460,
+    "crc32": "4afe28e3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/layers/xen.py",
+    "bytes": 6687,
+    "crc32": "ee1b4596",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/objects/__init__.py",
+    "bytes": 38988,
+    "crc32": "2598b8a7",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/objects/templates.py",
+    "bytes": 5388,
+    "crc32": "719f50cd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/objects/utility.py",
+    "bytes": 11568,
+    "crc32": "6dd1d467",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/__init__.py",
+    "bytes": 2526,
+    "crc32": "e1e65399",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/banners.py",
+    "bytes": 3638,
+    "crc32": "8d047187",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/configwriter.py",
+    "bytes": 2143,
+    "crc32": "fb321082",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/frameworkinfo.py",
+    "bytes": 1447,
+    "crc32": "6cd6cab4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/isfinfo.py",
+    "bytes": 8194,
+    "crc32": "30915a30",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/layerwriter.py",
+    "bytes": 5642,
+    "crc32": "cbfe2846",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/__init__.py",
+    "bytes": 316,
+    "crc32": "7cc0ec87",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/bash.py",
+    "bytes": 5654,
+    "crc32": "0279e6b4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/boottime.py",
+    "bytes": 3524,
+    "crc32": "e445a229",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/capabilities.py",
+    "bytes": 7074,
+    "crc32": "08193a5e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/check_afinfo.py",
+    "bytes": 693,
+    "crc32": "83dac512",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/check_creds.py",
+    "bytes": 685,
+    "crc32": "cf9b3f25",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/check_idt.py",
+    "bytes": 654,
+    "crc32": "01835a1b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/check_modules.py",
+    "bytes": 684,
+    "crc32": "a1966c83",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/check_syscall.py",
+    "bytes": 669,
+    "crc32": "35d07307",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/ebpf.py",
+    "bytes": 2611,
+    "crc32": "ae238aaa",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/elfs.py",
+    "bytes": 7366,
+    "crc32": "90a7e33d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/envars.py",
+    "bytes": 5422,
+    "crc32": "ff18b500",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/graphics/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/graphics/fbdev.py",
+    "bytes": 12960,
+    "crc32": "9b713b14",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/hidden_modules.py",
+    "bytes": 684,
+    "crc32": "e060a22d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/iomem.py",
+    "bytes": 6654,
+    "crc32": "a20c66b5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/ip.py",
+    "bytes": 7568,
+    "crc32": "f0f275f0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/kallsyms.py",
+    "bytes": 5815,
+    "crc32": "e7efd0cf",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/keyboard_notifiers.py",
+    "bytes": 695,
+    "crc32": "e0ec8a28",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/kmsg.py",
+    "bytes": 22177,
+    "crc32": "043194be",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/kthreads.py",
+    "bytes": 5042,
+    "crc32": "5e81b503",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/library_list.py",
+    "bytes": 5605,
+    "crc32": "b46e37e9",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/lsmod.py",
+    "bytes": 2728,
+    "crc32": "4095d3f8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/lsof.py",
+    "bytes": 8856,
+    "crc32": "d2af653b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malfind.py",
+    "bytes": 678,
+    "crc32": "78fb4735",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/__init__.py",
+    "bytes": 324,
+    "crc32": "401d76ee",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/check_afinfo.py",
+    "bytes": 7214,
+    "crc32": "1d1953e1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/check_creds.py",
+    "bytes": 2403,
+    "crc32": "f435311c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/check_idt.py",
+    "bytes": 5743,
+    "crc32": "7776094c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/check_modules.py",
+    "bytes": 3365,
+    "crc32": "2acfa59e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/check_syscall.py",
+    "bytes": 7404,
+    "crc32": "0e5df2f3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/hidden_modules.py",
+    "bytes": 8399,
+    "crc32": "3c2c3d22",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/keyboard_notifiers.py",
+    "bytes": 3765,
+    "crc32": "5fe6c239",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/malfind.py",
+    "bytes": 9646,
+    "crc32": "a8e88bca",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/modxview.py",
+    "bytes": 7119,
+    "crc32": "7b574dac",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/netfilter.py",
+    "bytes": 32079,
+    "crc32": "d8fd8171",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/process_spoofing.py",
+    "bytes": 10097,
+    "crc32": "18ddab7b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/malware/tty_check.py",
+    "bytes": 4442,
+    "crc32": "0c20739b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/module_extract.py",
+    "bytes": 3257,
+    "crc32": "ebb5daee",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/modxview.py",
+    "bytes": 725,
+    "crc32": "475de67c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/mountinfo.py",
+    "bytes": 11008,
+    "crc32": "6748b6f5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/netfilter.py",
+    "bytes": 642,
+    "crc32": "cbb2892d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/pagecache.py",
+    "bytes": 34101,
+    "crc32": "d14c56ad",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/pidhashtable.py",
+    "bytes": 8698,
+    "crc32": "ccfd124e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/proc.py",
+    "bytes": 10605,
+    "crc32": "8aa7c70d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/psaux.py",
+    "bytes": 4218,
+    "crc32": "42ae503f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/pscallstack.py",
+    "bytes": 7364,
+    "crc32": "ff40ff8b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/pslist.py",
+    "bytes": 11923,
+    "crc32": "4f0309cc",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/psscan.py",
+    "bytes": 6623,
+    "crc32": "20b2d175",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/pstree.py",
+    "bytes": 5866,
+    "crc32": "60dc5d90",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/ptrace.py",
+    "bytes": 3282,
+    "crc32": "41abb7ce",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/sockscan.py",
+    "bytes": 19684,
+    "crc32": "d129f181",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/sockstat.py",
+    "bytes": 25461,
+    "crc32": "c0908f87",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/tracing/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/tracing/ftrace.py",
+    "bytes": 10410,
+    "crc32": "0e24b864",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/tracing/perf_events.py",
+    "bytes": 5128,
+    "crc32": "919efcf5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/tracing/tracepoints.py",
+    "bytes": 11151,
+    "crc32": "956577aa",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/tty_check.py",
+    "bytes": 659,
+    "crc32": "756c6a8b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/vmaregexscan.py",
+    "bytes": 5026,
+    "crc32": "f972207b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/vmayarascan.py",
+    "bytes": 5430,
+    "crc32": "e7077b83",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/linux/vmcoreinfo.py",
+    "bytes": 1833,
+    "crc32": "554ab75d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/__init__.py",
+    "bytes": 314,
+    "crc32": "c821bc2a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/bash.py",
+    "bytes": 5780,
+    "crc32": "3c9c5c7e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/check_syscall.py",
+    "bytes": 2874,
+    "crc32": "8442c2bc",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/check_sysctl.py",
+    "bytes": 5539,
+    "crc32": "e3c457e0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/check_trap_table.py",
+    "bytes": 2898,
+    "crc32": "8080ef3d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/dmesg.py",
+    "bytes": 3085,
+    "crc32": "178b3fc2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/ifconfig.py",
+    "bytes": 2234,
+    "crc32": "69defabc",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/kauth_listeners.py",
+    "bytes": 2982,
+    "crc32": "44ff038d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/kauth_scopes.py",
+    "bytes": 3406,
+    "crc32": "6cfb4f3d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/kevents.py",
+    "bytes": 6571,
+    "crc32": "87479b68",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/list_files.py",
+    "bytes": 6705,
+    "crc32": "5a17b874",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/lsmod.py",
+    "bytes": 2976,
+    "crc32": "3037e676",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/lsof.py",
+    "bytes": 2304,
+    "crc32": "a5825b7d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/malfind.py",
+    "bytes": 3698,
+    "crc32": "dd34567b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/mount.py",
+    "bytes": 2494,
+    "crc32": "ed66449e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/netstat.py",
+    "bytes": 5602,
+    "crc32": "528e4dec",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/proc_maps.py",
+    "bytes": 9227,
+    "crc32": "f2d31f93",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/psaux.py",
+    "bytes": 3996,
+    "crc32": "f32829b9",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/pslist.py",
+    "bytes": 12317,
+    "crc32": "3b266faf",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/pstree.py",
+    "bytes": 2865,
+    "crc32": "243ee51b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/socket_filters.py",
+    "bytes": 3852,
+    "crc32": "4e00160d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/timers.py",
+    "bytes": 3888,
+    "crc32": "1e298038",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/trustedbsd.py",
+    "bytes": 3756,
+    "crc32": "d1c63b63",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/mac/vfsevents.py",
+    "bytes": 2414,
+    "crc32": "e2b6982a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/regexscan.py",
+    "bytes": 3622,
+    "crc32": "c65a6858",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/renderers/__init__.py",
+    "bytes": 319,
+    "crc32": "41bd4623",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/renderers/parquet_renderer.py",
+    "bytes": 7649,
+    "crc32": "79d9f726",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/timeliner.py",
+    "bytes": 12930,
+    "crc32": "9375641b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/vmscan.py",
+    "bytes": 8687,
+    "crc32": "ff57a7f2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/__init__.py",
+    "bytes": 318,
+    "crc32": "8fbf2911",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/amcache.py",
+    "bytes": 677,
+    "crc32": "af53f0f0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/bigpools.py",
+    "bytes": 6362,
+    "crc32": "5d7c927c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/cachedump.py",
+    "bytes": 652,
+    "crc32": "334bf068",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/callbacks.py",
+    "bytes": 27173,
+    "crc32": "0048f9ff",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/cmdline.py",
+    "bytes": 4018,
+    "crc32": "56332f26",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/cmdscan.py",
+    "bytes": 15170,
+    "crc32": "22a8a199",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/consoles.py",
+    "bytes": 42573,
+    "crc32": "c9c02a5c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/crashinfo.py",
+    "bytes": 4114,
+    "crc32": "184184a8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/debugregisters.py",
+    "bytes": 7440,
+    "crc32": "70e0cf80",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/deskscan.py",
+    "bytes": 3061,
+    "crc32": "bbb2ab32",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/desktops.py",
+    "bytes": 3392,
+    "crc32": "90774271",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/devicetree.py",
+    "bytes": 7842,
+    "crc32": "2d173e0e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/direct_system_calls.py",
+    "bytes": 2462,
+    "crc32": "1fdc4cc7",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/dlllist.py",
+    "bytes": 9749,
+    "crc32": "be2f15ed",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/driverirp.py",
+    "bytes": 5655,
+    "crc32": "b946a317",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/drivermodule.py",
+    "bytes": 691,
+    "crc32": "644834f1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/driverscan.py",
+    "bytes": 5710,
+    "crc32": "c334e29e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/dumpfiles.py",
+    "bytes": 16325,
+    "crc32": "81d1823a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/envars.py",
+    "bytes": 9272,
+    "crc32": "02140196",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/etwpatch.py",
+    "bytes": 5199,
+    "crc32": "707a2a35",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/filescan.py",
+    "bytes": 2543,
+    "crc32": "acdfd35e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/getservicesids.py",
+    "bytes": 4351,
+    "crc32": "c168c249",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/getsids.py",
+    "bytes": 8993,
+    "crc32": "201eae0a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/handles.py",
+    "bytes": 15055,
+    "crc32": "c3fc6556",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/hashdump.py",
+    "bytes": 648,
+    "crc32": "5bbd32c1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/hollowprocesses.py",
+    "bytes": 669,
+    "crc32": "4cfa0d98",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/iat.py",
+    "bytes": 6588,
+    "crc32": "8b74c205",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/indirect_system_calls.py",
+    "bytes": 787,
+    "crc32": "41b3c3e6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/info.py",
+    "bytes": 10155,
+    "crc32": "5dfcdca4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/joblinks.py",
+    "bytes": 4707,
+    "crc32": "b0009c57",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/kpcrs.py",
+    "bytes": 3517,
+    "crc32": "af2a18ab",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/ldrmodules.py",
+    "bytes": 674,
+    "crc32": "6d9e009b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/lsadump.py",
+    "bytes": 644,
+    "crc32": "95066336",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malfind.py",
+    "bytes": 681,
+    "crc32": "ef446182",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/__init__.py",
+    "bytes": 326,
+    "crc32": "c237ee2d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/direct_system_calls.py",
+    "bytes": 17244,
+    "crc32": "dd69890f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/drivermodule.py",
+    "bytes": 4013,
+    "crc32": "0f7f4c6e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/hollowprocesses.py",
+    "bytes": 8041,
+    "crc32": "710d64ee",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/indirect_system_calls.py",
+    "bytes": 4570,
+    "crc32": "7a067069",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/ldrmodules.py",
+    "bytes": 4988,
+    "crc32": "91d321c9",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/malfind.py",
+    "bytes": 11507,
+    "crc32": "d87c1f42",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/pebmasquerade.py",
+    "bytes": 9312,
+    "crc32": "c1230b32",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/processghosting.py",
+    "bytes": 8482,
+    "crc32": "bfe8aee9",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/psxview.py",
+    "bytes": 8525,
+    "crc32": "c1b1da61",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/skeleton_key_check.py",
+    "bytes": 24281,
+    "crc32": "6fb68b09",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/suspicious_threads.py",
+    "bytes": 8172,
+    "crc32": "29d7d86f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/svcdiff.py",
+    "bytes": 3509,
+    "crc32": "ba019993",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/malware/unhooked_system_calls.py",
+    "bytes": 8482,
+    "crc32": "31a8abc6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/mbrscan.py",
+    "bytes": 12017,
+    "crc32": "034cbcba",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/memmap.py",
+    "bytes": 4463,
+    "crc32": "b1fdb1df",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/mftscan.py",
+    "bytes": 18994,
+    "crc32": "cb840515",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/modscan.py",
+    "bytes": 3098,
+    "crc32": "e0376403",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/modules.py",
+    "bytes": 13744,
+    "crc32": "bb71c5f2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/mutantscan.py",
+    "bytes": 2604,
+    "crc32": "4f05a4dc",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/netscan.py",
+    "bytes": 22485,
+    "crc32": "9973abb2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/netstat.py",
+    "bytes": 31670,
+    "crc32": "e48c1fd2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/orphan_kernel_threads.py",
+    "bytes": 4046,
+    "crc32": "97574ab1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/pe_symbols.py",
+    "bytes": 38852,
+    "crc32": "ace91f97",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/pedump.py",
+    "bytes": 9199,
+    "crc32": "73f0f531",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/poolscanner.py",
+    "bytes": 23185,
+    "crc32": "8a35c058",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/privileges.py",
+    "bytes": 4700,
+    "crc32": "cbd291bf",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/processghosting.py",
+    "bytes": 756,
+    "crc32": "83ba0477",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/pslist.py",
+    "bytes": 13810,
+    "crc32": "b95ca104",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/psscan.py",
+    "bytes": 13106,
+    "crc32": "f3ce538f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/pstree.py",
+    "bytes": 7023,
+    "crc32": "a2cdb239",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/psxview.py",
+    "bytes": 1349,
+    "crc32": "827c88fd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/__init__.py",
+    "bytes": 327,
+    "crc32": "d2073699",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/amcache.py",
+    "bytes": 24771,
+    "crc32": "19a6610d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/cachedump.py",
+    "bytes": 6977,
+    "crc32": "e74df3a4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/getcellroutine.py",
+    "bytes": 3496,
+    "crc32": "c53e6294",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/hashdump.py",
+    "bytes": 16892,
+    "crc32": "531c49d1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/hivelist.py",
+    "bytes": 13789,
+    "crc32": "70fff9d6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/hivescan.py",
+    "bytes": 3324,
+    "crc32": "1fea32ed",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/lsadump.py",
+    "bytes": 8759,
+    "crc32": "f631e8fa",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/printkey.py",
+    "bytes": 12472,
+    "crc32": "72dbd4da",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/scheduled_tasks.py",
+    "bytes": 47127,
+    "crc32": "9e1b004a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/userassist.json",
+    "bytes": 8132,
+    "crc32": "f70cc40b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/registry/userassist.py",
+    "bytes": 15444,
+    "crc32": "cdef475a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/scheduled_tasks.py",
+    "bytes": 789,
+    "crc32": "855d8fd5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/sessions.py",
+    "bytes": 4677,
+    "crc32": "91043c87",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/shimcachemem.py",
+    "bytes": 24016,
+    "crc32": "56b4bb66",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/sids_and_privileges.json",
+    "bytes": 44437,
+    "crc32": "32c6701c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/skeleton_key_check.py",
+    "bytes": 683,
+    "crc32": "85e829b4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/ssdt.py",
+    "bytes": 6042,
+    "crc32": "3f80b02d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/strings.py",
+    "bytes": 8194,
+    "crc32": "99e4df5b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/suspended_threads.py",
+    "bytes": 5753,
+    "crc32": "4bb75c07",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/suspicious_threads.py",
+    "bytes": 697,
+    "crc32": "ce3c4760",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/svcdiff.py",
+    "bytes": 846,
+    "crc32": "069e8558",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/svclist.py",
+    "bytes": 4288,
+    "crc32": "8ac116a6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/svcscan.py",
+    "bytes": 14967,
+    "crc32": "2e772ba3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/symlinkscan.py",
+    "bytes": 3601,
+    "crc32": "2a29090b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/thrdscan.py",
+    "bytes": 8654,
+    "crc32": "afcc7ebf",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/threads.py",
+    "bytes": 2902,
+    "crc32": "b1ec0ffd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/timers.py",
+    "bytes": 8234,
+    "crc32": "3353ddf1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/truecrypt.py",
+    "bytes": 5747,
+    "crc32": "5a6a1316",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/unhooked_system_calls.py",
+    "bytes": 754,
+    "crc32": "a4887b16",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/unloadedmodules.py",
+    "bytes": 8051,
+    "crc32": "c1825d5e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/vadinfo.py",
+    "bytes": 11120,
+    "crc32": "29b162f0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/vadregexscan.py",
+    "bytes": 5124,
+    "crc32": "7a1acc64",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/vadwalk.py",
+    "bytes": 3443,
+    "crc32": "a3d6225c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/vadyarascan.py",
+    "bytes": 5755,
+    "crc32": "d269f6c4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/verinfo.py",
+    "bytes": 10680,
+    "crc32": "a394c195",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/virtmap.py",
+    "bytes": 6058,
+    "crc32": "7069a53a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/windows.py",
+    "bytes": 5332,
+    "crc32": "c79e9845",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/windows/windowstations.py",
+    "bytes": 9366,
+    "crc32": "658c7dd6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/plugins/yarascan.py",
+    "bytes": 8502,
+    "crc32": "794ac502",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/renderers/__init__.py",
+    "bytes": 19706,
+    "crc32": "a126e513",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/renderers/conversion.py",
+    "bytes": 5268,
+    "crc32": "ba1e1b0d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/renderers/format_hints.py",
+    "bytes": 2771,
+    "crc32": "0493cf73",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/__init__.py",
+    "bytes": 14011,
+    "crc32": "9e92ef92",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/generic/__init__.py",
+    "bytes": 2447,
+    "crc32": "4353307b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/generic/qemu.json",
+    "bytes": 1966,
+    "crc32": "db9cf340",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/intermed.py",
+    "bytes": 35729,
+    "crc32": "28e6799b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/__init__.py",
+    "bytes": 39822,
+    "crc32": "bee5029f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/bash.py",
+    "bytes": 509,
+    "crc32": "9fb8f66c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/bash32.json",
+    "bytes": 2097,
+    "crc32": "40495ace",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/bash64.json",
+    "bytes": 2098,
+    "crc32": "db3f5346",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/elf.json",
+    "bytes": 23687,
+    "crc32": "078baec3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/extensions/__init__.py",
+    "bytes": 118957,
+    "crc32": "b2a750b0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/extensions/bash.py",
+    "bytes": 1804,
+    "crc32": "c63728da",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/extensions/elf.py",
+    "bytes": 15094,
+    "crc32": "a2767542",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/extensions/network.py",
+    "bytes": 23385,
+    "crc32": "e444e0ef",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/kallsyms.py",
+    "bytes": 62485,
+    "crc32": "8724f887",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/network.py",
+    "bytes": 1479,
+    "crc32": "ef7a8d0c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/utilities/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/utilities/module_extract.py",
+    "bytes": 26681,
+    "crc32": "ae493f6c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/utilities/modules.py",
+    "bytes": 63032,
+    "crc32": "8367f3cb",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/utilities/tainting.py",
+    "bytes": 5721,
+    "crc32": "ea22deb2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/linux/xen.json",
+    "bytes": 2127,
+    "crc32": "6860b413",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/mac/__init__.py",
+    "bytes": 8615,
+    "crc32": "b5a6e599",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/mac/extensions/__init__.py",
+    "bytes": 18384,
+    "crc32": "43108795",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/metadata.py",
+    "bytes": 3613,
+    "crc32": "e1a5a2d1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/native.py",
+    "bytes": 5121,
+    "crc32": "93081890",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/__init__.py",
+    "bytes": 3627,
+    "crc32": "305a4f8b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/bigpools/bigpools-vista-x64.json",
+    "bytes": 2007,
+    "crc32": "ab9a5275",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/bigpools/bigpools-vista-x86.json",
+    "bytes": 1875,
+    "crc32": "acc8b8dc",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/bigpools/bigpools-win10-x64.json",
+    "bytes": 2825,
+    "crc32": "337033e0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/bigpools/bigpools-win10-x86.json",
+    "bytes": 2574,
+    "crc32": "98f38d3a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/bigpools/bigpools-x64.json",
+    "bytes": 1562,
+    "crc32": "87752d0c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/bigpools/bigpools-x86.json",
+    "bytes": 1431,
+    "crc32": "4fae9d23",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/callbacks-x64.json",
+    "bytes": 10463,
+    "crc32": "2c6dee9e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/callbacks-x86.json",
+    "bytes": 10715,
+    "crc32": "cd9061e5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-17763-3232-x64.json",
+    "bytes": 19986,
+    "crc32": "2b4f1d1f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-17763-x64.json",
+    "bytes": 19987,
+    "crc32": "f07c9140",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-18362-x64.json",
+    "bytes": 19640,
+    "crc32": "e61cb793",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-19041-x64.json",
+    "bytes": 19639,
+    "crc32": "76ac4cf0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-20348-1970-x64.json",
+    "bytes": 19889,
+    "crc32": "04978fa4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-20348-2461-x64.json",
+    "bytes": 19889,
+    "crc32": "7374b038",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-20348-x64.json",
+    "bytes": 19889,
+    "crc32": "577979d0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-22000-x64.json",
+    "bytes": 20735,
+    "crc32": "87c66d43",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-22621-3527-x64.json",
+    "bytes": 20742,
+    "crc32": "e6669d05",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-22621-x64.json",
+    "bytes": 20741,
+    "crc32": "aa56f58c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/consoles/consoles-win10-25398-x64.json",
+    "bytes": 20753,
+    "crc32": "24ce5bb8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/crash.json",
+    "bytes": 9131,
+    "crc32": "466d59e0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/crash64.json",
+    "bytes": 8847,
+    "crc32": "6d36fa9d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/crash_common.json",
+    "bytes": 2773,
+    "crc32": "0d672b67",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/__init__.py",
+    "bytes": 64114,
+    "crc32": "73944f06",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/callbacks.py",
+    "bytes": 2743,
+    "crc32": "f89e28b4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/consoles.py",
+    "bytes": 13334,
+    "crc32": "a99412be",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/crash.py",
+    "bytes": 1291,
+    "crc32": "82c7a403",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/gui.py",
+    "bytes": 11910,
+    "crc32": "501bf12b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/kdbg.py",
+    "bytes": 1251,
+    "crc32": "f1caa452",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/mbr.py",
+    "bytes": 2132,
+    "crc32": "84dbb2ca",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/mft.py",
+    "bytes": 8710,
+    "crc32": "dd186e57",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/network.py",
+    "bytes": 9608,
+    "crc32": "c0739a24",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/pe.py",
+    "bytes": 8307,
+    "crc32": "ec7c2fd7",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/pool.py",
+    "bytes": 19433,
+    "crc32": "6ea9636f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/registry.py",
+    "bytes": 15327,
+    "crc32": "efb90f6b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/services.py",
+    "bytes": 4727,
+    "crc32": "b563285d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/extensions/shimcache.py",
+    "bytes": 10499,
+    "crc32": "8ad8605b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-10586-x64.json",
+    "bytes": 427113,
+    "crc32": "3477a273",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-15063-x64.json",
+    "bytes": 427114,
+    "crc32": "61208295",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-16299-x64.json",
+    "bytes": 427114,
+    "crc32": "8dea9535",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-17134-x64.json",
+    "bytes": 428043,
+    "crc32": "87613a34",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-17735-x64.json",
+    "bytes": 428043,
+    "crc32": "26e5811a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-17763-x64.json",
+    "bytes": 428043,
+    "crc32": "fc23ac58",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-18362-x64.json",
+    "bytes": 428044,
+    "crc32": "7ef4b6d6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-19041-x64.json",
+    "bytes": 428044,
+    "crc32": "517a6f12",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win10-19577-x64.json",
+    "bytes": 428044,
+    "crc32": "df479786",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win7sp0-x64.json",
+    "bytes": 424612,
+    "crc32": "61245412",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win7sp1-x64.json",
+    "bytes": 424539,
+    "crc32": "71a9fed0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/gui/gui-win8-x64.json",
+    "bytes": 426103,
+    "crc32": "afcd66ce",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/kdbg.json",
+    "bytes": 34527,
+    "crc32": "21832c0a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/kerb_ecrypt.json",
+    "bytes": 2054,
+    "crc32": "d793c1c8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/mbr.json",
+    "bytes": 7452,
+    "crc32": "c5fbfd6e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/mft.json",
+    "bytes": 14676,
+    "crc32": "f654436c",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-vista-sp12-x64.json",
+    "bytes": 13878,
+    "crc32": "bf83aff2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-vista-x64.json",
+    "bytes": 13878,
+    "crc32": "c4a15fb1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-vista-x86.json",
+    "bytes": 13871,
+    "crc32": "11bd3399",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-10240-x86.json",
+    "bytes": 18938,
+    "crc32": "74699a79",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-10586-x86.json",
+    "bytes": 18937,
+    "crc32": "38ffe7cd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-14393-x86.json",
+    "bytes": 13869,
+    "crc32": "4c854097",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-15063-x64.json",
+    "bytes": 15056,
+    "crc32": "21bb53af",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-15063-x86.json",
+    "bytes": 18936,
+    "crc32": "8d801bef",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-16299-x64.json",
+    "bytes": 15583,
+    "crc32": "251dfdb8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-17134-x64.json",
+    "bytes": 15583,
+    "crc32": "3a2b5dbd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-17134-x86.json",
+    "bytes": 13869,
+    "crc32": "30f5896b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-17763-x64.json",
+    "bytes": 15583,
+    "crc32": "94044194",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-18362-x64.json",
+    "bytes": 15583,
+    "crc32": "a0403df8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-18363-x64.json",
+    "bytes": 15351,
+    "crc32": "cb45e7b3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-19041-x64.json",
+    "bytes": 15057,
+    "crc32": "52654181",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-19041-x86.json",
+    "bytes": 9778,
+    "crc32": "98d3ed14",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-20348-x64.json",
+    "bytes": 15056,
+    "crc32": "75f9eeb7",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win10-x64.json",
+    "bytes": 9779,
+    "crc32": "934639bd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win7-x64.json",
+    "bytes": 18953,
+    "crc32": "4a7dcac4",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win7-x86.json",
+    "bytes": 18934,
+    "crc32": "d0d145ad",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win8-x64.json",
+    "bytes": 18953,
+    "crc32": "51d2450d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win8-x86.json",
+    "bytes": 13871,
+    "crc32": "3a18bec0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win81-19935-x64.json",
+    "bytes": 18955,
+    "crc32": "f3a9ba95",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win81-x64.json",
+    "bytes": 18953,
+    "crc32": "0f93f003",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/netscan/netscan-win81-x86.json",
+    "bytes": 13871,
+    "crc32": "b61493a5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/pdb.json",
+    "bytes": 40049,
+    "crc32": "71eee429",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/pdbconv.py",
+    "bytes": 44436,
+    "crc32": "b59725b0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/pdbutil.py",
+    "bytes": 22323,
+    "crc32": "1dce0cfd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/pe.json",
+    "bytes": 21124,
+    "crc32": "ec455512",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/poolheader-x64-win7.json",
+    "bytes": 1579,
+    "crc32": "be764bae",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/poolheader-x64.json",
+    "bytes": 1697,
+    "crc32": "b46d5e08",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/poolheader-x86.json",
+    "bytes": 1696,
+    "crc32": "be82a536",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/registry.json",
+    "bytes": 6316,
+    "crc32": "0826b889",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-vista-x64.json",
+    "bytes": 7681,
+    "crc32": "f559ba64",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-vista-x86.json",
+    "bytes": 7589,
+    "crc32": "bb8f53a8",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-15063-x64.json",
+    "bytes": 7681,
+    "crc32": "688127e0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-15063-x86.json",
+    "bytes": 7435,
+    "crc32": "a5ff765e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-16299-x64.json",
+    "bytes": 7682,
+    "crc32": "c92e4233",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-16299-x86.json",
+    "bytes": 7438,
+    "crc32": "2681de2d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-17763-x86.json",
+    "bytes": 7439,
+    "crc32": "2aa5ed36",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-18362-x64.json",
+    "bytes": 7683,
+    "crc32": "50978a02",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-18362-x86.json",
+    "bytes": 7439,
+    "crc32": "660c0813",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-19041-x64.json",
+    "bytes": 7679,
+    "crc32": "1e9e5603",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-19041-x86.json",
+    "bytes": 7439,
+    "crc32": "38abcf2f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win10-25398-x64.json",
+    "bytes": 7679,
+    "crc32": "04809bae",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win8-x64.json",
+    "bytes": 7677,
+    "crc32": "f7a06ebb",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-win8-x86.json",
+    "bytes": 7439,
+    "crc32": "4ef12d2f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-xp-2003-x64.json",
+    "bytes": 7334,
+    "crc32": "4dd06aa7",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/services/services-xp-x86.json",
+    "bytes": 7285,
+    "crc32": "0820efb1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-2003-x64.json",
+    "bytes": 9739,
+    "crc32": "a9b919b3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-2003-x86.json",
+    "bytes": 9957,
+    "crc32": "45ac66b5",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-vista-x64.json",
+    "bytes": 9964,
+    "crc32": "52777540",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-vista-x86.json",
+    "bytes": 9960,
+    "crc32": "6b4d885e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-win10-x64.json",
+    "bytes": 11123,
+    "crc32": "e9a227d1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-win10-x86.json",
+    "bytes": 11112,
+    "crc32": "9e2e5da1",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-win7-x64.json",
+    "bytes": 10421,
+    "crc32": "0e30a1e6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-win7-x86.json",
+    "bytes": 10407,
+    "crc32": "9fd10938",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-win8-x64.json",
+    "bytes": 11808,
+    "crc32": "92e426f7",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-win8-x86.json",
+    "bytes": 11560,
+    "crc32": "76edf020",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-xp-sp2-x86.json",
+    "bytes": 14789,
+    "crc32": "50ffbe4a",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/shimcache/shimcache-xp-sp3-x86.json",
+    "bytes": 14788,
+    "crc32": "f05f8919",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/unloadedmodules-x64.json",
+    "bytes": 2903,
+    "crc32": "2092892b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/unloadedmodules-x86.json",
+    "bytes": 2892,
+    "crc32": "ea89bc76",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/versions.py",
+    "bytes": 9578,
+    "crc32": "d63fb087",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/windows/wow64.json",
+    "bytes": 54062,
+    "crc32": "448f52eb",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/symbols/wrappers.py",
+    "bytes": 841,
+    "crc32": "ee71a4e0",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/framework/versionutils.py",
+    "bytes": 901,
+    "crc32": "2acd118d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/plugins/__init__.py",
+    "bytes": 758,
+    "crc32": "3a3c7158",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/plugins/linux/__init__.py",
+    "bytes": 985,
+    "crc32": "7b9a7b5d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/plugins/mac/__init__.py",
+    "bytes": 983,
+    "crc32": "162bbffb",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/plugins/windows/__init__.py",
+    "bytes": 982,
+    "crc32": "4f8f3880",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/plugins/windows/registry/__init__.py",
+    "bytes": 957,
+    "crc32": "10dad7b3",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/plugins/windows/registry/certificates.py",
+    "bytes": 5749,
+    "crc32": "69665b9e",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/plugins/windows/statistics.py",
+    "bytes": 3795,
+    "crc32": "fc2ede9f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/__init__.py",
+    "bytes": 5547,
+    "crc32": "5574a1bd",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-0.1.0.json",
+    "bytes": 6220,
+    "crc32": "f40abf62",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-2.0.0.json",
+    "bytes": 6208,
+    "crc32": "13b8799b",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-2.1.0.json",
+    "bytes": 6429,
+    "crc32": "87d023ad",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-4.0.0.json",
+    "bytes": 6746,
+    "crc32": "d5d21a28",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-4.1.0.json",
+    "bytes": 6914,
+    "crc32": "23867f9f",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-6.0.0.json",
+    "bytes": 9312,
+    "crc32": "6ae1d6ee",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-6.1.0.json",
+    "bytes": 9368,
+    "crc32": "cf7f398d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-6.2.0.json",
+    "bytes": 10535,
+    "crc32": "0e61d8c6",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/schemas/schema-6.3.0.json",
+    "bytes": 10740,
+    "crc32": "a8c81ff9",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/symbols/__init__.py",
+    "bytes": 416,
+    "crc32": "aeceac9d",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/symbols/generic/vmcs/haswell-architecture.json",
+    "bytes": 2729,
+    "crc32": "5a2656db",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/symbols/generic/vmcs/nehalem-architecture.json",
+    "bytes": 2729,
+    "crc32": "7de82bc2",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/symbols/generic/vmcs/sandybridge-architecture.json",
+    "bytes": 2729,
+    "crc32": "29007570",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/symbols/generic/vmcs/skylake-architecture.json",
+    "bytes": 3742,
+    "crc32": "a8ca7050",
+    "symlink": false
+  },
+  {
+    "path": "volatility3/symbols/generic/vmcs/westmere-architecture.json",
+    "bytes": 2729,
+    "crc32": "fe9fd43d",
+    "symlink": false
+  },
+  {
+    "path": "volshell.py",
+    "bytes": 321,
+    "crc32": "898782f9",
+    "symlink": false
+  },
+  {
+    "path": "volshell.spec",
+    "bytes": 2963,
+    "crc32": "549a97ba",
+    "symlink": false
+  }
+]

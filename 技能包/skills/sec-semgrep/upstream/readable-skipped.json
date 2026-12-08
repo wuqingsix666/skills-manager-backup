@@ -1,0 +1,6 @@
+[
+  {
+    "path": "cli/tests/performance/targets_perf_sca/100k/requirements.txt",
+    "reason": "Large readable file retained in complete archive"
+  }
+]

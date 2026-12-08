@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbc93706-6c3e-4819-9609-c36c9c7fcfa2",
+  "path": "技能包",
+  "path_key": "技能包",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

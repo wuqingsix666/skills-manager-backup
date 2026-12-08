@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a8122dd-3853-4129-810e-27745cd2509e",
+  "path": "openmaic",
+  "path_key": "openmaic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

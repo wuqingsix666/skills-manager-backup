@@ -1,0 +1,134 @@
+[
+  {
+    "source": ".asf.yaml",
+    "local": "references/upstream/.asf.yaml",
+    "bytes": 2638,
+    "sha256": "d10ee8aacece0f81af8edc9e8ae2805ca20a8aafb05afd04c55a7fc14f2c8b45"
+  },
+  {
+    "source": ".eslintrc.js",
+    "local": "references/upstream/.eslintrc.js",
+    "bytes": 1213,
+    "sha256": "40649dd5eba72d66e891cd92d224a5b38792fcd1e6f434b902464aa17952d932"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 847,
+    "sha256": "dc2ce4763a28fa54d3100fc832cd67fcbfe8f9a12c2fbf840473b17c1af5b2b0"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 688,
+    "sha256": "627283061aa7d60ad6eccd99029ed7934884cf34bea69e20697f9343ea65cb9c"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/question.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/question.md",
+    "bytes": 315,
+    "sha256": "65a7900828f4b7b3e354d5a2e180dbea75dede0add2b0c31376809a658d2f6e4"
+  },
+  {
+    "source": ".github/pull_request_template.md",
+    "local": "references/upstream/.github/pull_request_template.md",
+    "bytes": 738,
+    "sha256": "584f71ca2c0a0b6756f5f857ff15c27af454f04ee795cc95370eecf5533da67c"
+  },
+  {
+    "source": ".gitmodules",
+    "local": "references/upstream/.gitmodules",
+    "bytes": 1645,
+    "sha256": "4826d37c4bb62b6679b51ab461463844f8e168648181b7a496d1f38943468c25"
+  },
+  {
+    "source": ".pre-commit-config.yaml",
+    "local": "references/upstream/.pre-commit-config.yaml",
+    "bytes": 404,
+    "sha256": "20682911b3d6774ab9c5fbf95a8a2e706ddbabe0ca93aaae148d06f7a7413c9a"
+  },
+  {
+    "source": ".readthedocs.yaml",
+    "local": "references/upstream/.readthedocs.yaml",
+    "bytes": 696,
+    "sha256": "955d1ff9de97e58652242e3e612eae3eaa01d6185bfca1ef2541df1475bd78e8"
+  },
+  {
+    "source": ".stylelintrc.json",
+    "local": "references/upstream/.stylelintrc.json",
+    "bytes": 110,
+    "sha256": "fe3a75e2eca8c09b2d53e54b80e3791ecda96de578fb509fc350307d736078f8"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 1841,
+    "sha256": "a09048d62b5a6750cda2bebb34ce9c15c45bfd948ad899018ccac4c28fb71310"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 4552,
+    "sha256": "1784b487ee1d93f3409e1296b38fd17609db3deefd8e66211267cd53cda94de5"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 10172,
+    "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+  },
+  {
+    "source": "NOTICE",
+    "local": "references/upstream/NOTICE",
+    "bytes": 164,
+    "sha256": "e5ff05e8ae94249cde48d30da20bf4227a5a32a084b3058714f8e87213e14ede"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 10537,
+    "sha256": "24ebae88cdfdedcb3158b30e2e67168e43ace1263a07d74c4a2c19604bb60302"
+  },
+  {
+    "source": "docker-compose.yml",
+    "local": "references/upstream/docker-compose.yml",
+    "bytes": 587,
+    "sha256": "d3374421f2de1b6b6ce01bd117f5cc86f427356f171f029e4d2bc31c38bdf54c"
+  },
+  {
+    "source": "package-lock.json",
+    "local": "references/upstream/package-lock.json",
+    "bytes": 255274,
+    "sha256": "e729ae63515cac73c1846fc567d909b1dd279d4b83b2a4dc70b560d0520bfd72"
+  },
+  {
+    "source": "package.json",
+    "local": "references/upstream/package.json",
+    "bytes": 671,
+    "sha256": "a41f09a86d3c7457aa383fd9ee0d41aa369ec4984c0b02abe534e3a0c8916892"
+  },
+  {
+    "source": "requirements-dev.txt",
+    "local": "references/upstream/requirements-dev.txt",
+    "bytes": 67,
+    "sha256": "8edb84c4b326a2b84b5f4752bc7309d199b59ff158a677642ee6137562f1b60a"
+  },
+  {
+    "source": "requirements.txt",
+    "local": "references/upstream/requirements.txt",
+    "bytes": 557,
+    "sha256": "9577c94e27183899e60d6779d0bf26ed9e6120666cc8025a81311629e76c8e6a"
+  },
+  {
+    "source": "server.py",
+    "local": "references/upstream/server.py",
+    "bytes": 14348,
+    "sha256": "749df785e01b9f82f044d10dfd1f63b99056a72762bb4c95237af205dc4faafc"
+  },
+  {
+    "source": "tox.ini",
+    "local": "references/upstream/tox.ini",
+    "bytes": 1971,
+    "sha256": "bc1cfbc744ed536d2539ae2ea051bddbf7f3d7e7c12bb4fad466454cd8378903"
+  }
+]

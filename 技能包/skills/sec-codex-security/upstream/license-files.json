@@ -1,0 +1,20 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 10926,
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+  },
+  {
+    "source": "plugins/codex-security/native/notices.mts",
+    "local": "references/upstream/plugins/codex-security/native/notices.mts",
+    "bytes": 2642,
+    "sha256": "958f1f783c5140712e0bb6ae811427fb0c2ab908a6a5bb6cb7c3dab9db14b476"
+  },
+  {
+    "source": "sdk/typescript/LICENSE",
+    "local": "references/upstream/sdk/typescript/LICENSE",
+    "bytes": 10926,
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+  }
+]

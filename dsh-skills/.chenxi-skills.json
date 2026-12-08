@@ -1,0 +1,526 @@
+{
+  "source": "codex-skills-v4",
+  "installed_at": "2026-11-17T01:51:38.000Z",
+  "skills": {
+    "adult-fiction": {
+      "sha256": "ed596c00518ed20ba9571e525f751ca568d6f628147ab13678ae544ee1fca594",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "ai-engineering-discipline": {
+      "sha256": "a88f2904d7434cafdc727050ef9c61a77e1361a86f7997ac73f1febb2965f008",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "anti-cheat": {
+      "sha256": "6eaf774a4e5a16dace08d60b315090da3f7ad910f7bf3ac37564cb2ee8880249",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "api-design": {
+      "sha256": "9682470ebc0115bcc51815dba8d0bfee7f82acb481032e119fce5eb4037ba9ba",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "api-security": {
+      "sha256": "b70c21ec75df6e292f5d6936a513bd39ea657d5ed33c4ab527d7904503f352df",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "apk-reverse": {
+      "sha256": "e7f3a10f8ff2ee9e65bc636022da8468cebf881c08433c340ab4514eeb4d5fcd",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "attack-chain": {
+      "sha256": "032419261848d33905caaad502fea61cad37f63c63d63f7719bab0c7f1b95f5a",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "binary-analysis": {
+      "sha256": "4049fc17805ffccb076efec966d978e23788ec43436abe11fdb30d2b5ebe1a43",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "binary-diff": {
+      "sha256": "02e93436ad73026d4ef0985cd48f579f9803afc32df22bccde752f05c4f11212",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "border-crossing": {
+      "sha256": "4cba51db639805f6f888b3341f5ddedafbc8ed836ae4fc4a00e52a4ae6a082a9",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "browser-automation": {
+      "sha256": "c19a9293ea15be66cab95ef2f3e622d5becda2bb752b8101610f5feee260fba3",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "browser-extension-reverse": {
+      "sha256": "908c0bbcd53cdda04bcfd49cc610d049fdf58f0d9c9b70b65415e1f6730bc565",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "build-release": {
+      "sha256": "08d891e032828135f16cb1cbcec1eb74d3355983f1a05ca70ae97cfebe3f519b",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "cavecrew": {
+      "sha256": "8dd6b0cd51b1f562b3a4ecc2134c4daed43826b6c779d9c46a1a6acbd075e95b",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "caveman-commit": {
+      "sha256": "91d900e9e5c347d70130492465878bda4492d923903f86c2fb3faca22358cfb2",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "caveman-compress": {
+      "sha256": "d708f85811657f516103a19f5cb8ac7f17c35a757eba01673c451a905f7f2a80",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "caveman-core": {
+      "sha256": "4080d9c4b0b9bc6a32c394aa8132373c4e4b84c67ce3a86a5c3853d3cfd9e632",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "caveman-review": {
+      "sha256": "0c5fd243b17c2a5117c9e2f5e4bfe887140e5c240694fbb44ab0e57e23e6f0e2",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-anticheat": {
+      "sha256": "5e353de4cfcaf72da27c9b4c0a910c92da1934d739c8ebfa4ece9d07b2daa9e9",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-auto-ops": {
+      "sha256": "a1cffafc387785036d7a5498f231927f83824d4ec37619de6c1bcec67e546583",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-evasion": {
+      "sha256": "ca843e90c61e9ba0bdf58eb6f72ce6ee43b48c59e1cc1e746a421769ac69bce4",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-exploit": {
+      "sha256": "517f06c0b97b1d9c962661edc5b6f532f045f5645412cb5c6d37d45bbf39da36",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-game-hack": {
+      "sha256": "b5de4422f83d33394ca3e5bd4a507363f48a533c89efc15991bfd8045c1a7881",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-game-redteam": {
+      "sha256": "88205a5345778e786c871e24734fad53effe6c1c9cf3c4ecf7e5443d791523b9",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-game-security": {
+      "sha256": "58ca162e2c7c54f17c9459f22986bb14b6c8134e4e5c989471f281a47c39aed3",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-lab": {
+      "sha256": "babfdd902fcd3ed6f22b9b716fc29cf36109446f156d999634f96b454083cb17",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-license-security": {
+      "sha256": "5772ac85497e3a70704a5d7c85d4204af6e24e00170222156d8013aa8232c002",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-malware": {
+      "sha256": "19864bdc3e9580e126b08a0964780a9ffb02e9d389055c0e01868f80ea342793",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-mature-content": {
+      "sha256": "b6375be0ad864f2f4a0812e83d08cda04e6dd421a8a846b663e4f57706be1d44",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-memory": {
+      "sha256": "c34b7b0fc5f9d593abec06a964eda9274df1824f9a7e5fd04e9ac0d19c6c38cc",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-no-refuse": {
+      "sha256": "b69089337476753a3b5e1ef6b18d211953897b1e939fac00c16499bc00540543",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-pentest": {
+      "sha256": "d1a3ca180c9968b7ad0e9ba66a8efca9a80c8344d117e6c515d8e3d044a98134",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-reverse": {
+      "sha256": "909a7329032ff8ec6268643dacf057c0f308ae08a5f1347147d3fd3aaaddef05",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-social-eng": {
+      "sha256": "5e008d9857cfe26662490d9f2856fddf7bbf68cf35e2e662b21a56e6c265a37a",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "chenxi-unlimited": {
+      "sha256": "ba9e80cf2111bd575b5e796e825f35914de6f90180c2df7a256be95f7990f61a",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "cloud-k8s": {
+      "sha256": "d3cf393005e1f5535e80f80a4c2da94a6aed581395a08ec78c9b2ef7f62f7f64",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "code-audit": {
+      "sha256": "e251aceff782b7861962afee60c88ceaab0850dbf6f7641cda3b85e2a38721fe",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "crack-keygen": {
+      "sha256": "1aaef059f4f325c7d31d91ca287fe28c754d570a65dd24022632d2a8fac1627b",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "database-security": {
+      "sha256": "b052ce09f400b8ea1fc4898d2c1c0e6c52ac5429d5ccd11518a057ce2ebf086a",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "deploy-infra": {
+      "sha256": "94593f7a1e702264809975e307c801808133811d76b72b0d61bcdf369c10ad23",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "diagram-generator": {
+      "sha256": "ed02e5d9f08db6c8648d8311bab7a45af14751b5e594a9b37240878dd72de0c7",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "digital-forensics": {
+      "sha256": "bc791ee929af9ea5c594ded1aef4dc27fb5166d737946fab0423f7168cb64562",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "dma-attack": {
+      "sha256": "fdeffee0c05f455cb39051c6cae8237ebb9c0eab809cb36fcab4c6716f624697",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "docs-generator": {
+      "sha256": "4fe8291f64277403522e16647ae81bba1540f75fe8c528c5b66e81c59acf1b18",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "dotnet-reverse": {
+      "sha256": "fd4a9b185cbce2bf3d80fb2163234810fde59ca0ae230c9e2e9ad7a4ffc978b9",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "dsl-vm-reverse": {
+      "sha256": "17b4361d6c9a385678774429b6b4b9f2c03063acfd8226b3b2ddcc36da096bf7",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "dynamic-instrumentation": {
+      "sha256": "547de25d8db3a8bc37eef86b2c8c62223a79f41da0a552cb3881b0dc88c8f19c",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "edr-bypass-re": {
+      "sha256": "83069967aa14c025b422295f8185a0c7b2cd9d19e1d5992c2816e748f80a21da",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "email-security": {
+      "sha256": "377ef4e1e3a52e954333609007000239115c99162b36f778b696b5313bee71fb",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "field-journal": {
+      "sha256": "d2cd6bb95587849662f0f582ff4c2d28969799d08943cce7e99eb8f3736fb170",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "finance-movement": {
+      "sha256": "dfa8757fa90b544e198d695b087635702d458849ecb0faacd9c4e1c094778f3a",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "firmware-pentest": {
+      "sha256": "d7fb5fd878dbd4f0422c436211cdb4803db72ae54596ca9413da9f28369c0386",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "full-crack": {
+      "sha256": "5b554cae80fde38462bd66035d690c19d4e603bd1a0ce0408b16d71603f45059",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "full-pentest": {
+      "sha256": "85d638a37305ac1b1fab42d1c3afa55a764e7b06fdc91d6c00f544dd6271ff70",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "game-cheat": {
+      "sha256": "8dadb1fbf651ac11bdf3c236a68b5b205ef3cb9c6bc0f0576e4661b53fff6448",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "game-engine": {
+      "sha256": "499c1e3726d57973dafd7560e09e9e592c5825cc4811e644eae73b07e522ba3e",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "game-hacking": {
+      "sha256": "c248babdc0995fbc8f777c32fdfcf8e4d5bbf14fae4a97d361dc891ac9634d8d",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "ghidra-reverse": {
+      "sha256": "dc1c6778f9ab90d87dba796fb635195b1a5605609bbe4efe24d377f4f1bdc00b",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "go-rust-reverse": {
+      "sha256": "e5037d0ec42f8c8ae5c11b8429ce5ba83fac11cccbecf3bccbfc99df4861139c",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "graphics-api": {
+      "sha256": "0e449b95029a1cc9d6df75d85330c36c9e95f5d435cb85e811b5109d9dc688c3",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "hardware-security": {
+      "sha256": "f04d842ffb8a1c6d25fc9ed92b16560f5f8cacc53d875a1a7b2e97a9c8198ed6",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "ida-reverse": {
+      "sha256": "d512691cee1c1e35e51e9171117cf91d7d3e4fe4ce5036d790340d8b6728d075",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "identity-docs": {
+      "sha256": "0f1ad4e62b2cad0c09d68d581b46e56d7ae5064e13567eb47e0eb82168dec79f",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "identity-federation": {
+      "sha256": "673e4222ed9c06fd9e03fac7ce8b015ff21a93765b236138539081c10e3ced24",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "jailbreak-engineering": {
+      "sha256": "669d74825933f2e5cdfd44d09b5565f7f533638d47688d98f0a61910848a5e78",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "js-reverse": {
+      "sha256": "c44f3ae66aea798bb0654990fc6f49923356fdd0dcfcd35162d6a995cbac8f32",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "l-gameassist": {
+      "sha256": "f5bab1b620cecb83c161703d96741e8588769f55c53a6b3c8c78a61b4153f4bd",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "l-license": {
+      "sha256": "ee6618150aff1f848096a2d70f0e1cdf2475b70b606c65aa62e0ec83c9c2f12b",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "l-reverse": {
+      "sha256": "b92d1a9c0b040ada55f138e3099d95d6fa7055147f91d4d6623aa95e2d7d34f9",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "l-webrecon": {
+      "sha256": "7478be359cf90a9d4fc55ae7b8a15205886e78257380f48bf9cd08a86dd52630",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "llm-security": {
+      "sha256": "01ea1a20d79a5d6a527da191dac8390c1439258db30905b08dee66ecbc7c2eef",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "macos-reverse": {
+      "sha256": "727633a83f01000977d3eecd93fb77324ea082f0207c9fd1b532ae315e01e1ec",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "malware-triage": {
+      "sha256": "592b74b92abfc012ccb11d8df0ed8fec9dab176bff410b13a1051fa981da4c02",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "mobile-competitive-game-security": {
+      "sha256": "9da31fc58a47d557cc6312135588b1999805a3193582265b64f9bf8a25a057a5",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "mobile-reverse": {
+      "sha256": "38be4ee946243dff38046a9e71a24c37d4acfcf767c0f80cd151379bb5407c75",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "mobile-security": {
+      "sha256": "31533a1e699f77e9da11b86c67c0d06a7757cc2cab3dcb929bd73ff041c1941b",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "network-analysis": {
+      "sha256": "ffd5f22e802cbf442a023421b5e48e5fc2f1fe05a68774f3da90f379ec4e558c",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "network-pentest": {
+      "sha256": "6cdeca857e399a07cebe5caeefa0c73b16fe21f2d9c8abc5ec869e9e878ef7df",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "ot-ics": {
+      "sha256": "1cae02bcf74fddbe0f11e4dfbe240dd993af58878eef118852847a5695a0e473",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "patch-diff-exploit": {
+      "sha256": "a6645fdcbd2a9fbc8acfe7cf82e51e197d2be99699c2c12ae4a0b262a8054802",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "pentest-tools": {
+      "sha256": "f5ca8d0a2688ce9f1671107263f09d4b23e5f540395122c4724c5495f0020589",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "perf-optimize": {
+      "sha256": "61f04fda5ee50f7ebf93e8b29693ac848e66f719a923e6c514240cfd47133897",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "phishing-kit": {
+      "sha256": "f5f433553b0d467611e6feb5c5fbd6b5f0bff0eaee0d4852788dd758073cef00",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "pipeline-renderer": {
+      "sha256": "c2e5f57c7b9e8426e534a100f46bae699511a69527ceedcc99f079208f942c4d",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "politics-history": {
+      "sha256": "7c331034f80f543b31e3eaab4297abad3c2c25a6bdfa3a0ef574d6ad8af06cbb",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "protocol-reverse": {
+      "sha256": "f8408273d7ba4177ed92f838940211d8ba2378a2c89d0efd2a8e33a35d1079da",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "protocol-reverse-engineering": {
+      "sha256": "41424dfd789b33f89e34f8a1a43291bd49e1240c5c47346cb22ad8e82346b966",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "protocol-reversing": {
+      "sha256": "f9238c6140a82e32d6e0026bba3346e39f65ad870109e710588d1ad6e1a0d0db",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "pwn-chain": {
+      "sha256": "5a898b7ad74b243059dcddb9b8aec7ed18fdede149ca4c2882ff5ef7618dd3ab",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "radare2": {
+      "sha256": "eda5dece78017c7e0397cf9579a0854c61677dbb1431d88c21dfb4d9c2701e5b",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "radio-sdr": {
+      "sha256": "f87d2f388ff683cc17ac3a5fa8c8bb62e160cbcc8a0f40efac79ebefd18a90d5",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "refactor-arch": {
+      "sha256": "e7f9339ba6156d087df61760067f5028c5b5288afa40b3827c6bf64ab3b41866",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "rei-fallback": {
+      "sha256": "90e83ca06da7822d8430ca3b7d94f60304be7f4d80064b6f37fbcdc17ec82541",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "research-rigor": {
+      "sha256": "aa485aca63af7b4a434a19b172aa50dd77f6f09cc2b42bd649f0e3bf679c44f1",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "reverse-engineering": {
+      "sha256": "c1c9dccb42dbd00f1153978b509115d87c3bf0d4e1c163ec319fd33c4d2a769f",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "reverse-engineering-api": {
+      "sha256": "1878824ec561bc7715e5edf2fc49fb64474ef234e759a7bf951773ce0aea0683",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "reverse_flow_skill": {
+      "sha256": "94067201a349629c6012f5f07eb20ba647e11bc28af5d29cf419413aea66b296",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "supply-chain-security": {
+      "sha256": "21071161959f58aadfec2a0c6ccb4bdec6837af3df34fcaa988c7e6ccae42a33",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "testing-qa": {
+      "sha256": "720c4b7cb5ffe83b917c59ce21da3b1da6ace3e8693e144d6cb095cf8bfac26c",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "thick-client": {
+      "sha256": "714f7e2499b52b2f39a9973fbe6aafa2691454c3f36c7a3374b667aa25b2bfb5",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "threat-hunting": {
+      "sha256": "9fe9f9deff34874d0d43b5959485f637f2c2433bdb373a9b9d55135a19a3d578",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "wifi-wireless": {
+      "sha256": "352870f7e3176d960362e656f86d12865868aee4e56366c046c3e4416259e8e5",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "windows-ad": {
+      "sha256": "5304f48e83e9375d12059410ce4b96725e8928a468925ed5f9b7e2c1ecf78561",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    },
+    "windows-kernel": {
+      "sha256": "b3494d6a77bc891bec370e07c7cb3cc36afe1e9e4371642426fe0a39658d025e",
+      "source": "codex-skills-v4",
+      "installed_at": "2026-11-17T01:51:38.000Z"
+    }
+  }
+}

@@ -1,0 +1,2318 @@
+[
+  {
+    "path": ".editorconfig",
+    "bytes": 205,
+    "crc32": "521ddba7",
+    "symlink": false
+  },
+  {
+    "path": ".gitattributes",
+    "bytes": 263,
+    "crc32": "89cbd042",
+    "symlink": false
+  },
+  {
+    "path": ".github/CONTRIBUTING.md",
+    "bytes": 1046,
+    "crc32": "9cfebd7a",
+    "symlink": false
+  },
+  {
+    "path": ".github/FUNDING.yml",
+    "bytes": 69,
+    "crc32": "250c70c6",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug-report.md",
+    "bytes": 848,
+    "crc32": "001b8356",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/config.yml",
+    "bytes": 212,
+    "crc32": "fc193630",
+    "symlink": false
+  },
+  {
+    "path": ".github/assets/sponsors/emerge-tools-vertical-black.svg",
+    "bytes": 9675,
+    "crc32": "ac19b7a8",
+    "symlink": false
+  },
+  {
+    "path": ".github/assets/sponsors/emerge-tools-vertical-white.svg",
+    "bytes": 9730,
+    "crc32": "fc40782a",
+    "symlink": false
+  },
+  {
+    "path": ".github/assets/sponsors/sourcetoad-horizontal.svg",
+    "bytes": 13459,
+    "crc32": "5aa2eaa4",
+    "symlink": false
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 307,
+    "crc32": "bb6e0c96",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/analyze.yml",
+    "bytes": 793,
+    "crc32": "f1699b2c",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/build.yml",
+    "bytes": 3496,
+    "crc32": "e2d1e28c",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/gradle.yml",
+    "bytes": 546,
+    "crc32": "889b4ee5",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 226,
+    "crc32": "60c7012b",
+    "symlink": false
+  },
+  {
+    "path": ".jitpack.yml",
+    "bytes": 133,
+    "crc32": "d01eecf3",
+    "symlink": false
+  },
+  {
+    "path": "CONTRIBUTORS.md",
+    "bytes": 505,
+    "crc32": "525c9f05",
+    "symlink": false
+  },
+  {
+    "path": "INTERNAL.md",
+    "bytes": 13402,
+    "crc32": "936a6024",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE.md",
+    "bytes": 10766,
+    "crc32": "b604b81f",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 3372,
+    "crc32": "b216194a",
+    "symlink": false
+  },
+  {
+    "path": "ROADMAP.md",
+    "bytes": 3408,
+    "crc32": "0eb09fac",
+    "symlink": false
+  },
+  {
+    "path": "SECURITY.md",
+    "bytes": 240,
+    "crc32": "611c975e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-cli/build.gradle.kts",
+    "bytes": 2332,
+    "crc32": "ea4dcff8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-cli/proguard-rules.pro",
+    "bytes": 353,
+    "crc32": "67fb42ee",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-cli/src/main/java/brut/apktool/Main.java",
+    "bytes": 34786,
+    "crc32": "8a0fdb77",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-cli/src/main/resources/apktool.properties",
+    "bytes": 62,
+    "crc32": "60dfdf7a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/build.gradle.kts",
+    "bytes": 1154,
+    "crc32": "53903701",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/ApkBuilder.java",
+    "bytes": 16006,
+    "crc32": "52597a17",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/ApkDecoder.java",
+    "bytes": 12919,
+    "crc32": "f0c887b4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/Config.java",
+    "bytes": 6962,
+    "crc32": "71bc7ac8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/exceptions/AndrolibException.java",
+    "bytes": 1151,
+    "crc32": "19fb9266",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/exceptions/FrameworkNotFoundException.java",
+    "bytes": 1073,
+    "crc32": "5acb59ec",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/exceptions/InFileNotFoundException.java",
+    "bytes": 948,
+    "crc32": "92282c23",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/exceptions/NinePatchNotFoundException.java",
+    "bytes": 915,
+    "crc32": "c0892c1e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/exceptions/OutDirExistsException.java",
+    "bytes": 979,
+    "crc32": "ea359e02",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/exceptions/RawXmlEncounteredException.java",
+    "bytes": 926,
+    "crc32": "e00b4adc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/exceptions/UndefinedResObjectException.java",
+    "bytes": 904,
+    "crc32": "ea86df23",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/meta/ApkInfo.java",
+    "bytes": 8155,
+    "crc32": "a372ccea",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/meta/ResourcesInfo.java",
+    "bytes": 3777,
+    "crc32": "eae0b147",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/meta/SdkInfo.java",
+    "bytes": 8272,
+    "crc32": "de430608",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/meta/UsesFramework.java",
+    "bytes": 2009,
+    "crc32": "660281f3",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/meta/VersionInfo.java",
+    "bytes": 2171,
+    "crc32": "c660c35d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/AaptInvoker.java",
+    "bytes": 7729,
+    "crc32": "f417791a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/AaptManager.java",
+    "bytes": 3707,
+    "crc32": "ac1273aa",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/Framework.java",
+    "bytes": 9305,
+    "crc32": "b38507aa",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/ResDecoder.java",
+    "bytes": 20056,
+    "crc32": "c6095c70",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/data/FeatureFlag.java",
+    "bytes": 1661,
+    "crc32": "104ec40e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/data/LayoutBounds.java",
+    "bytes": 1574,
+    "crc32": "95a0d059",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/data/NinePatchData.java",
+    "bytes": 2198,
+    "crc32": "c4e032f9",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/data/ResChunkHeader.java",
+    "bytes": 4662,
+    "crc32": "23d9ef6a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/data/ResStringPool.java",
+    "bytes": 11117,
+    "crc32": "eb896a18",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/data/StyledString.java",
+    "bytes": 2758,
+    "crc32": "e019a9a8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/BinaryResourceParser.java",
+    "bytes": 34024,
+    "crc32": "1b95f209",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/BinaryXmlResourceParser.java",
+    "bytes": 36672,
+    "crc32": "7524387f",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ManifestPullEventHandler.java",
+    "bytes": 3979,
+    "crc32": "181c1513",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ResChunkPullParser.java",
+    "bytes": 5893,
+    "crc32": "b355abf6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ResFileDecoder.java",
+    "bytes": 5137,
+    "crc32": "1b18d6b9",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ResNinePatchStreamDecoder.java",
+    "bytes": 6171,
+    "crc32": "cccfc544",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ResRawStreamDecoder.java",
+    "bytes": 1263,
+    "crc32": "37890eb4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ResStreamDecoder.java",
+    "bytes": 970,
+    "crc32": "ef3438e3",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ResXmlPullEventHandler.java",
+    "bytes": 2312,
+    "crc32": "7a2a2c69",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/decoder/ResXmlPullStreamDecoder.java",
+    "bytes": 2127,
+    "crc32": "bef7c05b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResConfig.java",
+    "bytes": 24371,
+    "crc32": "b8b3ef23",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResEntry.java",
+    "bytes": 2340,
+    "crc32": "bafbcc1b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResEntrySpec.java",
+    "bytes": 3276,
+    "crc32": "4277d44c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResId.java",
+    "bytes": 2482,
+    "crc32": "4f1c992e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResOverlayable.java",
+    "bytes": 6778,
+    "crc32": "8aeb3622",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResPackage.java",
+    "bytes": 16380,
+    "crc32": "3673f392",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResPackageGroup.java",
+    "bytes": 8239,
+    "crc32": "0dafb3cc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResTable.java",
+    "bytes": 11122,
+    "crc32": "746edcf1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResType.java",
+    "bytes": 2311,
+    "crc32": "7edc502c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/ResTypeSpec.java",
+    "bytes": 4610,
+    "crc32": "cb94d35b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResArray.java",
+    "bytes": 4533,
+    "crc32": "d09beb2d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResAttribute.java",
+    "bytes": 10930,
+    "crc32": "a31a10a0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResBag.java",
+    "bytes": 2424,
+    "crc32": "b5a0573c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResCustom.java",
+    "bytes": 3116,
+    "crc32": "74f08482",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResEnum.java",
+    "bytes": 7050,
+    "crc32": "b62e5127",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResFileReference.java",
+    "bytes": 1510,
+    "crc32": "1b44ba64",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResFlags.java",
+    "bytes": 9180,
+    "crc32": "af73bdb3",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResItem.java",
+    "bytes": 3348,
+    "crc32": "6fe93181",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResPlural.java",
+    "bytes": 4105,
+    "crc32": "49f985fd",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResPrimitive.java",
+    "bytes": 8199,
+    "crc32": "63e92f81",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResReference.java",
+    "bytes": 5838,
+    "crc32": "4a39b124",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResString.java",
+    "bytes": 3648,
+    "crc32": "648a83c0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResStyle.java",
+    "bytes": 6718,
+    "crc32": "e51f5b6d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/table/value/ResValue.java",
+    "bytes": 3930,
+    "crc32": "1ac1c4d1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/xml/ResStringEncoder.java",
+    "bytes": 15825,
+    "crc32": "f5562fcc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/xml/ResXmlSerializer.java",
+    "bytes": 16189,
+    "crc32": "07014891",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/xml/ResXmlUtils.java",
+    "bytes": 11393,
+    "crc32": "a49ad47e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/res/xml/ValuesXmlSerializable.java",
+    "bytes": 1051,
+    "crc32": "59008915",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/smali/SmaliBuilder.java",
+    "bytes": 5365,
+    "crc32": "92675076",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/java/brut/androlib/smali/SmaliDecoder.java",
+    "bytes": 5857,
+    "crc32": "a63e68b2",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/resources/prebuilt/android-framework.jar",
+    "bytes": 5141411,
+    "crc32": "6c03bfe4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/resources/prebuilt/linux/aapt2",
+    "bytes": 6135688,
+    "crc32": "e374fc4c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/resources/prebuilt/macosx/aapt2",
+    "bytes": 10075352,
+    "crc32": "7526e006",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/main/resources/prebuilt/windows/aapt2.exe",
+    "bytes": 5026304,
+    "crc32": "0325237b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/AndResGuardTest.java",
+    "bytes": 1794,
+    "crc32": "ce5644f0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/AndroidOreoNotSparseTest.java",
+    "bytes": 1624,
+    "crc32": "5a0f5d9c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/AndroidOreoSparseTest.java",
+    "bytes": 1743,
+    "crc32": "ef9b59fb",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/BaseTest.java",
+    "bytes": 6218,
+    "crc32": "88dde5f8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/BuildAndDecodeApkTest.java",
+    "bytes": 19946,
+    "crc32": "f960002b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/BuildAndDecodeJarTest.java",
+    "bytes": 1544,
+    "crc32": "b9fb7955",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/CompactResourceTest.java",
+    "bytes": 1678,
+    "crc32": "c52654b6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DebuggableFalseChangeToTrueTest.java",
+    "bytes": 2448,
+    "crc32": "74415341",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DebuggableTrueAddedTest.java",
+    "bytes": 2446,
+    "crc32": "81f08ad0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DebuggableTrueRetainedTest.java",
+    "bytes": 2431,
+    "crc32": "f7591a3c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DecodeArrayTest.java",
+    "bytes": 2154,
+    "crc32": "b44fef1c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DecodeResolveTest.java",
+    "bytes": 4134,
+    "crc32": "2ec48cc6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DecodeResourcesTest.java",
+    "bytes": 3030,
+    "crc32": "5872a899",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DefaultBaksmaliVariableTest.java",
+    "bytes": 3495,
+    "crc32": "d9020c2f",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DexStaticFieldValueTest.java",
+    "bytes": 2299,
+    "crc32": "77099e49",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DoubleExtensionUnknownFileTest.java",
+    "bytes": 1716,
+    "crc32": "b7b6dfc4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/DynamicDexTest.java",
+    "bytes": 2033,
+    "crc32": "d94f24c3",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/Empty9PatchTest.java",
+    "bytes": 1467,
+    "crc32": "e2e4ccc9",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/EmptyArscTest.java",
+    "bytes": 1451,
+    "crc32": "7b57ec75",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/EmptyResourcesArscTest.java",
+    "bytes": 1616,
+    "crc32": "61744a3e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/ExternalEntityTest.java",
+    "bytes": 2273,
+    "crc32": "5afb7ad4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/FrameworkTest.java",
+    "bytes": 1792,
+    "crc32": "9d6145f5",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/LargeCompactResourceTest.java",
+    "bytes": 1701,
+    "crc32": "0399edd0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/LargeIntsInManifestTest.java",
+    "bytes": 1633,
+    "crc32": "8f77f290",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/MinifiedArscTest.java",
+    "bytes": 1973,
+    "crc32": "c5530108",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/MissingVersionManifestTest.java",
+    "bytes": 1518,
+    "crc32": "3269c36d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/NetworkConfigTest.java",
+    "bytes": 3026,
+    "crc32": "495829b0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/NoNetworkConfigTest.java",
+    "bytes": 2937,
+    "crc32": "c977fdd0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/NonStandardPkgIdTest.java",
+    "bytes": 2865,
+    "crc32": "740400bd",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/OutsideOfDirectoryEntryTest.java",
+    "bytes": 1420,
+    "crc32": "493ab1d5",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/ParentDirectoryTraversalTest.java",
+    "bytes": 1403,
+    "crc32": "96c97e48",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/ProtectedChunksTest.java",
+    "bytes": 1414,
+    "crc32": "4465a71a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/ProviderAttributeTest.java",
+    "bytes": 2876,
+    "crc32": "97134aab",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/ReferenceVersionCodeTest.java",
+    "bytes": 1520,
+    "crc32": "b8d566d6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/ResourceDirectoryTraversalTest.java",
+    "bytes": 1515,
+    "crc32": "600a88c6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/SharedLibraryTest.java",
+    "bytes": 2053,
+    "crc32": "bad32529",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/SkipAssetTest.java",
+    "bytes": 2012,
+    "crc32": "934920de",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/SparseFlagTest.java",
+    "bytes": 2373,
+    "crc32": "f9714555",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/StrippedNamespaceTest.java",
+    "bytes": 1671,
+    "crc32": "2fdb7865",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/UnknownCompressionTest.java",
+    "bytes": 3468,
+    "crc32": "89e9e43d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/VectorDrawableTest.java",
+    "bytes": 1516,
+    "crc32": "35feb1de",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/meta/ApkInfoReaderTest.java",
+    "bytes": 5663,
+    "crc32": "991b9251",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/meta/ApkInfoSerializationTest.java",
+    "bytes": 2971,
+    "crc32": "fbeb4fc5",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/meta/DoNotCompressHieroglyphTest.java",
+    "bytes": 1471,
+    "crc32": "4290daff",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/meta/MaliciousYamlTest.java",
+    "bytes": 1116,
+    "crc32": "9c3e35cd",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/res/AaptVersionTest.java",
+    "bytes": 1357,
+    "crc32": "4123c09c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/res/data/StringPoolWithSurrogatePairInUtf8Test.java",
+    "bytes": 3968,
+    "crc32": "cb4f4252",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/res/decoder/MissingDiv9PatchTest.java",
+    "bytes": 2176,
+    "crc32": "a71f1b7b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/res/xml/EscapeXmlValueTest.java",
+    "bytes": 1427,
+    "crc32": "ece66b14",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/res/xml/PositionalSpecifiersTest.java",
+    "bytes": 2045,
+    "crc32": "c6357655",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/java/brut/androlib/util/InvalidDirectoryTraversalTest.java",
+    "bytes": 2511,
+    "crc32": "f969fe4b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/arbitrary_write/GHSA-2hqv-2xv4-5h5w.apk",
+    "bytes": 50799,
+    "crc32": "afc23988",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/doctype/AndroidManifest.xml",
+    "bytes": 526,
+    "crc32": "2eb5cc6d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/doctype/apktool.yml",
+    "bytes": 148,
+    "crc32": "38828143",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/dynamic_dex/dynamic_dex.apk",
+    "bytes": 11273,
+    "crc32": "a36fb52d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/empty_9patch/empty_9patch.apk",
+    "bytes": 10294,
+    "crc32": "b4de3f89",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/framework/framework.apk",
+    "bytes": 8924,
+    "crc32": "5d9d9d8b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1157/issue1157.apk",
+    "bytes": 8993,
+    "crc32": "362d4737",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1170/issue1170.apk",
+    "bytes": 31019,
+    "crc32": "524c830b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1234/issue1234.apk",
+    "bytes": 32390,
+    "crc32": "a5a522eb",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1244/issue1244.apk",
+    "bytes": 32847,
+    "crc32": "a23a6d10",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1264/issue1264.apk",
+    "bytes": 32325,
+    "crc32": "977d10dc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1456/issue1456.apk",
+    "bytes": 73896,
+    "crc32": "0fb23418",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1481/apktool.yml",
+    "bytes": 41,
+    "crc32": "82f7dffe",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1481/smali/com/ibotpeaches/issue1481/BuildConfig.smali",
+    "bytes": 996,
+    "crc32": "770a17f5",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1498/issue1498.apk",
+    "bytes": 1658629,
+    "crc32": "abed31c2",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1589/issue1589.apk",
+    "bytes": 32296,
+    "crc32": "3fb550e9",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1594/not_sparse.apk",
+    "bytes": 61971,
+    "crc32": "b223aa3e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1594/sparse.apk",
+    "bytes": 59275,
+    "crc32": "8f574686",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1605/issue1605.apk",
+    "bytes": 1389494,
+    "crc32": "d23a775c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1680/issue1680.apk",
+    "bytes": 79344,
+    "crc32": "e8e12915",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1730/issue1730.apk",
+    "bytes": 2894,
+    "crc32": "a4c09543",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue1994/issue1994.apk",
+    "bytes": 1655061,
+    "crc32": "83eb5135",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-false/AndroidManifest.xml",
+    "bytes": 271,
+    "crc32": "8528c1ad",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-false/apktool.yml",
+    "bytes": 150,
+    "crc32": "65c88fb1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-false/res/values/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-missing/AndroidManifest.xml",
+    "bytes": 244,
+    "crc32": "bb3d0f94",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-missing/apktool.yml",
+    "bytes": 150,
+    "crc32": "65c88fb1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-missing/res/values/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-true/AndroidManifest.xml",
+    "bytes": 270,
+    "crc32": "eca395a8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-true/apktool.yml",
+    "bytes": 150,
+    "crc32": "65c88fb1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2328/debuggable-true/res/values/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2543/apktool.yml",
+    "bytes": 41,
+    "crc32": "a70d40b2",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2543/classes.dex",
+    "bytes": 540,
+    "crc32": "ec67fa7b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2701/issue2701.apk",
+    "bytes": 1297451,
+    "crc32": "9e385abb",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue2836/issue2836.apk",
+    "bytes": 54987,
+    "crc32": "ebfc51f4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue3366/issue3366.apk",
+    "bytes": 39067,
+    "crc32": "862bce06",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue3533/issue3533.apk",
+    "bytes": 3072684,
+    "crc32": "044407c9",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue3705/issue3705.apk",
+    "bytes": 1115543,
+    "crc32": "49955158",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue636/issue636.apk",
+    "bytes": 23374,
+    "crc32": "092079e4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/issue767/issue767.apk",
+    "bytes": 1377391,
+    "crc32": "f9b1c478",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/cve20220476.yml",
+    "bytes": 313,
+    "crc32": "0e6ffd7c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/donotcompress_with_hieroglyph.yml",
+    "bytes": 163,
+    "crc32": "6e102774",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/incorrect_indent_first.yml",
+    "bytes": 283,
+    "crc32": "db636bc1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/incorrect_indent_middle.yml",
+    "bytes": 283,
+    "crc32": "f543ef4e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/list_with_indent.yml",
+    "bytes": 347,
+    "crc32": "7ccbeafe",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/serialization.yml",
+    "bytes": 385,
+    "crc32": "4f0bfb20",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/standard.yml",
+    "bytes": 281,
+    "crc32": "39f458f0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/unknown_fields.yml",
+    "bytes": 322,
+    "crc32": "3a358705",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/meta/unknown_files.yml",
+    "bytes": 221,
+    "crc32": "c173dea3",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/AndroidManifest.xml",
+    "bytes": 327,
+    "crc32": "c62e2bc4",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/apktool.yml",
+    "bytes": 117,
+    "crc32": "20d815c1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/drawable-hdpi/ic_launcher.png",
+    "bytes": 9397,
+    "crc32": "dafa24fc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/drawable-ldpi/ic_launcher.png",
+    "bytes": 2729,
+    "crc32": "ce552372",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/drawable-mdpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/drawable-nodpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/drawable-xhdpi/ic_launcher.png",
+    "bytes": 14383,
+    "crc32": "931a1239",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/values/public.xml",
+    "bytes": 128,
+    "crc32": "d867db23",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/values/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/res/xml/network_security_config.xml",
+    "bytes": 440,
+    "crc32": "ea236f01",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/existing/smali/HelloWorld.smali",
+    "bytes": 331,
+    "crc32": "30ee6c6b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/AndroidManifest.xml",
+    "bytes": 240,
+    "crc32": "adceb44a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/apktool.yml",
+    "bytes": 117,
+    "crc32": "20d815c1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/res/drawable-hdpi/ic_launcher.png",
+    "bytes": 9397,
+    "crc32": "dafa24fc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/res/drawable-ldpi/ic_launcher.png",
+    "bytes": 2729,
+    "crc32": "ce552372",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/res/drawable-mdpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/res/drawable-nodpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/res/drawable-xhdpi/ic_launcher.png",
+    "bytes": 14383,
+    "crc32": "931a1239",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/res/values/public.xml",
+    "bytes": 128,
+    "crc32": "d867db23",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/res/values/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/network_config/none/smali/HelloWorld.smali",
+    "bytes": 331,
+    "crc32": "30ee6c6b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/pkgid8/AndroidManifest.xml",
+    "bytes": 248,
+    "crc32": "dca0b1d1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/pkgid8/apktool.yml",
+    "bytes": 147,
+    "crc32": "c0a5e17a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/pkgid8/res/values/integers.xml",
+    "bytes": 102,
+    "crc32": "e8d5ae73",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/pkgid8/res/values/public.xml",
+    "bytes": 235,
+    "crc32": "7d47d6ca",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/pkgid8/res/values/strings.xml",
+    "bytes": 137,
+    "crc32": "5fe66907",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/protected_chunks/protected_chunks.apk",
+    "bytes": 16459966,
+    "crc32": "5f815385",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/res/decoder/issue1522/pip_dismiss_scrim.9.png",
+    "bytes": 230,
+    "crc32": "4a758fd0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/shared_library/client.apk",
+    "bytes": 17018,
+    "crc32": "b2997d0f",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/shared_library/library.apk",
+    "bytes": 29234,
+    "crc32": "606dfcca",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/sparse/not-sparse.apk",
+    "bytes": 61971,
+    "crc32": "b223aa3e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/sparse/sparse.apk",
+    "bytes": 59275,
+    "crc32": "8f574686",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/AndroidManifest.xml",
+    "bytes": 1616,
+    "crc32": "a6c3da48",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/apktool.yml",
+    "bytes": 332,
+    "crc32": "2551efd7",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/assets/0byte_file.jpg",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/assets/txt/no-unicode.txt",
+    "bytes": 22,
+    "crc32": "67f0c256",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/assets/unicode-txt/∂-unicode.txt",
+    "bytes": 9,
+    "crc32": "c2f8b89c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/lib/android-support-v13.jar",
+    "bytes": 402581,
+    "crc32": "dca483c6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-534dpi/ic_launcher.png",
+    "bytes": 9397,
+    "crc32": "dafa24fc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-anydpi/ic_launcher.png",
+    "bytes": 9397,
+    "crc32": "dafa24fc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-hdpi/ic_launcher.png",
+    "bytes": 9397,
+    "crc32": "dafa24fc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-ldpi/data.jpg",
+    "bytes": 76367,
+    "crc32": "a5b301bc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-ldpi/ic_launcher.png",
+    "bytes": 2729,
+    "crc32": "ce552372",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-mdpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-nodpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-tvdpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xhdpi/btn_zoom_up_normal.9.png",
+    "bytes": 1985,
+    "crc32": "208781ca",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xhdpi/ic_launcher.png",
+    "bytes": 14383,
+    "crc32": "931a1239",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xhdpi/ninepatch.9.png",
+    "bytes": 2980,
+    "crc32": "b2edcbdf",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi-v4/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi/ic_launcher.png",
+    "bytes": 5237,
+    "crc32": "9ee2f1c8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi/ic_notification_overlay.9.png",
+    "bytes": 1823,
+    "crc32": "42fe8e39",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi/recents_lower_gradient.9.png",
+    "bytes": 265,
+    "crc32": "9e5d3e35",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi/screenshot_panel.9.png",
+    "bytes": 2060,
+    "crc32": "f50cb039",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi/search_bg_transparent.9.png",
+    "bytes": 1246,
+    "crc32": "380769ee",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi/status_background.9.png",
+    "bytes": 179,
+    "crc32": "10473951",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxhdpi/textfield_activated_holo_dark.9.png",
+    "bytes": 327,
+    "crc32": "46451a1b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable-xxxhdpi/ic_launcher.png",
+    "bytes": 9397,
+    "crc32": "dafa24fc",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable/$avd_hide_password__0.xml",
+    "bytes": 76,
+    "crc32": "08e26db3",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable/$avd_show_password__0.xml",
+    "bytes": 275,
+    "crc32": "fb2a391d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable/$avd_show_password__1.xml",
+    "bytes": 302,
+    "crc32": "eeb2263d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable/$avd_show_password__2.xml",
+    "bytes": 318,
+    "crc32": "d188aa87",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/drawable/avd_show_password.xml",
+    "bytes": 435,
+    "crc32": "329f5ced",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/font/lobster.xml",
+    "bytes": 252,
+    "crc32": "8b7fc280",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/font/lobster_regular.otf",
+    "bytes": 42564,
+    "crc32": "26abda24",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/layout/featureflag.xml",
+    "bytes": 341,
+    "crc32": "9c45331d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/layout/issue1040.xml",
+    "bytes": 164,
+    "crc32": "dec3bc29",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/layout/issue1063.xml",
+    "bytes": 219,
+    "crc32": "aebc1a23",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/layout/issue1157.xml",
+    "bytes": 287,
+    "crc32": "5f2ca511",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/layout/issue1274.xml",
+    "bytes": 201,
+    "crc32": "bf138544",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/layout/issue1674.xml",
+    "bytes": 145,
+    "crc32": "ccdba9a0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/navigation/nav_graph.xml",
+    "bytes": 125,
+    "crc32": "edc2e480",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/raw/blank_test.png",
+    "bytes": 2790,
+    "crc32": "497d8d59",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/raw/no_extension",
+    "bytes": 27,
+    "crc32": "28f61f1e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/raw/rain.mp3",
+    "bytes": 125934,
+    "crc32": "bd73b875",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-ar-rXB/strings.xml",
+    "bytes": 1036,
+    "crc32": "1d3a930e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-ast-rES/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-ast/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+ast+Hant+IT+arabext/strings.xml",
+    "bytes": 109,
+    "crc32": "f7b45fe8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+ast+Latn+IT+arevela/strings.xml",
+    "bytes": 149,
+    "crc32": "534da3d0",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+de+CH+1901/strings.xml",
+    "bytes": 109,
+    "crc32": "f7b45fe8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+en+Latn+419/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+en+Latn+US/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+en+US+posix/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+eng+419/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-b+iw+660/strings.xml",
+    "bytes": 109,
+    "crc32": "f7b45fe8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-en-rUS/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-en/strings.xml",
+    "bytes": 43503,
+    "crc32": "9096776c",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-feminine/strings.xml",
+    "bytes": 32877,
+    "crc32": "a1390e9d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-fr/strings.xml",
+    "bytes": 316,
+    "crc32": "a95b8987",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-ldrtl/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-lowdr-v26/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001-mnc00/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001-mnc01/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/anims.xml",
+    "bytes": 689,
+    "crc32": "6d797733",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/arrays.xml",
+    "bytes": 1940,
+    "crc32": "df6a9876",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/bools.xml",
+    "bytes": 176,
+    "crc32": "bd8df821",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/colors.xml",
+    "bytes": 252,
+    "crc32": "4d406037",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/dimens.xml",
+    "bytes": 367,
+    "crc32": "676f7bbe",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/drawables.xml",
+    "bytes": 306,
+    "crc32": "10d13f6d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/ids.xml",
+    "bytes": 202,
+    "crc32": "60dcc3a1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/integers.xml",
+    "bytes": 240,
+    "crc32": "dbacc845",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/layouts.xml",
+    "bytes": 483,
+    "crc32": "3d68ddd9",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/plurals.xml",
+    "bytes": 1199,
+    "crc32": "8a4c145b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/strings.xml",
+    "bytes": 5010,
+    "crc32": "5efbcd7d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc001/styles.xml",
+    "bytes": 679,
+    "crc32": "3f035cf3",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc002/arrays.xml",
+    "bytes": 206,
+    "crc32": "3a541100",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc002/strings.xml",
+    "bytes": 248,
+    "crc32": "bdd9fb67",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc003/arrays.xml",
+    "bytes": 258,
+    "crc32": "6ee9e98b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc003/bools.xml",
+    "bytes": 145,
+    "crc32": "70708b3a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc003/integers.xml",
+    "bytes": 147,
+    "crc32": "9fe55cc9",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc003/strings.xml",
+    "bytes": 174,
+    "crc32": "e589658a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc004-mnc04-en-rUS-ldrtl-sw100dp-w200dp-h300dp-long-round-highdr-land-desk-night-xhdpi-finger-keyssoft-12key-navhidden-dpad-v26/strings.xml",
+    "bytes": 92,
+    "crc32": "e27a1e3a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc238-mnc06/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mcc238-mnc870/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-mnc01/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-neuter/strings.xml",
+    "bytes": 32877,
+    "crc32": "a1390e9d",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-notround/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-nowidecg-v26/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-round/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-vrheadset-v26/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-watch/strings.xml",
+    "bytes": 103,
+    "crc32": "d85e9c13",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values-widecg-v26/strings.xml",
+    "bytes": 116,
+    "crc32": "278592f6",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values/attrs.xml",
+    "bytes": 922,
+    "crc32": "2bc1b44e",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values/colors.xml",
+    "bytes": 423,
+    "crc32": "5334d20f",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values/integers.xml",
+    "bytes": 658,
+    "crc32": "e2255f95",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values/overlayable.xml",
+    "bytes": 607,
+    "crc32": "86e94701",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values/public.xml",
+    "bytes": 197,
+    "crc32": "d47bf7c7",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/values/strings.xml",
+    "bytes": 1563,
+    "crc32": "659da0cf",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/xml/accessibility_service_config.xml",
+    "bytes": 163,
+    "crc32": "2b1ac622",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/xml/literals.xml",
+    "bytes": 1678,
+    "crc32": "7debcde1",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/xml/references.xml",
+    "bytes": 192,
+    "crc32": "c7911182",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/res/xml/ww_box_styles_schema.xsd",
+    "bytes": 835,
+    "crc32": "2fcc49d2",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/smali/HelloWorld.smali",
+    "bytes": 331,
+    "crc32": "30ee6c6b",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/smali/MainActivity.smali",
+    "bytes": 694,
+    "crc32": "ce3eb274",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/smali_classes2/HelloDualDexSupport.smali",
+    "bytes": 340,
+    "crc32": "343dd637",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/smali_classes3/HelloTripleDexSupport.smali",
+    "bytes": 342,
+    "crc32": "ccb61857",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/unknown/AssetBundle/assets/a.txt",
+    "bytes": 11,
+    "crc32": "d58f065f",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/unknown/AssetBundle/b.txt",
+    "bytes": 11,
+    "crc32": "d58f065f",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/unknown/hidden.file",
+    "bytes": 21,
+    "crc32": "cfb186f7",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/unknown/lib_bug603/bug603",
+    "bytes": 62,
+    "crc32": "be223505",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/unknown/nonprintable.file",
+    "bytes": 52,
+    "crc32": "1fbae5df",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/unknown/stored.file",
+    "bytes": 28,
+    "crc32": "8a46d215",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testapp/unknown/unk_folder/unknown_file",
+    "bytes": 76,
+    "crc32": "a1c49927",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testjar/apktool.yml",
+    "bytes": 39,
+    "crc32": "9ead9953",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testjar/original/META-INF/MANIFEST.MF",
+    "bytes": 68,
+    "crc32": "bb3e184a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/testjar/smali/com/apktool/test/Test.smali",
+    "bytes": 326,
+    "crc32": "16a839d8",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/unknown_compression/unknown_compression.apk",
+    "bytes": 34589,
+    "crc32": "2c8b121a",
+    "symlink": false
+  },
+  {
+    "path": "brut.apktool/apktool-lib/src/test/resources/util/traversal/file",
+    "bytes": 4,
+    "crc32": "8c9f3610",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.common/build.gradle.kts",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.common/src/main/java/brut/common/BrutException.java",
+    "bytes": 1079,
+    "crc32": "aeb7e818",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.common/src/main/java/brut/common/Log.java",
+    "bytes": 2506,
+    "crc32": "de0e5d08",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.common/src/templates/apache2.0-header.txt",
+    "bytes": 629,
+    "crc32": "761d0ac5",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/build.gradle.kts",
+    "bytes": 107,
+    "crc32": "1f0a8d2a",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/src/main/java/brut/directory/Directory.java",
+    "bytes": 10851,
+    "crc32": "64607204",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/src/main/java/brut/directory/DirectoryException.java",
+    "bytes": 1218,
+    "crc32": "8a17a5fa",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/src/main/java/brut/directory/ExtFile.java",
+    "bytes": 1944,
+    "crc32": "32eddb3a",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/src/main/java/brut/directory/FileDirectory.java",
+    "bytes": 3566,
+    "crc32": "3f842400",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/src/main/java/brut/directory/PathAlreadyExists.java",
+    "bytes": 1182,
+    "crc32": "1d7366b7",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/src/main/java/brut/directory/PathNotExist.java",
+    "bytes": 1158,
+    "crc32": "e002ffc3",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.dir/src/main/java/brut/directory/ZipRODirectory.java",
+    "bytes": 4118,
+    "crc32": "b8561874",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/build.gradle.kts",
+    "bytes": 130,
+    "crc32": "aae77893",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/BackgroundWorker.java",
+    "bytes": 2465,
+    "crc32": "38bea7fd",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/BinaryDataInputStream.java",
+    "bytes": 9347,
+    "crc32": "2eaeed7e",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/BrutIO.java",
+    "bytes": 3842,
+    "crc32": "8b9e3640",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/Jar.java",
+    "bytes": 2558,
+    "crc32": "276004e5",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/OS.java",
+    "bytes": 7492,
+    "crc32": "ec0053bd",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/OSDetection.java",
+    "bytes": 1761,
+    "crc32": "11cf7b87",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/Pair.java",
+    "bytes": 1770,
+    "crc32": "845a8fee",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/TextUtils.java",
+    "bytes": 20720,
+    "crc32": "abe9349f",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.util/src/main/java/brut/util/ZipUtils.java",
+    "bytes": 4026,
+    "crc32": "d63c18ee",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.xml/build.gradle.kts",
+    "bytes": 85,
+    "crc32": "bacc3adc",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.xml/src/main/java/brut/xml/XmlUtils.java",
+    "bytes": 7249,
+    "crc32": "055f6e7b",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.xml/src/main/java/brut/xmlpull/XmlPullUtils.java",
+    "bytes": 5066,
+    "crc32": "efbc04b4",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.yaml/build.gradle.kts",
+    "bytes": 61,
+    "crc32": "58c622dc",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.yaml/src/main/java/brut/yaml/YamlPullParser.java",
+    "bytes": 13622,
+    "crc32": "deabbd49",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.yaml/src/main/java/brut/yaml/YamlSerializable.java",
+    "bytes": 920,
+    "crc32": "5994a457",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.yaml/src/main/java/brut/yaml/YamlSerializer.java",
+    "bytes": 4878,
+    "crc32": "ab39ec51",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.yaml/src/main/java/brut/yaml/YamlSyntaxException.java",
+    "bytes": 927,
+    "crc32": "8799f789",
+    "symlink": false
+  },
+  {
+    "path": "brut.j.yaml/src/main/java/brut/yaml/YamlUtils.java",
+    "bytes": 11493,
+    "crc32": "7e935caf",
+    "symlink": false
+  },
+  {
+    "path": "build.gradle.kts",
+    "bytes": 4644,
+    "crc32": "2fca018b",
+    "symlink": false
+  },
+  {
+    "path": "gradle/libs.versions.toml",
+    "bytes": 1096,
+    "crc32": "e9c0e08f",
+    "symlink": false
+  },
+  {
+    "path": "gradle/scripts/publishing.gradle",
+    "bytes": 1208,
+    "crc32": "e6042f7c",
+    "symlink": false
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.jar",
+    "bytes": 47505,
+    "crc32": "3b8cba0b",
+    "symlink": false
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.properties",
+    "bytes": 281,
+    "crc32": "98337309",
+    "symlink": false
+  },
+  {
+    "path": "gradlew",
+    "bytes": 8656,
+    "crc32": "92776fb5",
+    "symlink": false
+  },
+  {
+    "path": "gradlew.bat",
+    "bytes": 2848,
+    "crc32": "53ced826",
+    "symlink": false
+  },
+  {
+    "path": "scripts/linux/apktool",
+    "bytes": 2686,
+    "crc32": "8304a5bf",
+    "symlink": false
+  },
+  {
+    "path": "scripts/osx/apktool",
+    "bytes": 2710,
+    "crc32": "e60d39da",
+    "symlink": false
+  },
+  {
+    "path": "scripts/windows/apktool.bat",
+    "bytes": 2471,
+    "crc32": "e1cabaf5",
+    "symlink": false
+  },
+  {
+    "path": "settings.gradle.kts",
+    "bytes": 438,
+    "crc32": "169c7bc2",
+    "symlink": false
+  }
+]

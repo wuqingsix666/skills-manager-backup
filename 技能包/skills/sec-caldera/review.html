@@ -1,0 +1,228 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CALDERA · 独立 Skill</title><style>body{font-family:Segoe UI,Microsoft YaHei,sans-serif;background:#f3f5f8;color:#172337;margin:0}main{max-width:1240px;margin:auto;padding:36px 24px}h1{font-size:32px;margin:0 0 12px}p{line-height:1.75}a{color:#155acc;text-decoration:none}a:hover{text-decoration:underline}.lead{color:#526174}.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}input,select{font:inherit;padding:12px 14px;border:1px solid #ccd5e2;border-radius:8px}input{flex:1;min-width:240px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}.card{background:#fff;border:1px solid #dbe2ed;border-radius:12px;padding:22px}.card h2{font-size:21px;margin:6px 0 12px}.meta{font-size:13px;color:#62718a}.badge{display:inline-block;background:#eaf1ff;color:#224e94;padding:4px 9px;border-radius:16px;font-size:12px}.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.tabs button{font:inherit;border:1px solid #ccd5e2;background:white;padding:10px 15px;border-radius:8px;cursor:pointer}.tabs button.active{color:white;background:#155acc;border-color:#155acc}.panel{display:none;background:white;border:1px solid #dbe2ed;border-radius:12px;padding:24px}.panel.active{display:block}.text{font-family:Segoe UI,Microsoft YaHei,monospace;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;font-size:15px;margin:0}.note{background:#eaf1ff;border-radius:10px;padding:14px 18px}.footer{color:#62718a;font-size:13px;margin-top:28px}</style><main><a href="../../00-打开总览.html">← 返回 55 项总览</a><h1>29 · CALDERA</h1><p class="lead">内网移动无线与演练 · <a href="https://github.com/apache/caldera">apache/caldera</a> · 固定提交 cb8d6a8160e0</p><div class="note">上游档案 4.0 MB · 390 个原始文件 · 22 个已展开资料文件。此包未安装或执行上游工具。</div><div class="tabs"><button class="active" onclick="tab(0)">Skill 入口</button><button class="" onclick="tab(1)">项目分析</button><button class="" onclick="tab(2)">核心知识库</button><button class="" onclick="tab(3)">工具调用</button><button class="" onclick="tab(4)">上游离线资料</button></div><section class="panel active" data-panel="0"><pre class="text">---
+name: sec-caldera
+description: &quot;分析 Apache CALDERA 演练对象、能力/对手配置、REST 路由与既有 operation 结果；用于 ATT&amp;CK 计划审阅、检测覆盖和复盘。&quot;
+---
+
+# CALDERA
+
+本技能适配 <a href="https://github.com/apache/caldera">apache/caldera</a>，依据固定提交 `cb8d6a8160e0f4990af323a7c071d5e8482b42c7`（2026-10-09 快照）。
+
+CALDERA 核心平台的演练规划、对象/schema 和结果适配。保留异步 C2 核心、REST/Web、ability/adversary/agent/operation/planner/source 与插件关系。
+
+## 工作流
+
+1. 记录核心与插件固定版本，从已存在的 ability/adversary 配置和 operation 导出开始。
+2. 将 ATT&amp;CK technique、ability 的 platform/executor、前提 facts、parser、cleanup 与目标环境对应，区分计划能力和实际执行。
+3. 解释 operation 链中的 link 状态、输出、facts/relationships 与 planner 决策，核对 agent 时间和检测告警。
+4. 输出逐技术覆盖、执行失败、清理需求和防守改进；读取对象或报告不能触发 agent 部署/新 operation。
+
+## 按需读取
+
+- 理解架构、适用范围与依赖时读 <a href="references/analysis.md">analysis.md</a>。
+- 做结果判断、选项取舍与误报复核时读 <a href="references/knowledge.md">knowledge.md</a>。
+- 对接实际 CLI/API 时读 <a href="references/tool-calls.md">tool-calls.md</a>，逐项核对接口证据。
+- 完整上游文件导航见 <a href="references/upstream-index.md">upstream-index.md</a>；离线检索用 `scripts/read_upstream.py`。
+- 固定源码归档与校验信息见 <a href="upstream/provenance.json">provenance.json</a>；本包没有安装或实际运行上游安全工具。
+
+交付应保留输入来源、版本、证据位置、观察与推断、未覆盖项。主仓库 ZIP 不递归包含插件子模块内容；.gitmodules 是依赖入口。--fresh、--build、--insecure 会改变状态/构建或认证配置，不作为查看帮助的附加项。平台名称已为 apache/caldera。
+</pre></section><section class="panel " data-panel="1"><pre class="text"># CALDERA：项目分析
+
+## 定位与能力范围
+
+CALDERA 核心平台的演练规划、对象/schema 和结果适配。保留异步 C2 核心、REST/Web、ability/adversary/agent/operation/planner/source 与插件关系。
+
+## 架构与核心流程
+
+Python 异步服务和 API v2 handlers/managers/schemas 组织核心；对象层表达 ability、adversary、agent、operation、link、fact、parser。plugins 扩展 agents、TTP、UI、报告与文档，多数是 git submodule/独立仓库。
+
+## 输入与输出
+
+| 项目 | 内容 |
+|---|---|
+| 输入 | 已有 abilities/adversaries YAML、核心/插件配置、operation/report/event logs、ATT&amp;CK 目标与授权演练范围。 |
+| 输出 | 对象/插件依赖图、逐 technique/ability 覆盖、operation 时间线、失败前提与清理/修复建议。 |
+
+## 依赖与适配
+
+README 指定 Linux/macOS、Python &gt;=3.10；动态编译 agent 可依赖 Go &gt;=1.24，v5 UI 推荐 Node &gt;=16。插件与 fieldmanual 文档是独立版本。
+
+## 适用与限制
+
+主仓库 ZIP 不递归包含插件子模块内容；.gitmodules 是依赖入口。--fresh、--build、--insecure 会改变状态/构建或认证配置，不作为查看帮助的附加项。平台名称已为 apache/caldera。
+
+完整能力以未改写的上游源码归档为准；这里是经过归纳的任务适配层，不声称对每个模块做过实机验证。外部 wiki、独立仓库、子模块、Git LFS 对象与发布二进制不因主仓库 ZIP 自动包含。
+
+## 已审阅的固定来源
+
+- <a href="references/evidence/README.md">README.md</a>（177 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/README.md">固定提交原文</a>。
+- <a href="references/evidence/.gitmodules">.gitmodules</a>（51 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules">固定提交原文</a>。
+- <a href="references/evidence/server.py">server.py</a>（368 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py">固定提交原文</a>。
+- <a href="references/evidence/conf/default.yml">conf/default.yml</a>（65 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/conf/default.yml">固定提交原文</a>。
+- <a href="references/evidence/app/api/v2/handlers/ability_api.py">app/api/v2/handlers/ability_api.py</a>（112 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/ability_api.py">固定提交原文</a>。
+- <a href="references/evidence/app/api/v2/handlers/base_object_api.py">app/api/v2/handlers/base_object_api.py</a>（148 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/base_object_api.py">固定提交原文</a>。
+- <a href="references/evidence/app/api/v2/handlers/health_api.py">app/api/v2/handlers/health_api.py</a>（35 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/health_api.py">固定提交原文</a>。
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py">app/api/v2/handlers/operation_api.py</a>（382 行）：<a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py">固定提交原文</a>。
+
+归档文件表与依赖边界另见 <a href="references/upstream-index.md">upstream-index.md</a> 和 <a href="references/../upstream/provenance.json">provenance.json</a>。
+</pre></section><section class="panel " data-panel="2"><pre class="text"># CALDERA：知识与判断
+
+## 1. ability 是具体执行能力，adversary 组合能力
+
+ability 是具体执行能力，adversary 组合能力；ATT&amp;CK ID 标注不保证实现覆盖该技术全部行为。
+
+## 2. operation 是具体演练实例，link 是具体执行链项
+
+operation 是具体演练实例，link 是具体执行链项；计划包含某能力不等于链项执行成功。
+
+## 3. facts 与 relationships 由来源、parser 或操作产生
+
+facts 与 relationships 由来源、parser 或操作产生；自动规划依赖它们的正确性与范围。
+
+## 4. executor/platform 决定命令环境
+
+executor/platform 决定命令环境；同能力在 Windows/Linux 或不同 shell 下结果可能不同。
+
+## 5. cleanup 定义与执行证据都要记录，报告不能因配置存在 cleanup 就声称已恢复
+
+cleanup 定义与执行证据都要记录，报告不能因配置存在 cleanup 就声称已恢复。
+
+## 6. REST GET 通常为对象读取，POST report 虽为 POST 也可能是生成报告
+
+REST GET 通常为对象读取，POST report 虽为 POST 也可能是生成报告；具体路由/handler 决定副作用。
+
+## 使用知识时的证据顺序
+
+本地固定源码/配置定义 → 对应版本帮助或 schema → 用户实际输出 → 对结论的复核。宣传描述、工具成功退出与发现计数不能单独证明风险。补充依据见 <a href="references/analysis.md#已审阅的固定来源">项目分析的来源表</a>。
+</pre></section><section class="panel " data-panel="3"><pre class="text"># CALDERA：工具调用接口
+
+本文件记录真实上游接口，供后续有明确任务时选择。示例只查询帮助或处理用户提供的本地资料；编写本包时没有执行这些上游工具。
+
+## 接口表
+
+| 接口/选项 | 输入 → 输出 | 语义与调用边界 | 定义依据 |
+|---|---|---|---|
+| python server.py --help | 无运行任务 → 启动参数帮助 | 在依赖具备时；不附带 --fresh/--insecure | <a href="references/evidence/server.py">源码</a> |
+| --environment / --plugins / --log | 环境配置、插件列表、日志级别 | 影响实际启动，先做配置审阅 | <a href="references/evidence/server.py">源码</a> |
+| v2 子应用 GET /health | 无 body → 服务健康信息 | 部署的挂载前缀以注册代码为准 | <a href="references/evidence/app/api/v2/handlers/health_api.py">源码</a> |
+| v2 子应用 GET /abilities 与 /abilities/{ability_id} | 查询/ID → 能力对象 | POST/PUT/PATCH/DELETE 是变更接口 | <a href="references/evidence/app/api/v2/handlers/ability_api.py">源码</a> |
+| v2 子应用 GET /operations / /operations/{id} | 查询/ID → operation 状态 | 不创建新演练实例 | <a href="references/evidence/app/api/v2/handlers/operation_api.py">源码</a> |
+| POST /operations/{id}/report 与 /event-logs | 已有 operation ID/输出参数 → 报告/事件 | handler 生成结果，检查输出参数 | <a href="references/evidence/app/api/v2/handlers/operation_api.py">源码</a> |
+| GET /operations/{id}/links/{link_id}/result | 已有操作与链项 ID → 执行结果 | 与 PATCH link 状态、创建 potential-links 区分 | <a href="references/evidence/app/api/v2/handlers/operation_api.py">源码</a> |
+| .gitmodules / conf/default.yml | 插件 URL/路径与核心配置 | 配置可能含服务凭据，只给字段说明 | <a href="references/evidence/conf/default.yml">源码</a> |
+
+## 本地示例
+
+离线审阅核心参数与能力路由：
+```sh
+python scripts/read_upstream.py read server.py --max-chars 18000
+python scripts/read_upstream.py read app/api/v2/handlers/ability_api.py --max-chars 12000
+```
+没有启动 C2、部署 agent 或新建 operation。
+
+## 固定源码定位
+
+### .gitmodules
+
+- <a href="references/evidence/.gitmodules#L1">L1</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L1">上游 L1</a>：`[submodule &quot;plugins/sandcat&quot;]`
+- <a href="references/evidence/.gitmodules#L4">L4</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L4">上游 L4</a>：`[submodule &quot;plugins/stockpile&quot;]`
+- <a href="references/evidence/.gitmodules#L7">L7</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L7">上游 L7</a>：`[submodule &quot;plugins/ssl&quot;]`
+- <a href="references/evidence/.gitmodules#L10">L10</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L10">上游 L10</a>：`[submodule &quot;plugins/caltack&quot;]`
+- <a href="references/evidence/.gitmodules#L13">L13</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L13">上游 L13</a>：`[submodule &quot;plugins/compass&quot;]`
+- <a href="references/evidence/.gitmodules#L16">L16</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L16">上游 L16</a>：`[submodule &quot;plugins/access&quot;]`
+- <a href="references/evidence/.gitmodules#L19">L19</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L19">上游 L19</a>：`[submodule &quot;plugins/atomic&quot;]`
+- <a href="references/evidence/.gitmodules#L22">L22</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L22">上游 L22</a>：`[submodule &quot;plugins/response&quot;]`
+- <a href="references/evidence/.gitmodules#L25">L25</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L25">上游 L25</a>：`[submodule &quot;plugins/gameboard&quot;]`
+- <a href="references/evidence/.gitmodules#L28">L28</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L28">上游 L28</a>：`[submodule &quot;plugins/manx&quot;]`
+- <a href="references/evidence/.gitmodules#L31">L31</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L31">上游 L31</a>：`[submodule &quot;plugins/training&quot;]`
+- <a href="references/evidence/.gitmodules#L34">L34</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/.gitmodules#L34">上游 L34</a>：`[submodule &quot;plugins/builder&quot;]`
+
+### server.py
+
+- <a href="references/evidence/server.py#L205">L205</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L205">上游 L205</a>：`parser.add_argument(`
+- <a href="references/evidence/server.py#L207">L207</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L207">上游 L207</a>：`&quot;--environment&quot;,`
+- <a href="references/evidence/server.py#L212">L212</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L212">上游 L212</a>：`parser.add_argument(`
+- <a href="references/evidence/server.py#L214">L214</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L214">上游 L214</a>：`&quot;--log&quot;,`
+- <a href="references/evidence/server.py#L220">L220</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L220">上游 L220</a>：`parser.add_argument(`
+- <a href="references/evidence/server.py#L221">L221</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L221">上游 L221</a>：`&quot;--fresh&quot;,`
+- <a href="references/evidence/server.py#L227">L227</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L227">上游 L227</a>：`parser.add_argument(`
+- <a href="references/evidence/server.py#L229">L229</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L229">上游 L229</a>：`&quot;--plugins&quot;,`
+- <a href="references/evidence/server.py#L235">L235</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L235">上游 L235</a>：`parser.add_argument(`
+- <a href="references/evidence/server.py#L236">L236</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L236">上游 L236</a>：`&quot;--insecure&quot;,`
+- <a href="references/evidence/server.py#L242">L242</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L242">上游 L242</a>：`parser.add_argument(`
+- <a href="references/evidence/server.py#L247">L247</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/server.py#L247">上游 L247</a>：`parser.add_argument(`
+
+### app/api/v2/handlers/ability_api.py
+
+- <a href="references/evidence/app/api/v2/handlers/ability_api.py#L18">L18</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/ability_api.py#L18">上游 L18</a>：`router.add_get(&#x27;/abilities&#x27;, self.get_abilities)`
+- <a href="references/evidence/app/api/v2/handlers/ability_api.py#L19">L19</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/ability_api.py#L19">上游 L19</a>：`router.add_get(&#x27;/abilities/{ability_id}&#x27;, self.get_ability_by_id)`
+- <a href="references/evidence/app/api/v2/handlers/ability_api.py#L20">L20</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/ability_api.py#L20">上游 L20</a>：`router.add_post(&#x27;/abilities&#x27;, self.create_ability)`
+- <a href="references/evidence/app/api/v2/handlers/ability_api.py#L21">L21</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/ability_api.py#L21">上游 L21</a>：`router.add_put(&#x27;/abilities/{ability_id}&#x27;, self.create_or_update_ability)`
+- <a href="references/evidence/app/api/v2/handlers/ability_api.py#L22">L22</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/ability_api.py#L22">上游 L22</a>：`router.add_patch(&#x27;/abilities/{ability_id}&#x27;, self.update_ability)`
+- <a href="references/evidence/app/api/v2/handlers/ability_api.py#L23">L23</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/ability_api.py#L23">上游 L23</a>：`router.add_delete(&#x27;/abilities/{ability_id}&#x27;, self.delete_ability)`
+
+### app/api/v2/handlers/health_api.py
+
+- <a href="references/evidence/app/api/v2/handlers/health_api.py#L18">L18</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/health_api.py#L18">上游 L18</a>：`router.add_get(&#x27;/health&#x27;, self.get_health_info)`
+
+### app/api/v2/handlers/operation_api.py
+
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L23">L23</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L23">上游 L23</a>：`router.add_get(&#x27;/operations&#x27;, self.get_operations)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L24">L24</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L24">上游 L24</a>：`router.add_get(&#x27;/operations/summary&#x27;, self.get_operations_summary)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L25">L25</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L25">上游 L25</a>：`router.add_get(&#x27;/operations/{id}&#x27;, self.get_operation_by_id)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L26">L26</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L26">上游 L26</a>：`router.add_post(&#x27;/operations&#x27;, self.create_operation)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L27">L27</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L27">上游 L27</a>：`router.add_patch(&#x27;/operations/{id}&#x27;, self.update_operation)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L28">L28</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L28">上游 L28</a>：`router.add_delete(&#x27;/operations/{id}&#x27;, self.delete_operation)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L29">L29</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L29">上游 L29</a>：`router.add_post(&#x27;/operations/{id}/report&#x27;, self.get_operation_report)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L30">L30</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L30">上游 L30</a>：`router.add_post(&#x27;/operations/{id}/event-logs&#x27;, self.get_operation_event_logs)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L31">L31</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L31">上游 L31</a>：`router.add_get(&#x27;/operations/{id}/links&#x27;, self.get_operation_links)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L32">L32</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L32">上游 L32</a>：`router.add_get(&#x27;/operations/{id}/links/{link_id}&#x27;, self.get_operation_link)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L33">L33</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L33">上游 L33</a>：`router.add_get(&#x27;/operations/{id}/links/{link_id}/result&#x27;, self.get_operation_link_result)`
+- <a href="references/evidence/app/api/v2/handlers/operation_api.py#L34">L34</a> / <a href="https://github.com/apache/caldera/blob/cb8d6a8160e0f4990af323a7c071d5e8482b42c7/app/api/v2/handlers/operation_api.py#L34">上游 L34</a>：`router.add_patch(&#x27;/operations/{id}/links/{link_id}&#x27;, self.update_operation_link)`
+
+
+## 完整接口保留与离线检索
+
+从技能目录运行以下本包只读辅助器；它读取归档文件，不安装或调用安全工具：
+```sh
+python scripts/read_upstream.py list --glob &quot;*.md&quot; --limit 100
+python scripts/read_upstream.py read README.md --max-chars 20000
+```
+本表是常用入口映射；所有保存在主仓库中的其余接口与实现仍在完整固定 ZIP 内，可按 <a href="references/upstream-index.md">文件索引</a> 继续读取。
+</pre></section><section class="panel " data-panel="4"><pre class="text"># 上游离线知识库索引
+
+来源：https://github.com/apache/caldera；固定提交：`cb8d6a8160e0f4990af323a7c071d5e8482b42c7`。
+
+完整源码档案：<a href="references/../upstream/source-cb8d6a8160e0.zip">source-cb8d6a8160e0.zip</a>；共 390 个文件。
+已展开 22 个文档、技能、许可证或调用接口文件，均保留原始内容。
+
+全部路径及映射见 <a href="references/../upstream/readable-files.json">readable-files.json</a>，完整仓库文件列表见 <a href="references/../upstream/file-inventory.json">file-inventory.json</a>。
+
+## 快速入口
+
+- <a href="references/../references/upstream/README.md">README.md</a>
+- <a href="references/../references/upstream/.asf.yaml">.asf.yaml</a>
+- <a href="references/../references/upstream/.eslintrc.js">.eslintrc.js</a>
+- <a href="references/../references/upstream/.github/ISSUE_TEMPLATE/bug_report.md">.github/ISSUE_TEMPLATE/bug_report.md</a>
+- <a href="references/../references/upstream/.github/ISSUE_TEMPLATE/feature_request.md">.github/ISSUE_TEMPLATE/feature_request.md</a>
+- <a href="references/../references/upstream/.github/ISSUE_TEMPLATE/question.md">.github/ISSUE_TEMPLATE/question.md</a>
+- <a href="references/../references/upstream/.github/pull_request_template.md">.github/pull_request_template.md</a>
+- <a href="references/../references/upstream/.gitmodules">.gitmodules</a>
+- <a href="references/../references/upstream/.pre-commit-config.yaml">.pre-commit-config.yaml</a>
+- <a href="references/../references/upstream/.readthedocs.yaml">.readthedocs.yaml</a>
+- <a href="references/../references/upstream/.stylelintrc.json">.stylelintrc.json</a>
+- <a href="references/../references/upstream/CONTRIBUTING.md">CONTRIBUTING.md</a>
+- <a href="references/../references/upstream/Dockerfile">Dockerfile</a>
+- <a href="references/../references/upstream/LICENSE">LICENSE</a>
+- <a href="references/../references/upstream/NOTICE">NOTICE</a>
+- <a href="references/../references/upstream/docker-compose.yml">docker-compose.yml</a>
+- <a href="references/../references/upstream/package-lock.json">package-lock.json</a>
+- <a href="references/../references/upstream/package.json">package.json</a>
+- <a href="references/../references/upstream/requirements-dev.txt">requirements-dev.txt</a>
+- <a href="references/../references/upstream/requirements.txt">requirements.txt</a>
+- <a href="references/../references/upstream/server.py">server.py</a>
+- <a href="references/../references/upstream/tox.ini">tox.ini</a>
+
+## 完整性与边界
+
+源码 ZIP 是本项目完整仓库快照；未展开的源码、字典、规则、测试样本仍在其中。外部网站、子模块、Git LFS 实体与发行版二进制不等同于本仓库快照，入口及指针已原样保留。此包未安装或执行上游工具。
+</pre></section><p class="footer"><a href="upstream/provenance.json">版本与 SHA-256</a> · <a href="upstream/readable-files.json">完整资料映射</a> · <a href="upstream/file-inventory.json">源码文件清单</a> · <a href="upstream/source-cb8d6a8160e0.zip">完整上游 ZIP</a></p></main><script>function tab(n){document.querySelectorAll('.panel').forEach((p,i)=>p.classList.toggle('active',i===n));document.querySelectorAll('.tabs button').forEach((p,i)=>p.classList.toggle('active',i===n));}</script></html>

@@ -1,0 +1,219 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yakit · 独立 Skill</title><style>body{font-family:Segoe UI,Microsoft YaHei,sans-serif;background:#f3f5f8;color:#172337;margin:0}main{max-width:1240px;margin:auto;padding:36px 24px}h1{font-size:32px;margin:0 0 12px}p{line-height:1.75}a{color:#155acc;text-decoration:none}a:hover{text-decoration:underline}.lead{color:#526174}.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}input,select{font:inherit;padding:12px 14px;border:1px solid #ccd5e2;border-radius:8px}input{flex:1;min-width:240px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}.card{background:#fff;border:1px solid #dbe2ed;border-radius:12px;padding:22px}.card h2{font-size:21px;margin:6px 0 12px}.meta{font-size:13px;color:#62718a}.badge{display:inline-block;background:#eaf1ff;color:#224e94;padding:4px 9px;border-radius:16px;font-size:12px}.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:15px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.tabs button{font:inherit;border:1px solid #ccd5e2;background:white;padding:10px 15px;border-radius:8px;cursor:pointer}.tabs button.active{color:white;background:#155acc;border-color:#155acc}.panel{display:none;background:white;border:1px solid #dbe2ed;border-radius:12px;padding:24px}.panel.active{display:block}.text{font-family:Segoe UI,Microsoft YaHei,monospace;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;font-size:15px;margin:0}.note{background:#eaf1ff;border-radius:10px;padding:14px 18px}.footer{color:#62718a;font-size:13px;margin-top:28px}</style><main><a href="../../00-打开总览.html">← 返回 55 项总览</a><h1>22 · Yakit</h1><p class="lead">渗透与资产流量 · <a href="https://github.com/yaklang/yakit">yaklang/yakit</a> · 固定提交 3a9c86d34e15</p><div class="note">上游档案 37.5 MB · 3,871 个原始文件 · 61 个已展开资料文件。此包未安装或执行上游工具。</div><div class="tabs"><button class="active" onclick="tab(0)">Skill 入口</button><button class="" onclick="tab(1)">项目分析</button><button class="" onclick="tab(2)">核心知识库</button><button class="" onclick="tab(3)">工具调用</button><button class="" onclick="tab(4)">上游离线资料</button></div><section class="panel active" data-panel="0"><pre class="text">---
+name: sec-yakit
+description: &quot;分析 Yakit GUI 工作流、Yak gRPC 协议、HTTP 历史与 Fuzzer 结果；用于流量审阅、插件接口理解和授权测试规划。&quot;
+---
+
+# Yakit
+
+本技能适配 <a href="https://github.com/yaklang/yakit">yaklang/yakit</a>，依据固定提交 `3a9c86d34e15f9eed32ffa3dafd454a33cf48d11`（2026-10-09 快照）。
+
+Yakit 交互式安全平台的 GUI/协议适配。保留 MITM、HTTP History、Web Fuzzer、插件/Yak 脚本、反连等能力的来源入口；本技能重点是流量、配置、脚本与接口审阅。
+
+## 工作流
+
+1. 区分 Yakit 客户端版本与 Yak 引擎版本，从已有 HTTP 历史、Fuzzer 任务或插件源码定位问题。
+2. 按实际 GUI 功能映射 gRPC method 与 message，确认 unary/双向流/服务端流，保留任务 ID 与终止语义。
+3. 审阅请求修复、Fuzztag 组合、热加载脚本、过滤器和插件副作用，先计算候选数，不自动执行未知插件。
+4. 对历史/任务结果按原始请求、响应、状态、提取值与异常整理证据，明确客户端与引擎边界。
+
+## 按需读取
+
+- 理解架构、适用范围与依赖时读 <a href="references/analysis.md">analysis.md</a>。
+- 做结果判断、选项取舍与误报复核时读 <a href="references/knowledge.md">knowledge.md</a>。
+- 对接实际 CLI/API 时读 <a href="references/tool-calls.md">tool-calls.md</a>，逐项核对接口证据。
+- 完整上游文件导航见 <a href="references/upstream-index.md">upstream-index.md</a>；离线检索用 `scripts/read_upstream.py`。
+- 固定源码归档与校验信息见 <a href="upstream/provenance.json">provenance.json</a>；本包没有安装或实际运行上游安全工具。
+
+交付应保留输入来源、版本、证据位置、观察与推断、未覆盖项。README 的“百分百替代”属于项目主张，不当作已验证结论。MITM 会改变信任与网络路径；热加载/插件会执行代码。反连、远程控制等完整代码能力保留在上游，但不在入口自动部署。
+</pre></section><section class="panel " data-panel="1"><pre class="text"># Yakit：项目分析
+
+## 定位与能力范围
+
+Yakit 交互式安全平台的 GUI/协议适配。保留 MITM、HTTP History、Web Fuzzer、插件/Yak 脚本、反连等能力的来源入口；本技能重点是流量、配置、脚本与接口审阅。
+
+## 架构与核心流程
+
+Yakit 是 Electron/前端客户端，通过 Yak 引擎的 gRPC 服务操作安全能力。app/protos/grpc.proto 定义服务、请求/响应和流式调用；Yaklang 引擎实现在独立仓库，不由 Yakit 源码 ZIP 自动提供。
+
+## 输入与输出
+
+| 项目 | 内容 |
+|---|---|
+| 输入 | Yakit/Yak 版本、HTTP History/任务结果、插件脚本、grpc.proto、MITM/Fuzzer 配置与范围。 |
+| 输出 | GUI-协议映射、流量/任务证据、脚本风险与配置解释、客户端/引擎兼容性分析。 |
+
+## 依赖与适配
+
+Electron/Node/前端工程与独立 Yak gRPC 引擎；客户端源码内的 proto 不等于正在运行的引擎已实现相同版本。
+
+## 适用与限制
+
+README 的“百分百替代”属于项目主张，不当作已验证结论。MITM 会改变信任与网络路径；热加载/插件会执行代码。反连、远程控制等完整代码能力保留在上游，但不在入口自动部署。
+
+完整能力以未改写的上游源码归档为准；这里是经过归纳的任务适配层，不声称对每个模块做过实机验证。外部 wiki、独立仓库、子模块、Git LFS 对象与发布二进制不因主仓库 ZIP 自动包含。
+
+## 已审阅的固定来源
+
+- <a href="references/evidence/README.md">README.md</a>（172 行）：<a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/README.md">固定提交原文</a>。
+- <a href="references/evidence/cli/package.json">cli/package.json</a>（11 行）：<a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/cli/package.json">固定提交原文</a>。
+- <a href="references/evidence/app/protos/grpc.proto">app/protos/grpc.proto</a>（10431 行）：<a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto">固定提交原文</a>。
+
+归档文件表与依赖边界另见 <a href="references/upstream-index.md">upstream-index.md</a> 和 <a href="references/../upstream/provenance.json">provenance.json</a>。
+</pre></section><section class="panel " data-panel="2"><pre class="text"># Yakit：知识与判断
+
+## 1. GUI 操作是对引擎 RPC 的封装，排障先判断客户端显示、通信协议还是引擎执行层的问题
+
+GUI 操作是对引擎 RPC 的封装，排障先判断客户端显示、通信协议还是引擎执行层的问题。
+
+## 2. MITM 是双向流式 RPC，HTTPFuzzer 是服务端流式结果
+
+MITM 是双向流式 RPC，HTTPFuzzer 是服务端流式结果；不能用单个 JSON 请求冒充完整流协议。
+
+## 3. HTTP 原文可能被修复 CRLF、Content-Length、chunk/boundary
+
+HTTP 原文可能被修复 CRLF、Content-Length、chunk/boundary；显示请求与实际发包应分别确认。
+
+## 4. Fuzztag 可产生组合积和脚本热加载
+
+Fuzztag 可产生组合积和脚本热加载；静态看标签数不能估计最终请求量。
+
+## 5. 历史 HTTPFlow 与 Fuzzer 任务结果有不同索引
+
+历史 HTTPFlow 与 Fuzzer 任务结果有不同索引；以 ID/hash/任务 ID 关联，不只靠 URL。
+
+## 6. proto 内 Query 与 Get 类接口也可能触及敏感历史
+
+proto 内 Query 与 Get 类接口也可能触及敏感历史；只取必要字段，输出中去除 cookie/token 和个人信息。
+
+## 使用知识时的证据顺序
+
+本地固定源码/配置定义 → 对应版本帮助或 schema → 用户实际输出 → 对结论的复核。宣传描述、工具成功退出与发现计数不能单独证明风险。补充依据见 <a href="references/analysis.md#已审阅的固定来源">项目分析的来源表</a>。
+</pre></section><section class="panel " data-panel="3"><pre class="text"># Yakit：工具调用接口
+
+本文件记录真实上游接口，供后续有明确任务时选择。示例只查询帮助或处理用户提供的本地资料；编写本包时没有执行这些上游工具。
+
+## 接口表
+
+| 接口/选项 | 输入 → 输出 | 语义与调用边界 | 定义依据 |
+|---|---|---|---|
+| Version(Empty) → VersionResponse | 引擎版本查询 | 真实 RPC 名称来自 service Yak | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+| Echo(EchoRequest) → EchoResposne | 连接回显 | EchoResposne 拼写按上游原文保留 | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+| QueryHTTPFlows(QueryHTTPFlowRequest) → QueryHTTPFlowResponse | 分页/筛选 → 历史流量 | 具体筛选字段查 message 定义 | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+| GetHTTPFlowById / GetHTTPFlowByHash | ID/hash → HTTPFlow | 读取已有流量，不重发请求 | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+| GetHTTPFlowBodyById | 请求 ID → stream GetHTTPFlowBodyByIdResponse | 按流式消息重组 body | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+| MITM(stream MITMRequest) → stream MITMResponse | 双向流 → 劫持/代理事件 | 会启动代理与处理实时流量，单独授权范围 | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+| HTTPFuzzer(FuzzerRequest) → stream FuzzerResponse | 请求和 fuzz 参数 → 流式测试结果 | 会发真实请求，不能当离线解析接口 | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+| QueryHTTPFuzzerResponseByTaskId | task ID → 历史任务响应 | 优先分析已有任务 | <a href="references/evidence/app/protos/grpc.proto">源码</a> |
+
+## 本地示例
+
+离线查看本包保留的完整协议定义：
+```sh
+python scripts/read_upstream.py read app/protos/grpc.proto --max-chars 24000
+python scripts/read_upstream.py search &quot;QueryHTTPFlows&quot; --glob &quot;*.proto&quot; --limit 15
+```
+未连接 Yak 引擎、未安装证书，也未执行插件。
+
+## 固定源码定位
+
+### app/protos/grpc.proto
+
+- <a href="references/evidence/app/protos/grpc.proto#L124">L124</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L124">上游 L124</a>：`rpc Version(Empty) returns (VersionResponse);`
+- <a href="references/evidence/app/protos/grpc.proto#L128">L128</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L128">上游 L128</a>：`rpc Echo(EchoRequest) returns(EchoResposne);`
+- <a href="references/evidence/app/protos/grpc.proto#L137">L137</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L137">上游 L137</a>：`rpc MITM(stream MITMRequest) returns (stream MITMResponse);`
+- <a href="references/evidence/app/protos/grpc.proto#L216">L216</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L216">上游 L216</a>：`rpc GetHTTPFlowByHash(GetHTTPFlowByHashRequest) returns (HTTPFlow);`
+- <a href="references/evidence/app/protos/grpc.proto#L217">L217</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L217">上游 L217</a>：`rpc GetHTTPFlowById(GetHTTPFlowByIdRequest) returns (HTTPFlow);`
+- <a href="references/evidence/app/protos/grpc.proto#L218">L218</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L218">上游 L218</a>：`rpc GetHTTPFlowBodyById(GetHTTPFlowBodyByIdRequest) returns (stream GetHTTPFlowBodyByIdResponse);`
+- <a href="references/evidence/app/protos/grpc.proto#L219">L219</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L219">上游 L219</a>：`rpc GetHTTPFlowByIds(GetHTTPFlowByIdsRequest) returns (HTTPFlows);`
+- <a href="references/evidence/app/protos/grpc.proto#L220">L220</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L220">上游 L220</a>：`rpc QueryHTTPFlows(QueryHTTPFlowRequest) returns (QueryHTTPFlowResponse);`
+- <a href="references/evidence/app/protos/grpc.proto#L223">L223</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L223">上游 L223</a>：`rpc QueryHTTPFlowsIds(QueryHTTPFlowsIdsRequest) returns (QueryHTTPFlowsIdsResponse);`
+- <a href="references/evidence/app/protos/grpc.proto#L230">L230</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L230">上游 L230</a>：`rpc QueryHTTPFlowsProcessNames(QueryHTTPFlowRequest) returns (QueryHTTPFlowsProcessNamesResponse);`
+- <a href="references/evidence/app/protos/grpc.proto#L243">L243</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L243">上游 L243</a>：`rpc HTTPFuzzer(FuzzerRequest) returns (stream FuzzerResponse);`
+- <a href="references/evidence/app/protos/grpc.proto#L271">L271</a> / <a href="https://github.com/yaklang/yakit/blob/3a9c86d34e15f9eed32ffa3dafd454a33cf48d11/app/protos/grpc.proto#L271">上游 L271</a>：`rpc QueryHTTPFuzzerResponseByTaskId(QueryHTTPFuzzerResponseByTaskIdRequest) returns (QueryHTTPFuzzerResponseByTaskIdResponse) ;`
+
+
+## 完整接口保留与离线检索
+
+从技能目录运行以下本包只读辅助器；它读取归档文件，不安装或调用安全工具：
+```sh
+python scripts/read_upstream.py list --glob &quot;*.md&quot; --limit 100
+python scripts/read_upstream.py read README.md --max-chars 20000
+```
+本表是常用入口映射；所有保存在主仓库中的其余接口与实现仍在完整固定 ZIP 内，可按 <a href="references/upstream-index.md">文件索引</a> 继续读取。
+</pre></section><section class="panel " data-panel="4"><pre class="text"># 上游离线知识库索引
+
+来源：https://github.com/yaklang/yakit；固定提交：`3a9c86d34e15f9eed32ffa3dafd454a33cf48d11`。
+
+完整源码档案：<a href="references/../upstream/source-3a9c86d34e15.zip">source-3a9c86d34e15.zip</a>；共 3871 个文件。
+已展开 61 个文档、技能、许可证或调用接口文件，均保留原始内容。
+
+全部路径及映射见 <a href="references/../upstream/readable-files.json">readable-files.json</a>，完整仓库文件列表见 <a href="references/../upstream/file-inventory.json">file-inventory.json</a>。
+
+## 快速入口
+
+- <a href="references/../references/upstream/README-EN.md">README-EN.md</a>
+- <a href="references/../references/upstream/README.md">README.md</a>
+- <a href="references/../references/upstream/README_LEGACY.md">README_LEGACY.md</a>
+- <a href="references/../references/upstream/.agents/skills/code-review/SKILL.md.source.md">.agents/skills/code-review/SKILL.md</a>
+- <a href="references/../references/upstream/.agents/skills/commit-msg/SKILL.md.source.md">.agents/skills/commit-msg/SKILL.md</a>
+- <a href="references/../references/upstream/.agents/skills/create-pr/SKILL.md.source.md">.agents/skills/create-pr/SKILL.md</a>
+- <a href="references/../references/upstream/.agents/skills/react-bits-pro/SKILL.md.source.md">.agents/skills/react-bits-pro/SKILL.md</a>
+- <a href="references/../references/upstream/.agents/skills/code-review/references/check-dimensions.md">.agents/skills/code-review/references/check-dimensions.md</a>
+- <a href="references/../references/upstream/.agents/skills/create-pr/references/pr-examples.md">.agents/skills/create-pr/references/pr-examples.md</a>
+- <a href="references/../references/upstream/.github/PULL_REQUEST_TEMPLATE.md">.github/PULL_REQUEST_TEMPLATE.md</a>
+- <a href="references/../references/upstream/.github/agents/yakit-frontend-maintainer.agent.md">.github/agents/yakit-frontend-maintainer.agent.md</a>
+- <a href="references/../references/upstream/.github/copilot-instructions.md">.github/copilot-instructions.md</a>
+- <a href="references/../references/upstream/.lintstagedrc.json">.lintstagedrc.json</a>
+- <a href="references/../references/upstream/.prettierrc.js">.prettierrc.js</a>
+- <a href="references/../references/upstream/AGENTS.md">AGENTS.md</a>
+- <a href="references/../references/upstream/ELECTRON_GUIDE.md">ELECTRON_GUIDE.md</a>
+- <a href="references/../references/upstream/LICENSE.md">LICENSE.md</a>
+- <a href="references/../references/upstream/app/main/handlers/mcpServere.js">app/main/handlers/mcpServere.js</a>
+- <a href="references/../references/upstream/app/renderer/engine-link-startup/README.md">app/renderer/engine-link-startup/README.md</a>
+- <a href="references/../references/upstream/app/renderer/engine-link-startup/package.json">app/renderer/engine-link-startup/package.json</a>
+- <a href="references/../references/upstream/app/renderer/engine-link-startup/src/components/yakitUI/YakitMenu/index.md">app/renderer/engine-link-startup/src/components/yakitUI/YakitMenu/index.md</a>
+- <a href="references/../references/upstream/app/renderer/engine-link-startup/src/components/yakitUI/YakitSelect/index.md">app/renderer/engine-link-startup/src/components/yakitUI/YakitSelect/index.md</a>
+- <a href="references/../references/upstream/app/renderer/engine-link-startup/src/utils/eventBus/index.md">app/renderer/engine-link-startup/src/utils/eventBus/index.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/README.md">app/renderer/src/main/README.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/package.json">app/renderer/src/main/package.json</a>
+- <a href="references/../references/upstream/app/renderer/src/main/scripts/cli.js">app/renderer/src/main/scripts/cli.js</a>
+- <a href="references/../references/upstream/app/renderer/src/main/scripts/release-render.js">app/renderer/src/main/scripts/release-render.js</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/alibaba/ali-react-table-dist/package.json">app/renderer/src/main/src/alibaba/ali-react-table-dist/package.json</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/alibaba/ali-react-table-dist/pivot/package.json">app/renderer/src/main/src/alibaba/ali-react-table-dist/pivot/package.json</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/layout/hooks/useMcp/useMcp.ts">app/renderer/src/main/src/components/layout/hooks/useMcp/useMcp.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/playground/entityRepository/README.md">app/renderer/src/main/src/components/playground/entityRepository/README.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/playground/knowlegeBase/README.md">app/renderer/src/main/src/components/playground/knowlegeBase/README.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/yakitUI/YakitAutoComplete/index.md">app/renderer/src/main/src/components/yakitUI/YakitAutoComplete/index.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/yakitUI/YakitButton/index.md">app/renderer/src/main/src/components/yakitUI/YakitButton/index.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/yakitUI/YakitEditor/DECORATIONS.md">app/renderer/src/main/src/components/yakitUI/YakitEditor/DECORATIONS.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/yakitUI/YakitMenu/index.md">app/renderer/src/main/src/components/yakitUI/YakitMenu/index.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/components/yakitUI/YakitSelect/index.md">app/renderer/src/main/src/components/yakitUI/YakitSelect/index.md</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/LicensePage.scss">app/renderer/src/main/src/pages/LicensePage.scss</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/LicensePage.tsx">app/renderer/src/main/src/pages/LicensePage.tsx</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/aiMCPForm/type.ts">app/renderer/src/main/src/pages/ai-agent/aiMCP/aiMCPForm/type.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/mcpToolNormalize.ts">app/renderer/src/main/src/pages/ai-agent/aiMCP/mcpToolNormalize.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/type.d.ts">app/renderer/src/main/src/pages/ai-agent/aiMCP/type.d.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/ai-agent/aiMCP/utils.ts">app/renderer/src/main/src/pages/ai-agent/aiMCP/utils.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/ai-agent/type/aiMCP.ts">app/renderer/src/main/src/pages/ai-agent/type/aiMCP.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/fuzzer/mcpWebFuzzerExecutionSlot.ts">app/renderer/src/main/src/pages/fuzzer/mcpWebFuzzerExecutionSlot.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.module.scss">app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.module.scss</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.tsx">app/renderer/src/main/src/pages/loginOperationMenu/LicenseAdminPage.tsx</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/store/yakMcpStream.ts">app/renderer/src/main/src/store/yakMcpStream.ts</a>
+- <a href="references/../references/upstream/app/renderer/src/main/src/utils/eventBus/index.md">app/renderer/src/main/src/utils/eventBus/index.md</a>
+- <a href="references/../references/upstream/backups/README.md">backups/README.md</a>
+- <a href="references/../references/upstream/cli/README.md">cli/README.md</a>
+- <a href="references/../references/upstream/cli/package.json">cli/package.json</a>
+- <a href="references/../references/upstream/docs/electron-e2e-automation-roadmap.md">docs/electron-e2e-automation-roadmap.md</a>
+- <a href="references/../references/upstream/docs/ipc-startup-acceptance-0911.md">docs/ipc-startup-acceptance-0911.md</a>
+- <a href="references/../references/upstream/docs/renderer-crash-recovery.md">docs/renderer-crash-recovery.md</a>
+- <a href="references/../references/upstream/docs/yakit-ui-icons-retained-local-icons.md">docs/yakit-ui-icons-retained-local-icons.md</a>
+- <a href="references/../references/upstream/e2e/README.md">e2e/README.md</a>
+- <a href="references/../references/upstream/e2e/fixtures/mcp/web-fuzzer-agent-calls.json">e2e/fixtures/mcp/web-fuzzer-agent-calls.json</a>
+- <a href="references/../references/upstream/package.json">package.json</a>
+- <a href="references/../references/upstream/scripts/engine-startup/README.md">scripts/engine-startup/README.md</a>
+- <a href="references/../references/upstream/vitest.config.ts">vitest.config.ts</a>
+
+## 完整性与边界
+
+源码 ZIP 是本项目完整仓库快照；未展开的源码、字典、规则、测试样本仍在其中。外部网站、子模块、Git LFS 实体与发行版二进制不等同于本仓库快照，入口及指针已原样保留。此包未安装或执行上游工具。
+</pre></section><p class="footer"><a href="upstream/provenance.json">版本与 SHA-256</a> · <a href="upstream/readable-files.json">完整资料映射</a> · <a href="upstream/file-inventory.json">源码文件清单</a> · <a href="upstream/source-3a9c86d34e15.zip">完整上游 ZIP</a></p></main><script>function tab(n){document.querySelectorAll('.panel').forEach((p,i)=>p.classList.toggle('active',i===n));document.querySelectorAll('.tabs button').forEach((p,i)=>p.classList.toggle('active',i===n));}</script></html>

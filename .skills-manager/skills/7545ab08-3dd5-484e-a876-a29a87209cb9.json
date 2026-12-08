@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7545ab08-3dd5-484e-a876-a29a87209cb9",
+  "path": "tabbit",
+  "path_key": "tabbit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 35134,
+    "sha256": "8f4ef73fa17c16c04fbf16cf2041db022b0c141609127285536dab67c25debdd"
+  },
+  {
+    "source": "mobsf/static/fonts/Open_Sans/LICENSE.txt",
+    "local": "references/upstream/mobsf/static/fonts/Open_Sans/LICENSE.txt",
+    "bytes": 11560,
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 560,
+    "sha256": "a10e5a52187bd2d4215421da339f2f3e8bef8ee8c89ea9687c1b164e3deef4b5"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 614,
+    "sha256": "fa0ab5db4af840fd63e86c699bef392ce78e8792c5105b7e5c4bce32d7959a84"
+  },
+  {
+    "source": ".readthedocs.yaml",
+    "local": "references/upstream/.readthedocs.yaml",
+    "bytes": 1028,
+    "sha256": "b50ce56937079ca4eb3ac1f0f170d48519f3869dc05b82474116711284fdf231"
+  },
+  {
+    "source": "COPYING",
+    "local": "references/upstream/COPYING",
+    "bytes": 1493,
+    "sha256": "efdabc1c1f655528b8c3a59b03668d446746d87273fab76f8af800b6e8891bd2"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 6924,
+    "sha256": "876c63f9ab6e5ee628b8ccb8505286b42a686eb3689d713207d89cfc767f2630"
+  },
+  {
+    "source": "SECURITY.md",
+    "local": "references/upstream/SECURITY.md",
+    "bytes": 604,
+    "sha256": "1ce38f7fffde0325056ad28f8d6f51ca9bc7c86f2ce5f0955603fefd302d71ff"
+  },
+  {
+    "source": "appveyor.yml",
+    "local": "references/upstream/appveyor.yml",
+    "bytes": 3040,
+    "sha256": "6101cf5035afe44da4842c2050b5abd32569093ede6b00f98efc611bc632d606"
+  },
+  {
+    "source": "bootstrap.sh",
+    "local": "references/upstream/bootstrap.sh",
+    "bytes": 39,
+    "sha256": "863aaf6365ae816748dd757ce4c568cb88c07715d898e78e064ccf300d1b6845"
+  },
+  {
+    "source": "build.sh",
+    "local": "references/upstream/build.sh",
+    "bytes": 41,
+    "sha256": "76766cca193f29bf70bde206ec6c1c9e66b859db7e53c77481c711c0eb266a58"
+  },
+  {
+    "source": "docs/Makefile",
+    "local": "references/upstream/docs/Makefile",
+    "bytes": 6754,
+    "sha256": "d70e60a872a30923fbce1e930c58d2b062983b29246f6c002aef3b672f51f51f"
+  },
+  {
+    "source": "docs/capi.rst",
+    "local": "references/upstream/docs/capi.rst",
+    "bytes": 37735,
+    "sha256": "d79f01706639fc294ee0402cd043cd2a81064f32f052860fd01d6136555419cf"
+  },
+  {
+    "source": "docs/commandline.rst",
+    "local": "references/upstream/docs/commandline.rst",
+    "bytes": 5629,
+    "sha256": "5ea293843fd9eb70ba050b55d103f3dc3c6f9814a8fc23adc136ff724f39523f"
+  },
+  {
+    "source": "docs/gettingstarted.rst",
+    "local": "references/upstream/docs/gettingstarted.rst",
+    "bytes": 6128,
+    "sha256": "1325fc3b4e0649fe3fc6756318596974ff638510dcd1529fb053d427957da79a"
+  },
+  {
+    "source": "docs/index.rst",
+    "local": "references/upstream/docs/index.rst",
+    "bytes": 1576,
+    "sha256": "4911893149fa5ca132acfa4f91dd1c68a553ef5c5201771424f7425918e3d007"
+  },
+  {
+    "source": "docs/modules.rst",
+    "local": "references/upstream/docs/modules.rst",
+    "bytes": 658,
+    "sha256": "6046bc3f96bdf25fce51d6febd7f6090ef4c1fe7529f44a267d0a66545f56dde"
+  },
+  {
+    "source": "docs/modules/console.rst",
+    "local": "references/upstream/docs/modules/console.rst",
+    "bytes": 1929,
+    "sha256": "a23ec24a79da3b04978910a53fdccdb4b0b308783d6ba87db4f8df6b291b4cc6"
+  },
+  {
+    "source": "docs/modules/cuckoo.rst",
+    "local": "references/upstream/docs/modules/cuckoo.rst",
+    "bytes": 5343,
+    "sha256": "4700195b7cd72da9c2ba32b5622ee15e77476fbd28ca50b226ce76e7b0bf8e40"
+  },
+  {
+    "source": "docs/modules/dotnet.rst",
+    "local": "references/upstream/docs/modules/dotnet.rst",
+    "bytes": 7805,
+    "sha256": "9815f5c2b8639f7c7ef709cdbb3fbb6a8728f89f8045fa2017baa0bbee28af13"
+  },
+  {
+    "source": "docs/modules/elf.rst",
+    "local": "references/upstream/docs/modules/elf.rst",
+    "bytes": 9733,
+    "sha256": "036461a87a702c46ba73b7b132b8f3e7e09e67dfc3dd4bb5c2df237439d5b98c"
+  },
+  {
+    "source": "docs/modules/hash.rst",
+    "local": "references/upstream/docs/modules/hash.rst",
+    "bytes": 2604,
+    "sha256": "71d7f3a90057aadcc036e2f310e0ed77ae5da26e7d7996ff4d0598eef3c5f268"
+  },
+  {
+    "source": "docs/modules/magic.rst",
+    "local": "references/upstream/docs/modules/magic.rst",
+    "bytes": 2032,
+    "sha256": "de79f96f8dd6fda42fb208e75111d59f3cdc4bfb195c8ab0c57b071788f78528"
+  },
+  {
+    "source": "docs/modules/math.rst",
+    "local": "references/upstream/docs/modules/math.rst",
+    "bytes": 6069,
+    "sha256": "02c83f885df36d996704caf06894418dc5044303ba67e629985e3579a84cde9d"
+  },
+  {
+    "source": "docs/modules/pe.rst",
+    "local": "references/upstream/docs/modules/pe.rst",
+    "bytes": 41470,
+    "sha256": "1895d64a22fa6226a4209ea35fa5d06cb6abd33b828831a856f0f1ccc612e882"
+  },
+  {
+    "source": "docs/modules/string.rst",
+    "local": "references/upstream/docs/modules/string.rst",
+    "bytes": 1336,
+    "sha256": "636ba2240a6f29d01c732043aae7ecc8e901ce5d4e81cfd07532ee9118a5ff94"
+  },
+  {
+    "source": "docs/modules/time.rst",
+    "local": "references/upstream/docs/modules/time.rst",
+    "bytes": 315,
+    "sha256": "6b395e64e7dc294a909d27730a71c7633dfd63ffc8fa53d0a66179ba57b4cf62"
+  },
+  {
+    "source": "docs/requirements.txt",
+    "local": "references/upstream/docs/requirements.txt",
+    "bytes": 23,
+    "sha256": "72f7909b6218ad21a7c9c4a7bd024219cad9991920bed6c55758a38f50716425"
+  },
+  {
+    "source": "docs/writingmodules.rst",
+    "local": "references/upstream/docs/writingmodules.rst",
+    "bytes": 32229,
+    "sha256": "33b3506d5fa41c0e87e7b5a3e5c8d33ff7dbee626127d694674d3f975965ea4b"
+  },
+  {
+    "source": "docs/writingrules.rst",
+    "local": "references/upstream/docs/writingrules.rst",
+    "bytes": 59080,
+    "sha256": "832a65db7b5d75aa658c9a2d537ea720f7e97b78397a72e3baa8803f941e645d"
+  },
+  {
+    "source": "docs/yarapython.rst",
+    "local": "references/upstream/docs/yarapython.rst",
+    "bytes": 18200,
+    "sha256": "f23fd941371ecb717a5c73d3d2c58c0470230f0d78280cacb15e1de89f4e0da8"
+  },
+  {
+    "source": "libyara/modules/pb_to_module.rst",
+    "local": "references/upstream/libyara/modules/pb_to_module.rst",
+    "bytes": 992,
+    "sha256": "26217ea207a5194824307b4274c44054fe967c6d4003236d8e0cc13805c64ebe"
+  }
+]

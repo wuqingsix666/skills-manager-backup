@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b009d543-c130-4a1e-92ee-ea9463ff3c41",
+  "path": "skills-extra",
+  "path_key": "skills-extra",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

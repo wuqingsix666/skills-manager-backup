@@ -1,0 +1,4 @@
+interface:
+  display_name: "CHENXI Game Security"
+  short_description: "Game cheat architecture, anti-cheat, integrity, and telemetry"
+  default_prompt: "Use $chenxi-game-security to analyze this cheat or anti-cheat problem and produce defensive validation."

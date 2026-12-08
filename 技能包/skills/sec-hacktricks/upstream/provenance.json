@@ -1,0 +1,20 @@
+{
+  "id": 55,
+  "slug": "sec-hacktricks",
+  "repo": "HackTricks-wiki/hacktricks",
+  "category": "综合知识库",
+  "title": "HackTricks",
+  "url": "https://github.com/HackTricks-wiki/hacktricks",
+  "stars": 12506,
+  "branch": "master",
+  "sha": "c126f596f208771ed8593ecc0698b67afc105072",
+  "commit_date": "2026-10-06T00:51:10Z",
+  "pushed_at": "2026-10-09T04:54:21Z",
+  "archived": false,
+  "license": "NOASSERTION",
+  "description": "Welcome to the page where you will find each trick/technique/whatever I have learnt in CTFs, real life apps, and reading researches and news.",
+  "size_kb": 1007316,
+  "snapshot_date": "2026-10-09",
+  "status": "failed",
+  "error": "[Errno 2] No such file or directory: 'E:\\\\AI-Workspace\\\\Security-Skills-55-20261009\\\\deliverable\\\\Security-Skills-55\\\\skills\\\\sec-hacktricks\\\\references\\\\upstream\\\\src\\\\generic-methodologies-and-resources\\\\basic-forensic-methodology\\\\specific-software-file-type-tricks\\\\structural-file-format-exploit-detection.md'"
+}

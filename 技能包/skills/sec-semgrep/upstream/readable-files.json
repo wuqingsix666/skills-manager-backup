@@ -1,0 +1,2066 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 846,
+    "sha256": "ff80240998d5138be7dfae550e53ed72f4083ae394690bb7225705a73a9e0b83"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 647,
+    "sha256": "89bf03ddc1422de35ce22a19198644e1dafb45228f3d0c44d857ad01aa190e2d"
+  },
+  {
+    "source": ".github/PULL_REQUEST_TEMPLATE/release_pr_template.md",
+    "local": "references/upstream/.github/PULL_REQUEST_TEMPLATE/release_pr_template.md",
+    "bytes": 337,
+    "sha256": "3f940a1c2c5036e50f874921244a0371e221eab261183bb0e5244eba1f52c0e5"
+  },
+  {
+    "source": ".github/pull_request_template.md",
+    "local": "references/upstream/.github/pull_request_template.md",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": ".github/workflows/Makefile",
+    "local": "references/upstream/.github/workflows/Makefile",
+    "bytes": 1616,
+    "sha256": "f3e44c6b1b9beee28574f6e8917a31f3b116985ff072a45dde405e493f0db82d"
+  },
+  {
+    "source": ".github/workflows/README.md",
+    "local": "references/upstream/.github/workflows/README.md",
+    "bytes": 3051,
+    "sha256": "537c03ea668d77a9119a926c1281ab0a857816a78652f2453b0e2775ba42799d"
+  },
+  {
+    "source": ".gitmodules",
+    "local": "references/upstream/.gitmodules",
+    "bytes": 122,
+    "sha256": "495f08433c8ce76ddce3dc6d6e3443f4af775c5fe2dddd2a0059ebc4a93e30a0"
+  },
+  {
+    "source": ".pre-commit-config.yaml",
+    "local": "references/upstream/.pre-commit-config.yaml",
+    "bytes": 13952,
+    "sha256": "86e643df9171b726deb3ec3c4f9cf8f7fd3afdb1d7329f776f50f7d776357299"
+  },
+  {
+    "source": ".pre-commit-hooks.yaml",
+    "local": "references/upstream/.pre-commit-hooks.yaml",
+    "bytes": 2082,
+    "sha256": "1ac85aad78d9e81d47107f110e87ce38bdb4ed8b0306b9486289600f878cfe85"
+  },
+  {
+    "source": "AGENTS.md",
+    "local": "references/upstream/AGENTS.md",
+    "bytes": 8904,
+    "sha256": "5a6ca6826fb0f5c6e5970d4ad530d404d525db0638eaa61489c84202184c2abd"
+  },
+  {
+    "source": "CHANGELOG.md",
+    "local": "references/upstream/CHANGELOG.md",
+    "bytes": 438361,
+    "sha256": "06b63eae268d083be86b74565c4db8dd72389bb4fa773f92027f71ed89be803e"
+  },
+  {
+    "source": "CLAUDE.md",
+    "local": "references/upstream/CLAUDE.md",
+    "bytes": 11,
+    "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+  },
+  {
+    "source": "CODE_OF_CONDUCT.md",
+    "local": "references/upstream/CODE_OF_CONDUCT.md",
+    "bytes": 5470,
+    "sha256": "5b1b52a99ec67a4bee78bec3b12a987c31ec559d5c30dac235348accb4c957b4"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 1282,
+    "sha256": "99e16d07333c4b43dd2365153b172c07a9589a053a2ba0ad02f649725e0a3df4"
+  },
+  {
+    "source": "COPYRIGHT",
+    "local": "references/upstream/COPYRIGHT",
+    "bytes": 694,
+    "sha256": "0f90eaca8e598c6c67a6cda7beb4470518fb2dababc996b3898344d380769aca"
+  },
+  {
+    "source": "Dockerfile",
+    "local": "references/upstream/Dockerfile",
+    "bytes": 20142,
+    "sha256": "3e652845bad6453f4583c843be19cc883fc44a995d53830903ab0127da35c981"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 26526,
+    "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+  },
+  {
+    "source": "Makefile",
+    "local": "references/upstream/Makefile",
+    "bytes": 20132,
+    "sha256": "bf055bf7d971be61fcb56228ec7fb5f4ea8efb3e3459f434c6f3a72c60e24aac"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 20250,
+    "sha256": "cb039cfdcd7f53d69a1e3ac960113a02b9803885f069e6bb299f91b88d78b064"
+  },
+  {
+    "source": "SECURITY.md",
+    "local": "references/upstream/SECURITY.md",
+    "bytes": 367,
+    "sha256": "a5c628a7811cb5118f8a58e1bbe53771913b4ddd129cbcf53edb969c69c8777f"
+  },
+  {
+    "source": "changelog.d/README",
+    "local": "references/upstream/changelog.d/README",
+    "bytes": 205,
+    "sha256": "1a23c0009da2c89ef3a4a809971f7fb29dc9c41c1d26eca07f90984d05e24c94"
+  },
+  {
+    "source": "cli/LICENSE",
+    "local": "references/upstream/cli/LICENSE",
+    "bytes": 10,
+    "sha256": "1e881ecf2862d01e6e5bc2b861e46886d2a6fb01499c0c508a209a7271b13cf2"
+  },
+  {
+    "source": "cli/Makefile",
+    "local": "references/upstream/cli/Makefile",
+    "bytes": 7300,
+    "sha256": "ec107e5f95bda9d87b31cd059690d8ffd1347a9258ce0508e9a3e864bd7c5100"
+  },
+  {
+    "source": "cli/README.md",
+    "local": "references/upstream/cli/README.md",
+    "bytes": 12,
+    "sha256": "dbcc210d7f4962499db6d4cfa18658e26d05ee700c962a811cac911f095e22fd"
+  },
+  {
+    "source": "cli/pyproject.toml",
+    "local": "references/upstream/cli/pyproject.toml",
+    "bytes": 5658,
+    "sha256": "3b8f1b293b9732e27c82a945ca86746fa905f9c8dd720c5dbbb2b2595a3412f2"
+  },
+  {
+    "source": "cli/src/semdep/external/packaging/LICENSE",
+    "local": "references/upstream/cli/src/semdep/external/packaging/LICENSE",
+    "bytes": 197,
+    "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+  },
+  {
+    "source": "cli/src/semdep/external/packaging/LICENSE.APACHE",
+    "local": "references/upstream/cli/src/semdep/external/packaging/LICENSE.APACHE",
+    "bytes": 10174,
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+  },
+  {
+    "source": "cli/src/semdep/external/packaging/LICENSE.BSD",
+    "local": "references/upstream/cli/src/semdep/external/packaging/LICENSE.BSD",
+    "bytes": 1344,
+    "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+  },
+  {
+    "source": "cli/src/semdep/external/packaging/README",
+    "local": "references/upstream/cli/src/semdep/external/packaging/README",
+    "bytes": 155,
+    "sha256": "2cb77d77f4be6997caede9726728a5f8da3b279a120c8c006f951b566c1746de"
+  },
+  {
+    "source": "cli/src/semdep/external/parsy/LICENSE",
+    "local": "references/upstream/cli/src/semdep/external/parsy/LICENSE",
+    "bytes": 1132,
+    "sha256": "3cd274c6ec7873e4f03693145819ec1fb82768d1386b7c59b4ff194c79853e06"
+  },
+  {
+    "source": "cli/src/semdep/external/parsy/README.rst",
+    "local": "references/upstream/cli/src/semdep/external/parsy/README.rst",
+    "bytes": 2264,
+    "sha256": "4000ca35866be706cfc9087e55d070d99cda696393266bcbe3e0bf5a555ba22e"
+  },
+  {
+    "source": "cli/src/semdep/external/parsy/VENDOR_README.md",
+    "local": "references/upstream/cli/src/semdep/external/parsy/VENDOR_README.md",
+    "bytes": 798,
+    "sha256": "9f8571bd5be29ff0a210b5cf66725f0703c0ae80307b0119efcf4d2d05e1707f"
+  },
+  {
+    "source": "cli/src/semgrep/__main__.py",
+    "local": "references/upstream/cli/src/semgrep/__main__.py",
+    "bytes": 224,
+    "sha256": "0ba6377b02ea76236457d9aa138fa7670116fc2117c0f31fcdfbe296eb8b7e4a"
+  },
+  {
+    "source": "cli/src/semgrep/cli.py",
+    "local": "references/upstream/cli/src/semgrep/cli.py",
+    "bytes": 3295,
+    "sha256": "e042db904d372ac94bb9add8c0dba9fcf79ccb5b374c80475b3b95974c3f2050"
+  },
+  {
+    "source": "cli/src/semgrep/commands/__init__.py",
+    "local": "references/upstream/cli/src/semgrep/commands/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "cli/src/semgrep/commands/ci.py",
+    "local": "references/upstream/cli/src/semgrep/commands/ci.py",
+    "bytes": 59579,
+    "sha256": "6980ee3e48e914822a6e98fa31b5662a3278e1b92cf1b8e37dd3b169ef0df62d"
+  },
+  {
+    "source": "cli/src/semgrep/commands/install.py",
+    "local": "references/upstream/cli/src/semgrep/commands/install.py",
+    "bytes": 10735,
+    "sha256": "a3eb31e521f74089af4ba4864f57bda98b1559e98ec201e8aad5e12820cd8e80"
+  },
+  {
+    "source": "cli/src/semgrep/commands/login.py",
+    "local": "references/upstream/cli/src/semgrep/commands/login.py",
+    "bytes": 5740,
+    "sha256": "1ec46a3a02f54a7454844bb362fc303916c1003f2d2764f543472a72fa02b35d"
+  },
+  {
+    "source": "cli/src/semgrep/commands/mcp.py",
+    "local": "references/upstream/cli/src/semgrep/commands/mcp.py",
+    "bytes": 7135,
+    "sha256": "d0c68d73aa3824cba3576fc4f3ae4b7e26350d3ab47b3b57e0e723404ee3f36b"
+  },
+  {
+    "source": "cli/src/semgrep/commands/publish.py",
+    "local": "references/upstream/cli/src/semgrep/commands/publish.py",
+    "bytes": 7649,
+    "sha256": "36b166c2ef94e94b216028f4c1c9db61872178e3c1f2d0aecb5dbdbb3efe70f9"
+  },
+  {
+    "source": "cli/src/semgrep/commands/scan.py",
+    "local": "references/upstream/cli/src/semgrep/commands/scan.py",
+    "bytes": 42031,
+    "sha256": "b618d654d2a3baa421a34d7c5fdaf5e0142c3bf81ec5b407d617860132d94cc0"
+  },
+  {
+    "source": "cli/src/semgrep/commands/wrapper.py",
+    "local": "references/upstream/cli/src/semgrep/commands/wrapper.py",
+    "bytes": 2967,
+    "sha256": "8e7f9cc1a0c097c79ea2d1c55a0e3f3b89eef16728915b76e308e76290291350"
+  },
+  {
+    "source": "cli/src/semgrep/console_scripts/entrypoint.py",
+    "local": "references/upstream/cli/src/semgrep/console_scripts/entrypoint.py",
+    "bytes": 13266,
+    "sha256": "1aeff91a2df3be5c88c2096c0200f1e4bbc70f8e37df1c9aa08acbc7031c9b0c"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/README.md",
+    "local": "references/upstream/cli/src/semgrep/mcp/README.md",
+    "bytes": 15803,
+    "sha256": "a0593c89122396e3825df6c7c89cfd928551d1ec98aeef248cb57d7d5e3dc078"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/__init__.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/hooks/__init__.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/hooks/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/hooks/inject_secure_defaults.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/hooks/inject_secure_defaults.py",
+    "bytes": 7425,
+    "sha256": "ffcbc7b1fd7558910fe19bc9e18e8e4bc2eb25512843b2371f17e7c009f605d3"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/hooks/post_tool.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/hooks/post_tool.py",
+    "bytes": 7040,
+    "sha256": "1b079cc7604b6ea878bb700fa359e9db6823f3d6c8509639a668668e93df89d7"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/hooks/settings.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/hooks/settings.py",
+    "bytes": 2967,
+    "sha256": "b6d15eb4018f50bb94a99d7ca29b5c7fed226a6852907dbc19ef87de5ab8005a"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/hooks/stop.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/hooks/stop.py",
+    "bytes": 8774,
+    "sha256": "52e12690da0a95499ee90a87237ddeb8db57a43caa4cc246b1f830b3d51951d3"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/hooks/supply_chain.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/hooks/supply_chain.py",
+    "bytes": 6255,
+    "sha256": "bdd39bb2b39db1113140a3368a298ff0ecd0439d7ebab7a57d7b32371244eb3d"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/models.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/models.py",
+    "bytes": 6752,
+    "sha256": "aba93f9862fbe520aac420aacc43708e4d2eaefe37812cb4df12e736cad4dd0d"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/semgrep.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/semgrep.py",
+    "bytes": 8596,
+    "sha256": "b57857983262ef8517b1a3284ee8a6f2d7327f312339f6b3967049fbd23e3665"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/semgrep_context.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/semgrep_context.py",
+    "bytes": 4554,
+    "sha256": "5676a40fef2a429369105a44ba0f38808591acbe50c77dfe8bbc81069f6a0094"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/server.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/server.py",
+    "bytes": 51979,
+    "sha256": "8a54ebbf67bd781020a27be0225f134b1c106d9035531a576f8c52af8d770809"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/utilities/__init__.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/utilities/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/utilities/token_verifier.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/utilities/token_verifier.py",
+    "bytes": 3265,
+    "sha256": "d5d4c4c15b96e32a3ffaedf8f9ca6fd86d3183491b5e57757d4e57aef298c59a"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/utilities/tracing.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/utilities/tracing.py",
+    "bytes": 13459,
+    "sha256": "11967625bf68fd01a7a2ba87f4c5462efa7aaea8c1868d971fb6a1313ba744d7"
+  },
+  {
+    "source": "cli/src/semgrep/mcp/utilities/utils.py",
+    "local": "references/upstream/cli/src/semgrep/mcp/utilities/utils.py",
+    "bytes": 14827,
+    "sha256": "b7b2ddbc4b5f358e43e694b85acc1980cabb0919d157e0adc279af5615306fc5"
+  },
+  {
+    "source": "cli/src/semgrep/semgrep_interfaces/.github/pull_request_template.md",
+    "local": "references/upstream/cli/src/semgrep/semgrep_interfaces/.github/pull_request_template.md",
+    "bytes": 121,
+    "sha256": "2853efc4079faaa88029c4140ab61dd55fe08a28ce87ad0c4e6ca86849abd37f"
+  },
+  {
+    "source": "cli/src/semgrep/semgrep_interfaces/LICENSE",
+    "local": "references/upstream/cli/src/semgrep/semgrep_interfaces/LICENSE",
+    "bytes": 27273,
+    "sha256": "7411dc31e3b709d4d82e1d10f0ed966a232cd0034779eef16a6cf81ca575f35a"
+  },
+  {
+    "source": "cli/src/semgrep/semgrep_interfaces/Makefile",
+    "local": "references/upstream/cli/src/semgrep/semgrep_interfaces/Makefile",
+    "bytes": 3484,
+    "sha256": "bbd92831cfee5d9e8ac7c71fb86f5ac18d162e055876242e0751b17f8d5c00c7"
+  },
+  {
+    "source": "cli/src/semgrep/semgrep_interfaces/NOTICE",
+    "local": "references/upstream/cli/src/semgrep/semgrep_interfaces/NOTICE",
+    "bytes": 602,
+    "sha256": "4342a1347a3866578dc93291c383c039a14b76739bb7c925afe0fbd1a4dce751"
+  },
+  {
+    "source": "cli/src/semgrep/semgrep_interfaces/README.md",
+    "local": "references/upstream/cli/src/semgrep/semgrep_interfaces/README.md",
+    "bytes": 2069,
+    "sha256": "48e732b502d33394dfa33d815306480ea45758922c9ec56dbe354cede0664991"
+  },
+  {
+    "source": "cli/src/semgrep/semgrep_interfaces/scripts/jsonschema2protobuf.py",
+    "local": "references/upstream/cli/src/semgrep/semgrep_interfaces/scripts/jsonschema2protobuf.py",
+    "bytes": 7126,
+    "sha256": "fbc11ce579406056fd327113608cdc71334c9b27222332653f15dbfa43451db6"
+  },
+  {
+    "source": "cli/src/semgrep/semgrep_interfaces/scripts/validate.py",
+    "local": "references/upstream/cli/src/semgrep/semgrep_interfaces/scripts/validate.py",
+    "bytes": 2250,
+    "sha256": "9d34e1aed84a98cd661b44b61028dc32690e89fd99d6762d09eda9a485565dc2"
+  },
+  {
+    "source": "cli/tests/README.md",
+    "local": "references/upstream/cli/tests/README.md",
+    "bytes": 3315,
+    "sha256": "99571f43dad7fb028929276995149f6a803aeef78e4ee4eaa00e516143561b7e"
+  },
+  {
+    "source": "cli/tests/default/e2e-other/readme.txt",
+    "local": "references/upstream/cli/tests/default/e2e-other/readme.txt",
+    "bytes": 133,
+    "sha256": "9777eb32787b513eac12ae793bad6ea43d96aa2235c9858485c7d7fb6d3e3616"
+  },
+  {
+    "source": "cli/tests/default/e2e/snapshots/test_test/test_cli_test_from_entrypoint/output.txt",
+    "local": "references/upstream/cli/tests/default/e2e/snapshots/test_test/test_cli_test_from_entrypoint/output.txt",
+    "bytes": 52,
+    "sha256": "ecb80a905ea8f431bc5830e0d08c25be311b63060a8c229f21f0855309cf2eff"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/aliengrep/dockerfile",
+    "local": "references/upstream/cli/tests/default/e2e/targets/aliengrep/dockerfile",
+    "bytes": 128,
+    "sha256": "7146793aae126f8e8a412e47bc1e7aaa82df72eb5927071ec5aeccd902e6c7a4"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/aliengrep/markdown.md",
+    "local": "references/upstream/cli/tests/default/e2e/targets/aliengrep/markdown.md",
+    "bytes": 11538,
+    "sha256": "1b01596d0e6b7c9347a95bd03953e3cdffc0317676652c18c8586c46e29a305b"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/basic/README.md",
+    "local": "references/upstream/cli/tests/default/e2e/targets/basic/README.md",
+    "bytes": 136,
+    "sha256": "e456da5c47d11847b00cc601108a6aec93401f21a8d2f83767251ba3c0bbeebd"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/ansi/package.json",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/ansi/package.json",
+    "bytes": 160,
+    "sha256": "3105887427063c939ff70c4ec22d3dec87c6fdd777d2c78f0692a9f9d24de74f"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/dependency_path_deep/package.json",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/dependency_path_deep/package.json",
+    "bytes": 112,
+    "sha256": "ea798bc719a6b43a106493ccc3985ecfb125718fab719dab8f91bb2276f69dcd"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/go/go.mod",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/go/go.mod",
+    "bytes": 1681,
+    "sha256": "39db8a6e9478139f63c491ae1aa5a987aa05b5ca0be963187b0454feee7911cb"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/go_multi_newline/go.mod",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/go_multi_newline/go.mod",
+    "bytes": 1704,
+    "sha256": "8561b0fc2a7bc729b579898c46051f5854004a32ccda9c7bef7a293c4674c18a"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/go_tool_section/go.mod",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/go_tool_section/go.mod",
+    "bytes": 247,
+    "sha256": "c1401c08738a568b509892e520d02595f8aafe6304b8aac8c18bdf1394aebaeb"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/go_toolchain/go.mod",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/go_toolchain/go.mod",
+    "bytes": 1701,
+    "sha256": "69ca8bd73b42c81879085d76c26704f3e3113d686ccebb4980b6b8487de4100f"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/manifest_parse_error/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/manifest_parse_error/pyproject.toml",
+    "bytes": 392,
+    "sha256": "dd15f986b81690f6dd2edd8f9902c15946752ec14fba368d1fc4e7ee27cfe429"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/go/parens-in-comments/go.mod",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/go/parens-in-comments/go.mod",
+    "bytes": 2279,
+    "sha256": "61001a48dd5896b45498d0302c6b7b23086bfc87055f52f4c5cbca59ed24bd49"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/bare-then-pinned/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/bare-then-pinned/requirements.txt",
+    "bytes": 156,
+    "sha256": "17ec40eaae86a29cb573670acf208c399d795a7091e88e14ea8c493264703992"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/empty/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/empty/requirements.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/file-format-example/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/file-format-example/requirements.txt",
+    "bytes": 988,
+    "sha256": "493e90d432fdb5fd1e097214e6cfac496a31b158184059c96343e9c34b2a1b67"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/multiple-packages-constrained/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/multiple-packages-constrained/requirements.txt",
+    "bytes": 693,
+    "sha256": "a40d466406e1ce21947a55b189e40e9ef90e2bfe4a06945973dd5f1c88bb7f7d"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/multiple-packages-mixed/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/multiple-packages-mixed/requirements.txt",
+    "bytes": 91,
+    "sha256": "126e3c1ee94b0790ff3376edb49e282e54195c2ea25b8f56fe350e529f6f7b3b"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/non-normalized-names/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/non-normalized-names/requirements.txt",
+    "bytes": 119,
+    "sha256": "0dc7ad421ba4739570863c111a7a05a6435fb6cbaaed951471e2caefe0ad7096"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/one-package-constrained/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/one-package-constrained/requirements.txt",
+    "bytes": 151,
+    "sha256": "3bab5bca92cbb2df8cd1b13ab5dfa4b89e0c59dd3ed7d82a3e3e1494d1990580"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/one-package-unconstrained/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/one-package-unconstrained/requirements.txt",
+    "bytes": 6,
+    "sha256": "76f8bae45e807865955344c1a58882d38c8ceb4f855f58091642b7d48290af97"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/only-comments/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/only-comments/requirements.txt",
+    "bytes": 30,
+    "sha256": "6b50103c5b4516174fe21b20cdf2ebc9c1810b5c7884d0bc517a0c870556a82e"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/with-added-support/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/osv_parsing/requirements/with-added-support/requirements.txt",
+    "bytes": 40,
+    "sha256": "8e38b22a10b268b05e3fd53b36ecc0c1bae63bd631c12d3f7cee570a074b8b4e"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/poetry/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/poetry/pyproject.toml",
+    "bytes": 331,
+    "sha256": "fec5012d733fb15ee542ddf01ea67a7bada814eceb7c6ae7625765e564e74c59"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/poetry_comments/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/poetry_comments/pyproject.toml",
+    "bytes": 636,
+    "sha256": "4d1b41e0f69c59ee6af35469cd1e70252d8d9c7722a2fdfa70fd03ecaeb2a633"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/poetry_empty_table/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/poetry_empty_table/pyproject.toml",
+    "bytes": 384,
+    "sha256": "c3dee5c0189cc6a47525e775733fff7da3204f1dc442cd950c6cb00299c38c10"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/poetry_quoted_key/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/poetry_quoted_key/pyproject.toml",
+    "bytes": 234,
+    "sha256": "e91c5f62d2369cd9cbd778b75ee79866af7e1f301bdb9827146d524b253e7163"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/poetry_trailing_newlines/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/poetry_trailing_newlines/pyproject.toml",
+    "bytes": 1016,
+    "sha256": "0c7469ab330add4100d1931d5b2fff3ca2b657b33d4cc5236483387b550ef6a6"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/poetry_with_arbitrary_starting_comment/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/poetry_with_arbitrary_starting_comment/pyproject.toml",
+    "bytes": 234,
+    "sha256": "e91c5f62d2369cd9cbd778b75ee79866af7e1f301bdb9827146d524b253e7163"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/poetry_with_uppercase_package_name/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/poetry_with_uppercase_package_name/pyproject.toml",
+    "bytes": 332,
+    "sha256": "243165f9993f98287a79825905cf9957fafa9a1255d56239e7aecda22143617f"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles/requirements.txt",
+    "bytes": 3261,
+    "sha256": "1572c8ea49c89386df8d0dd6eb6b9169792b94c6c6fdea1d6640ac3e7a55ac00"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_dep_dupes/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_dep_dupes/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_dep_dupes_no_src/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_dep_dupes_no_src/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_no_src/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_no_src/requirements.txt",
+    "bytes": 3261,
+    "sha256": "1572c8ea49c89386df8d0dd6eb6b9169792b94c6c6fdea1d6640ac3e7a55ac00"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_similar_deps/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_multiple_lockfiles_similar_deps/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested/a/b/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested/a/b/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested/requirements.txt",
+    "bytes": 3261,
+    "sha256": "1572c8ea49c89386df8d0dd6eb6b9169792b94c6c6fdea1d6640ac3e7a55ac00"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested_dep_dupes/a/b/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested_dep_dupes/a/b/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested_dep_dupes/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested_dep_dupes/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested_folder/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested_folder/requirements.txt",
+    "bytes": 3261,
+    "sha256": "1572c8ea49c89386df8d0dd6eb6b9169792b94c6c6fdea1d6640ac3e7a55ac00"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested_folder_dep_dupes/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested_folder_dep_dupes/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested_folder_no_src/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested_folder_no_src/requirements.txt",
+    "bytes": 3261,
+    "sha256": "1572c8ea49c89386df8d0dd6eb6b9169792b94c6c6fdea1d6640ac3e7a55ac00"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested_no_src/a/b/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested_no_src/a/b/requirements.txt",
+    "bytes": 3292,
+    "sha256": "651ba9747e9fd26457c6bfc95cd5c6bd358de94588a034e0745b4e2259745f38"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_nested_no_src/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_nested_no_src/requirements.txt",
+    "bytes": 3261,
+    "sha256": "1572c8ea49c89386df8d0dd6eb6b9169792b94c6c6fdea1d6640ac3e7a55ac00"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/requirements_with_uppercase_package_name/requirements.txt",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/requirements_with_uppercase_package_name/requirements.txt",
+    "bytes": 3293,
+    "sha256": "51fb2dee7212ccc2bec154cdcb267acd37e798ceb28c23ce6288742499394ead"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/unreachable_multiple_copies/package.json",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/unreachable_multiple_copies/package.json",
+    "bytes": 131,
+    "sha256": "9688ba7c921aac1beef4bcf08278a4cfe179eb0d53cfb1faa7d386136e4242fb"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/uv/README.md",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/uv/README.md",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/uv/pyproject.toml",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/uv/pyproject.toml",
+    "bytes": 169,
+    "sha256": "e1fffbe4422557f24d2a1b46e8366bd61a8ad494739f961e8be9ffb914fee33a"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/dependency_aware/yarn2/package.json",
+    "local": "references/upstream/cli/tests/default/e2e/targets/dependency_aware/yarn2/package.json",
+    "bytes": 130,
+    "sha256": "cf0ea5edf9194f3dead57fd04ca6c3a30a236e82fa77caca430f7f89ba5df043"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/permissions/README",
+    "local": "references/upstream/cli/tests/default/e2e/targets/permissions/README",
+    "bytes": 115,
+    "sha256": "595f75b638637cc9d8022d1a9fd874d7245b9725efdb9e188ba720ea8c8febd8"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/spacegrep/dockerfile",
+    "local": "references/upstream/cli/tests/default/e2e/targets/spacegrep/dockerfile",
+    "bytes": 128,
+    "sha256": "7146793aae126f8e8a412e47bc1e7aaa82df72eb5927071ec5aeccd902e6c7a4"
+  },
+  {
+    "source": "cli/tests/default/e2e/targets/spacegrep/markdown.md",
+    "local": "references/upstream/cli/tests/default/e2e/targets/spacegrep/markdown.md",
+    "bytes": 11538,
+    "sha256": "1b01596d0e6b7c9347a95bd03953e3cdffc0317676652c18c8586c46e29a305b"
+  },
+  {
+    "source": "cli/tests/default/mcp/conftest.py",
+    "local": "references/upstream/cli/tests/default/mcp/conftest.py",
+    "bytes": 1226,
+    "sha256": "4ad17a8da3d05e1930d0d4123923280559c67568975b642281a951920e5afffb"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_create_temp_files.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_create_temp_files.py",
+    "bytes": 5090,
+    "sha256": "626bc0e6a35f569149168701b102245ba7eb14a2848990c98bab168194dce065"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_findings_filter.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_findings_filter.py",
+    "bytes": 1933,
+    "sha256": "406df98ebb0b2caa3b45b79cda832513dc3bf4ef064ee267ddb102082aa3eccd"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_local_scan.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_local_scan.py",
+    "bytes": 2614,
+    "sha256": "903f9d0d2c95e8814f4be65ad5f0be869921bd6dd70a1cb7be397248e00ffdad"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_metrics_off.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_metrics_off.py",
+    "bytes": 2654,
+    "sha256": "d609c9e7092a300a093d3d641f81dbafa28aa3ffcf81c5b712266b57a8e7a936"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_semgrep_findings.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_semgrep_findings.py",
+    "bytes": 2461,
+    "sha256": "0f5e41bd153e874f1532ef427070e0f935acca8e2b22f6964ff7a0e1d6dcc601"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_stdio_client.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_stdio_client.py",
+    "bytes": 2740,
+    "sha256": "bcb2010ec668c1e6b438a58b630d713594eda462fc39cfaa7287a6746916e602"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_streamable_client.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_streamable_client.py",
+    "bytes": 4781,
+    "sha256": "5df0eeb3d3ec66e2477a743732dd62a1e3acdf05138a894fda5b3f3f9da93d35"
+  },
+  {
+    "source": "cli/tests/default/mcp/test_supply_chain_hook.py",
+    "local": "references/upstream/cli/tests/default/mcp/test_supply_chain_hook.py",
+    "bytes": 8885,
+    "sha256": "43808f006ec20231c820ea300de8974a50259550ae4176ac22a386d53feb23ac"
+  },
+  {
+    "source": "cli/tests/performance/targets_perf_sca/100k/go.mod",
+    "local": "references/upstream/cli/tests/performance/targets_perf_sca/100k/go.mod",
+    "bytes": 2120001,
+    "sha256": "0c33601109b29f3f6222685ac88a0716801fc303153f74b0bcfe04d50fc4a170"
+  },
+  {
+    "source": "cli/tests/performance/targets_perf_sca/10k/go.mod",
+    "local": "references/upstream/cli/tests/performance/targets_perf_sca/10k/go.mod",
+    "bytes": 212001,
+    "sha256": "f890f5da936e736ce1d9dce17a43f3530cdf88fc693c236276025668633f0d46"
+  },
+  {
+    "source": "cli/tests/performance/targets_perf_sca/10k/requirements.txt",
+    "local": "references/upstream/cli/tests/performance/targets_perf_sca/10k/requirements.txt",
+    "bytes": 845471,
+    "sha256": "e5c1ed3ebf94f5285eb8953ad8c5181eec2b524f97405f50d6ba14da9113d8f6"
+  },
+  {
+    "source": "cli/tests/performance/targets_perf_sca/50k/go.mod",
+    "local": "references/upstream/cli/tests/performance/targets_perf_sca/50k/go.mod",
+    "bytes": 212001,
+    "sha256": "f890f5da936e736ce1d9dce17a43f3530cdf88fc693c236276025668633f0d46"
+  },
+  {
+    "source": "cli/tests/performance/targets_perf_sca/50k/requirements.txt",
+    "local": "references/upstream/cli/tests/performance/targets_perf_sca/50k/requirements.txt",
+    "bytes": 4238719,
+    "sha256": "a7738b67ab74c0f5bb3057191563d7865b46d7688a210e77ba4e4cf13deb8a6d"
+  },
+  {
+    "source": "cli/tests/performance/targets_perf_sca/readme.txt",
+    "local": "references/upstream/cli/tests/performance/targets_perf_sca/readme.txt",
+    "bytes": 258,
+    "sha256": "494a90b0e9303e3373bf7210d7a2ce1916d866f7baf39514a0a1c3cf7a1ded9b"
+  },
+  {
+    "source": "depot.json",
+    "local": "references/upstream/depot.json",
+    "bytes": 20,
+    "sha256": "4b20159d45f5cfed2c296cd021056c63fa8fbcfedce9b2cf4322b626d79b09ad"
+  },
+  {
+    "source": "languages/bash/tree-sitter/semgrep-bash/fyi/semgrep-grammars/src/tree-sitter-bash/LICENSE",
+    "local": "references/upstream/languages/bash/tree-sitter/semgrep-bash/fyi/semgrep-grammars/src/tree-sitter-bash/LICENSE",
+    "bytes": 1080,
+    "sha256": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559"
+  },
+  {
+    "source": "languages/cairo/tree-sitter/semgrep-cairo/fyi/semgrep-grammars/src/tree-sitter-cairo/LICENSE",
+    "local": "references/upstream/languages/cairo/tree-sitter/semgrep-cairo/fyi/semgrep-grammars/src/tree-sitter-cairo/LICENSE",
+    "bytes": 1078,
+    "sha256": "8d3357eb340bd8990065d98297ff6f08f8e654112291759114f9d5224564c8c1"
+  },
+  {
+    "source": "languages/circom/tree-sitter/semgrep-circom/fyi/semgrep-grammars/src/tree-sitter-circom/LICENSE",
+    "local": "references/upstream/languages/circom/tree-sitter/semgrep-circom/fyi/semgrep-grammars/src/tree-sitter-circom/LICENSE",
+    "bytes": 1065,
+    "sha256": "5e1dce38f9a807bee612af757c4e70aae69aa4f3c52938310c12ef1bbc92038b"
+  },
+  {
+    "source": "languages/cpp/menhir/copyright.txt",
+    "local": "references/upstream/languages/cpp/menhir/copyright.txt",
+    "bytes": 676,
+    "sha256": "63f88859403ff0866f5884278c78395e04bc4a3f88a5456d1f1677ce6506e9ff"
+  },
+  {
+    "source": "languages/cpp/menhir/license.txt",
+    "local": "references/upstream/languages/cpp/menhir/license.txt",
+    "bytes": 27438,
+    "sha256": "360a184cf3ae270fe7c328addc89768925a445ca255852a82a20d57a26749862"
+  },
+  {
+    "source": "languages/cpp/tree-sitter/semgrep-cpp/fyi/semgrep-grammars/src/tree-sitter-c/LICENSE",
+    "local": "references/upstream/languages/cpp/tree-sitter/semgrep-cpp/fyi/semgrep-grammars/src/tree-sitter-c/LICENSE",
+    "bytes": 1080,
+    "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+  },
+  {
+    "source": "languages/cpp/tree-sitter/semgrep-cpp/fyi/semgrep-grammars/src/tree-sitter-cpp/LICENSE",
+    "local": "references/upstream/languages/cpp/tree-sitter/semgrep-cpp/fyi/semgrep-grammars/src/tree-sitter-cpp/LICENSE",
+    "bytes": 1080,
+    "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+  },
+  {
+    "source": "languages/csharp/tree-sitter/semgrep-c-sharp/fyi/semgrep-grammars/src/tree-sitter-c-sharp/LICENSE",
+    "local": "references/upstream/languages/csharp/tree-sitter/semgrep-c-sharp/fyi/semgrep-grammars/src/tree-sitter-c-sharp/LICENSE",
+    "bytes": 1118,
+    "sha256": "d4df07bcd39ce18e53b903c724e6f309e49e32fda391a3bdff33c666b62024fd"
+  },
+  {
+    "source": "languages/dart/tree-sitter/semgrep-dart/fyi/semgrep-grammars/src/tree-sitter-dart/LICENSE",
+    "local": "references/upstream/languages/dart/tree-sitter/semgrep-dart/fyi/semgrep-grammars/src/tree-sitter-dart/LICENSE",
+    "bytes": 1071,
+    "sha256": "d270cb3a4985d75033bd77d875ccebff1d66e32788a3f727891e28d76132dd46"
+  },
+  {
+    "source": "languages/dockerfile/tree-sitter/semgrep-dockerfile/fyi/semgrep-grammars/src/tree-sitter-dockerfile/LICENSE",
+    "local": "references/upstream/languages/dockerfile/tree-sitter/semgrep-dockerfile/fyi/semgrep-grammars/src/tree-sitter-dockerfile/LICENSE",
+    "bytes": 1080,
+    "sha256": "806b8fcd19c1cdf23e178eb25942acc844a38669e36b2c896c7baf5f8bcecbb4"
+  },
+  {
+    "source": "languages/fga/tree-sitter/semgrep-fga/fyi/semgrep-grammars/src/tree-sitter-fga/LICENSE",
+    "local": "references/upstream/languages/fga/tree-sitter/semgrep-fga/fyi/semgrep-grammars/src/tree-sitter-fga/LICENSE",
+    "bytes": 1071,
+    "sha256": "c0bc0ac77d39d027f1e87537ac407a7366971d17f7488c44731963fb5f1eb97b"
+  },
+  {
+    "source": "languages/go/tree-sitter/semgrep-go/fyi/semgrep-grammars/src/tree-sitter-go/LICENSE",
+    "local": "references/upstream/languages/go/tree-sitter/semgrep-go/fyi/semgrep-grammars/src/tree-sitter-go/LICENSE",
+    "bytes": 1080,
+    "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+  },
+  {
+    "source": "languages/hack/tree-sitter/semgrep-hack/fyi/semgrep-grammars/src/tree-sitter-hack/LICENSE",
+    "local": "references/upstream/languages/hack/tree-sitter/semgrep-hack/fyi/semgrep-grammars/src/tree-sitter-hack/LICENSE",
+    "bytes": 1086,
+    "sha256": "d88e9715fa7c7370af0edbae53428cb62a3a597229eebb45fc73b0b8f567d390"
+  },
+  {
+    "source": "languages/html/tree-sitter/semgrep-html/fyi/semgrep-grammars/src/tree-sitter-html/LICENSE",
+    "local": "references/upstream/languages/html/tree-sitter/semgrep-html/fyi/semgrep-grammars/src/tree-sitter-html/LICENSE",
+    "bytes": 1080,
+    "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+  },
+  {
+    "source": "languages/java/tree-sitter/semgrep-java/fyi/semgrep-grammars/src/tree-sitter-java/LICENSE",
+    "local": "references/upstream/languages/java/tree-sitter/semgrep-java/fyi/semgrep-grammars/src/tree-sitter-java/LICENSE",
+    "bytes": 1069,
+    "sha256": "52ed137b039cd9c46409bc22e89938af911c95b157feae2d040b51e6084369a7"
+  },
+  {
+    "source": "languages/javascript/menhir/copyright.txt",
+    "local": "references/upstream/languages/javascript/menhir/copyright.txt",
+    "bytes": 763,
+    "sha256": "f32253f3828ddf8d6d721d5be0b4b418cbf987e3d96bf55d8f1b052f11760e7b"
+  },
+  {
+    "source": "languages/javascript/menhir/license.txt",
+    "local": "references/upstream/languages/javascript/menhir/license.txt",
+    "bytes": 27438,
+    "sha256": "360a184cf3ae270fe7c328addc89768925a445ca255852a82a20d57a26749862"
+  },
+  {
+    "source": "languages/jsonnet/tree-sitter/semgrep-jsonnet/fyi/semgrep-grammars/src/tree-sitter-jsonnet/LICENSE",
+    "local": "references/upstream/languages/jsonnet/tree-sitter/semgrep-jsonnet/fyi/semgrep-grammars/src/tree-sitter-jsonnet/LICENSE",
+    "bytes": 1068,
+    "sha256": "9255998527012c182050a5bdb9ce619176f96bbeb2a056c3ba939011f85da611"
+  },
+  {
+    "source": "languages/julia/tree-sitter/semgrep-julia/fyi/semgrep-grammars/src/tree-sitter-julia/LICENSE",
+    "local": "references/upstream/languages/julia/tree-sitter/semgrep-julia/fyi/semgrep-grammars/src/tree-sitter-julia/LICENSE",
+    "bytes": 1088,
+    "sha256": "74f800107f200f4e28da33e9c3f86230d37d8f4c0a4916f7111e800c395ee3a2"
+  },
+  {
+    "source": "languages/kotlin/tree-sitter/semgrep-kotlin/fyi/semgrep-grammars/src/tree-sitter-kotlin/LICENSE",
+    "local": "references/upstream/languages/kotlin/tree-sitter/semgrep-kotlin/fyi/semgrep-grammars/src/tree-sitter-kotlin/LICENSE",
+    "bytes": 1071,
+    "sha256": "948495f61768f7de26bcc61113d8cd95f50bbc15adb678c28c941c6c8fcd5903"
+  },
+  {
+    "source": "languages/lisp/tree-sitter/semgrep-clojure/fyi/semgrep-grammars/src/tree-sitter-clojure/COPYING.txt",
+    "local": "references/upstream/languages/lisp/tree-sitter/semgrep-clojure/fyi/semgrep-grammars/src/tree-sitter-clojure/COPYING.txt",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "source": "languages/lua/tree-sitter/semgrep-lua/fyi/semgrep-grammars/src/tree-sitter-lua/LICENSE.md",
+    "local": "references/upstream/languages/lua/tree-sitter/semgrep-lua/fyi/semgrep-grammars/src/tree-sitter-lua/LICENSE.md",
+    "bytes": 1092,
+    "sha256": "ae591c45eff861d4dd222170d526973841b779cef6beed4518162c78897595d0"
+  },
+  {
+    "source": "languages/move_on_aptos/tree-sitter/semgrep-move-on-aptos/fyi/semgrep-grammars/src/tree-sitter-move-on-aptos/LICENSE",
+    "local": "references/upstream/languages/move_on_aptos/tree-sitter/semgrep-move-on-aptos/fyi/semgrep-grammars/src/tree-sitter-move-on-aptos/LICENSE",
+    "bytes": 11415,
+    "sha256": "00fd3a514a11068b9ee0af1b52f956c7ccd251dc2b093db3f2b6128651f01000"
+  },
+  {
+    "source": "languages/move_on_sui/tree-sitter/semgrep-move-on-sui/fyi/semgrep-grammars/src/tree-sitter-move-on-sui/LICENSE",
+    "local": "references/upstream/languages/move_on_sui/tree-sitter/semgrep-move-on-sui/fyi/semgrep-grammars/src/tree-sitter-move-on-sui/LICENSE",
+    "bytes": 2215,
+    "sha256": "9d65ce763fc8041bf860b52fe8e2e91bad4034deb1d93fe8a303f31b3217ecc0"
+  },
+  {
+    "source": "languages/ocaml/menhir/license_parser_ml_mly.txt",
+    "local": "references/upstream/languages/ocaml/menhir/license_parser_ml_mly.txt",
+    "bytes": 4641,
+    "sha256": "36ed72077a7854285b3073c5c104afd36fa5d0077ab77baa85be56ff72c8660c"
+  },
+  {
+    "source": "languages/ocaml/tree-sitter/semgrep-ocaml/fyi/semgrep-grammars/src/tree-sitter-ocaml/LICENSE",
+    "local": "references/upstream/languages/ocaml/tree-sitter/semgrep-ocaml/fyi/semgrep-grammars/src/tree-sitter-ocaml/LICENSE",
+    "bytes": 1094,
+    "sha256": "f977a20805dd6e275f14bc090a5f8e638401dad4df366841c1060f12c75b74ae"
+  },
+  {
+    "source": "languages/php/tree-sitter/semgrep-php/fyi/semgrep-grammars/src/tree-sitter-php/LICENSE",
+    "local": "references/upstream/languages/php/tree-sitter/semgrep-php/fyi/semgrep-grammars/src/tree-sitter-php/LICENSE",
+    "bytes": 1166,
+    "sha256": "664764fabf40c0b318e06324a5a12379092a2df25b8cbf2415f71bc0bb352346"
+  },
+  {
+    "source": "languages/promql/tree-sitter/semgrep-promql/fyi/semgrep-grammars/src/tree-sitter-promql/LICENSE",
+    "local": "references/upstream/languages/promql/tree-sitter/semgrep-promql/fyi/semgrep-grammars/src/tree-sitter-promql/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "languages/protobuf/tree-sitter/semgrep-proto/fyi/semgrep-grammars/src/tree-sitter-proto/LICENSE",
+    "local": "references/upstream/languages/protobuf/tree-sitter/semgrep-proto/fyi/semgrep-grammars/src/tree-sitter-proto/LICENSE",
+    "bytes": 1075,
+    "sha256": "8c04a7e702d454741b3fd014c51ca1912bdd6facc648d94c46cbcec4d8102610"
+  },
+  {
+    "source": "languages/python/menhir/copyright.txt",
+    "local": "references/upstream/languages/python/menhir/copyright.txt",
+    "bytes": 240,
+    "sha256": "e0a7b1be52e0c1c744c12700be527618562836fd82a68c37477be4b0c993b1a7"
+  },
+  {
+    "source": "languages/python/menhir/license.txt",
+    "local": "references/upstream/languages/python/menhir/license.txt",
+    "bytes": 27438,
+    "sha256": "360a184cf3ae270fe7c328addc89768925a445ca255852a82a20d57a26749862"
+  },
+  {
+    "source": "languages/python/menhir/readme.txt",
+    "local": "references/upstream/languages/python/menhir/readme.txt",
+    "bytes": 240,
+    "sha256": "e0a7b1be52e0c1c744c12700be527618562836fd82a68c37477be4b0c993b1a7"
+  },
+  {
+    "source": "languages/python/tree-sitter/semgrep-python/fyi/semgrep-grammars/src/tree-sitter-python/LICENSE",
+    "local": "references/upstream/languages/python/tree-sitter/semgrep-python/fyi/semgrep-grammars/src/tree-sitter-python/LICENSE",
+    "bytes": 1080,
+    "sha256": "d724405ce238a22c0d35769c5a36b386ad5958192efe8bbb304fb2896254575f"
+  },
+  {
+    "source": "languages/regexp/README.md",
+    "local": "references/upstream/languages/regexp/README.md",
+    "bytes": 662,
+    "sha256": "91e596817c0e3d8ae0f00c45104ecb41b34a32409932b5abfd1318eba0702683"
+  },
+  {
+    "source": "languages/ruby/tree-sitter/semgrep-ruby/fyi/semgrep-grammars/src/tree-sitter-ruby/LICENSE",
+    "local": "references/upstream/languages/ruby/tree-sitter/semgrep-ruby/fyi/semgrep-grammars/src/tree-sitter-ruby/LICENSE",
+    "bytes": 1075,
+    "sha256": "ee006f02a3d856df282e409be2a86e24a65bb573a98b9c28343771141351bb6b"
+  },
+  {
+    "source": "languages/rust/tree-sitter/semgrep-rust/fyi/semgrep-grammars/src/tree-sitter-rust/LICENSE",
+    "local": "references/upstream/languages/rust/tree-sitter/semgrep-rust/fyi/semgrep-grammars/src/tree-sitter-rust/LICENSE",
+    "bytes": 1080,
+    "sha256": "31d5b6f4243d5c7c6e1c4ebbbb9f6407bd1457a08bcc4f706521710341acba36"
+  },
+  {
+    "source": "languages/scala/tree-sitter/semgrep-scala/fyi/semgrep-grammars/src/tree-sitter-scala/LICENSE",
+    "local": "references/upstream/languages/scala/tree-sitter/semgrep-scala/fyi/semgrep-grammars/src/tree-sitter-scala/LICENSE",
+    "bytes": 1091,
+    "sha256": "1f95ed26e1f4074074c9c7083e61c0a9e4c3b9f435745044995f3beb4ed28575"
+  },
+  {
+    "source": "languages/solidity/tree-sitter/semgrep-solidity/fyi/semgrep-grammars/src/tree-sitter-solidity/LICENSE",
+    "local": "references/upstream/languages/solidity/tree-sitter/semgrep-solidity/fyi/semgrep-grammars/src/tree-sitter-solidity/LICENSE",
+    "bytes": 1054,
+    "sha256": "8844f0cc9b76b9c8a9d0251904eb7536b6bb9976e0ec577e8f27ab96d42523ef"
+  },
+  {
+    "source": "languages/swift/tree-sitter/semgrep-swift/fyi/semgrep-grammars/src/tree-sitter-swift/LICENSE",
+    "local": "references/upstream/languages/swift/tree-sitter/semgrep-swift/fyi/semgrep-grammars/src/tree-sitter-swift/LICENSE",
+    "bytes": 1068,
+    "sha256": "3533cec129bb4bba015c0d61d86dd7c3b7e82110e4d2ff7837a01eff5bad5ccc"
+  },
+  {
+    "source": "languages/terraform/tree-sitter/semgrep-hcl/fyi/semgrep-grammars/src/tree-sitter-hcl/LICENSE",
+    "local": "references/upstream/languages/terraform/tree-sitter/semgrep-hcl/fyi/semgrep-grammars/src/tree-sitter-hcl/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "languages/typescript/tree-sitter/semgrep-tsx/fyi/semgrep-grammars/src/tree-sitter-javascript/LICENSE",
+    "local": "references/upstream/languages/typescript/tree-sitter/semgrep-tsx/fyi/semgrep-grammars/src/tree-sitter-javascript/LICENSE",
+    "bytes": 1080,
+    "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+  },
+  {
+    "source": "languages/typescript/tree-sitter/semgrep-tsx/fyi/semgrep-grammars/src/tree-sitter-typescript/LICENSE",
+    "local": "references/upstream/languages/typescript/tree-sitter/semgrep-tsx/fyi/semgrep-grammars/src/tree-sitter-typescript/LICENSE",
+    "bytes": 1080,
+    "sha256": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559"
+  },
+  {
+    "source": "languages/typescript/tree-sitter/semgrep-typescript/fyi/semgrep-grammars/src/tree-sitter-javascript/LICENSE",
+    "local": "references/upstream/languages/typescript/tree-sitter/semgrep-typescript/fyi/semgrep-grammars/src/tree-sitter-javascript/LICENSE",
+    "bytes": 1080,
+    "sha256": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+  },
+  {
+    "source": "languages/typescript/tree-sitter/semgrep-typescript/fyi/semgrep-grammars/src/tree-sitter-typescript/LICENSE",
+    "local": "references/upstream/languages/typescript/tree-sitter/semgrep-typescript/fyi/semgrep-grammars/src/tree-sitter-typescript/LICENSE",
+    "bytes": 1080,
+    "sha256": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559"
+  },
+  {
+    "source": "libs/commons/copyright.txt",
+    "local": "references/upstream/libs/commons/copyright.txt",
+    "bytes": 740,
+    "sha256": "c3bb88f328501741817b3732bc355e49e2eaa844311d032d47e03feb591750f6"
+  },
+  {
+    "source": "libs/commons/license.txt",
+    "local": "references/upstream/libs/commons/license.txt",
+    "bytes": 27438,
+    "sha256": "360a184cf3ae270fe7c328addc89768925a445ca255852a82a20d57a26749862"
+  },
+  {
+    "source": "libs/lib_parsing/copyright.txt",
+    "local": "references/upstream/libs/lib_parsing/copyright.txt",
+    "bytes": 541,
+    "sha256": "23d2ddb8ac1ef98a9d773c202a2a7a70abf56f629c6eb832f824659da68c3c75"
+  },
+  {
+    "source": "libs/lib_parsing/license.txt",
+    "local": "references/upstream/libs/lib_parsing/license.txt",
+    "bytes": 27438,
+    "sha256": "360a184cf3ae270fe7c328addc89768925a445ca255852a82a20d57a26749862"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/LICENSE",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/LICENSE",
+    "bytes": 26526,
+    "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/README.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/README.md",
+    "bytes": 5402,
+    "sha256": "649c7fece67c27093c78115781d7095aeb8af1237a0449823adafe1ef7bfc8bd"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/LICENSE",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/LICENSE",
+    "bytes": 27593,
+    "sha256": "c463c591a2176770801d8b018684b07e1a67d33d013d84069372b0e75b51a193"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/README.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/README.md",
+    "bytes": 1245,
+    "sha256": "76a00a1d52e72c9102f7a636bf10b8ed3e39ad661e032b3a91dbd393812288da"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/doc/README.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/doc/README.md",
+    "bytes": 514,
+    "sha256": "41516c44bf11a776a638db7cfaa00af501eb22338d08f99b98d1a5bd7446a831"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/doc/code-generation-pipeline.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/doc/code-generation-pipeline.md",
+    "bytes": 3093,
+    "sha256": "56d24a307179221fe7d110834617276dae49b7d5d60c90e58aae1fe4ce7aaab9"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/doc/cst.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/doc/cst.md",
+    "bytes": 2461,
+    "sha256": "ec6f59b516be099c80db29697803e8b410037d276bc7ee8b4ce3199e7790ffb6"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/doc/overview.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/doc/overview.md",
+    "bytes": 3347,
+    "sha256": "987e55b5cd77e57160f7f5e9b4f234e4693c2f3a22e8ed10565925db558e45a1"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/doc/parsing-stats-precision.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/doc/parsing-stats-precision.md",
+    "bytes": 3542,
+    "sha256": "c447af162e45fdd3867e4fa901fefd1a68ef9c513dfe6ac4dd2a86d715abde04"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/doc/parsing.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/doc/parsing.md",
+    "bytes": 3877,
+    "sha256": "c3c8c1b3dc35efc9b4b5fb151c4b1eb4376fcca819bea490935fda99da160e76"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/test/README.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/test/README.md",
+    "bytes": 838,
+    "sha256": "197676c4b72cd9a6660398555a67702243fe3d2c410cb727cb0a4a6de8595e07"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/test/abi-mismatch/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/test/abi-mismatch/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/core/test/pattern-flags/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/core/test/pattern-flags/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/doc/README.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/doc/README.md",
+    "bytes": 577,
+    "sha256": "defbd84ffee094d085bf44360999786dfef8b2eae881da6bb8e77096eaba9cdb"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/doc/add-or-update-grammar.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/doc/add-or-update-grammar.md",
+    "bytes": 9152,
+    "sha256": "04694c7258efbfd84cf6259bc6f1b24b9af2b84dc019417110a7ffa37687a6cd"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/Makefile",
+    "bytes": 2370,
+    "sha256": "1a50c2e105a24427825eb86320726848ab325507d04b5f8a3e68df2280cf9e31"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/apex/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/apex/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/apex/README.md",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/apex/README.md",
+    "bytes": 842,
+    "sha256": "971416b3d6752090e66282e203efe659b03070471189cf0a12d1f4992332bdc8"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/bash/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/bash/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/c-sharp-pro/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/c-sharp-pro/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/c-sharp/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/c-sharp/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/c/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/c/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/cairo/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/cairo/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/cfml/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/cfml/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/circom/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/circom/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/clojure/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/clojure/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/cpp/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/cpp/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/dart/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/dart/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/dockerfile/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/dockerfile/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/elixir/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/elixir/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/fga/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/fga/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/go/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/go/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/gomod/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/gomod/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/gosu/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/gosu/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/hack/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/hack/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/haskell/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/haskell/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/hcl/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/hcl/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/html/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/html/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/java/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/java/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/javascript/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/javascript/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/jsonnet/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/jsonnet/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/julia/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/julia/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/kotlin/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/kotlin/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/lua/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/lua/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/make/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/make/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/move-on-aptos/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/move-on-aptos/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/move-on-sui/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/move-on-sui/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/ocaml/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/ocaml/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/php-only/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/php-only/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/php/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/php/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/powershell/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/powershell/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/promql/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/promql/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/proto/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/proto/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/python/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/python/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/r/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/r/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/requirements/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/requirements/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/ruby/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/ruby/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/rust/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/rust/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/scala/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/scala/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/LICENSE",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/LICENSE",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/lang/dockerfile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/lang/dockerfile",
+    "bytes": 25,
+    "sha256": "a4e8e7420f029a78f78c09a57f1cf82a9472e9fffa3894eca8dd8971d71135ab"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-bash/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-bash/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-c-sharp-pro/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-c-sharp-pro/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-c-sharp/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-c-sharp/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-c/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-c/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-cairo/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-cairo/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-cfml/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-cfml/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-circom/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-circom/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-clojure/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-clojure/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-cpp/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-cpp/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-dart/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-dart/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-dockerfile/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-dockerfile/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-elixir/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-elixir/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-fga/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-fga/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-go/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-go/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-gomod/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-gomod/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-gosu/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-gosu/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-hack/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-hack/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-haskell/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-haskell/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-hcl/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-hcl/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-html/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-html/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-java/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-java/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-javascript/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-javascript/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-jsonnet/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-jsonnet/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-julia/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-julia/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-kotlin/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-kotlin/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-lua/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-lua/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-make/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-make/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-move-on-aptos/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-move-on-aptos/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-move-on-sui/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-move-on-sui/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-ocaml/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-ocaml/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-php/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-php/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-powershell/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-powershell/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-promql/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-promql/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-proto/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-proto/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-python/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-python/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-r/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-r/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-requirements/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-requirements/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-ruby/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-ruby/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-rust/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-rust/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-scala/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-scala/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-sfapex/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-sfapex/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-solidity/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-solidity/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-sqlite/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-sqlite/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-swift/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-swift/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-toml/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-toml/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-typescript/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/semgrep-grammars/src/semgrep-typescript/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/solidity/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/solidity/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/sqlite/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/sqlite/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/swift/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/swift/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/toml/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/toml/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/tsx/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/tsx/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/lang/typescript/Makefile",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/lang/typescript/Makefile",
+    "bytes": 18,
+    "sha256": "b426485f0b682e144350f141f5bbd0e962444ec004eca6dc9f739cc3fc75c6b3"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/generate_abi_args.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/generate_abi_args.py",
+    "bytes": 2908,
+    "sha256": "7e6845c18e9129e344c8385985af976fe125ffe7501b65da477af1531d5ea778"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/grammar_registry.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/grammar_registry.py",
+    "bytes": 11417,
+    "sha256": "132a75c1af6a66c59087e6d48ffe9fd23be7dd87a5edec911180113560b462c5"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/select_grammar_tests.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/select_grammar_tests.py",
+    "bytes": 4343,
+    "sha256": "39f1d15911eddb97bfb116876cc53b1bf65b79fb4a3fd031015fba535d4b7866"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/sync-grammar-fyi.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/sync-grammar-fyi.py",
+    "bytes": 4101,
+    "sha256": "d1da5c5a166eb6e2e1067d3ffef5f71d9299bb5883a1d27f23c9333e2d23c299"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_abi15_gating.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_abi15_gating.py",
+    "bytes": 9226,
+    "sha256": "428dabc4ed241cee2451e077a87977aa7c46a204040d980c2151e08c35d4924c"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_build_ocaml.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_build_ocaml.py",
+    "bytes": 2592,
+    "sha256": "eaf1a530da6d1aae74b318d68244cf0f82a4f0b3fa4f9cdaa2a96a7bbffac27c"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_grammar_registry.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_grammar_registry.py",
+    "bytes": 8714,
+    "sha256": "e7524cca016038c16432459a40ca335b3e2420c0f16e13213703312e9d48aa7d"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_grammar_ts_version.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_grammar_ts_version.py",
+    "bytes": 3856,
+    "sha256": "ea71e1b9900292d3f9ee36aacbb8140c8965127efbfd9588f15dab249f5fd376"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_list_languages.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_list_languages.py",
+    "bytes": 1210,
+    "sha256": "22245d981ecc0884954fea87506b361a15f4e8156c625b5d565c3af1b0b97b0e"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_ocaml_tree_sitter_gen_ocaml.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_ocaml_tree_sitter_gen_ocaml.py",
+    "bytes": 2235,
+    "sha256": "1e9edf902358985e937990cb5dda2e6d2feac18dad91c2223b35eb329932eb6d"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_provision_tree_sitter.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_provision_tree_sitter.py",
+    "bytes": 2834,
+    "sha256": "53fc34ee79ddeb5d7052013f33b7f695a8079ad4689d56080d9d8ba529556e06"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_regen_grammar.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_regen_grammar.py",
+    "bytes": 2710,
+    "sha256": "5b7be00189f8318d509e263e7a2aad6f4de7fde316597301dabc668c829d2955"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_scanner_memory_safety.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_scanner_memory_safety.py",
+    "bytes": 4827,
+    "sha256": "96aa1d9f95e8604ce5a15187375e7171df2e9c4ab6fde1f6928e2ef069435776"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_select_grammar_tests.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_select_grammar_tests.py",
+    "bytes": 5436,
+    "sha256": "9626ac267ddee3b9cdb7a076201a412c631f549d185ecfcae4a548e372f92a8f"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/test_ts_versions.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/test_ts_versions.py",
+    "bytes": 6140,
+    "sha256": "4c05945999cde10b477b40a27b9b12487ff82928bdd82833c93730047946cf5e"
+  },
+  {
+    "source": "libs/ocaml-tree-sitter-semgrep/scripts/ts_versions.py",
+    "local": "references/upstream/libs/ocaml-tree-sitter-semgrep/scripts/ts_versions.py",
+    "bytes": 3406,
+    "sha256": "9a194531d7de331208f2463307c13c2c98d497fceb2275e0b96afa4c33296a32"
+  },
+  {
+    "source": "libs/python-str-repr/LICENSE",
+    "local": "references/upstream/libs/python-str-repr/LICENSE",
+    "bytes": 26526,
+    "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+  },
+  {
+    "source": "libs/python-str-repr/README.md",
+    "local": "references/upstream/libs/python-str-repr/README.md",
+    "bytes": 1481,
+    "sha256": "c43c147ecbd85db33e1929a7ce60e62d5b30ecdf91eb78e850bbca983ad51e90"
+  },
+  {
+    "source": "metrics.md",
+    "local": "references/upstream/metrics.md",
+    "bytes": 40120,
+    "sha256": "813e8cf180533c2d70a6f2047b5582d9c7384f472841fa33e4efe5eaa5699ba7"
+  },
+  {
+    "source": "mypy-tests.ini",
+    "local": "references/upstream/mypy-tests.ini",
+    "bytes": 2455,
+    "sha256": "c1500905e499cd9041e0487de5b8eb8b72a9243899aa9b60b043d44c6fd950ea"
+  },
+  {
+    "source": "mypy.ini",
+    "local": "references/upstream/mypy.ini",
+    "bytes": 1906,
+    "sha256": "acbfe3872aa24d5a994a0d513da004abf2dd0ae19d71de62a86efdd79aa30693"
+  },
+  {
+    "source": "opam-lockfiles/README.md",
+    "local": "references/upstream/opam-lockfiles/README.md",
+    "bytes": 101,
+    "sha256": "4ff3558bf768056f6d0327c353e2d8c69104a8c0e314691a640400557d46a49e"
+  },
+  {
+    "source": "perf/Makefile",
+    "local": "references/upstream/perf/Makefile",
+    "bytes": 1166,
+    "sha256": "17c58c3f1da8180b0ceb5380df457c541866aa38d4758872b6438d0a63c72aa1"
+  },
+  {
+    "source": "perf/README.md",
+    "local": "references/upstream/perf/README.md",
+    "bytes": 5642,
+    "sha256": "86c828bde211b863e4c3302ee01e0f5d2f6db3844706dc678bfee14c0f5cd3de"
+  },
+  {
+    "source": "perf/r2c-rules/README.md",
+    "local": "references/upstream/perf/r2c-rules/README.md",
+    "bytes": 502,
+    "sha256": "639c4a0728ffada6c1e97d65c824a0e850f1e109e5628e76ebe48ebcc02c02e2"
+  },
+  {
+    "source": "release_changes.md",
+    "local": "references/upstream/release_changes.md",
+    "bytes": 1135,
+    "sha256": "565b0e4e3606cda4bfcc78d48eff59b8dd4f9e8243fe97c5523999727d236ff0"
+  },
+  {
+    "source": "scripts/release/pyproject.toml",
+    "local": "references/upstream/scripts/release/pyproject.toml",
+    "bytes": 207,
+    "sha256": "ce71d618c3b8d6200647a358ebbfaeca05db3a72e2c9f80a50ac7de8aac2ba92"
+  },
+  {
+    "source": "semgrep.yml",
+    "local": "references/upstream/semgrep.yml",
+    "bytes": 10664,
+    "sha256": "dfbcaffddc6801b082c6cbdb2ba6ba79fea4beb22a8a81d1863ccba31475ebae"
+  },
+  {
+    "source": "setup.py",
+    "local": "references/upstream/setup.py",
+    "bytes": 745,
+    "sha256": "4ad190737393d5a509a08991ec7440ca7ef5e4a433e4f89f1daa373a000bd0fa"
+  },
+  {
+    "source": "src/aliengrep/README.md",
+    "local": "references/upstream/src/aliengrep/README.md",
+    "bytes": 2194,
+    "sha256": "3b04d97027688238511c651e23d3b46a82ab06a8b922dc7fc25797571a4c4591"
+  },
+  {
+    "source": "src/fixing/tests/README.txt",
+    "local": "references/upstream/src/fixing/tests/README.txt",
+    "bytes": 139,
+    "sha256": "9ec57cf96d637b0aa72762a2b2ba917321c85dad5712f69b89d7236c09fb487e"
+  },
+  {
+    "source": "src/osemgrep/README.md",
+    "local": "references/upstream/src/osemgrep/README.md",
+    "bytes": 2319,
+    "sha256": "ee178f3a705f99cf47d34fd7cbf26939045eb39037994d8fedb5ecbfdcca0dd1"
+  },
+  {
+    "source": "src/osemgrep/TODO.md",
+    "local": "references/upstream/src/osemgrep/TODO.md",
+    "bytes": 4299,
+    "sha256": "5014e0ea60361d45765cef48d47a2fef026fb0d1343e189a32c5b9e6054ab19f"
+  },
+  {
+    "source": "src/printing/tests/README.txt",
+    "local": "references/upstream/src/printing/tests/README.txt",
+    "bytes": 134,
+    "sha256": "d4622655c49f22f5e4bed6e3c17806105333f78112c168fb0888b768aa70dba2"
+  },
+  {
+    "source": "src/rpc/README.txt",
+    "local": "references/upstream/src/rpc/README.txt",
+    "bytes": 3222,
+    "sha256": "e19df94b4f347a8c92a2fb52ddd8c7f3ceb27c14410f19f91ff4c23c31a51aea"
+  },
+  {
+    "source": "src/spacegrep/Makefile",
+    "local": "references/upstream/src/spacegrep/Makefile",
+    "bytes": 418,
+    "sha256": "b128a528e2bb08a4fd55e5f9bda8da566037d2b4abad40c3647b8bdafaf37cb9"
+  },
+  {
+    "source": "src/spacegrep/README.md",
+    "local": "references/upstream/src/spacegrep/README.md",
+    "bytes": 1354,
+    "sha256": "17cdf8c4a7909c768c90931caf984536eefb35ef9c296757704e2d9e3a0f2d0f"
+  },
+  {
+    "source": "tests/README.md",
+    "local": "references/upstream/tests/README.md",
+    "bytes": 2583,
+    "sha256": "0dc34f6712f515932eb2f22621f3c2dfb57a328ea795e956468eb3dedd924ced"
+  },
+  {
+    "source": "tests/jsonnet/LICENSE.md",
+    "local": "references/upstream/tests/jsonnet/LICENSE.md",
+    "bytes": 11325,
+    "sha256": "ecc90a45ef6be1a6cf8548a8bb9346aa67b428f76b068073c39d4e615fd56a7b"
+  },
+  {
+    "source": "tests/jsonnet/fail/infinite_loops_or_too_slow/Readme.md",
+    "local": "references/upstream/tests/jsonnet/fail/infinite_loops_or_too_slow/Readme.md",
+    "bytes": 184,
+    "sha256": "df869b4010971c9899f953e8630a3ff4bf516a7f3d84177a2714de498d66f247"
+  },
+  {
+    "source": "tests/jsonnet/readme.txt",
+    "local": "references/upstream/tests/jsonnet/readme.txt",
+    "bytes": 123,
+    "sha256": "c3679098361ac733369bc2b2308c8c1068c55a94e7376ce4f49ab48f3cca2da4"
+  },
+  {
+    "source": "tests/parsing/python/LANGUAGE_FEATURE_COVERAGE.md",
+    "local": "references/upstream/tests/parsing/python/LANGUAGE_FEATURE_COVERAGE.md",
+    "bytes": 6304,
+    "sha256": "46232c74dd162c7b78c4b148e61989ed58094c684532451e73fa59b3d833df16"
+  },
+  {
+    "source": "tests/patterns/python/LANGUAGE_FEATURE_COVERAGE.md",
+    "local": "references/upstream/tests/patterns/python/LANGUAGE_FEATURE_COVERAGE.md",
+    "bytes": 3310,
+    "sha256": "73135dc467177e3772787e023c936db9d441d501f1a4b52bf66eb966c9c555a1"
+  },
+  {
+    "source": "tests/rules/Makefile",
+    "local": "references/upstream/tests/rules/Makefile",
+    "bytes": 619,
+    "sha256": "9fe54bdf53cbd70fbd8ddf1cd3c6159c3f297b67ad04430cf2ca38ebaabcda5b"
+  },
+  {
+    "source": "tests/rules_error_recovery/README.md",
+    "local": "references/upstream/tests/rules_error_recovery/README.md",
+    "bytes": 325,
+    "sha256": "5ed62bfbb4649295e6d51de55e33873609298e7308212c8372092ce47bef4c98"
+  },
+  {
+    "source": "tests/windows/readme.txt",
+    "local": "references/upstream/tests/windows/readme.txt",
+    "bytes": 39,
+    "sha256": "f5d7389f6ca75e12b3a550c01604189aa059cb924c4eeff55df9470dd5542ff5"
+  },
+  {
+    "source": "tree-sitter-config.sh",
+    "local": "references/upstream/tree-sitter-config.sh",
+    "bytes": 1490,
+    "sha256": "3a28840917d254f43dcf9e614dec1963f81c69cb8dbee2a15ebd87b1b5e844b6"
+  }
+]

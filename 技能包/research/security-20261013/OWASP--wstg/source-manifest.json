@@ -1,0 +1,61 @@
+{
+  "repo": "OWASP/wstg",
+  "ref": "v4.2",
+  "commit": "dd33419e10edb22b78d89325a6c2aad9f184e3a2",
+  "fetchedAtUTC": "2026-10-13T06:38:41.411694+00:00",
+  "selectionOnly": true,
+  "fileCount": 6,
+  "totalBytes": 48719,
+  "requestedPathsAbsentAtCommit": [],
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/security-20261013/OWASP--wstg/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/OWASP/wstg/dd33419e10edb22b78d89325a6c2aad9f184e3a2/README.md",
+      "bytes": 4842,
+      "gitBlobSha": "fa1412a7d97ee1a89f666166e04a005518012c59",
+      "sha256": "768d949c6e6e9540ef631e49093fe377c7096986373ab1b22e317c03c794bf7f"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/security-20261013/OWASP--wstg/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/OWASP/wstg/dd33419e10edb22b78d89325a6c2aad9f184e3a2/LICENSE",
+      "bytes": 20561,
+      "gitBlobSha": "42802b3c1dc2a64f5a5e8bb5e9ef97eb1eaaa17d",
+      "sha256": "9312b09a6848f26c6046652238ddd6b32ea2124847faed48854c375c5194238d"
+    },
+    {
+      "path": "document/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema.md",
+      "localPath": "research/security-20261013/OWASP--wstg/upstream/document/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema.md",
+      "url": "https://raw.githubusercontent.com/OWASP/wstg/dd33419e10edb22b78d89325a6c2aad9f184e3a2/document/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema.md",
+      "bytes": 11031,
+      "gitBlobSha": "70941967097435e80934b4827657ecd4d2d3d0be",
+      "sha256": "c7c729479c73a269591883a524be448e782f9c215b2ee775451704925df0fd08"
+    },
+    {
+      "path": "document/4-Web_Application_Security_Testing/05-Authorization_Testing/03-Testing_for_Privilege_Escalation.md",
+      "localPath": "research/security-20261013/OWASP--wstg/upstream/document/4-Web_Application_Security_Testing/05-Authorization_Testing/03-Testing_for_Privilege_Escalation.md",
+      "url": "https://raw.githubusercontent.com/OWASP/wstg/dd33419e10edb22b78d89325a6c2aad9f184e3a2/document/4-Web_Application_Security_Testing/05-Authorization_Testing/03-Testing_for_Privilege_Escalation.md",
+      "bytes": 5665,
+      "gitBlobSha": "cd81cac2eddaa52faf0c95979169be94e9e233da",
+      "sha256": "6204bc854c991ac494ef40dc6dda5ee619f9af4f86d0f2febefda7d307554c5f"
+    },
+    {
+      "path": "document/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References.md",
+      "localPath": "research/security-20261013/OWASP--wstg/upstream/document/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References.md",
+      "url": "https://raw.githubusercontent.com/OWASP/wstg/dd33419e10edb22b78d89325a6c2aad9f184e3a2/document/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References.md",
+      "bytes": 5861,
+      "gitBlobSha": "e38b89555cdaa0a4957851565d250ffb91fc366a",
+      "sha256": "c57ae867049144eebdbd1381f561158c2c131f5e0c2aa3877b5c41591e082f49"
+    },
+    {
+      "path": "document/4-Web_Application_Security_Testing/06-Session_Management_Testing/README.md",
+      "localPath": "research/security-20261013/OWASP--wstg/upstream/document/4-Web_Application_Security_Testing/06-Session_Management_Testing/README.md",
+      "url": "https://raw.githubusercontent.com/OWASP/wstg/dd33419e10edb22b78d89325a6c2aad9f184e3a2/document/4-Web_Application_Security_Testing/06-Session_Management_Testing/README.md",
+      "bytes": 759,
+      "gitBlobSha": "a229acb9549d510e0306266cab78cb84deb3ec65",
+      "sha256": "93f036d07a7d1142e1669395f1f0bbe73d36bf030fabe45554031cf9605b32c8"
+    }
+  ],
+  "upstreamCodeExecuted": false
+}

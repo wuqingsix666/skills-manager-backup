@@ -1,0 +1,3194 @@
+[
+  {
+    "path": ".dockerignore",
+    "bytes": 329,
+    "crc32": "b5fbea5f",
+    "symlink": false
+  },
+  {
+    "path": ".github/CODE_OF_CONDUCT.md",
+    "bytes": 3213,
+    "crc32": "ccce38e4",
+    "symlink": false
+  },
+  {
+    "path": ".github/CONTRIBUTING.md",
+    "bytes": 5303,
+    "crc32": "4c1a414a",
+    "symlink": false
+  },
+  {
+    "path": ".github/FUNDING.yml",
+    "bytes": 109,
+    "crc32": "2434603b",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 2391,
+    "crc32": "88fcb443",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 693,
+    "crc32": "e8f1d713",
+    "symlink": false
+  },
+  {
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 633,
+    "crc32": "720328ce",
+    "symlink": false
+  },
+  {
+    "path": ".github/SECURITY.md",
+    "bytes": 5696,
+    "crc32": "81872112",
+    "symlink": false
+  },
+  {
+    "path": ".github/SUPPORT.md",
+    "bytes": 244,
+    "crc32": "e81c094c",
+    "symlink": false
+  },
+  {
+    "path": ".github/codeql-config.yml",
+    "bytes": 196,
+    "crc32": "a07507ce",
+    "symlink": false
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 200,
+    "crc32": "3d08aaf0",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/auto-comment.yml",
+    "bytes": 2076,
+    "crc32": "dc35d694",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/codeql-analysis.yml",
+    "bytes": 4132,
+    "crc32": "54b50751",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/docker-latest.yml",
+    "bytes": 1298,
+    "crc32": "c2931025",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/docker-release.yml",
+    "bytes": 1659,
+    "crc32": "40a33f67",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/docker-test.yml",
+    "bytes": 1366,
+    "crc32": "ae7a76d5",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/mobsf-test.yml",
+    "bytes": 2958,
+    "crc32": "27393c34",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/python-publish.yml",
+    "bytes": 731,
+    "crc32": "d2c5df2d",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 996,
+    "crc32": "17c47b4e",
+    "symlink": false
+  },
+  {
+    "path": ".gitmodules",
+    "bytes": 133,
+    "crc32": "b409a9b3",
+    "symlink": false
+  },
+  {
+    "path": ".sonarcloud.properties",
+    "bytes": 130,
+    "crc32": "c6939b0c",
+    "symlink": false
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 9921,
+    "crc32": "62941d44",
+    "symlink": false
+  },
+  {
+    "path": "CLAUDE.md",
+    "bytes": 9,
+    "crc32": "93adebda",
+    "symlink": true
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 2909,
+    "crc32": "389f0136",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 35134,
+    "crc32": "d1706d2d",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/AdminLTE_theme.txt",
+    "bytes": 1084,
+    "crc32": "42c9249c",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/AntiEmulator.txt",
+    "bytes": 34551,
+    "crc32": "59ff6fd4",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/FSecureLabs_frida_scripts.txt",
+    "bytes": 1577,
+    "crc32": "98bf5d96",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/IP2LOCATION LITE DATA.txt",
+    "bytes": 1099,
+    "crc32": "2c3854f6",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/Rootcloak.txt",
+    "bytes": 564,
+    "crc32": "f05b1ae5",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/ac-pm_tools.txt",
+    "bytes": 18067,
+    "crc32": "d8dc5b80",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/androguard.txt",
+    "bytes": 10187,
+    "crc32": "09747de7",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/apkinspector.txt",
+    "bytes": 11356,
+    "crc32": "e34562e6",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/apksigner.txt",
+    "bytes": 747,
+    "crc32": "3dab882c",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/backsmali.txt",
+    "bytes": 15994,
+    "crc32": "aac7a599",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/class-dump-z.txt",
+    "bytes": 1502,
+    "crc32": "f4187434",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/droidmon.txt",
+    "bytes": 32616,
+    "crc32": "832e9e7d",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/exodus-core.txt",
+    "bytes": 34522,
+    "crc32": "df6efb7b",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/frida.txt",
+    "bytes": 2415,
+    "crc32": "550e7060",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/ios_binary_analysis_rules.txt",
+    "bytes": 1593,
+    "crc32": "7d51dc61",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/jadx.txt",
+    "bytes": 11358,
+    "crc32": "753025d7",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/maltrail_blacklist.txt",
+    "bytes": 1130,
+    "crc32": "abf11cd5",
+    "symlink": false
+  },
+  {
+    "path": "LICENSES/vd2svg.txt",
+    "bytes": 11347,
+    "crc32": "203501f0",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 11997,
+    "crc32": "427c956a",
+    "symlink": false
+  },
+  {
+    "path": "docker/docker-compose.yml",
+    "bytes": 2024,
+    "crc32": "4e29685a",
+    "symlink": false
+  },
+  {
+    "path": "docker/docker-compose_swarm.yml",
+    "bytes": 1220,
+    "crc32": "5808d161",
+    "symlink": false
+  },
+  {
+    "path": "docker/nginx.conf",
+    "bytes": 919,
+    "crc32": "f558059a",
+    "symlink": false
+  },
+  {
+    "path": "manage.py",
+    "bytes": 563,
+    "crc32": "d8111014",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/admin.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/forms.py",
+    "bytes": 121,
+    "crc32": "444e0436",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/models.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tests.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/apk_patcher.py",
+    "bytes": 3525,
+    "crc32": "f4d107a4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/auxiliary/class_trace.js",
+    "bytes": 4469,
+    "crc32": "5fb9e414",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/auxiliary/get_loaded_classes.js",
+    "bytes": 383,
+    "crc32": "af212786",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/auxiliary/get_methods.js",
+    "bytes": 567,
+    "crc32": "ee6c6735",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/auxiliary/search_class_pattern.js",
+    "bytes": 1133,
+    "crc32": "9ba24f0d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/auxiliary/string_catch.js",
+    "bytes": 323,
+    "crc32": "eb3274f5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/auxiliary/string_compare.js",
+    "bytes": 1433,
+    "crc32": "2c49a4ff",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/default/api_monitor.js",
+    "bytes": 15594,
+    "crc32": "a507396d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/default/debugger_check_bypass.js",
+    "bytes": 8688,
+    "crc32": "bf80003a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/default/dump_clipboard.js",
+    "bytes": 1584,
+    "crc32": "dc767ac9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/default/root_bypass.js",
+    "bytes": 13433,
+    "crc32": "1771ef4f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/default/ssl_pinning_bypass.js",
+    "bytes": 22659,
+    "crc32": "d0a2de4d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/app-environment.js",
+    "bytes": 860,
+    "crc32": "4db06c27",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/audit-webview.js",
+    "bytes": 2286,
+    "crc32": "72d27a95",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/bypass-adb-detection.js",
+    "bytes": 8637,
+    "crc32": "061457cf",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/bypass-emulator-detection.js",
+    "bytes": 6383,
+    "crc32": "af9d3bdd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/bypass-react-native-emulator-detection.js",
+    "bytes": 864,
+    "crc32": "40f49b87",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/crypto-aes-key.js",
+    "bytes": 6072,
+    "crc32": "45d20bd8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/crypto-dump-keystore.js",
+    "bytes": 1265,
+    "crc32": "509c22f2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/crypto-keyguard-credential-intent.js",
+    "bytes": 2637,
+    "crc32": "ce16c243",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/crypto-trace-cipher.js",
+    "bytes": 18173,
+    "crc32": "96e7798b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/crypto-trace-keygenparameterspec.js",
+    "bytes": 6156,
+    "crc32": "5a21d597",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/crypto-trace-keystore.js",
+    "bytes": 20256,
+    "crc32": "1b187c55",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/crypto-trace-secretkeyfactory.js",
+    "bytes": 4173,
+    "crc32": "17f746d9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/default.js",
+    "bytes": 57,
+    "crc32": "9fb56b75",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/detect-ssl-pinning.js",
+    "bytes": 1061,
+    "crc32": "0716f922",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/device-android-id.js",
+    "bytes": 395,
+    "crc32": "1c73c2bf",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/device-environment.js",
+    "bytes": 682,
+    "crc32": "e069dfeb",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/dump-inputstream.js",
+    "bytes": 1115,
+    "crc32": "c5fe6a54",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/dump-intent.js",
+    "bytes": 3115,
+    "crc32": "65a8f911",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/dump-library-exports.js",
+    "bytes": 1421,
+    "crc32": "84cc6884",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/dump-okhttp-calls.js",
+    "bytes": 3999,
+    "crc32": "25837312",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-android-change-sdk-version.js",
+    "bytes": 370,
+    "crc32": "b375cc23",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-android-spoof-gps.js",
+    "bytes": 753,
+    "crc32": "595e66a2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-bypass-method.js",
+    "bytes": 250,
+    "crc32": "c0dc125e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-convert.js",
+    "bytes": 927,
+    "crc32": "09bfe09c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-early-java.js",
+    "bytes": 1568,
+    "crc32": "141234e1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-heap-search.js",
+    "bytes": 1753,
+    "crc32": "1e0033bb",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-jni-hook-by-address.js",
+    "bytes": 1904,
+    "crc32": "10f1895c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/helper-trace-jni.js",
+    "bytes": 1796,
+    "crc32": "3fee5734",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/hook-billing.js",
+    "bytes": 2512,
+    "crc32": "c92c571f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/hook-constructor.js",
+    "bytes": 290,
+    "crc32": "83a49ae1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/hook-java-reflection.js",
+    "bytes": 295,
+    "crc32": "82e1ab5f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/hook-json.js",
+    "bytes": 4328,
+    "crc32": "14696dc6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/hook-logging.js",
+    "bytes": 4657,
+    "crc32": "cbd596dd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/ssl-bypass-flutter.js",
+    "bytes": 2762,
+    "crc32": "cf4f1bc5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/ssl-pinning-bypass.js",
+    "bytes": 55977,
+    "crc32": "b2b5de66",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/stop-app-terminate.js",
+    "bytes": 9354,
+    "crc32": "aa3becd4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/trace-bluetooth.js",
+    "bytes": 2389,
+    "crc32": "3042fc57",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/trace-file.js",
+    "bytes": 15344,
+    "crc32": "536e66b3",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/trace-intent.js",
+    "bytes": 2624,
+    "crc32": "a57e37fe",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/trace-javascript-interface.js",
+    "bytes": 927,
+    "crc32": "5582eb76",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/trace-shared-preference.js",
+    "bytes": 3572,
+    "crc32": "25e6262c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/ui-deeplink-trace.js",
+    "bytes": 1129,
+    "crc32": "8c81a196",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/ui-fingerprint-bypass-via-exception-handling.js",
+    "bytes": 19284,
+    "crc32": "f701621e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/ui-fingerprint-bypass.js",
+    "bytes": 9403,
+    "crc32": "3e8c6ac2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/ui-flag-secure-bypass.js",
+    "bytes": 723,
+    "crc32": "bc40f0f3",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/others/ui-webview-enable-debugging.js",
+    "bytes": 543,
+    "crc32": "7e3e7115",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/android/rpc/get-hooks.js",
+    "bytes": 2185,
+    "crc32": "34b9c6be",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/class-trace.js",
+    "bytes": 2850,
+    "crc32": "69d5c20c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/find-app-classes-methods.js",
+    "bytes": 2200,
+    "crc32": "e3fcd30f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/find-app-classes.js",
+    "bytes": 779,
+    "crc32": "4e36e91a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/find-specific-method.js",
+    "bytes": 2472,
+    "crc32": "2775faff",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/get-methods.js",
+    "bytes": 884,
+    "crc32": "d9a0d74f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/search-class-pattern.js",
+    "bytes": 1384,
+    "crc32": "78a7695f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/string-capture.js",
+    "bytes": 994,
+    "crc32": "bdad4a92",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/auxiliary/string-compare.js",
+    "bytes": 1987,
+    "crc32": "3a36bc54",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/default/jailbreak_bypass.js",
+    "bytes": 7701,
+    "crc32": "cb580622",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/cookies.js",
+    "bytes": 819,
+    "crc32": "28cada25",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/crypto.js",
+    "bytes": 6373,
+    "crc32": "e8c9f432",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/data-dir.js",
+    "bytes": 4585,
+    "crc32": "4038ad9a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/file-access.js",
+    "bytes": 400,
+    "crc32": "6c11c6ec",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/json.js",
+    "bytes": 484,
+    "crc32": "08857f10",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/keychain.js",
+    "bytes": 12616,
+    "crc32": "91bae06e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/network.js",
+    "bytes": 1520,
+    "crc32": "8904a793",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/nslog.js",
+    "bytes": 1142,
+    "crc32": "be50f9fa",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/nsurlcredentialstorage.js",
+    "bytes": 1604,
+    "crc32": "8d827ed0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/nsuserdefaults.js",
+    "bytes": 1308,
+    "crc32": "66b0ca5e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/pasteboard.js",
+    "bytes": 1056,
+    "crc32": "34897823",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/sqlite.js",
+    "bytes": 766,
+    "crc32": "a96b2d1f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/dump/text-inputs.js",
+    "bytes": 541,
+    "crc32": "cb1220c4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/app-environment.js",
+    "bytes": 991,
+    "crc32": "cbd87446",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/bypass-ssl-flutter.js",
+    "bytes": 1115,
+    "crc32": "3f028d0e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/bypass-ssl-trustkit.js",
+    "bytes": 1413,
+    "crc32": "d7199564",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/check-keyboard-cache.js",
+    "bytes": 1369,
+    "crc32": "9b68ede6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/check-keyboard-thridparty.js",
+    "bytes": 1347,
+    "crc32": "8bab9668",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/detect-http-clients.js",
+    "bytes": 2050,
+    "crc32": "f24d5688",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/detect-network.js",
+    "bytes": 1040,
+    "crc32": "4d6d376c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/device-environment.js",
+    "bytes": 414,
+    "crc32": "dc601043",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/dump-ios-url-scheme.js",
+    "bytes": 885,
+    "crc32": "d9ffe0a2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/find-all-classes-methods.js",
+    "bytes": 1878,
+    "crc32": "914a1e4d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/find-all-classes.js",
+    "bytes": 856,
+    "crc32": "7d8fa26b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/flutter-trace-function.js",
+    "bytes": 8207,
+    "crc32": "fa4faaa5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/get-exports.js",
+    "bytes": 253,
+    "crc32": "99e2f5f4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/get-modules.js",
+    "bytes": 295,
+    "crc32": "c9657dde",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-backtrace.js",
+    "bytes": 548,
+    "crc32": "b1196070",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-get-memory-address-of-class.js",
+    "bytes": 214,
+    "crc32": "43af2721",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-ios-change-system-version.js",
+    "bytes": 1439,
+    "crc32": "321ec68f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-ios-spoof-gps.js",
+    "bytes": 698,
+    "crc32": "7effe470",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-memory-hex-dump.js",
+    "bytes": 270,
+    "crc32": "15e7e49f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-method-hooking.js",
+    "bytes": 369,
+    "crc32": "caa6495e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-read-plist-file.js",
+    "bytes": 597,
+    "crc32": "fc2ce803",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-replace-exported-method.js",
+    "bytes": 1840,
+    "crc32": "e779bb26",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-show-modify-function-arguments.js",
+    "bytes": 1033,
+    "crc32": "c1d7abc7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-show-modify-method-return-value.js",
+    "bytes": 1227,
+    "crc32": "0a63d04f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-ssh-commands.js",
+    "bytes": 525,
+    "crc32": "b1c81e44",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-view-and-modify-method-registers.js",
+    "bytes": 738,
+    "crc32": "3bf4a64c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/helper-view-method-arguments.js",
+    "bytes": 346,
+    "crc32": "e183d0a6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/trace-bluetooth.js",
+    "bytes": 2076,
+    "crc32": "ca37b0f6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/ui-enable-webinspector.js",
+    "bytes": 1960,
+    "crc32": "babd979d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/ui-ios-alert.js",
+    "bytes": 810,
+    "crc32": "b0f0a749",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/ui-ios-biometric-bypass.js",
+    "bytes": 870,
+    "crc32": "68fd1c5d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/ui-send-url-scheme.js",
+    "bytes": 2100,
+    "crc32": "b98bd5ad",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/ui-trace.js",
+    "bytes": 258,
+    "crc32": "4e94376e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/ui-view-trace.js",
+    "bytes": 635,
+    "crc32": "6cb935e8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/others/ui-webview-trace.js",
+    "bytes": 1932,
+    "crc32": "6e3a087f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/rpc/get-app-container.js",
+    "bytes": 404,
+    "crc32": "6dfb07ea",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/rpc/screenshot.js",
+    "bytes": 2720,
+    "crc32": "764bf56c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/frida_scripts/ios/rpc/ssl-pinning.js",
+    "bytes": 10194,
+    "crc32": "665dfda6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/ios/appsync/ai.akemi.appsyncunified_116.0_iphoneos-arm.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb",
+    "bytes": 51658,
+    "crc32": "77cce27f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/ios/appsync/ai.akemi.appsyncunified_116.0_iphoneos-arm64.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb",
+    "bytes": 49472,
+    "crc32": "c588e586",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/ios/oslog/oslog_0.0.1-8_iphoneos-arm.deb",
+    "bytes": 8940,
+    "crc32": "1303a18e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/ios/oslog/oslog_0.0.4.3_iphoneos-arm64.deb",
+    "bytes": 8470,
+    "crc32": "4cc3454f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/ClipDump.apk",
+    "bytes": 1315920,
+    "crc32": "250d8bb7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/Xposed.apk",
+    "bytes": 788771,
+    "crc32": "6dbc6e81",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/XposedInstaller_3.1.5.apk",
+    "bytes": 3105672,
+    "crc32": "b2eac591",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/modules/AndroidBluePill.apk",
+    "bytes": 292007,
+    "crc32": "338f7df9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/modules/Droidmon.apk",
+    "bytes": 512898,
+    "crc32": "c2c17a95",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/modules/JustTrustMe.apk",
+    "bytes": 11493,
+    "crc32": "e3b27186",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/modules/com.devadvance.rootcloak2_v18_c43b61.apk",
+    "bytes": 123720,
+    "crc32": "78f7445d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/modules/hooks.json",
+    "bytes": 11831,
+    "crc32": "55e6b4f8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/modules/mobi.acpm.proxyon_v1_419b04.apk",
+    "bytes": 1086029,
+    "crc32": "5a0789e4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/onDevice/xposed/modules/mobi.acpm.sslunpinning_v2_37f44f.apk",
+    "bytes": 1065123,
+    "crc32": "2d0eab2d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/tools/webproxy.py",
+    "bytes": 3397,
+    "crc32": "c5783dab",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/analysis.py",
+    "bytes": 7907,
+    "crc32": "4ad07fe0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/dynamic_analyzer.py",
+    "bytes": 12571,
+    "crc32": "69ad6b0a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/environment.py",
+    "bytes": 28105,
+    "crc32": "70040754",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/frida_core.py",
+    "bytes": 11671,
+    "crc32": "4079edf0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/frida_scripts.py",
+    "bytes": 1649,
+    "crc32": "ae0ca401",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/operations.py",
+    "bytes": 10169,
+    "crc32": "f6c1d0ae",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/report.py",
+    "bytes": 4120,
+    "crc32": "45ffe42c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/tests_common.py",
+    "bytes": 9612,
+    "crc32": "cf7d2a00",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/tests_frida.py",
+    "bytes": 10022,
+    "crc32": "01df7846",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/tests_tls.py",
+    "bytes": 3438,
+    "crc32": "84f40c24",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/android/tests_xposed.py",
+    "bytes": 6489,
+    "crc32": "90519c7f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/common/__init__.py",
+    "bytes": 40,
+    "crc32": "30fedf78",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/common/device.py",
+    "bytes": 3279,
+    "crc32": "7825404f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/common/frida/__init__.py",
+    "bytes": 356,
+    "crc32": "c5520517",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/common/frida/bridge_loader.py",
+    "bytes": 4163,
+    "crc32": "57e22dc5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/common/frida/server_update.py",
+    "bytes": 4059,
+    "crc32": "9946026e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/common/frida/views.py",
+    "bytes": 3534,
+    "crc32": "7f8c023e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/common/shared.py",
+    "bytes": 6354,
+    "crc32": "a5301413",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/analysis.py",
+    "bytes": 4296,
+    "crc32": "f3180d13",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/corellium_apis.py",
+    "bytes": 21067,
+    "crc32": "181883f4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/corellium_instance.py",
+    "bytes": 30846,
+    "crc32": "0022e82c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/corellium_ssh.py",
+    "bytes": 8971,
+    "crc32": "705fc238",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/device/connect.py",
+    "bytes": 16612,
+    "crc32": "13f0e2f8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/device/device.py",
+    "bytes": 19897,
+    "crc32": "1c309e5b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/device/dynamic_analyzer.py",
+    "bytes": 17662,
+    "crc32": "30fb0d12",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/device/environment.py",
+    "bytes": 12384,
+    "crc32": "900698d9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/device/frida.py",
+    "bytes": 7263,
+    "crc32": "55d758ac",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/device/report.py",
+    "bytes": 11829,
+    "crc32": "94e67f57",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/dynamic_analyzer.py",
+    "bytes": 5131,
+    "crc32": "d3e7aa01",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/frida_auxiliary_scripts.py",
+    "bytes": 1813,
+    "crc32": "fa753329",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/frida_core.py",
+    "bytes": 13673,
+    "crc32": "35efa099",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/helpers.py",
+    "bytes": 12583,
+    "crc32": "35cc1f5e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/report.py",
+    "bytes": 3323,
+    "crc32": "9689bf1b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/DynamicAnalyzer/views/ios/tests_frida.py",
+    "bytes": 4173,
+    "crc32": "69094366",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/admin.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/models.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/tests.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/MalwareDomainCheck.py",
+    "bytes": 8567,
+    "crc32": "626903d5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/Trackers.py",
+    "bytes": 10092,
+    "crc32": "458df63b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/VirusTotal.py",
+    "bytes": 12238,
+    "crc32": "7b7a7315",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/android/apkid.py",
+    "bytes": 2468,
+    "crc32": "df577a92",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/android/behaviour_analysis.py",
+    "bytes": 963,
+    "crc32": "466d4ec3",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/android/permissions.py",
+    "bytes": 4047,
+    "crc32": "85f3ccc7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MalwareAnalyzer/views/android/rules/behaviour_rules.yaml",
+    "bytes": 60354,
+    "crc32": "41f72855",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/exceptions.py",
+    "bytes": 231,
+    "crc32": "4d986480",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/forms.py",
+    "bytes": 1498,
+    "crc32": "ea18a0c4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/init.py",
+    "bytes": 6967,
+    "crc32": "a3f3476d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/management/commands/clear_tasks.py",
+    "bytes": 491,
+    "crc32": "63b34097",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/management/commands/create_roles.py",
+    "bytes": 388,
+    "crc32": "75fb9398",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/models.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/security.py",
+    "bytes": 22201,
+    "crc32": "e0d9c1f8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/settings.py",
+    "bytes": 19908,
+    "crc32": "d968f24e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/tools_download.py",
+    "bytes": 7092,
+    "crc32": "7d171c30",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/urls.py",
+    "bytes": 20607,
+    "crc32": "8e17d3a6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/utils.py",
+    "bytes": 27961,
+    "crc32": "5d7e7cc3",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/api/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/api/api_android_dynamic_analysis.py",
+    "bytes": 8957,
+    "crc32": "02ee9865",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/api/api_ios_device_analysis.py",
+    "bytes": 6642,
+    "crc32": "d3748b19",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/api/api_ios_dynamic_analysis.py",
+    "bytes": 12656,
+    "crc32": "bfe033b6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/api/api_middleware.py",
+    "bytes": 1517,
+    "crc32": "eff67d5b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/api/api_static_analysis.py",
+    "bytes": 10779,
+    "crc32": "ab9a9c83",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/apk_downloader.py",
+    "bytes": 6551,
+    "crc32": "27f054d7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/authentication.py",
+    "bytes": 3426,
+    "crc32": "47956053",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/authorization.py",
+    "bytes": 6098,
+    "crc32": "fb1ee381",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/helpers.py",
+    "bytes": 4018,
+    "crc32": "44577d7a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/home.py",
+    "bytes": 20295,
+    "crc32": "ef9183bc",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/saml2.py",
+    "bytes": 6519,
+    "crc32": "52f74311",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/views/scanning.py",
+    "bytes": 5874,
+    "crc32": "970540ea",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/MobSF/wsgi.py",
+    "bytes": 682,
+    "crc32": "f82449c0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/admin.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/forms.py",
+    "bytes": 2230,
+    "crc32": "ac914d8d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/models.py",
+    "bytes": 7780,
+    "crc32": "7507d7d7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tests.py",
+    "bytes": 24998,
+    "crc32": "7274d631",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/apk.py",
+    "bytes": 105080,
+    "crc32": "994610cd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/apkinspector/extract.py",
+    "bytes": 7125,
+    "crc32": "6accdcc9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/apkinspector/headers.py",
+    "bytes": 27777,
+    "crc32": "e95f2032",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/apkinspector/helpers.py",
+    "bytes": 1757,
+    "crc32": "40a5fbd5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/axml.py",
+    "bytes": 134883,
+    "crc32": "864e4357",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/resources/public.py",
+    "bytes": 1288,
+    "crc32": "e338e1fe",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/resources/public.xml",
+    "bytes": 191206,
+    "crc32": "b0bdf187",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/types.py",
+    "bytes": 2018,
+    "crc32": "77c919cd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/androguard4/util.py",
+    "bytes": 2315,
+    "crc32": "9fc6fbe2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/apksigner.jar",
+    "bytes": 1181416,
+    "crc32": "b5c91c6b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/apktool_3.0.3.jar",
+    "bytes": 15478013,
+    "crc32": "53110d55",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/baksmali-3.0.8-dev-fat.jar",
+    "bytes": 4740350,
+    "crc32": "47715954",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/bundletool-all-1.17.2.jar",
+    "bytes": 32519278,
+    "crc32": "74324a58",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/ios/CgbiPngFix/CgbiPngFix.exe",
+    "bytes": 1772544,
+    "crc32": "715c9520",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/ios/CgbiPngFix/CgbiPngFix_amd64",
+    "bytes": 1646744,
+    "crc32": "fc01c93c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/ios/CgbiPngFix/CgbiPngFix_arm64",
+    "bytes": 1704088,
+    "crc32": "68c9cb28",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/ios/class-dump",
+    "bytes": 437968,
+    "crc32": "0af35d30",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/ios/class-dump-swift",
+    "bytes": 3523840,
+    "crc32": "9835bb3b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/ios/jtool.ELF64",
+    "bytes": 579208,
+    "crc32": "4c40a121",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/strings.py",
+    "bytes": 757,
+    "crc32": "6aa5adea",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/tools/vd2svg-0.4.4.jar",
+    "bytes": 1249938,
+    "crc32": "842709c8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/aapt.py",
+    "bytes": 5258,
+    "crc32": "74ef803c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/apk.py",
+    "bytes": 16973,
+    "crc32": "41411023",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/app.py",
+    "bytes": 5882,
+    "crc32": "20def652",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/cert_analysis.py",
+    "bytes": 17920,
+    "crc32": "a436c7dd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/code_analysis.py",
+    "bytes": 6714,
+    "crc32": "fa988d26",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/converter.py",
+    "bytes": 6436,
+    "crc32": "f769b9ec",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/db_interaction.py",
+    "bytes": 11868,
+    "crc32": "810c72dc",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/icon_analysis.py",
+    "bytes": 14392,
+    "crc32": "1224ad86",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/jar_aar.py",
+    "bytes": 9122,
+    "crc32": "e866b15e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/kb/android_manifest_desc.py",
+    "bytes": 51208,
+    "crc32": "6754e641",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/kb/dvm_permissions.py",
+    "bytes": 100091,
+    "crc32": "d48ea37b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/manifest_analysis.py",
+    "bytes": 52448,
+    "crc32": "e7714561",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/manifest_utils.py",
+    "bytes": 12406,
+    "crc32": "9d4823fd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/network_security.py",
+    "bytes": 12325,
+    "crc32": "aca310ae",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/playstore.py",
+    "bytes": 4101,
+    "crc32": "26de4827",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/rules/android_apis.yaml",
+    "bytes": 10764,
+    "crc32": "27bfd691",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/rules/android_niap.yaml",
+    "bytes": 13672,
+    "crc32": "c55d9b22",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/rules/android_permissions.yaml",
+    "bytes": 158628,
+    "crc32": "bb926191",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/rules/android_rules.yaml",
+    "bytes": 25766,
+    "crc32": "0cb671f3",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/sbom_analysis.py",
+    "bytes": 2193,
+    "crc32": "cd24172f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/so.py",
+    "bytes": 5505,
+    "crc32": "5d62c282",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/static_analyzer.py",
+    "bytes": 4411,
+    "crc32": "940ce8bf",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/strings.py",
+    "bytes": 6655,
+    "crc32": "190b0cad",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/views/find.py",
+    "bytes": 2591,
+    "crc32": "ec7e04ab",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/views/manifest_view.py",
+    "bytes": 1815,
+    "crc32": "3637e81a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/views/source_tree.py",
+    "bytes": 2475,
+    "crc32": "7b17a373",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/views/view_source.py",
+    "bytes": 5044,
+    "crc32": "e5a5a165",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/android/xapk.py",
+    "bytes": 6901,
+    "crc32": "450d0553",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/a.py",
+    "bytes": 5972,
+    "crc32": "cd641e8e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/appsec.py",
+    "bytes": 14526,
+    "crc32": "72a790d3",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/async_task.py",
+    "bytes": 6137,
+    "crc32": "10bf3dc1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/binary/elf.py",
+    "bytes": 13721,
+    "crc32": "fc86c682",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/binary/lib_analysis.py",
+    "bytes": 4395,
+    "crc32": "038bde72",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/binary/macho.py",
+    "bytes": 12589,
+    "crc32": "5e805806",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/binary/strings.py",
+    "bytes": 941,
+    "crc32": "4961ca45",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/entropy.py",
+    "bytes": 1612,
+    "crc32": "879b7cf8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/firebase.py",
+    "bytes": 7629,
+    "crc32": "92ec2982",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/pdf.py",
+    "bytes": 6963,
+    "crc32": "cd45971f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/secret_detection.py",
+    "bytes": 5852,
+    "crc32": "28592f93",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/shared_func.py",
+    "bytes": 20769,
+    "crc32": "d206faf4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/common/suppression.py",
+    "bytes": 11039,
+    "crc32": "328c13b7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/comparer.py",
+    "bytes": 8949,
+    "crc32": "398109e8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/app_transport_security.py",
+    "bytes": 12512,
+    "crc32": "54f6896a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/appstore.py",
+    "bytes": 2212,
+    "crc32": "06f5a55c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/binary_analysis.py",
+    "bytes": 5888,
+    "crc32": "17d37e36",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/binary_rule_matcher.py",
+    "bytes": 2164,
+    "crc32": "cde5c08e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/classdump.py",
+    "bytes": 4286,
+    "crc32": "e06f249b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/code_analysis.py",
+    "bytes": 5137,
+    "crc32": "07555bb2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/db_interaction.py",
+    "bytes": 9923,
+    "crc32": "7dff0dc9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/dylib.py",
+    "bytes": 5469,
+    "crc32": "1d3eb521",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/file_analysis.py",
+    "bytes": 3351,
+    "crc32": "b5ac553f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/icon_analysis.py",
+    "bytes": 5700,
+    "crc32": "cdad4545",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/ipa.py",
+    "bytes": 12485,
+    "crc32": "81e99aee",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/kb/permission_analysis.py",
+    "bytes": 3081,
+    "crc32": "dbb7d8b9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/plist_analysis.py",
+    "bytes": 10689,
+    "crc32": "c8266e33",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/rules/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/rules/ios_apis.yaml",
+    "bytes": 1830,
+    "crc32": "6bb06b48",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/rules/ipa_rules.py",
+    "bytes": 8963,
+    "crc32": "5b811120",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/rules/objective_c_rules.yaml",
+    "bytes": 13157,
+    "crc32": "784cc7b9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/rules/swift_rules.yaml",
+    "bytes": 19082,
+    "crc32": "46eb9a46",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/static_analyzer.py",
+    "bytes": 3562,
+    "crc32": "4e009e4c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/strings.py",
+    "bytes": 3752,
+    "crc32": "4707e6df",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/ios/views/view_source.py",
+    "bytes": 5510,
+    "crc32": "aa780301",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/sast_engine.py",
+    "bytes": 4053,
+    "crc32": "9aecddb2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/windows/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/windows/db_interaction.py",
+    "bytes": 5672,
+    "crc32": "257513d9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/StaticAnalyzer/views/windows/windows.py",
+    "bytes": 22089,
+    "crc32": "0b06c4ea",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/__main__.py",
+    "bytes": 1596,
+    "crc32": "15894684",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/install/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/install/windows/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/install/windows/config.txt",
+    "bytes": 751,
+    "crc32": "f404efef",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/install/windows/readme.md",
+    "bytes": 2458,
+    "crc32": "18990a6d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/install/windows/rpc_client.py",
+    "bytes": 5219,
+    "crc32": "4385ee89",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/install/windows/setup.py",
+    "bytes": 12858,
+    "crc32": "78b0e918",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/signatures/IP2LOCATION-LITE-DB5.IPV6.BIN",
+    "bytes": 99227386,
+    "crc32": "bc615cce",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/signatures/exodus_trackers",
+    "bytes": 571866,
+    "crc32": "6ba00d99",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/signatures/maltrail-malware-domains.txt",
+    "bytes": 19064423,
+    "crc32": "e41dd297",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/dashboard/css/adminlte.min.css",
+    "bytes": 602813,
+    "crc32": "7f709fd1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/dashboard/css/adminlte.min.css.map",
+    "bytes": 1924651,
+    "crc32": "3b773df8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/dashboard/js/adminlte.min.js",
+    "bytes": 23706,
+    "crc32": "d268af77",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/dashboard/js/adminlte.min.js.map",
+    "bytes": 77371,
+    "crc32": "ff733db4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/bootstrap/bootstrap.bundle.min.js",
+    "bytes": 78635,
+    "crc32": "ed2f3c5f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/bootstrap/bootstrap.bundle.min.js.map",
+    "bytes": 311949,
+    "crc32": "53c95a8a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/datatables-bs4/dataTables.bootstrap4.min.css",
+    "bytes": 5222,
+    "crc32": "217c5f63",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/datatables-bs4/dataTables.bootstrap4.min.js",
+    "bytes": 2085,
+    "crc32": "121b43df",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/datatables/jquery.dataTables.min.js",
+    "bytes": 82650,
+    "crc32": "45498701",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/all.css",
+    "bytes": 70523,
+    "crc32": "ac22aeb0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/all.min.css",
+    "bytes": 56842,
+    "crc32": "5e8c691c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/brands.css",
+    "bytes": 714,
+    "crc32": "601c9b30",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/brands.min.css",
+    "bytes": 661,
+    "crc32": "da3d58f9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/fontawesome.css",
+    "bytes": 68908,
+    "crc32": "db969780",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/fontawesome.min.css",
+    "bytes": 55415,
+    "crc32": "baa9ff93",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/regular.css",
+    "bytes": 733,
+    "crc32": "0f8b8696",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/regular.min.css",
+    "bytes": 676,
+    "crc32": "7d8d8f67",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/solid.css",
+    "bytes": 726,
+    "crc32": "a9067137",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/solid.min.css",
+    "bytes": 668,
+    "crc32": "a0f33683",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/svg-with-js.css",
+    "bytes": 8077,
+    "crc32": "23ecce4c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/svg-with-js.min.css",
+    "bytes": 6359,
+    "crc32": "d52b45fa",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/v4-shims.css",
+    "bytes": 41218,
+    "crc32": "baa68802",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/css/v4-shims.min.css",
+    "bytes": 26626,
+    "crc32": "b8fe19c9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-brands-400.eot",
+    "bytes": 130906,
+    "crc32": "37852369",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-brands-400.svg",
+    "bytes": 700503,
+    "crc32": "848a697b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-brands-400.ttf",
+    "bytes": 130600,
+    "crc32": "d1164a96",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-brands-400.woff",
+    "bytes": 88428,
+    "crc32": "26ec787c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-brands-400.woff2",
+    "bytes": 75336,
+    "crc32": "19f5a363",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-regular-400.eot",
+    "bytes": 34394,
+    "crc32": "274889f0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-regular-400.svg",
+    "bytes": 144452,
+    "crc32": "3b64c806",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-regular-400.ttf",
+    "bytes": 34096,
+    "crc32": "f1420613",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-regular-400.woff",
+    "bytes": 16804,
+    "crc32": "02ca8046",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-regular-400.woff2",
+    "bytes": 13584,
+    "crc32": "445de68c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-solid-900.eot",
+    "bytes": 192758,
+    "crc32": "3773489c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-solid-900.svg",
+    "bytes": 842605,
+    "crc32": "fa49c7e7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-solid-900.ttf",
+    "bytes": 192472,
+    "crc32": "502b1ed5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-solid-900.woff",
+    "bytes": 98384,
+    "crc32": "8f09d04b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/fontawesome-free/webfonts/fa-solid-900.woff2",
+    "bytes": 75728,
+    "crc32": "46c88076",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/jquery-ui.min.js",
+    "bytes": 253669,
+    "crc32": "49ae233d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/jquery.min.js",
+    "bytes": 89475,
+    "crc32": "ca742249",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/overlayScrollbars/css/OverlayScrollbars.min.css",
+    "bytes": 19470,
+    "crc32": "778d7c8c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js",
+    "bytes": 42076,
+    "crc32": "7629b6c8",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/sweetalert2/sweetalert2.min.css",
+    "bytes": 24569,
+    "crc32": "ef87642b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/adminlte/plugins/sweetalert2/sweetalert2.min.js",
+    "bytes": 39074,
+    "crc32": "0c288373",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/amcharts/animated.js",
+    "bytes": 1596,
+    "crc32": "68c74399",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/amcharts/core.js",
+    "bytes": 1049584,
+    "crc32": "c6d678aa",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/amcharts/maps.js",
+    "bytes": 137327,
+    "crc32": "ce22216f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/amcharts/worldIndiaLow.js",
+    "bytes": 246770,
+    "crc32": "6342eeb4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/chartjs/Chart.bundle.js",
+    "bytes": 695035,
+    "crc32": "63023d61",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/chartjs/chartjs-gauge.js",
+    "bytes": 11519,
+    "crc32": "dc94b1bc",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/codemirror/codemirror.css",
+    "bytes": 9415,
+    "crc32": "804efebc",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/codemirror/codemirror.js",
+    "bytes": 417949,
+    "crc32": "4628e817",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/codemirror/javascript-lint.js",
+    "bytes": 2276,
+    "crc32": "29000d42",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/codemirror/javascript.js",
+    "bytes": 40243,
+    "crc32": "7b30b8c0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/codemirror/jshint.js",
+    "bytes": 1203569,
+    "crc32": "77091b38",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/codemirror/lint.css",
+    "bytes": 3015,
+    "crc32": "376d2e03",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/codemirror/lint.js",
+    "bytes": 9634,
+    "crc32": "f1e079f9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/datatables/css/datatables.combined.min.css",
+    "bytes": 19476,
+    "crc32": "3b257015",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/datatables/js/datatables.combined.min.js",
+    "bytes": 242893,
+    "crc32": "83f6d244",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/datatables/js/pdfmake.min.js",
+    "bytes": 1357654,
+    "crc32": "f4d860ad",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/datatables/js/pdfmake.min.js.map",
+    "bytes": 4075702,
+    "crc32": "55f0cb68",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/datatables/js/vfs_fonts.js",
+    "bytes": 798324,
+    "crc32": "fc0794d2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/enlighterjs/enlighterjs.enlighter.min.css",
+    "bytes": 14113,
+    "crc32": "1454444d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/enlighterjs/enlighterjs.min.css",
+    "bytes": 79436,
+    "crc32": "da571a99",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/enlighterjs/enlighterjs.min.js",
+    "bytes": 58126,
+    "crc32": "a5f708fa",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/fonts/Open_Sans/LICENSE.txt",
+    "bytes": 11560,
+    "crc32": "495fc599",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/fonts/Open_Sans/OpenSans-Regular.ttf",
+    "bytes": 96932,
+    "crc32": "d486012e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/fonts/Oswald/OFL.txt",
+    "bytes": 4482,
+    "crc32": "1a6be9cf",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/fonts/Oswald/Oswald-Regular.ttf",
+    "bytes": 91304,
+    "crc32": "bdbe0d92",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/img/favicon.ico",
+    "bytes": 370070,
+    "crc32": "881fadf4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/img/loading.jpg",
+    "bytes": 3221,
+    "crc32": "3598aaa2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/img/mobsf_icon.png",
+    "bytes": 6608,
+    "crc32": "b4be2425",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/img/mobsf_logo.png",
+    "bytes": 32351,
+    "crc32": "f6e2bafb",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/img/no_icon.png",
+    "bytes": 17334,
+    "crc32": "f08a74f7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jqueryknob/jquery.knob.min.js",
+    "bytes": 10804,
+    "crc32": "f6dbfdb2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/custom.css",
+    "bytes": 1698,
+    "crc32": "58e171cf",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/jstree.min.js",
+    "bytes": 139606,
+    "crc32": "8dfa0c1e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/themes/default/32px.png",
+    "bytes": 5660,
+    "crc32": "b466a7ba",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/themes/default/40px.png",
+    "bytes": 2215,
+    "crc32": "fe478021",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/themes/default/content_background.gif",
+    "bytes": 220,
+    "crc32": "5bd7aae6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/themes/default/dir.gif",
+    "bytes": 579,
+    "crc32": "da218bd2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/themes/default/file.png",
+    "bytes": 352,
+    "crc32": "785aa76d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/themes/default/style.min.css",
+    "bytes": 27281,
+    "crc32": "fb34ba6d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/jsTree/themes/default/throbber.gif",
+    "bytes": 1464,
+    "crc32": "ba57ead1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/landing/css/home.css",
+    "bytes": 5055,
+    "crc32": "82f7f7fe",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/css/devices.min.css",
+    "bytes": 42917,
+    "crc32": "338149b2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/css/pdf_report.css",
+    "bytes": 2088,
+    "crc32": "51847f36",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/css/spinner.css",
+    "bytes": 4326,
+    "crc32": "35fb9214",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/css/terminal.css",
+    "bytes": 1323,
+    "crc32": "09647ac7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/css/xcode.min.css",
+    "bytes": 822,
+    "crc32": "54acaae0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/js/datatables_init.js",
+    "bytes": 1276,
+    "crc32": "bc4e5df0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/js/suppression.js",
+    "bytes": 4851,
+    "crc32": "9b997fb3",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/static/others/js/swipe.js",
+    "bytes": 3641,
+    "crc32": "215f0908",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/403.html",
+    "bytes": 1706,
+    "crc32": "ae786f95",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/404.html",
+    "bytes": 1673,
+    "crc32": "592932a1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/500.html",
+    "bytes": 3565,
+    "crc32": "67d74de2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/auth/change_password.html",
+    "bytes": 4274,
+    "crc32": "1c1e0d0a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/auth/login.html",
+    "bytes": 4087,
+    "crc32": "b07b0e49",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/auth/register.html",
+    "bytes": 6005,
+    "crc32": "5b8bf8a5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/auth/users.html",
+    "bytes": 5664,
+    "crc32": "ce42e8c9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/base/base_layout.html",
+    "bytes": 4207,
+    "crc32": "edd22bad",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/base/list.html",
+    "bytes": 404,
+    "crc32": "105e2bc6",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/base/list_href.html",
+    "bytes": 403,
+    "crc32": "9fd9b1c1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/base/nav.html",
+    "bytes": 3069,
+    "crc32": "5bcee934",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/android/dynamic_analysis.html",
+    "bytes": 14834,
+    "crc32": "9d2c6296",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/android/dynamic_analyzer.html",
+    "bytes": 54903,
+    "crc32": "81be6fd2",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/android/dynamic_report.html",
+    "bytes": 38676,
+    "crc32": "29630ba4",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/android/frida_logs.html",
+    "bytes": 1270,
+    "crc32": "b5a10959",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/android/live_api.html",
+    "bytes": 3512,
+    "crc32": "9e74c1fc",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/android/logcat.html",
+    "bytes": 3049,
+    "crc32": "41a13336",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/api_monitor.html",
+    "bytes": 5093,
+    "crc32": "3fab3a9c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/device/dynamic_analysis.html",
+    "bytes": 12606,
+    "crc32": "f1123407",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/device/dynamic_analyzer.html",
+    "bytes": 37638,
+    "crc32": "a70fc4da",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/device/dynamic_report.html",
+    "bytes": 49518,
+    "crc32": "3faf02f7",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/device/system_logs.html",
+    "bytes": 9999,
+    "crc32": "3613356a",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/dynamic_analysis.html",
+    "bytes": 33530,
+    "crc32": "899dfe02",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/dynamic_analyzer.html",
+    "bytes": 46275,
+    "crc32": "136c3f53",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/dynamic_report.html",
+    "bytes": 49706,
+    "crc32": "4a04a01c",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/dynamic_analysis/ios/system_logs.html",
+    "bytes": 1397,
+    "crc32": "c928e1cd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/about.html",
+    "bytes": 1684,
+    "crc32": "307922f9",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/apidocs.html",
+    "bytes": 268621,
+    "crc32": "2a477a66",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/donate.html",
+    "bytes": 2727,
+    "crc32": "d0bbdcc0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/dynamic.html",
+    "bytes": 2852,
+    "crc32": "90c2e75b",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/error.html",
+    "bytes": 563,
+    "crc32": "f1e63ebc",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/home.html",
+    "bytes": 16701,
+    "crc32": "37727a29",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/recent.html",
+    "bytes": 15589,
+    "crc32": "9115b818",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/tasks.html",
+    "bytes": 10260,
+    "crc32": "f626f5d5",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/view.html",
+    "bytes": 4144,
+    "crc32": "b0d09b10",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/general/zip.html",
+    "bytes": 1367,
+    "crc32": "b4b425bd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/pdf/android_report.html",
+    "bytes": 46513,
+    "crc32": "1642b468",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/pdf/ios_report.html",
+    "bytes": 48100,
+    "crc32": "db52857f",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/pdf/windows_report.html",
+    "bytes": 9284,
+    "crc32": "8f311777",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/android_binary_analysis.html",
+    "bytes": 105163,
+    "crc32": "270b409d",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/android_source_analysis.html",
+    "bytes": 78861,
+    "crc32": "1a7e30ab",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/appsec_dashboard.html",
+    "bytes": 21960,
+    "crc32": "6a03fb31",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/compare.html",
+    "bytes": 50123,
+    "crc32": "bc1c19fd",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/ios_binary_analysis.html",
+    "bytes": 79298,
+    "crc32": "aa55afb0",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/ios_source_analysis.html",
+    "bytes": 53148,
+    "crc32": "a8196e39",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/source_tree.html",
+    "bytes": 10845,
+    "crc32": "31dbcc0e",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/treeview_file.html",
+    "bytes": 135,
+    "crc32": "56b395a1",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/treeview_folder.html",
+    "bytes": 141,
+    "crc32": "669aee98",
+    "symlink": false
+  },
+  {
+    "path": "mobsf/templates/static_analysis/windows_binary_analysis.html",
+    "bytes": 18259,
+    "crc32": "53ef5505",
+    "symlink": false
+  },
+  {
+    "path": "poetry.lock",
+    "bytes": 308968,
+    "crc32": "af5f76fe",
+    "symlink": false
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 2134,
+    "crc32": "3db5df1c",
+    "symlink": false
+  },
+  {
+    "path": "run.bat",
+    "bytes": 246,
+    "crc32": "24c54f06",
+    "symlink": false
+  },
+  {
+    "path": "run.sh",
+    "bytes": 819,
+    "crc32": "c71260cc",
+    "symlink": false
+  },
+  {
+    "path": "scripts/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "scripts/clean.bat",
+    "bytes": 1274,
+    "crc32": "0a142700",
+    "symlink": false
+  },
+  {
+    "path": "scripts/clean.sh",
+    "bytes": 1442,
+    "crc32": "d9a88ecf",
+    "symlink": false
+  },
+  {
+    "path": "scripts/dependencies.sh",
+    "bytes": 1164,
+    "crc32": "30a93531",
+    "symlink": false
+  },
+  {
+    "path": "scripts/entrypoint.sh",
+    "bytes": 459,
+    "crc32": "71117149",
+    "symlink": false
+  },
+  {
+    "path": "scripts/mass_static_analysis.py",
+    "bytes": 3257,
+    "crc32": "214c066e",
+    "symlink": false
+  },
+  {
+    "path": "scripts/migrate.sh",
+    "bytes": 128,
+    "crc32": "b25dcecc",
+    "symlink": false
+  },
+  {
+    "path": "scripts/qcluster.sh",
+    "bytes": 210,
+    "crc32": "565b2635",
+    "symlink": false
+  },
+  {
+    "path": "scripts/start_avd.ps1",
+    "bytes": 3089,
+    "crc32": "7b0e31ac",
+    "symlink": false
+  },
+  {
+    "path": "scripts/start_avd.sh",
+    "bytes": 5239,
+    "crc32": "e2e9b1ab",
+    "symlink": false
+  },
+  {
+    "path": "scripts/update_android_permissions.py",
+    "bytes": 2010,
+    "crc32": "8a834bdd",
+    "symlink": false
+  },
+  {
+    "path": "setup.bat",
+    "bytes": 2796,
+    "crc32": "c296eeed",
+    "symlink": false
+  },
+  {
+    "path": "setup.sh",
+    "bytes": 2091,
+    "crc32": "b3291757",
+    "symlink": false
+  },
+  {
+    "path": "tox.ini",
+    "bytes": 2180,
+    "crc32": "b3b58468",
+    "symlink": false
+  }
+]

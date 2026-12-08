@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab65fc03-236d-4879-8f33-d15a88f42903",
+  "path": "seagull-pentest",
+  "path_key": "seagull-pentest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\csm-llm-prompt-injection\\SKILL.md",
+  "before": "csm-llm-security-llm",
+  "after": "csm-llm-prompt-injection"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.workbuddy\\skills-extra\\csm-pki-architecture\\SKILL.md",
+  "before": "csm-cryptography-pki-pki",
+  "after": "csm-pki-architecture"
+ }
+]

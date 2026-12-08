@@ -1,0 +1,680 @@
+[
+  {
+    "source": ".github/ISSUE_TEMPLATE/ncat_bug.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/ncat_bug.md",
+    "bytes": 749,
+    "sha256": "ab8636310d8641c7841b9857bfccafd9d2c074274cfae1c0a12e03842a1a8640"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/nmap_bug.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/nmap_bug.md",
+    "bytes": 802,
+    "sha256": "28af0d5d28b232e42e2a997a5899923900dfd886808f4a2f9708412a09b2605e"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/npcap_bug.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/npcap_bug.md",
+    "bytes": 231,
+    "sha256": "9650c5c06b1d206feb57982f4e7ef979182f103063bdb855891a0bffee2cc00a"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/nping_bug.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/nping_bug.md",
+    "bytes": 636,
+    "sha256": "f24de72c86b4d833967c4228fc077c018c2183348c07776b71d987c4f5f12f71"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/other.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/other.md",
+    "bytes": 484,
+    "sha256": "fbad552a4511dbdc989626277ba0ab785dc561e10164679c82cd29c3c8856c9b"
+  },
+  {
+    "source": ".github/ISSUE_TEMPLATE/zenmap_bug.md",
+    "local": "references/upstream/.github/ISSUE_TEMPLATE/zenmap_bug.md",
+    "bytes": 636,
+    "sha256": "5d3de1a590faa405bd7604fe190f35be3bd40a22911bf979ac8931ab0d6ff422"
+  },
+  {
+    "source": ".lgtm.yml",
+    "local": "references/upstream/.lgtm.yml",
+    "bytes": 584,
+    "sha256": "ad9b5024dbf5847864e8ebc7da5206a6d763afc2eee62f874af6b421c0bde818"
+  },
+  {
+    "source": ".travis.yml",
+    "local": "references/upstream/.travis.yml",
+    "bytes": 524,
+    "sha256": "b27b6c9a0442c09b01160aee814064a4b331c776d2bce4d6240034a768c798de"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 2662,
+    "sha256": "1fdda7639f4ddd8e297c2d9458bdcacb44fffbdbaee3ed7460d044fbeb221321"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 29575,
+    "sha256": "9d9a9a763c0e6145172cfe7d8483e23b38ce60b6c79a82e4894242917bdae6d3"
+  },
+  {
+    "source": "README-WIN32",
+    "local": "references/upstream/README-WIN32",
+    "bytes": 190,
+    "sha256": "4f9df7a661337551f05ca28cb6910909b3635746c01535da16bbbef7bb826750"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 1706,
+    "sha256": "df230182029522d3d80252ccf213bde0d9b6629918c1aab2201a283574621700"
+  },
+  {
+    "source": "checklibs.sh",
+    "local": "references/upstream/checklibs.sh",
+    "bytes": 3846,
+    "sha256": "17f2d84cbca0f15df27a43318b1814b372686881978d98c40854bd192c891dbf"
+  },
+  {
+    "source": "docs/DATAFILES.md",
+    "local": "references/upstream/docs/DATAFILES.md",
+    "bytes": 900,
+    "sha256": "68dd4133090dd438dd3b768fe6fc06df5656884f42e431e614b46170c0384657"
+  },
+  {
+    "source": "docs/README",
+    "local": "references/upstream/docs/README",
+    "bytes": 163,
+    "sha256": "8cfa474705cf429c7dcc54c56df2b299614bcc406c414cd3dc5d3c0c01e96696"
+  },
+  {
+    "source": "docs/SIGNATURES.md",
+    "local": "references/upstream/docs/SIGNATURES.md",
+    "bytes": 2696,
+    "sha256": "68472b88eefd68ecd3794ddfdd3bcfdcc5a1a2eb26425e074d65d135e593070d"
+  },
+  {
+    "source": "docs/style/README",
+    "local": "references/upstream/docs/style/README",
+    "bytes": 493,
+    "sha256": "5f73f3a6a06d751fa6028ddec3f3f470aa1234ffa6d0c645aa0dbfd306ec80bd"
+  },
+  {
+    "source": "fuzz/README.md",
+    "local": "references/upstream/fuzz/README.md",
+    "bytes": 385,
+    "sha256": "c48a7cfcddf62007e7be71ec61dc8a962546b3a13d8d92c3aef1eb8f3c6f827f"
+  },
+  {
+    "source": "libdnet-stripped/LICENSE",
+    "local": "references/upstream/libdnet-stripped/LICENSE",
+    "bytes": 1463,
+    "sha256": "6b46ec86e290066c47b6607d322135b3c473566e7225ac23d35a7c0588a82da6"
+  },
+  {
+    "source": "libdnet-stripped/README.md",
+    "local": "references/upstream/libdnet-stripped/README.md",
+    "bytes": 655,
+    "sha256": "7b2b5259659176e619e3303310f87d12c009c945a3683ee1ed69b27700e9e39b"
+  },
+  {
+    "source": "liblinear/COPYRIGHT",
+    "local": "references/upstream/liblinear/COPYRIGHT",
+    "bytes": 1486,
+    "sha256": "684e76f565a31ab057790c612bdacc2ee542f8a90b69f922377a92334771488c"
+  },
+  {
+    "source": "liblinear/Makefile",
+    "local": "references/upstream/liblinear/Makefile",
+    "bytes": 1114,
+    "sha256": "5968fd4a2d935fd0e4644e6a1b92055379435dee993fb5308ef65feaa4992a69"
+  },
+  {
+    "source": "liblinear/README",
+    "local": "references/upstream/liblinear/README",
+    "bytes": 28123,
+    "sha256": "b31d956c89d11bd03f379936fde1140e91cf879362cea7b60362d726b9679bb1"
+  },
+  {
+    "source": "liblinear/blas/Makefile",
+    "local": "references/upstream/liblinear/blas/Makefile",
+    "bytes": 290,
+    "sha256": "54406605c3af2c989de72199f73318102c1afe0c1508199d06814b7b041cf980"
+  },
+  {
+    "source": "liblua/Makefile",
+    "local": "references/upstream/liblua/Makefile",
+    "bytes": 7685,
+    "sha256": "d945aee4718785b5bbdbc575d76a16ef60bd65cbfed47ef53e7ced99b580371d"
+  },
+  {
+    "source": "libpcap/CONTRIBUTING.md",
+    "local": "references/upstream/libpcap/CONTRIBUTING.md",
+    "bytes": 1463,
+    "sha256": "86332a5f404f37e5adc6a43774e76faa9b2507e14d06eb8018b9e6d722b131d8"
+  },
+  {
+    "source": "libpcap/INSTALL.md",
+    "local": "references/upstream/libpcap/INSTALL.md",
+    "bytes": 16931,
+    "sha256": "9921d988b1982f5badc6d0ba35c4059eed0988f7dbf2755ce2ba4cf75ec5f809"
+  },
+  {
+    "source": "libpcap/LICENSE",
+    "local": "references/upstream/libpcap/LICENSE",
+    "bytes": 868,
+    "sha256": "8a54594d257e14a5260ac770f1633516cb51e3fc28c40136ce2697014eda7afd"
+  },
+  {
+    "source": "libpcap/README.md",
+    "local": "references/upstream/libpcap/README.md",
+    "bytes": 3511,
+    "sha256": "811f0b624b8be626576e90c07a42a16f82924863baa80ebe1d57dcf61475b965"
+  },
+  {
+    "source": "libpcap/msdos/makefile",
+    "local": "references/upstream/libpcap/msdos/makefile",
+    "bytes": 4836,
+    "sha256": "d6f6d93cb33cc1faf64631092f329ed7dac631bbdc9956ac9eb7cd6b4dbd4f4b"
+  },
+  {
+    "source": "libpcap/msdos/readme.dos",
+    "local": "references/upstream/libpcap/msdos/readme.dos",
+    "bytes": 6124,
+    "sha256": "96c72f1e5d28d30a995fe274d8b61ec461913a41704710f54b62c633c2db67cb"
+  },
+  {
+    "source": "libpcre/AUTHORS.md",
+    "local": "references/upstream/libpcre/AUTHORS.md",
+    "bytes": 4232,
+    "sha256": "412ace3355a4d6a4d835c350a7df172903811eafda7b13500dacf58429ee757e"
+  },
+  {
+    "source": "libpcre/LICENCE.md",
+    "local": "references/upstream/libpcre/LICENCE.md",
+    "bytes": 4011,
+    "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811"
+  },
+  {
+    "source": "libpcre/SECURITY.md",
+    "local": "references/upstream/libpcre/SECURITY.md",
+    "bytes": 3712,
+    "sha256": "6a5ec6991d8338d79c267e9ed00e98bae3e3f3d00299f927c88fc662164476bd"
+  },
+  {
+    "source": "libpcre/SUPPORT-LIFECYCLE.md",
+    "local": "references/upstream/libpcre/SUPPORT-LIFECYCLE.md",
+    "bytes": 20266,
+    "sha256": "64a3e10be90d7b3c218d05f21c53aa2511b9100e01f98c77c199c473b33f1856"
+  },
+  {
+    "source": "libpcre/cmake/COPYING-CMAKE-SCRIPTS",
+    "local": "references/upstream/libpcre/cmake/COPYING-CMAKE-SCRIPTS",
+    "bytes": 1326,
+    "sha256": "c666ec2313dba24523ccad88f4c04ea4b24fad6545263a35b1d4ab2b08efe50a"
+  },
+  {
+    "source": "libssh2/COPYING",
+    "local": "references/upstream/libssh2/COPYING",
+    "bytes": 1959,
+    "sha256": "f7f9633cf9ff2f1333f3d7ce46973a8716a4d2a2815ad56f30d437d5fea7bafe"
+  },
+  {
+    "source": "libssh2/README",
+    "local": "references/upstream/libssh2/README",
+    "bytes": 465,
+    "sha256": "1fc0694bbd85f7411852c56d5d922da629f55d61a9129dbe0e71c8eb5d1d619d"
+  },
+  {
+    "source": "libssh2/README.md",
+    "local": "references/upstream/libssh2/README.md",
+    "bytes": 431,
+    "sha256": "f6a078174a5b360b48db13c399be5661eb24a2b1a3dcb72bd55f116fe15d5db9"
+  },
+  {
+    "source": "libssh2/os400/README400",
+    "local": "references/upstream/libssh2/os400/README400",
+    "bytes": 8381,
+    "sha256": "051b36f13674ea92705d0dba9f1cf6092dbec2807614a5aea57f2d820d25f25e"
+  },
+  {
+    "source": "libssh2/vms/readme.vms",
+    "local": "references/upstream/libssh2/vms/readme.vms",
+    "bytes": 10364,
+    "sha256": "63a20e3caa06f2a15bbf982aa830ff1f5b7d8addd958b1503796352644792f4e"
+  },
+  {
+    "source": "libz/LICENSE",
+    "local": "references/upstream/libz/LICENSE",
+    "bytes": 1002,
+    "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+  },
+  {
+    "source": "libz/README",
+    "local": "references/upstream/libz/README",
+    "bytes": 5291,
+    "sha256": "4026d921213bb2e311d8d42b44ef53361c102d5d45ae32f93f8e52eaee8d068f"
+  },
+  {
+    "source": "libz/README-cmake.md",
+    "local": "references/upstream/libz/README-cmake.md",
+    "bytes": 2831,
+    "sha256": "9bb3ec62b1f839cc6febcc6211de9809f68917141a650ad973b3297849c57749"
+  },
+  {
+    "source": "libz/contrib/README.contrib",
+    "local": "references/upstream/libz/contrib/README.contrib",
+    "bytes": 2181,
+    "sha256": "ef017112f077503246c1d4e1bcecc2b5bd2491fcf9eebf33b98696c97546be8e"
+  },
+  {
+    "source": "libz/contrib/ada/readme.txt",
+    "local": "references/upstream/libz/contrib/ada/readme.txt",
+    "bytes": 2170,
+    "sha256": "7efc81ce3a1460959eb9dbd58c3ce4bd8b6aa462ed740bf89f51189ab8508b82"
+  },
+  {
+    "source": "libz/contrib/blast/README",
+    "local": "references/upstream/libz/contrib/blast/README",
+    "bytes": 74,
+    "sha256": "baa763ae03d88ef7ece6eb80d9a099b43d0b57639d6d281e1c7c6ca79d81daba"
+  },
+  {
+    "source": "libz/contrib/crc32vx/README",
+    "local": "references/upstream/libz/contrib/crc32vx/README",
+    "bytes": 337,
+    "sha256": "6bac5b0d17364abf205d83572948c0ce1e9cb9dac45bc4b63c4d1df05f80aa62"
+  },
+  {
+    "source": "libz/contrib/delphi/readme.txt",
+    "local": "references/upstream/libz/contrib/delphi/readme.txt",
+    "bytes": 2500,
+    "sha256": "f7420ed2de77d4b498eefbbe6402a1d17dc2d411735289c78a265c7f10fdaee5"
+  },
+  {
+    "source": "libz/contrib/dotzlib/LICENSE_1_0.txt",
+    "local": "references/upstream/libz/contrib/dotzlib/LICENSE_1_0.txt",
+    "bytes": 1359,
+    "sha256": "36266a8fd073568394cb81cdb2b124f7fdae2c64c1a7ed09db34b4d22efa2951"
+  },
+  {
+    "source": "libz/contrib/dotzlib/readme.txt",
+    "local": "references/upstream/libz/contrib/dotzlib/readme.txt",
+    "bytes": 2359,
+    "sha256": "4b4443928397c819105596997474345256223cc38860624f3e635addb61ef115"
+  },
+  {
+    "source": "libz/contrib/infback9/README",
+    "local": "references/upstream/libz/contrib/infback9/README",
+    "bytes": 51,
+    "sha256": "890288f02bb3b1f9cc654b87a07fcea695f90f6b9bd672d25bf6be1da2ec1688"
+  },
+  {
+    "source": "libz/contrib/iostream3/README",
+    "local": "references/upstream/libz/contrib/iostream3/README",
+    "bytes": 1490,
+    "sha256": "43ec48ecbd95a8c45db20b107fac73b740bb11595a4737329188f06b713972cc"
+  },
+  {
+    "source": "libz/contrib/minizip/LICENSE.Info-Zip",
+    "local": "references/upstream/libz/contrib/minizip/LICENSE.Info-Zip",
+    "bytes": 3509,
+    "sha256": "fc686023047ce5ce3a18a9b8a777156f0e475929d3de06bac279f3c025d2b2ca"
+  },
+  {
+    "source": "libz/contrib/pascal/readme.txt",
+    "local": "references/upstream/libz/contrib/pascal/readme.txt",
+    "bytes": 3004,
+    "sha256": "02f997c37991ddae0cb986039f7b4f6fc816b3fd0ffd332cad371d04c12cf1b9"
+  },
+  {
+    "source": "libz/contrib/puff/README",
+    "local": "references/upstream/libz/contrib/puff/README",
+    "bytes": 3077,
+    "sha256": "c5b9852fb11e0d6b6e916e5134cf034524d901b95368972133e0381e480eb479"
+  },
+  {
+    "source": "libz/contrib/vstudio/readme.txt",
+    "local": "references/upstream/libz/contrib/vstudio/readme.txt",
+    "bytes": 828,
+    "sha256": "e971cb0a1b62a0660ea183114ac2109f39a225b31bb1d4ad7da27bdc789f91ff"
+  },
+  {
+    "source": "libz/contrib/zlib1-dll/readme.txt",
+    "local": "references/upstream/libz/contrib/zlib1-dll/readme.txt",
+    "bytes": 812,
+    "sha256": "67cc078e36cc7fc43853fc9cd7b4cdb468ef8de039991420bfa054b3eb080bc3"
+  },
+  {
+    "source": "libz/doc/algorithm.txt",
+    "local": "references/upstream/libz/doc/algorithm.txt",
+    "bytes": 9345,
+    "sha256": "3b29f6d9dd223a02ec9fd155ee9b6d01e7f6f4b25e84b19988211fca035bfaca"
+  },
+  {
+    "source": "libz/doc/rfc1950.txt",
+    "local": "references/upstream/libz/doc/rfc1950.txt",
+    "bytes": 20502,
+    "sha256": "8f0475a5c984657bf26277f73df9456c9b97f175084f0c1748f1eb1f0b9b10b9"
+  },
+  {
+    "source": "libz/doc/rfc1951.txt",
+    "local": "references/upstream/libz/doc/rfc1951.txt",
+    "bytes": 36944,
+    "sha256": "5ebf4b5b7fe1c3a0c0ab9aa3ac8c0f3853a7dc484905e76e03b0b0f301350009"
+  },
+  {
+    "source": "libz/doc/rfc1952.txt",
+    "local": "references/upstream/libz/doc/rfc1952.txt",
+    "bytes": 25037,
+    "sha256": "164ef0897b4cbec63abf1b57f069f3599bd0fb7c72c2a4dee21bd7e03ec9af67"
+  },
+  {
+    "source": "libz/doc/txtvsbin.txt",
+    "local": "references/upstream/libz/doc/txtvsbin.txt",
+    "bytes": 5193,
+    "sha256": "d1549fb75137f03102798f70fd34ff76285e717ddd520dd82274c1c0510eacf0"
+  },
+  {
+    "source": "libz/examples/README.examples",
+    "local": "references/upstream/libz/examples/README.examples",
+    "bytes": 1970,
+    "sha256": "1bc1c677bbebe1aa5e85015bb62f0cf3fcdbf95652d30494159bee6166c1854a"
+  },
+  {
+    "source": "libz/examples/zlib_how.html",
+    "local": "references/upstream/libz/examples/zlib_how.html",
+    "bytes": 29894,
+    "sha256": "48e287c4eca635c937c01baf923bf275086c83922876c22aad1b04e04605017f"
+  },
+  {
+    "source": "libz/os400/README400",
+    "local": "references/upstream/libz/os400/README400",
+    "bytes": 1870,
+    "sha256": "0e9c9a9847c73f9d35a56835bf4b7210441fdd487e13b72899ab978071c580ab"
+  },
+  {
+    "source": "libz/win32/README-WIN32.txt",
+    "local": "references/upstream/libz/win32/README-WIN32.txt",
+    "bytes": 4878,
+    "sha256": "22496c33630960c1f36db6e65cafd460fdf58fae0dcf98dedee31a2638184746"
+  },
+  {
+    "source": "ltmain.sh",
+    "local": "references/upstream/ltmain.sh",
+    "bytes": 243268,
+    "sha256": "7c7c938a477e9ba4aaa14b3a4561e9dc676a2146533454848120db741fa91cb1"
+  },
+  {
+    "source": "macosx/BUNDLING.md",
+    "local": "references/upstream/macosx/BUNDLING.md",
+    "bytes": 2341,
+    "sha256": "66facf4ec0df5e16d1977c3deb7ce2f16a500ca2ca6ad270a2f2730f72ed26d8"
+  },
+  {
+    "source": "macosx/Makefile",
+    "local": "references/upstream/macosx/Makefile",
+    "bytes": 5610,
+    "sha256": "c8b455ffe619904df6ee79f9a4b57b7bbdf73ba4b790c5650f4dab0a8f5e7cef"
+  },
+  {
+    "source": "macosx/README.md",
+    "local": "references/upstream/macosx/README.md",
+    "bytes": 5885,
+    "sha256": "0fc870a3dd272c60aed5170066d57f924517d741cd5084eb2270a3b47c1a7870"
+  },
+  {
+    "source": "mswin32/Makefile",
+    "local": "references/upstream/mswin32/Makefile",
+    "bytes": 6404,
+    "sha256": "e34adb2f7115d546aa86e2254aad927d45efdee3847459d1ba97f3420030de43"
+  },
+  {
+    "source": "ncat/LICENSE",
+    "local": "references/upstream/ncat/LICENSE",
+    "bytes": 170,
+    "sha256": "14144cf225b953fe05b8878e16977464073c99e8a0d9a705cd9ee0f9027837ba"
+  },
+  {
+    "source": "ncat/certs/README",
+    "local": "references/upstream/ncat/certs/README",
+    "bytes": 2410,
+    "sha256": "4cd1e8bc77868ac2ea77f84e7f9b5aa96bba4d66902672cefb1761ab246f399f"
+  },
+  {
+    "source": "ncat/docs/README",
+    "local": "references/upstream/ncat/docs/README",
+    "bytes": 4829,
+    "sha256": "29dd009982e4f0d1e49f5d0f9be3341448bb7424823e79947b55547cfcf01d5d"
+  },
+  {
+    "source": "ncat/docs/examples/README",
+    "local": "references/upstream/ncat/docs/examples/README",
+    "bytes": 460,
+    "sha256": "226a223061e42d5e3e0969fd8d2d09c6563f0cbb82e21e1e93b9f684ba1da75e"
+  },
+  {
+    "source": "ncat/docs/examples/scripts/README",
+    "local": "references/upstream/ncat/docs/examples/scripts/README",
+    "bytes": 236,
+    "sha256": "b3b20a7dfa4d5ba9b7f02275350b55e33b37712f86cb4d12efd4c4a6dc676c30"
+  },
+  {
+    "source": "ncat/docs/examples/scripts/http-scan/README",
+    "local": "references/upstream/ncat/docs/examples/scripts/http-scan/README",
+    "bytes": 453,
+    "sha256": "9e47a74d1b82668389ace67c7c2f3b663590c96ab5fca1a8a7c5f39123f6c584"
+  },
+  {
+    "source": "ncat/docs/ncat-ascii-art.txt",
+    "local": "references/upstream/ncat/docs/ncat-ascii-art.txt",
+    "bytes": 304,
+    "sha256": "fa5c4634c1b313c2c5435fad441b47db318e830945c14e4f06bdf713583daaa7"
+  },
+  {
+    "source": "ncat/docs/ncat.usage.txt",
+    "local": "references/upstream/ncat/docs/ncat.usage.txt",
+    "bytes": 3632,
+    "sha256": "768db3e16c098e94254709d42b1640cb800d4100a690e39e0c490f7ec2d20bc1"
+  },
+  {
+    "source": "ncat/docs/ncat.xml",
+    "local": "references/upstream/ncat/docs/ncat.xml",
+    "bytes": 54753,
+    "sha256": "6eb57f8fb54b45445ddeeaad628eafa27b35e3298183dcd1c6008a30555ee073"
+  },
+  {
+    "source": "ncat/docs/ncatguide.xml",
+    "local": "references/upstream/ncat/docs/ncatguide.xml",
+    "bytes": 89465,
+    "sha256": "ac5d407ea8103d498988b857fff4f3a22c82078e52ecfaac1460033342249d00"
+  },
+  {
+    "source": "ncat/docs/ncatguidehtml.xml",
+    "local": "references/upstream/ncat/docs/ncatguidehtml.xml",
+    "bytes": 283,
+    "sha256": "c0514144ec06926191d669b18199e6598d559956d43ad5d7c624fa59790781a6"
+  },
+  {
+    "source": "ncat/docs/ncatmanhtml.xml",
+    "local": "references/upstream/ncat/docs/ncatmanhtml.xml",
+    "bytes": 328,
+    "sha256": "1401c22c0eea6bd7212aad39ecb10cb3fc9466c664449a3caa259ef7ead07131"
+  },
+  {
+    "source": "ncat/scripts/log_ips.sh",
+    "local": "references/upstream/ncat/scripts/log_ips.sh",
+    "bytes": 165,
+    "sha256": "bd648576cb675e275cc644893422bc0fcdb5b34b3066e6c6115f577ce980afca"
+  },
+  {
+    "source": "ncat/scripts/p0fme.py",
+    "local": "references/upstream/ncat/scripts/p0fme.py",
+    "bytes": 3035,
+    "sha256": "6520a02f2c68a38bccfb49417597aad9a18b1d3ae2b098e152645035378a84f8"
+  },
+  {
+    "source": "ndiff/LICENSE",
+    "local": "references/upstream/ndiff/LICENSE",
+    "bytes": 198,
+    "sha256": "4db05526b60da854b16260cc30ab944d6d69d6e6778632b27af2f2b8042460a6"
+  },
+  {
+    "source": "ndiff/README",
+    "local": "references/upstream/ndiff/README",
+    "bytes": 1957,
+    "sha256": "9eff628277b55521bdd08d793740a4aa11776c66023957f262d5fe074dfe77bd"
+  },
+  {
+    "source": "ndiff/docs/ndiff.xml",
+    "local": "references/upstream/ndiff/docs/ndiff.xml",
+    "bytes": 13163,
+    "sha256": "10c8a0c16d6490a74b84b47ebae835e9b3d490c3ec9888680ceb24f2a0b6a24a"
+  },
+  {
+    "source": "ndiff/pyproject.toml",
+    "local": "references/upstream/ndiff/pyproject.toml",
+    "bytes": 783,
+    "sha256": "d69615a71124354c75b7e1b36140bc76cd8d1ff243478114ca8a842ebb65baad"
+  },
+  {
+    "source": "nping/LICENSE",
+    "local": "references/upstream/nping/LICENSE",
+    "bytes": 171,
+    "sha256": "137814f2c19c9a78552863d3baa160ea048e5407296c44c356997cfdee4d8b16"
+  },
+  {
+    "source": "nping/docs/EchoProtoRFC.txt",
+    "local": "references/upstream/nping/docs/EchoProtoRFC.txt",
+    "bytes": 58445,
+    "sha256": "f01d0874b257b3a53b21fba512b5efa1e46424f353d691a485147ec63505954d"
+  },
+  {
+    "source": "nping/docs/leet-nping-ascii-art.txt",
+    "local": "references/upstream/nping/docs/leet-nping-ascii-art.txt",
+    "bytes": 630,
+    "sha256": "d7042fc70843bb5e206b8c6116a18e9413687cb9883e4a5604ce62f49a2a6c8f"
+  },
+  {
+    "source": "nping/docs/nping-man.xml",
+    "local": "references/upstream/nping/docs/nping-man.xml",
+    "bytes": 152954,
+    "sha256": "b64bbe08e9b661de01e088eb8b384c911d8906dfa1ddc93554f20e0bb3b73992"
+  },
+  {
+    "source": "nping/docs/nping-usage.txt",
+    "local": "references/upstream/nping/docs/nping-usage.txt",
+    "bytes": 6792,
+    "sha256": "55e03b6d5ca75d14c5b602bd83bb8c4950b277ed99dfc56f8db7ded304e6e5e0"
+  },
+  {
+    "source": "nping/docs/nping-usage.xml",
+    "local": "references/upstream/nping/docs/nping-usage.xml",
+    "bytes": 138,
+    "sha256": "1b4fc656cceefe82e08e195b29cdebb495da500da77d0e2d83992212a04f6b60"
+  },
+  {
+    "source": "nping/docs/npingmanhtml.xml",
+    "local": "references/upstream/nping/docs/npingmanhtml.xml",
+    "bytes": 382,
+    "sha256": "2a4d1ff7927c8f0ce1e26e1210bd79144296c2b796f5699b2ba098bb7b785362"
+  },
+  {
+    "source": "nping/nping-dev/README",
+    "local": "references/upstream/nping/nping-dev/README",
+    "bytes": 2283,
+    "sha256": "6d8ba55a0407bb2f2c59cb2225575e3a31a1355320d12fd2a39393d5b271cae0"
+  },
+  {
+    "source": "nselib/data/jdwp-class/README.txt",
+    "local": "references/upstream/nselib/data/jdwp-class/README.txt",
+    "bytes": 977,
+    "sha256": "c89a0a7ad184bc75cb077bb49c9920bbbea886b222790112c00715e2672b2b37"
+  },
+  {
+    "source": "nselib/data/psexec/README",
+    "local": "references/upstream/nselib/data/psexec/README",
+    "bytes": 758,
+    "sha256": "ef074ec2a6e1d13eb618a210f48fb57be31007ceb8f9435d107bec2b01820a29"
+  },
+  {
+    "source": "nsock/examples/Makefile",
+    "local": "references/upstream/nsock/examples/Makefile",
+    "bytes": 792,
+    "sha256": "38aa22b3dcc6cd067adad9f4dd98fed377045ddef94b68f2b35226cff8f33751"
+  },
+  {
+    "source": "nsock/examples/README",
+    "local": "references/upstream/nsock/examples/README",
+    "bytes": 319,
+    "sha256": "b241a53b76da1c23b8980e0588b12a5fc253139c2199e34c4801ae93912b68b9"
+  },
+  {
+    "source": "nsock/tests/README",
+    "local": "references/upstream/nsock/tests/README",
+    "bytes": 80,
+    "sha256": "b17ee0e6850e07da04a494af5f0e48e718c749bb8fa91682f7bd37e885c8ccff"
+  },
+  {
+    "source": "zenmap/COPYING_HIGWIDGETS",
+    "local": "references/upstream/zenmap/COPYING_HIGWIDGETS",
+    "bytes": 26562,
+    "sha256": "e7d3439f9fbd9450485fa267ac783f5ecaff9574c45e30171b227b37bd8fdf21"
+  },
+  {
+    "source": "zenmap/LICENSE",
+    "local": "references/upstream/zenmap/LICENSE",
+    "bytes": 172,
+    "sha256": "c0f06b71174588a8c7a373a64248392a1ffcc6d92c7202e6dd9811d913a49f01"
+  },
+  {
+    "source": "zenmap/README",
+    "local": "references/upstream/zenmap/README",
+    "bytes": 2173,
+    "sha256": "dc9e5b037a89de61d769d08da8635ac0e8634d674cf014fbb17764cc1780da3e"
+  },
+  {
+    "source": "zenmap/install_scripts/README",
+    "local": "references/upstream/zenmap/install_scripts/README",
+    "bytes": 643,
+    "sha256": "a69d3e4474578ed2441cbc4f74e34b6607baf6fa776574d00b9afb85cc8f343d"
+  },
+  {
+    "source": "zenmap/install_scripts/macosx/README",
+    "local": "references/upstream/zenmap/install_scripts/macosx/README",
+    "bytes": 972,
+    "sha256": "692c4d3e98ccce0a3d264fd5518f99c23ee61e59019b4f587feffe752b6a8eb5"
+  },
+  {
+    "source": "zenmap/install_scripts/windows/Makefile",
+    "local": "references/upstream/zenmap/install_scripts/windows/Makefile",
+    "bytes": 655,
+    "sha256": "c1d5c32a64c003345592a800a3e8315833ee8ec7043899da696ab32de704776c"
+  },
+  {
+    "source": "zenmap/pyproject.toml",
+    "local": "references/upstream/zenmap/pyproject.toml",
+    "bytes": 1227,
+    "sha256": "cfb4fafb7363ead7a36e7417bd9c32eba02f475284b75ee0715bff901fd70db1"
+  },
+  {
+    "source": "zenmap/radialnet/README",
+    "local": "references/upstream/zenmap/radialnet/README",
+    "bytes": 273,
+    "sha256": "16d34596c8be2e79eb3e0d8ee0c250be7228a28bd6bd852ca194ff9b4e6125cd"
+  },
+  {
+    "source": "zenmap/zenmapCore/data/docs/help.html",
+    "local": "references/upstream/zenmap/zenmapCore/data/docs/help.html",
+    "bytes": 845,
+    "sha256": "a617f58990c13cf702dceea6626c41cc2f6877258369825dff0c1e5a8e4e3b0a"
+  },
+  {
+    "source": "zenmap/zenmapCore/data/locale/Makefile",
+    "local": "references/upstream/zenmap/zenmapCore/data/locale/Makefile",
+    "bytes": 1162,
+    "sha256": "7b8ae55cdb3bb0a1dfceffd0313d90704d7124d6b5304a1649c8da8303d64524"
+  }
+]

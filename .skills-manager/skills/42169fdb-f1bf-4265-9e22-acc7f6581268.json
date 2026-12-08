@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42169fdb-f1bf-4265-9e22-acc7f6581268",
+  "path": "seagull-license-security",
+  "path_key": "seagull-license-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

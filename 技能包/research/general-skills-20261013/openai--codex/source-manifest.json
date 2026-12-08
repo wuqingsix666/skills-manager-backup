@@ -1,0 +1,93 @@
+{
+  "repo": "openai/codex",
+  "ref": "main",
+  "commit": "f82e36592278a0a782fb0d0fc97e5fa10e832ac2",
+  "fetchedAtUTC": "2026-10-13T07:20:14.813577+00:00",
+  "selectionOnly": true,
+  "upstreamCodeExecuted": false,
+  "requestedPathsAbsentAtCommit": [],
+  "fileCount": 10,
+  "totalBytes": 63520,
+  "files": [
+    {
+      "path": "README.md",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/README.md",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/README.md",
+      "bytes": 3334,
+      "gitBlobSha": "06b02fced7db972084bf0188cb03f60375b51c1c",
+      "sha256": "ba4e1f69ff48386e72a9c5e1edaf76aad64a475c2d51af79ccba6d1128261ba7"
+    },
+    {
+      "path": "LICENSE",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/LICENSE",
+      "bytes": 10926,
+      "gitBlobSha": "4606e72e042564097e8780d66c1d4dcb611869bd",
+      "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+    },
+    {
+      "path": "NOTICE",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/NOTICE",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/NOTICE",
+      "bytes": 242,
+      "gitBlobSha": "2805899d56d0332d175cfc613c67d45d6f006db7",
+      "sha256": "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915"
+    },
+    {
+      "path": "codex-rs/core/src/compact.rs",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/codex-rs/core/src/compact.rs",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/codex-rs/core/src/compact.rs",
+      "bytes": 31175,
+      "gitBlobSha": "a3c3165fdb9790d1338c59557c6b30ac4fd935a9",
+      "sha256": "d8370fce6e8b62a8cee0b39c9920af57842bd4dcfd87d94fb1c40c23fd958be9"
+    },
+    {
+      "path": "codex-rs/core/src/compact_token_budget.rs",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/codex-rs/core/src/compact_token_budget.rs",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/codex-rs/core/src/compact_token_budget.rs",
+      "bytes": 2782,
+      "gitBlobSha": "3d97b6864ac824fb3a559914bd0322f5b44f014c",
+      "sha256": "49682d338de201896ee122e36b16dc62072ce791c4acea52c7c0a6b615e6e20f"
+    },
+    {
+      "path": "codex-rs/core/src/context/compaction_summary.rs",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/codex-rs/core/src/context/compaction_summary.rs",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/codex-rs/core/src/context/compaction_summary.rs",
+      "bytes": 802,
+      "gitBlobSha": "5c576275f9e2322e0bcca6fd2484bcbf325aba40",
+      "sha256": "f41b7f9529c70cb414227dff5e376385daa8d3ff4e85d00bd8a64c37e8dc9ff0"
+    },
+    {
+      "path": "codex-rs/ext/memories/src/lib.rs",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/codex-rs/ext/memories/src/lib.rs",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/codex-rs/ext/memories/src/lib.rs",
+      "bytes": 784,
+      "gitBlobSha": "25120c7a3aeb1b8d10fe0b5c9727a65bbe0072fe",
+      "sha256": "a6c7915326ad8420a70ec838d7cd40184967505734e2179923deb13b43c5b653"
+    },
+    {
+      "path": "codex-rs/ext/memories/src/schema.rs",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/codex-rs/ext/memories/src/schema.rs",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/codex-rs/ext/memories/src/schema.rs",
+      "bytes": 1293,
+      "gitBlobSha": "977cd5679a805fe8c3b9ec2585120a16769eb295",
+      "sha256": "7ecc56831ea7780ff8d21806644aa785574e81716eb7194fc7a8d7dc55a414be"
+    },
+    {
+      "path": "codex-rs/ext/memories/src/local/read.rs",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/codex-rs/ext/memories/src/local/read.rs",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/codex-rs/ext/memories/src/local/read.rs",
+      "bytes": 2827,
+      "gitBlobSha": "d2e22bd1a813e1925361400d00d14404479bd815",
+      "sha256": "554d8e711497a64b00a09a1f1f1b80af97128eca540fb6bffae925fd1f2d1e58"
+    },
+    {
+      "path": "codex-rs/ext/skills/src/catalog_prompt.rs",
+      "localPath": "research/general-skills-20261013/openai--codex/upstream/codex-rs/ext/skills/src/catalog_prompt.rs",
+      "url": "https://raw.githubusercontent.com/openai/codex/f82e36592278a0a782fb0d0fc97e5fa10e832ac2/codex-rs/ext/skills/src/catalog_prompt.rs",
+      "bytes": 9355,
+      "gitBlobSha": "826fee869a77f9aeea74759e5ab33884bb15f683",
+      "sha256": "4f907a96eb3d637f20ec79a72d5cb77185be732e3ea8b0d3040361f486ff20c0"
+    }
+  ]
+}

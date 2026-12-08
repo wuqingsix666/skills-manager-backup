@@ -1,0 +1,56 @@
+[
+  {
+    "source": ".cirrus.yml",
+    "local": "references/upstream/.cirrus.yml",
+    "bytes": 3910,
+    "sha256": "717dd03eb720c5be9361b1aa0f948e438625e045bb41d0479082a7d8161620fb"
+  },
+  {
+    "source": ".github/scripts/package-cirrus-ci-artifacts.sh",
+    "local": "references/upstream/.github/scripts/package-cirrus-ci-artifacts.sh",
+    "bytes": 2741,
+    "sha256": "3b68ed763164e17f5e221d09d970526c9dee79110d73d21cc58b76b2548528a4"
+  },
+  {
+    "source": ".github/scripts/rename-release-assets.sh",
+    "local": "references/upstream/.github/scripts/rename-release-assets.sh",
+    "bytes": 774,
+    "sha256": "f6c5515c01d18ec671edc8e11a859a6153609308f61da438571ff3e78948bc52"
+  },
+  {
+    "source": ".github/scripts/repo.py",
+    "local": "references/upstream/.github/scripts/repo.py",
+    "bytes": 8893,
+    "sha256": "cf3bd98d0c30a7cd1bd82e2379f0704ad524898e4b6b4cbcabe681c33f9fbd89"
+  },
+  {
+    "source": ".gitmodules",
+    "local": "references/upstream/.gitmodules",
+    "bytes": 999,
+    "sha256": "030dccf7ebbb3a773424a35476cd0280da2cc82ab3cadb3319d17d5bc727bdcf"
+  },
+  {
+    "source": "CONTRIBUTING.md",
+    "local": "references/upstream/CONTRIBUTING.md",
+    "bytes": 23082,
+    "sha256": "d28742902219d19514bede937016aa8bed272953118fe7795a5703235afd7b63"
+  },
+  {
+    "source": "COPYING",
+    "local": "references/upstream/COPYING",
+    "bytes": 2416,
+    "sha256": "5ea1544b51a28bc823b03159190d4108f9fb4f4ef912389f5137c6d295e175b2"
+  },
+  {
+    "source": "Makefile",
+    "local": "references/upstream/Makefile",
+    "bytes": 400,
+    "sha256": "c24b307e4dafd42fe3fbb477a42e91f22364279db5a18ed75d2e3db1c3e05e91"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 1931,
+    "sha256": "8478d48f61310d01be76702014de292852260f32cda695a64f8f86ab110b655b"
+  }
+]

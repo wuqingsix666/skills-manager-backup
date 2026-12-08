@@ -1,0 +1,1112 @@
+[
+  {
+    "source": ".codex-plugin/mcp.json",
+    "local": "references/upstream/.codex-plugin/mcp.json",
+    "bytes": 646,
+    "sha256": "c2724c04c869ee2285f0c8d8ed6de67be440bc34ed6c4ca705fa5d3e73353806"
+  },
+  {
+    "source": "CLAUDE.md",
+    "local": "references/upstream/CLAUDE.md",
+    "bytes": 4255,
+    "sha256": "2500f7966425772a7494a311fb9d20117b48a9231abb0fa9279c28e13883cd27"
+  },
+  {
+    "source": "LICENSE",
+    "local": "references/upstream/LICENSE",
+    "bytes": 1071,
+    "sha256": "ee7e7d1886c4a567ba3b7a0d88abaaac57e7bfeee4402a24872effa78a2b6b6e"
+  },
+  {
+    "source": "README.md",
+    "local": "references/upstream/README.md",
+    "bytes": 20064,
+    "sha256": "52ba58c0203be594781db71b595585c15e0352f331d4aef2563602e0b151bf26"
+  },
+  {
+    "source": "devdocs/test-framework.md",
+    "local": "references/upstream/devdocs/test-framework.md",
+    "bytes": 16982,
+    "sha256": "0f2d47540dd3a259bb07f78c7b2763ecc5f692888fb3a4552e1b755ed1201278"
+  },
+  {
+    "source": "ida-plugin.json",
+    "local": "references/upstream/ida-plugin.json",
+    "bytes": 446,
+    "sha256": "40428812462b00e3baf15446a9429874a16a6566b7cbc2985387a48660a35d92"
+  },
+  {
+    "source": "pyproject.toml",
+    "local": "references/upstream/pyproject.toml",
+    "bytes": 1435,
+    "sha256": "2edd4445e0ad1a5727baec9b144ce9fe0a380384db24b13e71329edc428f7ea9"
+  },
+  {
+    "source": "skills/idapython/SKILL.md",
+    "local": "references/upstream/skills/idapython/SKILL.md",
+    "bytes": 5007,
+    "sha256": "421e209611d04299458034e03d9ff214d443f5bfef0403f3ffbebf35c79c61b1"
+  },
+  {
+    "source": "skills/idapython/docs/ida_auto.md",
+    "local": "references/upstream/skills/idapython/docs/ida_auto.md",
+    "bytes": 1722,
+    "sha256": "ca480c31f59a1481ad5f10c58d3b8a55638e32abe3af845303541bfa003d3e5d"
+  },
+  {
+    "source": "skills/idapython/docs/ida_auto.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_auto.rst",
+    "bytes": 10451,
+    "sha256": "6e0e9793ae0b48a8a7cac2cc3f6949f12e860a13bfd693e102d603e7c67a3265"
+  },
+  {
+    "source": "skills/idapython/docs/ida_bitrange.md",
+    "local": "references/upstream/skills/idapython/docs/ida_bitrange.md",
+    "bytes": 652,
+    "sha256": "b23aa81df6584b5e39dd03b1b7651e4d6c6b4dd35a7523b27976ae04f2eb41a1"
+  },
+  {
+    "source": "skills/idapython/docs/ida_bitrange.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_bitrange.rst",
+    "bytes": 2043,
+    "sha256": "61a4c1e8ca345db86bd785913541cc59e8b46949ec07a8068c626b01c313535e"
+  },
+  {
+    "source": "skills/idapython/docs/ida_bytes.md",
+    "local": "references/upstream/skills/idapython/docs/ida_bytes.md",
+    "bytes": 4094,
+    "sha256": "b95bafd402e57c22e0e6113df9ca1570a6d17c04269ac6d9dbfd9c99f2a13fe6"
+  },
+  {
+    "source": "skills/idapython/docs/ida_bytes.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_bytes.rst",
+    "bytes": 95367,
+    "sha256": "88d910edf93e41aeae0d14bd76616f38c6ad1408f5c5e0727f1acd87fc33c711"
+  },
+  {
+    "source": "skills/idapython/docs/ida_dbg.md",
+    "local": "references/upstream/skills/idapython/docs/ida_dbg.md",
+    "bytes": 3891,
+    "sha256": "1472491b14faba1438baa85c1cb1f7227c860e21bb68887840cbf6f4d719cffd"
+  },
+  {
+    "source": "skills/idapython/docs/ida_dbg.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_dbg.rst",
+    "bytes": 76519,
+    "sha256": "fa79aee2e58135c10773660422af133ff5e7a448f9368209eecd57e5373a87e7"
+  },
+  {
+    "source": "skills/idapython/docs/ida_dirtree.md",
+    "local": "references/upstream/skills/idapython/docs/ida_dirtree.md",
+    "bytes": 1983,
+    "sha256": "5bf77a5fe733a11bbd1c4c522e60ca1cbad6657ffc4b490b37a3812aaca7b79e"
+  },
+  {
+    "source": "skills/idapython/docs/ida_dirtree.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_dirtree.rst",
+    "bytes": 16884,
+    "sha256": "161d72facbc3908e3cad347a59cc44cbb075afd8b5bcc75c395d9f026fc1fbce"
+  },
+  {
+    "source": "skills/idapython/docs/ida_diskio.md",
+    "local": "references/upstream/skills/idapython/docs/ida_diskio.md",
+    "bytes": 2303,
+    "sha256": "b40511bd5f287174cfa2c87651faf100ae8b94390776946d4968c4b5c9619c90"
+  },
+  {
+    "source": "skills/idapython/docs/ida_diskio.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_diskio.rst",
+    "bytes": 7178,
+    "sha256": "5590e7c74be7fee9117addb71eb3749da6a508ed4a98f2934b4765f93db04078"
+  },
+  {
+    "source": "skills/idapython/docs/ida_entry.md",
+    "local": "references/upstream/skills/idapython/docs/ida_entry.md",
+    "bytes": 1030,
+    "sha256": "80fb0adddae7c7d411fe8bde3c88e78baa84c4ed0ca6f4d0a6329adbdf7673ca"
+  },
+  {
+    "source": "skills/idapython/docs/ida_entry.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_entry.rst",
+    "bytes": 3867,
+    "sha256": "c63d7637dc5daa753f6919e7aad8488c4a3c7b135e89a1d2123aabf68c7ac2d0"
+  },
+  {
+    "source": "skills/idapython/docs/ida_expr.md",
+    "local": "references/upstream/skills/idapython/docs/ida_expr.md",
+    "bytes": 3573,
+    "sha256": "51874ba9f10a3ef0619f73e34fe4800ab0715c1d247789d51366261c9f38e0f3"
+  },
+  {
+    "source": "skills/idapython/docs/ida_expr.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_expr.rst",
+    "bytes": 19676,
+    "sha256": "e96486e7e1070bec9db6a6fd7b31d4e943365f1f56746db99cf0bfdfea2503d3"
+  },
+  {
+    "source": "skills/idapython/docs/ida_fixup.md",
+    "local": "references/upstream/skills/idapython/docs/ida_fixup.md",
+    "bytes": 2859,
+    "sha256": "852aa0e3a0a5d136712632b4babec844b7a9f765903c2a960ed03ca3668f37c4"
+  },
+  {
+    "source": "skills/idapython/docs/ida_fixup.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_fixup.rst",
+    "bytes": 9765,
+    "sha256": "2d0f57507f912683356c92c155c1a6a5ba761f329971d00d9f5dcfc18ac31de8"
+  },
+  {
+    "source": "skills/idapython/docs/ida_fpro.md",
+    "local": "references/upstream/skills/idapython/docs/ida_fpro.md",
+    "bytes": 1687,
+    "sha256": "46935efdfb2878ddfc6ea56a01349bdcc3a28ff56bf5f194cd756fe16d9b18c4"
+  },
+  {
+    "source": "skills/idapython/docs/ida_fpro.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_fpro.rst",
+    "bytes": 3578,
+    "sha256": "db6e4c0eb7a8799074bfdef003bf011ceac11acdbbe95b952f72de6ca512bf9d"
+  },
+  {
+    "source": "skills/idapython/docs/ida_frame.md",
+    "local": "references/upstream/skills/idapython/docs/ida_frame.md",
+    "bytes": 4895,
+    "sha256": "6e8613b46d419e1d13a81999d32f3b05d3af57043950fe5903ce28113a71e6c9"
+  },
+  {
+    "source": "skills/idapython/docs/ida_frame.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_frame.rst",
+    "bytes": 21758,
+    "sha256": "2acc01fba6474378dc0c07c67626256b9c456982900029c36efd41814e6b8266"
+  },
+  {
+    "source": "skills/idapython/docs/ida_funcs.md",
+    "local": "references/upstream/skills/idapython/docs/ida_funcs.md",
+    "bytes": 7691,
+    "sha256": "45343a0bf423b0d9e77655ea082697ba03067843d923368f3c15b55838c2a1bc"
+  },
+  {
+    "source": "skills/idapython/docs/ida_funcs.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_funcs.rst",
+    "bytes": 33777,
+    "sha256": "4898b33506ee81c82557b21db241ce97b30ad23b916e031159a405ca9f14edd0"
+  },
+  {
+    "source": "skills/idapython/docs/ida_gdl.md",
+    "local": "references/upstream/skills/idapython/docs/ida_gdl.md",
+    "bytes": 1556,
+    "sha256": "5d6bd6298fb5dbf9bc6b096f268183bd6b5287fcf8a2824f31dadaa0fdf3824a"
+  },
+  {
+    "source": "skills/idapython/docs/ida_gdl.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_gdl.rst",
+    "bytes": 12043,
+    "sha256": "b3719d8ffb98a3a400f25e54354734ecf8f6630c3b33b4ea19566e9e7eca5958"
+  },
+  {
+    "source": "skills/idapython/docs/ida_graph.md",
+    "local": "references/upstream/skills/idapython/docs/ida_graph.md",
+    "bytes": 2078,
+    "sha256": "34f8cebeed9be205db2b4d8fee780e6849073dadc568f77a96014d85ba9e16ad"
+  },
+  {
+    "source": "skills/idapython/docs/ida_graph.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_graph.rst",
+    "bytes": 41979,
+    "sha256": "616274a431cf0f2b0e9de1650ea4e6ca7a7f4ace5edf46755b2a08d5c827d5b8"
+  },
+  {
+    "source": "skills/idapython/docs/ida_hexrays.md",
+    "local": "references/upstream/skills/idapython/docs/ida_hexrays.md",
+    "bytes": 5605,
+    "sha256": "0b567446f45db7840c924b3db7fdfd518c4737dc7109e61b4f2e955f1740083b"
+  },
+  {
+    "source": "skills/idapython/docs/ida_hexrays.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_hexrays.rst",
+    "bytes": 380345,
+    "sha256": "3a2a1f3dbc781d4b9b6cb1f5b9948f13d14b56ba3d3d6bca175cbe270da51e9f"
+  },
+  {
+    "source": "skills/idapython/docs/ida_ida.md",
+    "local": "references/upstream/skills/idapython/docs/ida_ida.md",
+    "bytes": 2651,
+    "sha256": "158b3f2b3ac9939bd69ddb8c61c9968d5534fe8b5a86832e741a7d97214f82f5"
+  },
+  {
+    "source": "skills/idapython/docs/ida_ida.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_ida.rst",
+    "bytes": 70118,
+    "sha256": "953143829337e705c613ac534e081884f28ff1d35a20ce3f6aa6b7e5269e5f48"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idaapi.md",
+    "local": "references/upstream/skills/idapython/docs/ida_idaapi.md",
+    "bytes": 1284,
+    "sha256": "63b33a4c781d695e4083f5043b687f6a19540592d163e2aa4e7de721574d521f"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idaapi.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_idaapi.rst",
+    "bytes": 14777,
+    "sha256": "93dfb28e179074c3c84d1ee4b336bbe6c711ab948038ef1855bd3487a2a29939"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idc.md",
+    "local": "references/upstream/skills/idapython/docs/ida_idc.md",
+    "bytes": 381,
+    "sha256": "637f8f62eda051a90c9347948bcce5e9f0d28e8b0a46e8549afbcd9c2538b261"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idc.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_idc.rst",
+    "bytes": 439,
+    "sha256": "33188752f8173c4b52da3400c04fa451fc44717a74100b88c44a283fdd0a495c"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idd.md",
+    "local": "references/upstream/skills/idapython/docs/ida_idd.md",
+    "bytes": 1485,
+    "sha256": "2524732c663a864da4105737ae4a064d9d311ec7a381b5da824f4d36a747ab3f"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idd.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_idd.rst",
+    "bytes": 66321,
+    "sha256": "9123beaa9f2cbe0e6963ef79f13d5bb8724201068532ea38fe5295824b700b97"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idp.md",
+    "local": "references/upstream/skills/idapython/docs/ida_idp.md",
+    "bytes": 1419,
+    "sha256": "3586ff0e0a4f1fd88bf29e6715ed9f1451613c350016fb2b54f2ae28c1bad1c0"
+  },
+  {
+    "source": "skills/idapython/docs/ida_idp.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_idp.rst",
+    "bytes": 136247,
+    "sha256": "e812419c3b5751074b752247919e86b61328ec1c0a27d020fe556fffa7409fe8"
+  },
+  {
+    "source": "skills/idapython/docs/ida_ieee.md",
+    "local": "references/upstream/skills/idapython/docs/ida_ieee.md",
+    "bytes": 1041,
+    "sha256": "49b14907c5484e1ea1ac0864fa456f15ade6bb49df2a92714309147d827905c2"
+  },
+  {
+    "source": "skills/idapython/docs/ida_ieee.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_ieee.rst",
+    "bytes": 5248,
+    "sha256": "0daeda4cad0507559a8a106a14bad41f17854bef5feb7ed0b38682299ff870c4"
+  },
+  {
+    "source": "skills/idapython/docs/ida_kernwin.md",
+    "local": "references/upstream/skills/idapython/docs/ida_kernwin.md",
+    "bytes": 2088,
+    "sha256": "af525f17b836d74be7486fe1afa377402dd5f68b8f4963babe5bc87498d6a09d"
+  },
+  {
+    "source": "skills/idapython/docs/ida_kernwin.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_kernwin.rst",
+    "bytes": 233636,
+    "sha256": "6f9ebf923086a8c4ab1aa0cbe93462e69c76a6022808939ae3b54a53b65e7a27"
+  },
+  {
+    "source": "skills/idapython/docs/ida_libfuncs.md",
+    "local": "references/upstream/skills/idapython/docs/ida_libfuncs.md",
+    "bytes": 966,
+    "sha256": "d0e4e13e16a6f8a586ef2d05dc9bc3ce9cd81454e905a7c79fa968b2aec2ac2e"
+  },
+  {
+    "source": "skills/idapython/docs/ida_libfuncs.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_libfuncs.rst",
+    "bytes": 3090,
+    "sha256": "374d8eef3b0b341a1ca73baa43f1d41319bb1ecd03427976bf30f2deaeebbac9"
+  },
+  {
+    "source": "skills/idapython/docs/ida_lines.md",
+    "local": "references/upstream/skills/idapython/docs/ida_lines.md",
+    "bytes": 1095,
+    "sha256": "6af6769b6203eab7af9ef312a99ea7a32afd856ac854354dabc521dfa0889c81"
+  },
+  {
+    "source": "skills/idapython/docs/ida_lines.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_lines.rst",
+    "bytes": 16344,
+    "sha256": "5e10714261acedd59efe12bad36698dd291e3a7bee231aadb691e09b2ad87c78"
+  },
+  {
+    "source": "skills/idapython/docs/ida_loader.md",
+    "local": "references/upstream/skills/idapython/docs/ida_loader.md",
+    "bytes": 3635,
+    "sha256": "cac2d374d054741a682edc6970e979cc846acfa0b61853c7d98eedec40bcdd94"
+  },
+  {
+    "source": "skills/idapython/docs/ida_loader.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_loader.rst",
+    "bytes": 21740,
+    "sha256": "d864682af0def27cf6bf72650e9baa0dd8fb993544719f5ba8349be65884f453"
+  },
+  {
+    "source": "skills/idapython/docs/ida_merge.md",
+    "local": "references/upstream/skills/idapython/docs/ida_merge.md",
+    "bytes": 1361,
+    "sha256": "514c1e34c1dcd0ab64b98c9387aff02e4fd0fe210bd8dbaa86a10225d31f1ff1"
+  },
+  {
+    "source": "skills/idapython/docs/ida_merge.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_merge.rst",
+    "bytes": 25877,
+    "sha256": "cb6b7f7ac885deeaf9f95044a7fe51c0efb7fe46974afabcada4f37fc3fd415b"
+  },
+  {
+    "source": "skills/idapython/docs/ida_mergemod.md",
+    "local": "references/upstream/skills/idapython/docs/ida_mergemod.md",
+    "bytes": 740,
+    "sha256": "69707dbb534f0f731781cd1e8be73a2d864c39dbca0096e815da859b71494496"
+  },
+  {
+    "source": "skills/idapython/docs/ida_mergemod.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_mergemod.rst",
+    "bytes": 3873,
+    "sha256": "6c2bfe4f72ff26440308f528e89e1276d184c721fefdf0daa56434690dade03f"
+  },
+  {
+    "source": "skills/idapython/docs/ida_moves.md",
+    "local": "references/upstream/skills/idapython/docs/ida_moves.md",
+    "bytes": 2770,
+    "sha256": "b662c482ae6453e1a2d6ca637c724174438129132f82bc10ab395d4b07613173"
+  },
+  {
+    "source": "skills/idapython/docs/ida_moves.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_moves.rst",
+    "bytes": 7591,
+    "sha256": "5d0a535352483199ff27364653f235feb940413900a3acb59e6bcad3d2af2a35"
+  },
+  {
+    "source": "skills/idapython/docs/ida_nalt.md",
+    "local": "references/upstream/skills/idapython/docs/ida_nalt.md",
+    "bytes": 9519,
+    "sha256": "7c420850b073187e7b828343e9dc88397053cfe217e037ea6465c402bbdd281e"
+  },
+  {
+    "source": "skills/idapython/docs/ida_nalt.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_nalt.rst",
+    "bytes": 53610,
+    "sha256": "b6c34250695491f4eb8084f9c0c6e734b61fe480104254b8bb21fc9db5fd0a05"
+  },
+  {
+    "source": "skills/idapython/docs/ida_name.md",
+    "local": "references/upstream/skills/idapython/docs/ida_name.md",
+    "bytes": 7202,
+    "sha256": "0b4e24f3862a534ddec61ffab75ce29915f3f12f8038e202d37c87136295656a"
+  },
+  {
+    "source": "skills/idapython/docs/ida_name.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_name.rst",
+    "bytes": 28608,
+    "sha256": "848b595d74f1c73ddf64aea4e86d4b0d7f85ebe9293a9dda743ecc2c57181559"
+  },
+  {
+    "source": "skills/idapython/docs/ida_netnode.md",
+    "local": "references/upstream/skills/idapython/docs/ida_netnode.md",
+    "bytes": 1158,
+    "sha256": "8c7ffcf2cde263db5cf1ac85c57c7b1da071c6a0696f76752ae04590579559b3"
+  },
+  {
+    "source": "skills/idapython/docs/ida_netnode.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_netnode.rst",
+    "bytes": 12385,
+    "sha256": "8185eb62344c5825b6019b92ec6639a535905701fcac053f2a6eea9479a7cd97"
+  },
+  {
+    "source": "skills/idapython/docs/ida_offset.md",
+    "local": "references/upstream/skills/idapython/docs/ida_offset.md",
+    "bytes": 996,
+    "sha256": "4cb973e82f1e95b78fb18ab56606c801a1cd666d0b30760a1675d395da05ece6"
+  },
+  {
+    "source": "skills/idapython/docs/ida_offset.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_offset.rst",
+    "bytes": 7895,
+    "sha256": "03ccb11570aa12518c5c1dcf0e009f944d3f72997fe58fd82f70c44144dba2fe"
+  },
+  {
+    "source": "skills/idapython/docs/ida_pro.md",
+    "local": "references/upstream/skills/idapython/docs/ida_pro.md",
+    "bytes": 1341,
+    "sha256": "5567342b0ff97601f6a3fb88953dee7dfa5cb9e698108157189358886b751862"
+  },
+  {
+    "source": "skills/idapython/docs/ida_pro.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_pro.rst",
+    "bytes": 32639,
+    "sha256": "be764b108aeeb504c2146f5ed4579df7d3aaf760c494af20d6fdf17893a4de3e"
+  },
+  {
+    "source": "skills/idapython/docs/ida_problems.md",
+    "local": "references/upstream/skills/idapython/docs/ida_problems.md",
+    "bytes": 1206,
+    "sha256": "67f73113740cd9999aee3b85d78a37cc338c0e54f694c91c7295a1ccd5ae6e38"
+  },
+  {
+    "source": "skills/idapython/docs/ida_problems.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_problems.rst",
+    "bytes": 4171,
+    "sha256": "771676d841580a12136c329c02a046eaaccad734b33cac7dfc8c4c36c0adf8bd"
+  },
+  {
+    "source": "skills/idapython/docs/ida_range.md",
+    "local": "references/upstream/skills/idapython/docs/ida_range.md",
+    "bytes": 1881,
+    "sha256": "a9063635e7ea364350902419849f98be84b1b383c00927ca10c2c2b090e87358"
+  },
+  {
+    "source": "skills/idapython/docs/ida_range.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_range.rst",
+    "bytes": 10795,
+    "sha256": "9b0508075ab6c530617409c947f7f40c25731edd7c1f7cc942bcd6f07d5688cc"
+  },
+  {
+    "source": "skills/idapython/docs/ida_regfinder.md",
+    "local": "references/upstream/skills/idapython/docs/ida_regfinder.md",
+    "bytes": 2745,
+    "sha256": "358458797855dcc1b38ff84b55ba001322059c7334517f2e1d603f73092d2423"
+  },
+  {
+    "source": "skills/idapython/docs/ida_regfinder.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_regfinder.rst",
+    "bytes": 16527,
+    "sha256": "241dbae7c5b7fe1fd71b96b6329ac8f0187443cca65a53197d866a8311c7c5a7"
+  },
+  {
+    "source": "skills/idapython/docs/ida_registry.md",
+    "local": "references/upstream/skills/idapython/docs/ida_registry.md",
+    "bytes": 1740,
+    "sha256": "5582138b2aaabbba8e7013ec6a82e7e0cbfceedc0b35b2f3a3676e8cf57e3e57"
+  },
+  {
+    "source": "skills/idapython/docs/ida_registry.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_registry.rst",
+    "bytes": 6169,
+    "sha256": "f6646d19c2b356957e6f87b5c0d4db11a0e7df3291478a35cb7c8c23baca9c97"
+  },
+  {
+    "source": "skills/idapython/docs/ida_search.md",
+    "local": "references/upstream/skills/idapython/docs/ida_search.md",
+    "bytes": 1421,
+    "sha256": "3c1fa2b2e9d7ecbd0456e8e0d172ec80afac2fe8f2c1229328bcb4af7b95d5e3"
+  },
+  {
+    "source": "skills/idapython/docs/ida_search.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_search.rst",
+    "bytes": 3201,
+    "sha256": "f5815eecddd5298be6876f33fdd60285f0fe8110bfab3f2f7f07c3fb57f8ac79"
+  },
+  {
+    "source": "skills/idapython/docs/ida_segment.md",
+    "local": "references/upstream/skills/idapython/docs/ida_segment.md",
+    "bytes": 4998,
+    "sha256": "631bab252aab1a846c015d2aa76e83f25988c46650531f49f8d15fc75ae3bc2f"
+  },
+  {
+    "source": "skills/idapython/docs/ida_segment.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_segment.rst",
+    "bytes": 38823,
+    "sha256": "c7b35fb646ecc51d7a4a69d86639432f466388b4ef424c6084d6aab290bce885"
+  },
+  {
+    "source": "skills/idapython/docs/ida_segregs.md",
+    "local": "references/upstream/skills/idapython/docs/ida_segregs.md",
+    "bytes": 1862,
+    "sha256": "ec3bd5f5b988703d258446ca6f64a5224dbffc64a0c87796c374d4ca7cc3d234"
+  },
+  {
+    "source": "skills/idapython/docs/ida_segregs.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_segregs.rst",
+    "bytes": 6432,
+    "sha256": "4a954220f85aa6518c08cc4b7f3faf53f7d7c551dc729249b1d247f1fa32b7e5"
+  },
+  {
+    "source": "skills/idapython/docs/ida_srclang.md",
+    "local": "references/upstream/skills/idapython/docs/ida_srclang.md",
+    "bytes": 1475,
+    "sha256": "8bb6e51bf239c89e42d1b85acd0ffc1346abba094e916c74d5241e9d1c25f80a"
+  },
+  {
+    "source": "skills/idapython/docs/ida_srclang.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_srclang.rst",
+    "bytes": 4343,
+    "sha256": "3866dea30b419187914e334cbd83cab930fd75c3d7bdaaacd9e9c9b6a51ce0fe"
+  },
+  {
+    "source": "skills/idapython/docs/ida_strlist.md",
+    "local": "references/upstream/skills/idapython/docs/ida_strlist.md",
+    "bytes": 1049,
+    "sha256": "717e992c926a7e45aeda0d9fc4557f72d0a39ba9b4c26aa9dea0606514f5d652"
+  },
+  {
+    "source": "skills/idapython/docs/ida_strlist.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_strlist.rst",
+    "bytes": 2036,
+    "sha256": "bc76d095483d269a0e0c6cd1d7f5f77a11df349d4fe51ec79d4dccf5a7437747"
+  },
+  {
+    "source": "skills/idapython/docs/ida_tryblks.md",
+    "local": "references/upstream/skills/idapython/docs/ida_tryblks.md",
+    "bytes": 1457,
+    "sha256": "5e94526f0c147d4603e4be84db078e976bf20ce04cdd878c22f78e4755bde64b"
+  },
+  {
+    "source": "skills/idapython/docs/ida_tryblks.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_tryblks.rst",
+    "bytes": 7582,
+    "sha256": "d5b944e31482396d13e0b005cf0ada13dd25d26a2f1880d47f78bd25172aa739"
+  },
+  {
+    "source": "skills/idapython/docs/ida_typeinf.md",
+    "local": "references/upstream/skills/idapython/docs/ida_typeinf.md",
+    "bytes": 7824,
+    "sha256": "21c094052f32c2f014e8244dbae479d804617440bf32f03344ae4b75125df99f"
+  },
+  {
+    "source": "skills/idapython/docs/ida_typeinf.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_typeinf.rst",
+    "bytes": 207037,
+    "sha256": "9defe6b6017db2a0b7edd3515ce472e680750c824a6ba0043052c7a399b31e4a"
+  },
+  {
+    "source": "skills/idapython/docs/ida_ua.md",
+    "local": "references/upstream/skills/idapython/docs/ida_ua.md",
+    "bytes": 2257,
+    "sha256": "434a28515045afb7abdc1fc3c0099641d0c4d38e2e680c188e19cda577bd2957"
+  },
+  {
+    "source": "skills/idapython/docs/ida_ua.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_ua.rst",
+    "bytes": 44630,
+    "sha256": "ac98072857bf5f76ac2490755fbbf0d40435b486bb735a5cac889ba2e4a9119d"
+  },
+  {
+    "source": "skills/idapython/docs/ida_undo.md",
+    "local": "references/upstream/skills/idapython/docs/ida_undo.md",
+    "bytes": 768,
+    "sha256": "68b8c85e73b2d1d63de2ba58c8bf89f4d3026635adb933c003dbb7ac6acbf6e0"
+  },
+  {
+    "source": "skills/idapython/docs/ida_undo.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_undo.rst",
+    "bytes": 1179,
+    "sha256": "dac101f0d28f8f2acfd4d5a04017cc56f16d82b0166f96c05ab399df005c0008"
+  },
+  {
+    "source": "skills/idapython/docs/ida_xref.md",
+    "local": "references/upstream/skills/idapython/docs/ida_xref.md",
+    "bytes": 1900,
+    "sha256": "a223289516f158a8f5e346899dc50383f0e7da4d6d7c163c59404c6b8173dd29"
+  },
+  {
+    "source": "skills/idapython/docs/ida_xref.rst",
+    "local": "references/upstream/skills/idapython/docs/ida_xref.rst",
+    "bytes": 15328,
+    "sha256": "59344dd529b31197a02f41009f49b33cb3af89113a8500d7c0522dc233dfae01"
+  },
+  {
+    "source": "skills/idapython/docs/idaapi.md",
+    "local": "references/upstream/skills/idapython/docs/idaapi.md",
+    "bytes": 317,
+    "sha256": "2c14f231ec88f0dadc72933f5be34113d1bf6f69a14c0363371869adabb38f14"
+  },
+  {
+    "source": "skills/idapython/docs/idaapi.rst",
+    "local": "references/upstream/skills/idapython/docs/idaapi.rst",
+    "bytes": 270,
+    "sha256": "dcd1b7d86561a93336f8f9f3cf0f4700fd02f2fe4471fa440a2baf18dd167633"
+  },
+  {
+    "source": "skills/idapython/docs/idadex.md",
+    "local": "references/upstream/skills/idapython/docs/idadex.md",
+    "bytes": 2062,
+    "sha256": "56f42fe275857740292d5286f1fd86c7acff1e511573df32f16f6b2ca3dd4653"
+  },
+  {
+    "source": "skills/idapython/docs/idadex.rst",
+    "local": "references/upstream/skills/idapython/docs/idadex.rst",
+    "bytes": 4035,
+    "sha256": "4676308a6a75015404fc505813c0e489001c109ec3ccea69c9b8a0f167e01f63"
+  },
+  {
+    "source": "skills/idapython/docs/idautils.md",
+    "local": "references/upstream/skills/idapython/docs/idautils.md",
+    "bytes": 3227,
+    "sha256": "a157c9b9a8a28dfa64bf996016e367473856f6283775983055ad2f573c652485"
+  },
+  {
+    "source": "skills/idapython/docs/idautils.rst",
+    "local": "references/upstream/skills/idapython/docs/idautils.rst",
+    "bytes": 10017,
+    "sha256": "b4cf1e00b0d212358091d640940e87ce925c03a57af43b22a47f1537f1486a56"
+  },
+  {
+    "source": "skills/idapython/docs/idc.md",
+    "local": "references/upstream/skills/idapython/docs/idc.md",
+    "bytes": 11096,
+    "sha256": "6c8c891f3b5a923bc5bdb17c259bad23512a498e480137087b547b525208fe24"
+  },
+  {
+    "source": "skills/idapython/docs/idc.rst",
+    "local": "references/upstream/skills/idapython/docs/idc.rst",
+    "bytes": 121975,
+    "sha256": "69e6f6a63ee81fb144f31adba32fda835ba26e74e0395cd07962eb952c6a8996"
+  },
+  {
+    "source": "skills/idapython/docs/init.md",
+    "local": "references/upstream/skills/idapython/docs/init.md",
+    "bytes": 752,
+    "sha256": "df244b1fca94703882723b10d470d9ce4d17ae7a85e2275bd12fb4f5da8b03d9"
+  },
+  {
+    "source": "skills/idapython/docs/init.rst",
+    "local": "references/upstream/skills/idapython/docs/init.rst",
+    "bytes": 1542,
+    "sha256": "e59ad010fbe593b8e0f788bdd62c7e88fcf63bc794f867678417c0413ad9edf2"
+  },
+  {
+    "source": "src/ida_pro_mcp/__init__.py",
+    "local": "references/upstream/src/ida_pro_mcp/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "src/ida_pro_mcp/__main__.py",
+    "local": "references/upstream/src/ida_pro_mcp/__main__.py",
+    "bytes": 124,
+    "sha256": "3a019bf9a3c8e05d83252694d48f91f8ea4dfeb65fb348529cc813a3408f834a"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp.py",
+    "bytes": 11466,
+    "sha256": "9b4ad9bb33e8c6da8a5b4386ce60347e734b49f8ab89a8cde71317e4ec6f9faa"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/__init__.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/__init__.py",
+    "bytes": 2185,
+    "sha256": "9508e82e1a619391640fe4b60c33284c277556790d256909134800eb76384fc7"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/_sigmaker.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/_sigmaker.py",
+    "bytes": 56249,
+    "sha256": "7645a4e5c7a09fe4e12e0d1e9248a190e20eadca4ec39f2e473de8983f79e820"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_analysis.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_analysis.py",
+    "bytes": 84116,
+    "sha256": "dc08795e2cc49f57c34f204c19c5e54871f612d3508ba96d2654d4012cfcef1f"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_composite.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_composite.py",
+    "bytes": 20932,
+    "sha256": "251b62697925e29e7d9d57697b269173feaa03b5a5736c5b5465db3cc7d53685"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_core.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_core.py",
+    "bytes": 35494,
+    "sha256": "318fa326fd0166f39b58aa0161b463a5fdb51f129572f823146e1ff70bdddfc8"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_debug.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_debug.py",
+    "bytes": 30120,
+    "sha256": "a45c9b059d980e1cdf58a709ebc442d37fecf4d476d818d1a35c58bad7773d77"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_memory.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_memory.py",
+    "bytes": 9583,
+    "sha256": "a2d4e48921e2e7a8d3c4bd621658f645a9c17c7fb34e963e62ae864e452abc93"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_modify.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_modify.py",
+    "bytes": 44398,
+    "sha256": "5dc9f28c10c6a6961f22f56c2bafe7cd4690b5ad76c9ad8a96bbbec15828dd09"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_python.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_python.py",
+    "bytes": 9345,
+    "sha256": "6b4da36c36283944660ce369475bfe9ac7451e7b56231b41fc6fbbea3261aae0"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_resources.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_resources.py",
+    "bytes": 8439,
+    "sha256": "80afb0866e3cec7525c8e489b1edf65231f48c31cb31c551182998ce2ad3dcaf"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_sigmaker.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_sigmaker.py",
+    "bytes": 11005,
+    "sha256": "0bbc29e2e443961af88281df74aa9f95628bfa6fee58fea8a56888d4582ad1a8"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_stack.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_stack.py",
+    "bytes": 5502,
+    "sha256": "9e4b5898e875812e4c993597d44f0f6438430f92a8b2299dc5c62630d49ae1bb"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_survey.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_survey.py",
+    "bytes": 12545,
+    "sha256": "c8047ecbb3956d6683ac99a120b2e150886abf469577d5ade2198f1e3b6b9f5c"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/api_types.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/api_types.py",
+    "bytes": 37567,
+    "sha256": "dfe632bfaee8d044099958447166802dc1fe0f0eb52cfcf6da382f56175e7fd1"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/compat.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/compat.py",
+    "bytes": 10739,
+    "sha256": "4803780fb8015a557a7aa48faa8caf02a03367a83163de4a95a8c084125992f7"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/discovery.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/discovery.py",
+    "bytes": 8498,
+    "sha256": "4de54631050ba43b04b6753ac8089b65d9765101ab3659bee916e6c6853c1177"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/framework.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/framework.py",
+    "bytes": 22159,
+    "sha256": "518100959115851faad98a48d4e0d918b4439c1c6666671c9da93aa7312414b4"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/http.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/http.py",
+    "bytes": 14919,
+    "sha256": "81230b5d93284cb4909e691dd7008fdb432e699d5d3f1a20f603f885261f495f"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/mainthread.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/mainthread.py",
+    "bytes": 4962,
+    "sha256": "a86f8da210736b84860817cf7775fb51b16e80ef3d59565b370fe04955ff3d1e"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/profile.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/profile.py",
+    "bytes": 1659,
+    "sha256": "c5cee2e8ecb3eae693cc4b716a0393a115b02b576fb672ba71ddc2874cc8c24f"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/rpc.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/rpc.py",
+    "bytes": 6677,
+    "sha256": "7f15839751f5f339b2ffac9a47030aae5330b57a00c9c751231d2330a063956d"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/sync.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/sync.py",
+    "bytes": 13285,
+    "sha256": "5e3cc10b9e97a9910b7a650673da08199a45b7a3c50c287155c69b9bb3a5473e"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/__init__.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/__init__.py",
+    "bytes": 673,
+    "sha256": "e1189eec39814ec531a5468cc1da6ae6d463f5460fd3f0115820645b8dce8dcd"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/mcp_mode.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/mcp_mode.py",
+    "bytes": 6884,
+    "sha256": "a43c02f2c321703cf47a6436a66a1fabd9564fee6ebf3b0af4f9c3cf66398f38"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_analysis.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_analysis.py",
+    "bytes": 31258,
+    "sha256": "d794f196d3662fc5c078797ee2a254bfbe377abf2d76b2f234e515e5804b5110"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_analysis_internals.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_analysis_internals.py",
+    "bytes": 5886,
+    "sha256": "f919d360ad10162a7413747eb472d79fef33d0ea63d8deacff4900c68a7591eb"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_composite.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_composite.py",
+    "bytes": 17341,
+    "sha256": "7960028948daf6661fa17063b990f2eb53563a19773a4689a7b23bc8e2cd9036"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_core.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_core.py",
+    "bytes": 19034,
+    "sha256": "a02659c999473b75b5eafeb7d90e0fc88b8d708b8ec70a12c3f7aa3de5795875"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_debug.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_debug.py",
+    "bytes": 22288,
+    "sha256": "1d76a1d06a75579d40eaf9b04a6497581aaf7d79f68e8f5ca06175757a46fde9"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_memory.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_memory.py",
+    "bytes": 11727,
+    "sha256": "231cc0d58c99d0730edcb3f207976b00efd035b984193d595df05a8583cf9ea8"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_modify.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_modify.py",
+    "bytes": 25337,
+    "sha256": "da7103483cea91481052831b5a97189dd2e43efba4f34c764bfa10cb0f14ae77"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_python.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_python.py",
+    "bytes": 4197,
+    "sha256": "87c35e9e6f7f33b504fbf12b7e0fa31e9386133b3764aba15bfc2a9b73abbd0d"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_resources.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_resources.py",
+    "bytes": 5657,
+    "sha256": "f751e37caa423f18ddf33e62e4ef5892cdce25b2a05bf8cbfa4956689304d0e4"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_sigmaker.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_sigmaker.py",
+    "bytes": 11066,
+    "sha256": "9921b4989272d519c94394d01755111db908638ba919c9fa09ad3de3ab8677a6"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_stack.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_stack.py",
+    "bytes": 5077,
+    "sha256": "aeacddb8fae943c79418e00d0073e0319b7b2353c9efa4f4b108fcd2ed59cb37"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_survey.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_survey.py",
+    "bytes": 7075,
+    "sha256": "dcc0ecf3f09674f69620577f303d531922a6a45cc76bb2581386218b9e3905ee"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_api_types.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_api_types.py",
+    "bytes": 21043,
+    "sha256": "2440ed1f534e886ad8f67a2b2f971ba3426529e554e9dcb553f5af3289a66204"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_discovery.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_discovery.py",
+    "bytes": 6939,
+    "sha256": "5ec121b7aba14e9efd792c7785160423ba2b6f1e8a985655942ed83ea7384d39"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_framework_helpers.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_framework_helpers.py",
+    "bytes": 3060,
+    "sha256": "0a6f0f724c2c21f604905961ee1f45fb6d3e1ad6dad34164bca2c3fe6d83c84e"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_http.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_http.py",
+    "bytes": 4227,
+    "sha256": "3f6c74e19e5f4af87fb9cbbee8226b66a3aec9a7de8ee85fb32e8473bfdcdc28"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_installer.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_installer.py",
+    "bytes": 2646,
+    "sha256": "3e0203a5ca4e6e970fc7583984c3000616090118a8d0653f8d033152de11c5ae"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_profile.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_profile.py",
+    "bytes": 5278,
+    "sha256": "ed1e6f5435979a8eb2760112be73c61044b722b8a71988d12ca78bcf57a30063"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_server.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_server.py",
+    "bytes": 8679,
+    "sha256": "37f7afbbd26779583b1d6f06cb7d9600592db13de7cf75bccdd3341e34495e46"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_tool_metadata.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_tool_metadata.py",
+    "bytes": 10815,
+    "sha256": "782f1075200bb848434602029a2786568d980c7bd77ce5300483a24784374be0"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_trace.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_trace.py",
+    "bytes": 10065,
+    "sha256": "3788a4ba6db26e02fbcdeefbf32284669786c1c168caedc3d87d99bfb98556cf"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_typed_fixture.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_typed_fixture.py",
+    "bytes": 8618,
+    "sha256": "c2acc8a20a33fe7366591963fd4dfb6162a01dfb7b4a1d2aacb202f896fbee4d"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/tests/test_utils.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/tests/test_utils.py",
+    "bytes": 6092,
+    "sha256": "9daf6ab047511f3b9d626e1a7da9a8c46c3806b36e93a744cf8a1347c9385122"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/trace.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/trace.py",
+    "bytes": 9873,
+    "sha256": "7dc9b4c05a4e68054cd1da61be36fffdaaeecf390e9be8ab7714ab6b805e96de"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/utils.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/utils.py",
+    "bytes": 43332,
+    "sha256": "62181abab853b2e8e7523c66c98a7ca3683a30b09b874e1c0ea9d160e06912a7"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/zeromcp/__init__.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/zeromcp/__init__.py",
+    "bytes": 471,
+    "sha256": "3a88aefea4667edb562944b04f199eb70759b9b9756c14212a65105e2ea06a1a"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/zeromcp/jsonrpc.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/zeromcp/jsonrpc.py",
+    "bytes": 14931,
+    "sha256": "a4c9390bccdcbb0cae2606ebf723d56bc52859f132e104d56b8a63647857f722"
+  },
+  {
+    "source": "src/ida_pro_mcp/ida_mcp/zeromcp/mcp.py",
+    "local": "references/upstream/src/ida_pro_mcp/ida_mcp/zeromcp/mcp.py",
+    "bytes": 54147,
+    "sha256": "2003e53c25f4c189ec1cb41e894a12263a318c4568c163971fce0fe6577834a3"
+  },
+  {
+    "source": "src/ida_pro_mcp/idalib_server.py",
+    "local": "references/upstream/src/ida_pro_mcp/idalib_server.py",
+    "bytes": 11186,
+    "sha256": "f3ca7f465d42c2a5c18352954d1314cbe40248595e69c7fedf7e644d9b414de3"
+  },
+  {
+    "source": "src/ida_pro_mcp/idalib_session_manager.py",
+    "local": "references/upstream/src/ida_pro_mcp/idalib_session_manager.py",
+    "bytes": 7226,
+    "sha256": "9dcbe10197d4984b9566e239f9c5ec8cbd87f4ca87684dd85c1252ebd89de69f"
+  },
+  {
+    "source": "src/ida_pro_mcp/idalib_supervisor.py",
+    "local": "references/upstream/src/ida_pro_mcp/idalib_supervisor.py",
+    "bytes": 60057,
+    "sha256": "254bd0510673db52a5475aaf2393f42e6e47f1ab112e043f4cbf14eacb7808a0"
+  },
+  {
+    "source": "src/ida_pro_mcp/installer.py",
+    "local": "references/upstream/src/ida_pro_mcp/installer.py",
+    "bytes": 22236,
+    "sha256": "a7a5ebbe4275a78f079d693be497aa1d692d49483e20527365499073b7d1c84b"
+  },
+  {
+    "source": "src/ida_pro_mcp/installer_data.py",
+    "local": "references/upstream/src/ida_pro_mcp/installer_data.py",
+    "bytes": 17405,
+    "sha256": "32cb4a71bde8d3ff0cd3f1d3e74caf1fac089dbfd1d9769e1aede092af3c275a"
+  },
+  {
+    "source": "src/ida_pro_mcp/installer_tui.py",
+    "local": "references/upstream/src/ida_pro_mcp/installer_tui.py",
+    "bytes": 5441,
+    "sha256": "e1a60f781e430cf45685ff3453897d09aa60264ffd7bab55378b7d83b42e8dbf"
+  },
+  {
+    "source": "src/ida_pro_mcp/server.py",
+    "local": "references/upstream/src/ida_pro_mcp/server.py",
+    "bytes": 11693,
+    "sha256": "9b1e5b7711a0015d15ba825c656bef9b118586e7c58be80beaf057165468001b"
+  },
+  {
+    "source": "src/ida_pro_mcp/test.py",
+    "local": "references/upstream/src/ida_pro_mcp/test.py",
+    "bytes": 6478,
+    "sha256": "3546a04cb88ba59c232ca76ca81e9cac6d3f60b48960ef5fd6d17a78d0d2e17f"
+  },
+  {
+    "source": "src/ida_pro_mcp/trace_dump.py",
+    "local": "references/upstream/src/ida_pro_mcp/trace_dump.py",
+    "bytes": 1508,
+    "sha256": "7dcc9081d1a2a11a8ca6475fc5983a1fb73fc7c019ac3aee3b41c9b83f505796"
+  },
+  {
+    "source": "src/ida_pro_mcp/worker_lifecycle.py",
+    "local": "references/upstream/src/ida_pro_mcp/worker_lifecycle.py",
+    "bytes": 3879,
+    "sha256": "90a7a17fddb99a874b6fc37db3ac88b653d84d02a54c9c36fc274a0205290318"
+  },
+  {
+    "source": "tests/_mcp_spec_support.py",
+    "local": "references/upstream/tests/_mcp_spec_support.py",
+    "bytes": 10547,
+    "sha256": "cba89079592238dc401498bb0953053f8ab0b6483a10e2df260973657ab4deb1"
+  },
+  {
+    "source": "tests/test_mcp_spec_endpoints.py",
+    "local": "references/upstream/tests/test_mcp_spec_endpoints.py",
+    "bytes": 5016,
+    "sha256": "c2106c4a14c1d945145332cbb65d6c440af7d7c02ba00c87c9bb6207f5dfadbd"
+  },
+  {
+    "source": "tests/test_mcp_spec_envelope.py",
+    "local": "references/upstream/tests/test_mcp_spec_envelope.py",
+    "bytes": 5975,
+    "sha256": "31c0b2f8d0624c31db1536dbdad1c6ff86b683ce53b80f1123bf39dabd539d55"
+  },
+  {
+    "source": "tests/test_mcp_spec_http_e2e.py",
+    "local": "references/upstream/tests/test_mcp_spec_http_e2e.py",
+    "bytes": 15749,
+    "sha256": "02a44659fd78cc264da143eb2770c4c8bfda10c12890d5c451098a94a70cfba6"
+  },
+  {
+    "source": "tests/test_mcp_spec_schema_generation.py",
+    "local": "references/upstream/tests/test_mcp_spec_schema_generation.py",
+    "bytes": 11424,
+    "sha256": "a9613fc30541c236accc8533215d828aebc0a8393d73223e06c46b52263307a9"
+  },
+  {
+    "source": "tests/test_mcp_spec_tools_list.py",
+    "local": "references/upstream/tests/test_mcp_spec_tools_list.py",
+    "bytes": 6460,
+    "sha256": "ad56e9c16d3f9eed8bc71c714d37a5c25f343de5769ddc5f10607610399601f6"
+  },
+  {
+    "source": "tests/test_mcp_spec_truncation.py",
+    "local": "references/upstream/tests/test_mcp_spec_truncation.py",
+    "bytes": 10506,
+    "sha256": "2d394e7dd52e1832efd6afc22b882d5a4dd9b4d478ee14573f451f991a6348de"
+  },
+  {
+    "source": "uv-package.sh",
+    "local": "references/upstream/uv-package.sh",
+    "bytes": 78,
+    "sha256": "c3e6a5d7b49cb03d31eb3f81ffe0358a9191387bddea611049b713a429d2adaf"
+  }
+]

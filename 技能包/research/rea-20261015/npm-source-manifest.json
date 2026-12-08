@@ -1,0 +1,83 @@
+{
+  "repo": "morluto/rea",
+  "package": "rea-agents",
+  "version": "6.5.0",
+  "basis": "actual registry tarball members; SHA512 and SHA1 checked; no package execution",
+  "sourceArchive": "https://registry.npmjs.org/rea-agents/-/rea-agents-6.5.0.tgz",
+  "archiveIntegrity": "sha512-C6BG7LyrAdR74mSjertM6PrxJkcNZ2bfQNOJornPo9erDEp2tyPRVYPnV5Yodr+1RqewCQla68WulXlVnveD+A==",
+  "fileCount": 7,
+  "totalBytes": 70160,
+  "files": [
+    {
+      "member": "package/skills/reverse-engineer-anything/references/android-applications.md",
+      "path": "skills/reverse-engineer-anything/references/android-applications.md",
+      "bytes": 1992,
+      "localPath": "research/rea-20261015/npm-upstream/skills/reverse-engineer-anything/references/android-applications.md",
+      "sha256": "412d9cb462d85b07f6fdbc2453dd741ca3da2c0dbba627867d5624df94afa74c",
+      "gitBlobSha": "896f15f85efaa03503eacfd598bed7db6bf791ea",
+      "releaseTagMatch": true,
+      "gitSourcePath": ".agents/skills/reverse-engineer-anything/references/android-applications.md"
+    },
+    {
+      "member": "package/skills/reverse-engineer-anything/references/connection-and-recovery.md",
+      "path": "skills/reverse-engineer-anything/references/connection-and-recovery.md",
+      "bytes": 8823,
+      "localPath": "research/rea-20261015/npm-upstream/skills/reverse-engineer-anything/references/connection-and-recovery.md",
+      "sha256": "a33760c84ae100f6ffd27d666e515956c5014ac33a6ee2414807833ae666a2b1",
+      "gitBlobSha": "0feae3ac487cdedd43b48ad7ae16feb8fd5779b1",
+      "releaseTagMatch": true,
+      "gitSourcePath": ".agents/skills/reverse-engineer-anything/references/connection-and-recovery.md"
+    },
+    {
+      "member": "package/skills/reverse-engineer-anything/references/evidence-workflows.md",
+      "path": "skills/reverse-engineer-anything/references/evidence-workflows.md",
+      "bytes": 4363,
+      "localPath": "research/rea-20261015/npm-upstream/skills/reverse-engineer-anything/references/evidence-workflows.md",
+      "sha256": "2bdee98a843d018cf850c706111bb74c459ba8640da00799e9208122e4d5ab80",
+      "gitBlobSha": "539bfb6b2fb07c91ff89d27c5582c4637def420b",
+      "releaseTagMatch": true,
+      "gitSourcePath": ".agents/skills/reverse-engineer-anything/references/evidence-workflows.md"
+    },
+    {
+      "member": "package/skills/reverse-engineer-anything/references/javascript-applications.md",
+      "path": "skills/reverse-engineer-anything/references/javascript-applications.md",
+      "bytes": 9949,
+      "localPath": "research/rea-20261015/npm-upstream/skills/reverse-engineer-anything/references/javascript-applications.md",
+      "sha256": "b3e5e999833baac828addbb6b7a4ed859f0c68befd465812597bf19c27aa7a0b",
+      "gitBlobSha": "29b4718fefdc0abcba74910199be83b8f7242393",
+      "releaseTagMatch": true,
+      "gitSourcePath": ".agents/skills/reverse-engineer-anything/references/javascript-applications.md"
+    },
+    {
+      "member": "package/skills/reverse-engineer-anything/references/native-and-artifacts.md",
+      "path": "skills/reverse-engineer-anything/references/native-and-artifacts.md",
+      "bytes": 17722,
+      "localPath": "research/rea-20261015/npm-upstream/skills/reverse-engineer-anything/references/native-and-artifacts.md",
+      "sha256": "1d2ac5f64feb5ad6ef8b98d803d570e1c48aa588281ff91a4bbf50d40f924450",
+      "gitBlobSha": "789b7a89eae49924454e4b09eeb2fb25c5ab5a1a",
+      "releaseTagMatch": true,
+      "gitSourcePath": ".agents/skills/reverse-engineer-anything/references/native-and-artifacts.md"
+    },
+    {
+      "member": "package/skills/reverse-engineer-anything/references/runtime-observation.md",
+      "path": "skills/reverse-engineer-anything/references/runtime-observation.md",
+      "bytes": 4798,
+      "localPath": "research/rea-20261015/npm-upstream/skills/reverse-engineer-anything/references/runtime-observation.md",
+      "sha256": "fea85e2005a8fd1c86a946eeede24c20e57592a1deb36576b45216e9854803c8",
+      "gitBlobSha": "df75bcaf3d136405673cd1e86c7f830c353b7398",
+      "releaseTagMatch": true,
+      "gitSourcePath": ".agents/skills/reverse-engineer-anything/references/runtime-observation.md"
+    },
+    {
+      "member": "package/skills/reverse-engineer-anything/SKILL.md",
+      "path": "skills/reverse-engineer-anything/SKILL.md",
+      "bytes": 22513,
+      "localPath": "research/rea-20261015/npm-upstream/skills/reverse-engineer-anything/SKILL.md",
+      "sha256": "3456aab99d48c3294726065c9d5bd586bc165f2849fd5a3d5080381630564715",
+      "gitBlobSha": "568b344d87c395befdd396405535e5b5b808dca0",
+      "releaseTagMatch": false,
+      "gitSourcePath": ".agents/skills/reverse-engineer-anything/SKILL.md"
+    }
+  ],
+  "upstreamCodeExecuted": false
+}

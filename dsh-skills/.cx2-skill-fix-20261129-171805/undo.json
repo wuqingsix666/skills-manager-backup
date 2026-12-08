@@ -1,0 +1,50 @@
+[
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\anti-cheat\\SKILL.md",
+  "before": "anti-cheat-systems",
+  "after": "anti-cheat"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\dma-attack\\SKILL.md",
+  "before": "dma-attack-techniques",
+  "after": "dma-attack"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\game-engine\\SKILL.md",
+  "before": "game-engine-resources",
+  "after": "game-engine"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\game-hacking\\SKILL.md",
+  "before": "game-hacking-techniques",
+  "after": "game-hacking"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\graphics-api\\SKILL.md",
+  "before": "graphics-api-hooking",
+  "after": "graphics-api"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\research-rigor\\SKILL.md",
+  "before": "game-security-research-rigor",
+  "after": "research-rigor"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\reverse_flow_skill\\SKILL.md",
+  "before": "reverse-flow",
+  "after": "reverse_flow_skill"
+ },
+ {
+  "op": "name",
+  "path": "C:\\Users\\Administrator\\.dsh\\skills\\windows-kernel\\SKILL.md",
+  "before": "windows-kernel-security",
+  "after": "windows-kernel"
+ }
+]

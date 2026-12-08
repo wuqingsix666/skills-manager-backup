@@ -1,0 +1,1790 @@
+[
+  {
+    "path": ".dockerignore",
+    "bytes": 855,
+    "crc32": "1ce25a4b",
+    "symlink": false
+  },
+  {
+    "path": ".github/CODEOWNERS",
+    "bytes": 185,
+    "crc32": "67451b66",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 1420,
+    "crc32": "bf6f2928",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/config.yml",
+    "bytes": 333,
+    "crc32": "1d8c8183",
+    "symlink": false
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+    "bytes": 721,
+    "crc32": "06a1f0f3",
+    "symlink": false
+  },
+  {
+    "path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 2911,
+    "crc32": "52f09114",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/build-binaries.yml",
+    "bytes": 1063,
+    "crc32": "d5ee833c",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/build-zipapps.yml",
+    "bytes": 955,
+    "crc32": "dc55bdcd",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/lint.yml",
+    "bytes": 904,
+    "crc32": "0f822309",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/pr-template-check.yml",
+    "bytes": 1873,
+    "crc32": "e7b71105",
+    "symlink": false
+  },
+  {
+    "path": ".github/workflows/test.yml",
+    "bytes": 1350,
+    "crc32": "79195a31",
+    "symlink": false
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 810,
+    "crc32": "b7de967d",
+    "symlink": false
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 3798,
+    "crc32": "e963af15",
+    "symlink": false
+  },
+  {
+    "path": "AI_POLICY.md",
+    "bytes": 4063,
+    "crc32": "eb38b708",
+    "symlink": false
+  },
+  {
+    "path": "CODE_OF_CONDUCT.md",
+    "bytes": 5403,
+    "crc32": "98e6079c",
+    "symlink": false
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 2503,
+    "crc32": "db2caa00",
+    "symlink": false
+  },
+  {
+    "path": "Dockerfile",
+    "bytes": 1067,
+    "crc32": "e788cb63",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1365,
+    "crc32": "ded801ab",
+    "symlink": false
+  },
+  {
+    "path": "Makefile",
+    "bytes": 560,
+    "crc32": "8fce0cb2",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 4002,
+    "crc32": "59cebe17",
+    "symlink": false
+  },
+  {
+    "path": "build_collector.py",
+    "bytes": 2136,
+    "crc32": "250bfb9e",
+    "symlink": false
+  },
+  {
+    "path": "netexec.spec",
+    "bytes": 3144,
+    "crc32": "8df2fdaa",
+    "symlink": false
+  },
+  {
+    "path": "nxc/.hooks/hook-lsassy.py",
+    "bytes": 104,
+    "crc32": "6c04af99",
+    "symlink": false
+  },
+  {
+    "path": "nxc/.hooks/hook-pypykatz.py",
+    "bytes": 106,
+    "crc32": "7914d43b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/cli.py",
+    "bytes": 9394,
+    "crc32": "f953f65c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/config.py",
+    "bytes": 2743,
+    "crc32": "666eec9e",
+    "symlink": false
+  },
+  {
+    "path": "nxc/connection.py",
+    "bytes": 26055,
+    "crc32": "5bf7f93b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/console.py",
+    "bytes": 84,
+    "crc32": "901bc97d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/context.py",
+    "bytes": 442,
+    "crc32": "4865cc1a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/default.pem",
+    "bytes": 2844,
+    "crc32": "4b2526aa",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/impersonate_module/impersonate.bs64",
+    "bytes": 177496,
+    "crc32": "81848eeb",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/keepass_trigger_module/AddKeePassTrigger.ps1",
+    "bytes": 1659,
+    "crc32": "27c1232e",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/keepass_trigger_module/RemoveKeePassTrigger.ps1",
+    "bytes": 772,
+    "crc32": "296d18ae",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/keepass_trigger_module/RestartKeePass.ps1",
+    "bytes": 401,
+    "crc32": "560f1882",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/msol_dump/entra-sync-creds.ps1",
+    "bytes": 3802,
+    "crc32": "5f7952c6",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/ntds-dump-raw/ntds-dump-raw.ps1",
+    "bytes": 2924,
+    "crc32": "06e885e6",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/nxc.conf",
+    "bytes": 579,
+    "crc32": "00258244",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/nxc.ico",
+    "bytes": 38111,
+    "crc32": "d8e72e03",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/pi_module/pi.bs64",
+    "bytes": 370008,
+    "crc32": "c6e3f3cc",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/procdump/procdump.exe",
+    "bytes": 791960,
+    "crc32": "61c349ab",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/veeam_dump_module/veeam_dump_mssql.ps1",
+    "bytes": 2726,
+    "crc32": "e4a257d6",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/veeam_dump_module/veeam_dump_postgresql.ps1",
+    "bytes": 2116,
+    "crc32": "6b7e87ab",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/wmiexec_event_vbscripts/Exec_Command_Silent.vbs",
+    "bytes": 1763,
+    "crc32": "c9fb40ff",
+    "symlink": false
+  },
+  {
+    "path": "nxc/data/wmiexec_event_vbscripts/Exec_Command_WithOutput.vbs",
+    "bytes": 3578,
+    "crc32": "5a1392f0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/database.py",
+    "bytes": 8346,
+    "crc32": "ef4bc779",
+    "symlink": false
+  },
+  {
+    "path": "nxc/first_run.py",
+    "bytes": 1361,
+    "crc32": "1931944d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/args.py",
+    "bytes": 1736,
+    "crc32": "91311b0d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/bash.py",
+    "bytes": 151,
+    "crc32": "339db0b1",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/bloodhound.py",
+    "bytes": 4705,
+    "crc32": "068749cb",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/dpapi.py",
+    "bytes": 21568,
+    "crc32": "472577eb",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/even6_parser.py",
+    "bytes": 7884,
+    "crc32": "4a18fb7a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/firefox.py",
+    "bytes": 13981,
+    "crc32": "ae8f5aae",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/http.py",
+    "bytes": 1327,
+    "crc32": "09b44c58",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/logger.py",
+    "bytes": 456,
+    "crc32": "d472f06c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/misc.py",
+    "bytes": 11805,
+    "crc32": "76fece99",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/msada_guids.py",
+    "bytes": 125837,
+    "crc32": "4bbd3d13",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/negotiate_parser.py",
+    "bytes": 4454,
+    "crc32": "066fd836",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/path.py",
+    "bytes": 4451,
+    "crc32": "0b39e8a3",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/pfx.py",
+    "bytes": 23612,
+    "crc32": "521d8b62",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/powershell.py",
+    "bytes": 20043,
+    "crc32": "5451e5c3",
+    "symlink": false
+  },
+  {
+    "path": "nxc/helpers/rpc.py",
+    "bytes": 4172,
+    "crc32": "498c7828",
+    "symlink": false
+  },
+  {
+    "path": "nxc/loaders/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/loaders/moduleloader.py",
+    "bytes": 6754,
+    "crc32": "d7515f1c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/loaders/protocolloader.py",
+    "bytes": 1466,
+    "crc32": "81708a73",
+    "symlink": false
+  },
+  {
+    "path": "nxc/logger.py",
+    "bytes": 9393,
+    "crc32": "ea105f16",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/adcs.py",
+    "bytes": 5529,
+    "crc32": "2f15334a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/add-computer.py",
+    "bytes": 13140,
+    "crc32": "27b4a193",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/aws-credentials.py",
+    "bytes": 2581,
+    "crc32": "8267a292",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/backup_operator.py",
+    "bytes": 14047,
+    "crc32": "f88441ba",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/badsuccessor.py",
+    "bytes": 8105,
+    "crc32": "bdcdb453",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/bitlocker.py",
+    "bytes": 5268,
+    "crc32": "8dbd96a4",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/certipy-find.py",
+    "bytes": 5559,
+    "crc32": "f632b126",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/change-password.py",
+    "bytes": 7589,
+    "crc32": "54b27d2a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/coerce_plus.py",
+    "bytes": 54395,
+    "crc32": "352d89da",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/daclread.py",
+    "bytes": 26025,
+    "crc32": "e12ee047",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/dfscoerce.py",
+    "bytes": 840,
+    "crc32": "6f4c1d2b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/dns-nonsecure.py",
+    "bytes": 2441,
+    "crc32": "cd95af96",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/dpapi_hash.py",
+    "bytes": 1753,
+    "crc32": "6f641d0a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/drop-library-ms.py",
+    "bytes": 4046,
+    "crc32": "47a98b80",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/drop-sc.py",
+    "bytes": 4210,
+    "crc32": "9e57f8d5",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/dump-computers.py",
+    "bytes": 2816,
+    "crc32": "594a80f7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/efsr_spray.py",
+    "bytes": 886,
+    "crc32": "4daaa70e",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/empire_exec.py",
+    "bytes": 5181,
+    "crc32": "49535efc",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enable_cmdshell.py",
+    "bytes": 3279,
+    "crc32": "0357de62",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/entra-id.py",
+    "bytes": 4054,
+    "crc32": "68daca47",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_av.py",
+    "bytes": 22399,
+    "crc32": "cc07a35d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_ca.py",
+    "bytes": 5366,
+    "crc32": "c016de23",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_cve.py",
+    "bytes": 12180,
+    "crc32": "137ef9e7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_dns.py",
+    "bytes": 2742,
+    "crc32": "22ca668f",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_impersonate.py",
+    "bytes": 1495,
+    "crc32": "1272663c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_interfaces.py",
+    "bytes": 5205,
+    "crc32": "0305bdd7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_links.py",
+    "bytes": 1894,
+    "crc32": "a3766d9d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_logins.py",
+    "bytes": 3081,
+    "crc32": "aa75ac95",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/enum_trusts.py",
+    "bytes": 595,
+    "crc32": "4557746c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/eventlog_creds.py",
+    "bytes": 9404,
+    "crc32": "c58ad7e2",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/example_module.py",
+    "bytes": 2852,
+    "crc32": "43e44d75",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/exec_on_link.py",
+    "bytes": 1478,
+    "crc32": "557a075d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/find-computer.py",
+    "bytes": 3336,
+    "crc32": "3c257312",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/firefox.py",
+    "bytes": 2773,
+    "crc32": "ffa79fc9",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/get-desc-users.py",
+    "bytes": 4514,
+    "crc32": "e129e88b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/get-info-users.py",
+    "bytes": 1611,
+    "crc32": "6e582401",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/get-network.py",
+    "bytes": 10305,
+    "crc32": "9c76714b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/get-scriptpath.py",
+    "bytes": 2469,
+    "crc32": "51ef7b64",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/get-unixUserPassword.py",
+    "bytes": 1649,
+    "crc32": "57433b6a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/get-userPassword.py",
+    "bytes": 1617,
+    "crc32": "1aa51040",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/get_netconnections.py",
+    "bytes": 1316,
+    "crc32": "5e2c4c1c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/gpp_autologin.py",
+    "bytes": 1977,
+    "crc32": "72edcd2e",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/gpp_password.py",
+    "bytes": 3951,
+    "crc32": "e50da831",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/gpp_privileges.py",
+    "bytes": 9962,
+    "crc32": "9feb6d79",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/group-mem.py",
+    "bytes": 4099,
+    "crc32": "f3c35e86",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/groupmembership.py",
+    "bytes": 4165,
+    "crc32": "5a4ca0be",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/handlekatz.py",
+    "bytes": 90677,
+    "crc32": "d2140849",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/hash_spider.py",
+    "bytes": 14530,
+    "crc32": "f22e4b61",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/hyperv-host.py",
+    "bytes": 1879,
+    "crc32": "43831088",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/iis.py",
+    "bytes": 2771,
+    "crc32": "df47142d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/impersonate.py",
+    "bytes": 4775,
+    "crc32": "03755fc5",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/install_elevated.py",
+    "bytes": 3114,
+    "crc32": "808feeb1",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/ioxidresolver.py",
+    "bytes": 2071,
+    "crc32": "0b259eb8",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/keepass_discover.py",
+    "bytes": 3848,
+    "crc32": "558f5cb0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/keepass_trigger.py",
+    "bytes": 23804,
+    "crc32": "5d3a0245",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/laps.py",
+    "bytes": 3426,
+    "crc32": "92d8239f",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/ldap-checker.py",
+    "bytes": 11246,
+    "crc32": "b56f3dcb",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/link_enable_cmdshell.py",
+    "bytes": 4946,
+    "crc32": "d6dd0df9",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/link_xpcmd.py",
+    "bytes": 1940,
+    "crc32": "8369ef1a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/lockscreendoors.py",
+    "bytes": 3916,
+    "crc32": "5fc11249",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/lsassy.py",
+    "bytes": 9071,
+    "crc32": "c60c6634",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/maq.py",
+    "bytes": 1170,
+    "crc32": "7356423c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/masky.py",
+    "bytes": 4358,
+    "crc32": "cb5a03f7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/met_inject.py",
+    "bytes": 3694,
+    "crc32": "92b4ad3c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/mobaxterm.py",
+    "bytes": 1604,
+    "crc32": "e7953ef7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/modify-group.py",
+    "bytes": 7489,
+    "crc32": "4c9cbc89",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/mremoteng.py",
+    "bytes": 7559,
+    "crc32": "428e8dc4",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/ms17-010.py",
+    "bytes": 17716,
+    "crc32": "19a2fd05",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/msol.py",
+    "bytes": 1679,
+    "crc32": "6d4ef69c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/mssql_cbt.py",
+    "bytes": 2090,
+    "crc32": "3531b8a7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/mssql_coerce.py",
+    "bytes": 5609,
+    "crc32": "1a7bc942",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/mssql_dumper.py",
+    "bytes": 9040,
+    "crc32": "4d96e6c9",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/mssql_priv.py",
+    "bytes": 17760,
+    "crc32": "e9937085",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/nanodump.py",
+    "bytes": 223309,
+    "crc32": "0309d000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/nopac.py",
+    "bytes": 2224,
+    "crc32": "b4972e90",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/notepad++.py",
+    "bytes": 2913,
+    "crc32": "27a38277",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/notepad.py",
+    "bytes": 9519,
+    "crc32": "999a4f32",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/ntds-dump-raw.py",
+    "bytes": 27238,
+    "crc32": "9babbd4d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/ntdsutil.py",
+    "bytes": 7564,
+    "crc32": "e4584b1a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/ntlm_reflection.py",
+    "bytes": 4390,
+    "crc32": "f5c76d35",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/ntlmv1.py",
+    "bytes": 2161,
+    "crc32": "de365c7f",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/obsolete.py",
+    "bytes": 3885,
+    "crc32": "d1b29550",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/onelogon.py",
+    "bytes": 4591,
+    "crc32": "5868d30d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/petitpotam.py",
+    "bytes": 814,
+    "crc32": "2b2d2372",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/pi.py",
+    "bytes": 3557,
+    "crc32": "eb94bc2b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/powershell_history.py",
+    "bytes": 3655,
+    "crc32": "509708be",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/pre2k.py",
+    "bytes": 7082,
+    "crc32": "c402677a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/presence.py",
+    "bytes": 11985,
+    "crc32": "4ef74d34",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/printerbug.py",
+    "bytes": 817,
+    "crc32": "52c1c4d0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/printnightmare.py",
+    "bytes": 9244,
+    "crc32": "06ff99c8",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/procdump.py",
+    "bytes": 7719,
+    "crc32": "3ca2896f",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/pso.py",
+    "bytes": 688,
+    "crc32": "64512aaf",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/putty.py",
+    "bytes": 13436,
+    "crc32": "d6c96cc2",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/raisechild.py",
+    "bytes": 28664,
+    "crc32": "7e6f4298",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/rclone.py",
+    "bytes": 3263,
+    "crc32": "0d051a77",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/rdcman.py",
+    "bytes": 2098,
+    "crc32": "7fad46fc",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/rdp.py",
+    "bytes": 16564,
+    "crc32": "0eb7ba88",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/recent_files.py",
+    "bytes": 2006,
+    "crc32": "030fe396",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/recyclebin.py",
+    "bytes": 6192,
+    "crc32": "c0ca572c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/reg-query.py",
+    "bytes": 7262,
+    "crc32": "a0220798",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/reg-winlogon.py",
+    "bytes": 1722,
+    "crc32": "95588341",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/remote-uac.py",
+    "bytes": 2895,
+    "crc32": "318cc6e0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/remove-mic.py",
+    "bytes": 9007,
+    "crc32": "eb940f50",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/resetnightmare.py",
+    "bytes": 6825,
+    "crc32": "5c84b4cc",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/runasppl.py",
+    "bytes": 2038,
+    "crc32": "403b806f",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/sccm-recon6.py",
+    "bytes": 5553,
+    "crc32": "730eb11b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/sccm.py",
+    "bytes": 14034,
+    "crc32": "2f9908ca",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/schtask_as.py",
+    "bytes": 12358,
+    "crc32": "987dea61",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/scuffy.py",
+    "bytes": 3012,
+    "crc32": "ece7efc0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/security-questions.py",
+    "bytes": 5664,
+    "crc32": "2a2c1fa0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/shadow-creds.py",
+    "bytes": 12150,
+    "crc32": "481079ef",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/shadowcoerce.py",
+    "bytes": 947,
+    "crc32": "d76e9cab",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/shadowrdp.py",
+    "bytes": 3083,
+    "crc32": "f3dab535",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/slinky.py",
+    "bytes": 4336,
+    "crc32": "662e0356",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/smbghost.py",
+    "bytes": 2840,
+    "crc32": "9d19115b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/snipped.py",
+    "bytes": 6529,
+    "crc32": "8548009c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/spider_plus.py",
+    "bytes": 23425,
+    "crc32": "56fbe930",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/spooler.py",
+    "bytes": 4651,
+    "crc32": "b61e47f3",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/subnets.py",
+    "bytes": 5130,
+    "crc32": "30479d26",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/teams_localdb.py",
+    "bytes": 2425,
+    "crc32": "65fc0dc9",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/test_connection.py",
+    "bytes": 1172,
+    "crc32": "b78ac303",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/timeroast.py",
+    "bytes": 4561,
+    "crc32": "53ecea3c",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/tombstone.py",
+    "bytes": 6497,
+    "crc32": "3940941d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/uac.py",
+    "bytes": 1360,
+    "crc32": "595287f9",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/user-desc.py",
+    "bytes": 7489,
+    "crc32": "0f132415",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/veeam.py",
+    "bytes": 10619,
+    "crc32": "bf4c3d73",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/vnc.py",
+    "bytes": 10413,
+    "crc32": "fda59ff4",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/wam.py",
+    "bytes": 1925,
+    "crc32": "8b9cb788",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/wcc.py",
+    "bytes": 39083,
+    "crc32": "eed58239",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/wdigest.py",
+    "bytes": 5272,
+    "crc32": "4b7ccc54",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/web_delivery.py",
+    "bytes": 1786,
+    "crc32": "13d152ba",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/webdav.py",
+    "bytes": 2251,
+    "crc32": "e386d919",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/whoami.py",
+    "bytes": 5479,
+    "crc32": "e55e8b3a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/wifi.py",
+    "bytes": 2516,
+    "crc32": "cf1961d2",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/winscp.py",
+    "bytes": 19549,
+    "crc32": "c7a4c821",
+    "symlink": false
+  },
+  {
+    "path": "nxc/modules/zerologon.py",
+    "bytes": 4385,
+    "crc32": "9e215d2f",
+    "symlink": false
+  },
+  {
+    "path": "nxc/netexec.py",
+    "bytes": 8948,
+    "crc32": "d5c54f6a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/nxcdb.py",
+    "bytes": 20808,
+    "crc32": "e049b914",
+    "symlink": false
+  },
+  {
+    "path": "nxc/parsers/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/parsers/ip.py",
+    "bytes": 5435,
+    "crc32": "694781fb",
+    "symlink": false
+  },
+  {
+    "path": "nxc/parsers/ldap_results.py",
+    "bytes": 2364,
+    "crc32": "716c1bcd",
+    "symlink": false
+  },
+  {
+    "path": "nxc/parsers/nessus.py",
+    "bytes": 1467,
+    "crc32": "2fbac7a7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/parsers/nmap.py",
+    "bytes": 1255,
+    "crc32": "c81a9f41",
+    "symlink": false
+  },
+  {
+    "path": "nxc/paths.py",
+    "bytes": 389,
+    "crc32": "30f53032",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ftp.py",
+    "bytes": 8018,
+    "crc32": "98c712db",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ftp/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ftp/database.py",
+    "bytes": 11721,
+    "crc32": "7d4beb63",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ftp/db_navigator.py",
+    "bytes": 6329,
+    "crc32": "48496b87",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ftp/proto_args.py",
+    "bytes": 800,
+    "crc32": "5ff3657a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap.py",
+    "bytes": 93729,
+    "crc32": "c4bb7ef4",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/bloodhound.py",
+    "bytes": 6284,
+    "crc32": "3f9f49a3",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/database.py",
+    "bytes": 9442,
+    "crc32": "e613e006",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/db_navigator.py",
+    "bytes": 6909,
+    "crc32": "27296446",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/gmsa.py",
+    "bytes": 1410,
+    "crc32": "34262b85",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/kerberos.py",
+    "bytes": 13580,
+    "crc32": "12480dc0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/laps.py",
+    "bytes": 15710,
+    "crc32": "ce113aa5",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/proto_args.py",
+    "bytes": 5184,
+    "crc32": "6f67e02e",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ldap/resolution.py",
+    "bytes": 2596,
+    "crc32": "ef5010d7",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/mssql.py",
+    "bytes": 33891,
+    "crc32": "0350df92",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/mssql/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/mssql/database.py",
+    "bytes": 20638,
+    "crc32": "41209620",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/mssql/db_navigator.py",
+    "bytes": 5990,
+    "crc32": "e4d763c6",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/mssql/mssqlexec.py",
+    "bytes": 5169,
+    "crc32": "dbe84f6d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/mssql/proto_args.py",
+    "bytes": 3941,
+    "crc32": "8912105d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/nfs.py",
+    "bytes": 42033,
+    "crc32": "22604fec",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/nfs/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/nfs/database.py",
+    "bytes": 6517,
+    "crc32": "765aee98",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/nfs/db_navigator.py",
+    "bytes": 5792,
+    "crc32": "bb61a4e3",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/nfs/proto_args.py",
+    "bytes": 1526,
+    "crc32": "7258b208",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/rdp.py",
+    "bytes": 28488,
+    "crc32": "3bbacd16",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/rdp/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/rdp/database.py",
+    "bytes": 4186,
+    "crc32": "a51fb1ac",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/rdp/db_navigator.py",
+    "bytes": 3376,
+    "crc32": "553c111f",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/rdp/proto_args.py",
+    "bytes": 1992,
+    "crc32": "1533a6d8",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb.py",
+    "bytes": 117624,
+    "crc32": "6caf60d2",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/atexec.py",
+    "bytes": 10163,
+    "crc32": "c55f52e4",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/database.py",
+    "bytes": 37143,
+    "crc32": "df6cc0ea",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/db_navigator.py",
+    "bytes": 26527,
+    "crc32": "ceaa3573",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/kerberos.py",
+    "bytes": 12144,
+    "crc32": "68041211",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/mmcexec.py",
+    "bytes": 11594,
+    "crc32": "0f2a3a0d",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/passpol.py",
+    "bytes": 5768,
+    "crc32": "b5b00473",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/proto_args.py",
+    "bytes": 13569,
+    "crc32": "0570f9fb",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/remotefile.py",
+    "bytes": 1498,
+    "crc32": "7ad9eef1",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/samrfunc.py",
+    "bytes": 6723,
+    "crc32": "5a2994e2",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/samruser.py",
+    "bytes": 6252,
+    "crc32": "a3ff69ff",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/smbexec.py",
+    "bytes": 6421,
+    "crc32": "9985d65e",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/smbspider.py",
+    "bytes": 9496,
+    "crc32": "88153f00",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/smb/wmiexec.py",
+    "bytes": 7779,
+    "crc32": "e8072c49",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ssh.py",
+    "bytes": 17968,
+    "crc32": "2521e4a6",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ssh/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ssh/database.py",
+    "bytes": 17153,
+    "crc32": "7a33cbc0",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ssh/db_navigator.py",
+    "bytes": 11875,
+    "crc32": "89b5911b",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ssh/keyfiles.py",
+    "bytes": 614,
+    "crc32": "42f73b88",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/ssh/proto_args.py",
+    "bytes": 2206,
+    "crc32": "94e492f3",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/vnc.py",
+    "bytes": 7154,
+    "crc32": "b650ec07",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/vnc/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/vnc/database.py",
+    "bytes": 1375,
+    "crc32": "e4b46b55",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/vnc/db_navigator.py",
+    "bytes": 533,
+    "crc32": "47b196d2",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/vnc/proto_args.py",
+    "bytes": 820,
+    "crc32": "fbbc9335",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/winrm.py",
+    "bytes": 21484,
+    "crc32": "3bdf54a4",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/winrm/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/winrm/database.py",
+    "bytes": 21475,
+    "crc32": "e6a33bfc",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/winrm/db_navigator.py",
+    "bytes": 8928,
+    "crc32": "da88144a",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/winrm/proto_args.py",
+    "bytes": 3529,
+    "crc32": "8b8cb353",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/wmi.py",
+    "bytes": 22645,
+    "crc32": "15af9c01",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/wmi/__init__.py",
+    "bytes": 0,
+    "crc32": "00000000",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/wmi/database.py",
+    "bytes": 13705,
+    "crc32": "b18159db",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/wmi/db_navigator.py",
+    "bytes": 533,
+    "crc32": "47b196d2",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/wmi/proto_args.py",
+    "bytes": 3502,
+    "crc32": "24fa0412",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/wmi/wmiexec.py",
+    "bytes": 8928,
+    "crc32": "1ca30296",
+    "symlink": false
+  },
+  {
+    "path": "nxc/protocols/wmi/wmiexec_event.py",
+    "bytes": 10011,
+    "crc32": "80fa267e",
+    "symlink": false
+  },
+  {
+    "path": "poetry.lock",
+    "bytes": 237877,
+    "crc32": "33db35da",
+    "symlink": false
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 3725,
+    "crc32": "7b5cee81",
+    "symlink": false
+  },
+  {
+    "path": "shell.nix",
+    "bytes": 182,
+    "crc32": "d303ff0d",
+    "symlink": false
+  },
+  {
+    "path": "tests/README.md",
+    "bytes": 640,
+    "crc32": "cb453cda",
+    "symlink": false
+  },
+  {
+    "path": "tests/data/test_amsi_bypass.txt",
+    "bytes": 248,
+    "crc32": "ef60caee",
+    "symlink": false
+  },
+  {
+    "path": "tests/data/test_file.txt",
+    "bytes": 46,
+    "crc32": "e78b7bb6",
+    "symlink": false
+  },
+  {
+    "path": "tests/data/test_hashes.txt",
+    "bytes": 273,
+    "crc32": "54a49f60",
+    "symlink": false
+  },
+  {
+    "path": "tests/data/test_key.priv",
+    "bytes": 2610,
+    "crc32": "35d27380",
+    "symlink": false
+  },
+  {
+    "path": "tests/data/test_passwords.txt",
+    "bytes": 45,
+    "crc32": "fe2ff8a8",
+    "symlink": false
+  },
+  {
+    "path": "tests/data/test_users.txt",
+    "bytes": 50,
+    "crc32": "9025562f",
+    "symlink": false
+  },
+  {
+    "path": "tests/e2e_commands.txt",
+    "bytes": 35323,
+    "crc32": "9321a82f",
+    "symlink": false
+  },
+  {
+    "path": "tests/e2e_tests.py",
+    "bytes": 8337,
+    "crc32": "9118b08b",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_ip_excluseion.py",
+    "bytes": 11164,
+    "crc32": "ecf690d1",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_sanitize.py",
+    "bytes": 14973,
+    "crc32": "c6def6f8",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_smb_database.py",
+    "bytes": 6935,
+    "crc32": "8e120553",
+    "symlink": false
+  },
+  {
+    "path": "tests/test_smb_signing.py",
+    "bytes": 3635,
+    "crc32": "de6fd605",
+    "symlink": false
+  },
+  {
+    "path": "uv.lock",
+    "bytes": 362312,
+    "crc32": "9d71a8a5",
+    "symlink": false
+  }
+]

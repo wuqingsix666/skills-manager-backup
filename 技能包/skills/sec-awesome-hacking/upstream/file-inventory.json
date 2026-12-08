@@ -1,0 +1,32 @@
+[
+  {
+    "path": ".github/workflows/lock-threads.yml",
+    "bytes": 371,
+    "crc32": "c95144d2",
+    "symlink": false
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 6555,
+    "crc32": "caed9e7f",
+    "symlink": false
+  },
+  {
+    "path": "README.md",
+    "bytes": 12303,
+    "crc32": "e8b0480c",
+    "symlink": false
+  },
+  {
+    "path": "awesome_hacking.webp",
+    "bytes": 126894,
+    "crc32": "dd921aaa",
+    "symlink": false
+  },
+  {
+    "path": "contributing.md",
+    "bytes": 898,
+    "crc32": "74f5de13",
+    "symlink": false
+  }
+]

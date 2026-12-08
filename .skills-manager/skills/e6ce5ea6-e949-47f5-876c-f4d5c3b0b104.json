@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6ce5ea6-e949-47f5-876c-f4d5c3b0b104",
+  "path": "thick-client",
+  "path_key": "thick-client",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
